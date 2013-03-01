@@ -3,7 +3,7 @@
 ## How to checkout the (read-only) git repository
 
 <pre>
-git clone http://ukleos.org/git/ukleos
+git clone git://github.com/RIOT-OS/RIOT.git
 </pre>
 
 If you require write access, please contact the RIOT-team via email.
@@ -12,11 +12,11 @@ If you require write access, please contact the RIOT-team via email.
 
 Edit the file @.git/config@ within your local repository and replace
 <pre>
-    url = http://ukleos.org/git/ukleos
+    url = git://github.com/RIOT-OS/RIOT.git
 </pre>
 by
 <pre>
-   url = ssh://<USER>@ukleos.org:2222/home/git/ukleos
+   url = git@github.com:RIOT-OS/RIOT.git
 </pre>
 
 ## How to track a branch
@@ -37,5 +37,5 @@ git branch --track stable origin/stable
 </pre>
 # Export the tag:
 <pre>
-  git archive --format=tar --prefix=ukleos-0.01a/ 0.01a | gzip > ukleos-0.01a.tar.gz
+  git archive --format=tar --prefix=riot-0.01a/ 0.01a | gzip > riot-0.01a.tar.gz
 </pre>
