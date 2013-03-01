@@ -1,4 +1,4 @@
-# Tutorial
+# Start a RIOT
 
 ## Download the source code
 
