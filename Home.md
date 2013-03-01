@@ -1,10 +1,10 @@
-# Start a RIOT
+## Start a RIOT
 
-## Download the source code
+### Download the source code
 
 * [[Git cheatsheet]]
 
-## Developer guide
+### Developer guide
 
 * [[Troubleshooting]]
 
