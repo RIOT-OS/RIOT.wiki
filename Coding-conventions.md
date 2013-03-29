@@ -16,6 +16,7 @@
         uint8_t b;
     } foobar_t;
 ```
+
 ## Variables
 
 * Do NOT use global variables unless there is no way to avoid it.
