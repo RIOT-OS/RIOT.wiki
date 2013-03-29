@@ -6,6 +6,7 @@
 
 ### Developer guide
 
+* [[Coding Conventions]]
 * [[Troubleshooting]]
 
 Some tutorial slides (partly in German):
