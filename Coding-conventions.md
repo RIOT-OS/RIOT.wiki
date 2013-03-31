@@ -8,9 +8,9 @@
 
 ## Types
 
-* Be careful with platform depending type sizes like int or long. Use data types that includes the bit length in the name like uint16_t when you need to make sure that a certain variable has exactly this length.
+* Be careful with platform depending type sizes like `int` or `long`. Use data types that includes the bit length in the name like `uint16_t` when you need to make sure that a certain variable has exactly this length.
 * The usage of typedefs for structs and pointers is allowed.
-* A type definition (using typedef) always ends with a "_t".
+* A type definition (using `typedef`) always ends with a "_t".
 * If a typedef is used for a struct, it has to be specified at the struct definition (i.e., not as a separate line). E.g. like this:
 ```
     typedef struct {
@@ -22,13 +22,13 @@
 ## Variables
 
 * Do NOT use global variables unless it is unavoidable.
-* If you declare a variable within a header file, you MUST use the keyword 'extern'.
+* If you declare a variable within a header file, you MUST use the keyword `extern`.
  
 ## Functions
 
 * Every function needs a prototype - additional to its definition. If a prototype is specified within a c-File it has to be declared BEFORE any function definition.
 * If the scope of a function is limited to one file, it MUST be declared static.
-* Functions without parameters must be specified with (void).
+* Functions without parameters must be specified with `(void)`.
 * Keep functions short! As a rule of thumb, the function's body should not exceed one screen.
 * Do NOT use global macros defining more than one line of code. Use inline functions instead.
  
@@ -40,9 +40,9 @@
 ** the count of read or written bytes/values for I/O functions
 ** the position or address (for search functions)
 ** a pointer
-* NULL indicates an error case, too.
+* `NULL` indicates an error case, too.
 * Do NOT return a struct or any bigger value! They would get copied to the stack, resulting in expensive operations. Moreover, some compilers have trouble with larger return values. Use pointer to structs instead, but pay attention to the lifetime of the struct.
-* If possible, prefer int over uint, in order to add error codes later on.
+* If possible, prefer signed types over unsigned ones, in order to add error codes later on.
 
 ## Naming
 
