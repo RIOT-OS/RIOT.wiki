@@ -35,11 +35,11 @@
 ## Return values
 
 * Any function must return one of the following values:
-** logical value (zero or not zero)
-** an error code (given as a negative number or zero) or a positive status value
-** the count of read or written bytes/values for I/O functions
-** the position or address (for search functions)
-** a pointer
+ * logical value (zero or not zero)
+ * an error code (given as a negative number or zero) or a positive status value
+ * the count of read or written bytes/values for I/O functions
+ * the position or address (for search functions)
+ * a pointer
 * `NULL` indicates an error case, too.
 * Do NOT return a struct or any bigger value! They would get copied to the stack, resulting in expensive operations. Moreover, some compilers have trouble with larger return values. Use pointer to structs instead, but pay attention to the lifetime of the struct.
 * If possible, prefer signed types over unsigned ones, in order to add error codes later on.
