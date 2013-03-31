@@ -21,7 +21,7 @@
 
 ## Variables
 
-* Do NOT use global variables unless there is no way to avoid it.
+* Do NOT use global variables unless it is unavoidable.
 * If you declare a variable within a header file, you MUST use the keyword 'extern'.
  
 ## Functions
