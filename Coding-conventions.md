@@ -11,7 +11,7 @@
 * Be careful with platform depending type sizes like int or long. Use data types that includes the bit length in the name like uint16_t when you need to make sure that a certain variable has exactly this length.
 * The usage of typedefs for structs and pointers is allowed.
 * A type definition (using typedef) always ends with a "_t".
-* If a typedef is used for structs, it has to be specified at the struct definition (i.e., not as a separate line). E.g. like this:
+* If a typedef is used for a struct, it has to be specified at the struct definition (i.e., not as a separate line). E.g. like this:
 ```
     typedef struct {
         uint8_t a;
