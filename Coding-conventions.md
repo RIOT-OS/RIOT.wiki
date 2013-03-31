@@ -46,7 +46,7 @@
 
 ## Naming
 
-* Names of all public functions and variables must start with the name of corresponding library, e.g.
+* Names of all public functions and variables must start with the name of the corresponding library, e.g.
 ```
     thread_getpid(void);
     hwtimer_init_comp(uint32_t fcpu);
