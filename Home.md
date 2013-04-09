@@ -1,5 +1,7 @@
 ## Start a RIOT
 
+* [[Getting started]]
+
 ### Download the source code
 
 * [[Git cheatsheet]]
