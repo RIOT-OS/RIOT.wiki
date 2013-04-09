@@ -1,6 +1,6 @@
 ## Start a RIOT
 
-* [[Getting started]]
+* [Getting Started](http://riot-os.org/api/)
 
 ### Download the source code
 
