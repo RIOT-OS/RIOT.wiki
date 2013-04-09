@@ -6,7 +6,16 @@
 git clone git://github.com/RIOT-OS/RIOT.git
 </pre>
 
-If you require write access, please contact the RIOT-team via email.
+If you require write access, please contact the RIOT-team via [email](mailto:riot@riot-os.org).
+
+You may additionally want to checkout the platform configuration and initialization code from 
+<pre>
+git clone git://github.com/RIOT-OS/boards.git
+</pre>
+or
+<pre>
+git clone git://github.com/RIOT-OS/thirdparty_boards.git
+</pre>
 
 ## Switch from read-only to read-writable repository
 
