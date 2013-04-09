@@ -17,6 +17,11 @@ or
 git clone git://github.com/RIOT-OS/thirdparty_boards.git
 </pre>
 
+Exemplary projects can be found in the projects repository:
+<pre>
+git clone git://github.com/RIOT-OS/projects.git
+</pre>
+
 ## Switch from read-only to read-writable repository
 
 Edit the file @.git/config@ within your local repository and replace
