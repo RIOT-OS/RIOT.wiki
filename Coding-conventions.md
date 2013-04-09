@@ -2,16 +2,16 @@
 
 ## General
 
-* Avoid dynamic memory allocation (malloc/free, new etc.)! It will break real-time guarantees, increase code complexity, and make it more likely to use more memory than what is available.
-* Line length: aim for not more than 80 characters per line, the absolute maximum should be at 100 characters per line.
+* Avoid dynamic memory allocation (malloc/free, new etc.)! It will break real-time guarantees, increase code complexity, and make it more likely to use more memory than available.
+* Line length: aim for no more than 80 characters per line, the absolute maximum should be 100 characters per line.
 * Please obey the Linux coding style as described in https://www.kernel.org/doc/Documentation/CodingStyle with the following modifications and additions:
 
 ## Types
 
-* Be careful with platform depending type sizes like `int` or `long`. Use data types that includes the bit length in the name like `uint16_t` when you need to make sure that a certain variable has exactly this length.
-* The usage of typedefs for structs and pointers is allowed.
-* A type definition (using `typedef`) always ends with a "_t".
-* If a typedef is used for a struct, it has to be specified at the struct definition (i.e., not as a separate line). E.g. like this:
+* Be careful with platform dependent type sizes like `int` or `long`. Use data types that include the bit length in the name like `uint16_t` when you need to make sure that a certain variable is exactly of this length.
+* The use of typedefs for structs and pointers is allowed.
+* Type definitions (using `typedef`) always end on "_t".
+* If a typedef is used for a struct, it has to be specified at the struct definition (i.e., not as a separate line). E.g.:
 ```
     typedef struct {
         uint8_t a;
@@ -26,7 +26,7 @@
  
 ## Functions
 
-* Every function needs a prototype - additional to its definition. If a prototype is specified within a c-File it has to be declared BEFORE any function definition.
+* Every function needs a prototype in addition to its definition. If a prototype is specified within a .c file it has to be declared BEFORE any function definitions.
 * If the scope of a function is limited to one file, it MUST be declared static.
 * Functions without parameters must be specified with `(void)`.
 * Keep functions short! As a rule of thumb, the function's body should not exceed one screen.
@@ -41,12 +41,12 @@
  * the position or address (for search functions)
  * a pointer
 * `NULL` indicates an error case, too.
-* Do NOT return a struct or any bigger value! They would get copied to the stack, resulting in expensive operations. Moreover, some compilers have trouble with larger return values. Use pointers to structs instead, but pay attention to the lifetime of the struct.
-* If possible, prefer signed types over unsigned ones, in order to add error codes later on.
+* Do NOT return structs or other larger types! These would get copied to the stack, resulting in expensive operations. Moreover, some compilers have trouble with larger return types. Use pointers to structs instead and take care of the structs lifetime.
+* If possible, prefer signed types over unsigned ones in order to be able to add error codes later on.
 
 ## Naming
 
-* Names of all public functions and variables must start with the name of the corresponding library, e.g.
+*  Names of all public functions and variables must start with the name of the corresponding library, e.g.:
 ```
     thread_getpid(void);
     hwtimer_init_comp(uint32_t fcpu);
@@ -61,7 +61,6 @@
     /* write: */
     void  camel_case_named_function(int camel_case_named_var);
 ```
-* All files contain the copyright note and the author.
  
 ## Indentation and braces
 
@@ -90,9 +89,40 @@
 ## Documentation
 
 * All documentation must be in English.
+* All files contain the copyright note and the author.
 * Doxygen documentation is mandatory for all header files.
-* Every header file includes a general description about the functionality.
+* Every header file includes a general description about the provided functionality.
 * Every function must be documented - including parameters and return value.
+
+An examplary doxygen documentation in a header file can look like this.
+
+```
+    /*
+     * foobar.h - Definitions for foo and bar functions.
+     * Copyright (C) 2013 Peter Schmerzl <peter@schmerzl-os.org>
+     *
+     * This source code is licensed under the GNU General Public License,
+     * Version 3.  See the file LICENSE for more details.
+     */
+
+    /**
+     * @ingroup foobar
+     * @{
+     * @file
+     * @brief       Definitions for foo and bar functions.
+     * @author      Peter Schmerzl <peter@schmerzl-os.org>
+     *
+     */
+     
+    /**
+     * @brief   Set the state of foobar.
+     *
+     * @param[in]  state      The new state of foobar.
+     * @param[out] old_state  The old state of foobar is written to this variable.
+     *
+     * @return 1 if setting the state was successful, 0 otherwise.
+     */
+```
 
 ## Git
 
