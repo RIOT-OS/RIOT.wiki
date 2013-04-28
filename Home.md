@@ -1,4 +1,4 @@
-## Start a RIOT
+## Start the RIOT
 
 * [Getting Started](http://riot-os.org/api/)
 
