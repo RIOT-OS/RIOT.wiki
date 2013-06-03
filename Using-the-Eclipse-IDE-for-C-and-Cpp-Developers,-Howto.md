@@ -13,12 +13,12 @@ Before we start it is assumed that:
 * The machine used in this howto is a x86 running Ubuntu 10.04 on it.
 * The used toolchain is a gcc-4.6 obtained by using the Ubuntu **apt-get** command:
 `sudo apt-get install build-essential`
-* The RIOT repos have been cloned to `∼/Desktop/devRIOT/`.
+* The RIOT repos have been cloned to `/home/riotdev/Desktop/devRIOT/`.
 Head over to the [getting started guide](http://riot-os.org/doc/getting_started.html) for a quick guide how to get the required RIOT sources used in this tutorial.
 * And the Eclipse IDE for C/C++ Developers is used, which can be downloaded from here: [eclipse download](http://www.eclipse.org/downloads/).
 
 ### Setup the eclipse IDE for RIOT development
-Please note: we use the `default-native` project cloned in the `./devRIOT/projects` directory to start development.
+Please note: we use the `default-native` project cloned to the `./devRIOT/projects` directory to start development.
 
 1. Start the eclipse IDE and switch to the workbench
 1. Now we create a new **Makefile project with existing code**  by clicking on: **File→New→Makefile Project with Existing Code**
@@ -65,4 +65,3 @@ After confirming the changed **Properties**, the RIOT root folder is linked into
 browsed and accessed. With this setup you should be able to start developing and joining the RIOT.
 
 This litte howto ends here for now. I hope it was somehow helpful. So, Happy RIOT-ing!
-
