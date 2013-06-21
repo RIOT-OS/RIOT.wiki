@@ -98,6 +98,14 @@ An examplary doxygen documentation in a header file can look like this.
 
 ```
     /*
+     * Copyright (C) 2013 Freie Universität Berlin
+     *
+     * This file subject to the terms and conditions of the GNU Lesser General
+     * Public License. See the file LICENSE in the top level directory for more
+     * details.
+     */
+
+    /*
      * foobar.h - Definitions for foo and bar functions.
      * Copyright (C) 2013 Peter Schmerzl <peter@schmerzl-os.org>
      *
