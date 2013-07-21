@@ -23,6 +23,8 @@ and
 
 ### Work with Github
 
+* [Fork A Repo](https://help.github.com/articles/fork-a-repo)
+* [Make A Pull Request](https://help.github.com/articles/using-pull-requests)
 * [[Git cheatsheet]]
 
 ## Outdated information about µkleos
