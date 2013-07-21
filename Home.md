@@ -2,15 +2,30 @@
 
 * [Getting Started](http://riot-os.org/api/)
 
-### Download the source code
+## Download the source code
 
-* [[Git cheatsheet]]
+Clone your copy from Github:
 
-### Developer guide
+`git clone https://github.com/RIOT-OS/RIOT.git`
+
+and optional:
+
+`git clone https://github.com/RIOT-OS/boards.git`
+
+and
+
+`git clone  https://github.com/RIOT-OS/projects.git`
+
+## Developer guide
 
 * [[Coding Conventions]]
 * [[Troubleshooting]]
 
+### Work with Github
+
+* [[Git cheatsheet]]
+
+## Outdated information about µkleos
 Some tutorial slides (partly in German):
 * http://riot-os.org/files/01.Introduction.pdf
 * http://riot-os.org/files/02.Stacks.Tasks.Messages.pdf
