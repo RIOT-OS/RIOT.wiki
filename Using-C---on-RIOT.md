@@ -48,3 +48,5 @@ Also, if you have a linker mistake, then it can be related to the missing suppor
 `<functional>; <future>; <iomanip>; <ios>; <iostream>; <istream>; <iterator>; <locale>; <map>; <memory>; `
 `<mutex>; <ostream>; <random>; <regex>; <sstream>; <stdexcept>; <streambuf>; <string>; <system_error>; `
 `<thread>; <tuple>; <unordered_map>; <unordered_set>; <valarray>`
+
+These are only suggestions based on our experience with using C++ on RIOT in a small project. Anyone is welcome to improve, update or extend them.
