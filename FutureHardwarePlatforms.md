@@ -29,17 +29,20 @@ This page should be a starting point for a discussion on: "What's the next prima
 # candidates for RIOT
 
 ## Arduino due
+   * [shop](http://store.arduino.cc/eu/index.php?main_page=product_info&cPath=11_12&products_id=243)
    * no radio, no sensors -> buy extra
    * not so cheap
    * no energy measurement support?
    * fits to our requirements in the most points
 
 ## Thinkerforge
+   * [shop](https://www.tinkerforge.com/en/shop/master-extensions.html?dir=asc&order=name)
    * no radio, no sensors -> buy extra
    * no energy measurement support?
    * not so cheap
 
 ## Raspberry Pi
+   * [specs](http://elinux.org/RPi_Hardware)
    * not a low power platform
    * no radio, no sensors -> buy extra
    * no energy measurement support?
