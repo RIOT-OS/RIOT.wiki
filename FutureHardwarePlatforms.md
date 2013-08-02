@@ -24,7 +24,7 @@ This page should be a starting point for a discussion on: "What's the next prima
 * open source hardware / software already existing
 
 ## nice to have
-* Ethernet for debugging
+* Ethernet for debugging, logging, administration
 
 # candidates for RIOT
 
