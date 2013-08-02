@@ -11,7 +11,7 @@ This page should be a starting point for a discussion on: "What's the next prima
 * low power platform
 * one wireless interface
 * some sort of sensors to play with
-* at lease as much ram/rom as the msba2
+* at least as much ram/rom as the msba2
 * USB for flashing
 
 ## should have
