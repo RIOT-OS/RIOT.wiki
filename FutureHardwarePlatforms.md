@@ -2,7 +2,7 @@
 
 This page should be a starting point for a discussion on: "What's the next primary Platform for RIOT?"
 
-## Constrains
+## Constraints
 * RIOT is currently unable to run on a platform with more than one core
 * RIOT currently support 16 and 32 Bit based hardware
 
