@@ -50,3 +50,9 @@ This page should be a starting point for a discussion on: "What's the next prima
    * biggest community
    * cheaper than the others
    * ethernet
+
+## Modules from Dresden Elektronik
+   * [adapter board deRFsam3](http://www.dresden-elektronik.de/index.php?id=479)
+   * Cortex-M3 (ARM 32 bits) + 802.15.4 radio chip (AT86RF231)
+   * Base module is ~30 EUR, but power + serial + JTAG connectors need to be soldered/added
+   * Many variations of the board and addons: including processor ARM7 / ATmega / ..., radio 800-900 Mhz / 2.4 Ghz, form factor (USB), extension boards, ... so the right(s) one(s) should be carefully selected, and the final price will be higher
