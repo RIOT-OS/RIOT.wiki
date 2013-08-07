@@ -1,6 +1,5 @@
-1. Check if your code follows the coding conventions [[Coding Conventions]].
-   If the code does not comply these style rules, your code will not be 
-   merged.
+1. Check if your code follows the [[Coding Conventions]]. If the code does
+   not comply these style rules, your code will not be merged.
 
 2. Create a new branch in your own fork for every new feature or fix.
    Then create the pull request from this branch, once you completed your
