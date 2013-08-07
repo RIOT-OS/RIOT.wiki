@@ -67,4 +67,14 @@ This page should be a starting point for a discussion on: "What's the next prima
    * Can be powered and programmed by USB Micro (cable included in box)
    * 8 digital I/O pins and 8 analog I/O pins
    * UART (Serial), SPI, and I2C peripherals
-   * no 802.15.4 radio, no existing community, no energy measurements
+   * no 802.15.4 radio, no existing community, no energy measurement
+
+## DigiX
+ * [Kickstarter](http://www.kickstarter.com/projects/digistump/digix-the-ultimate-arduino-compatible-board-with-w')
+ * ARM Cortex-M3 (AT91SAM3X8E) + 802.11b/g/n radio + low-power 2.4GHz radio (nRF24L01)
+ * 96KB SRAM, 512KB Flash
+ * 99 I/O Pins
+ * 12 Analog Input
+ * 2 Analog Output (DAC)
+ * Onboard LED (connected to Pin 13)
+ * no 802.15.4 radio, no existing community, no energy measurement
