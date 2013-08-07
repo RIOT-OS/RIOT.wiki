@@ -11,6 +11,7 @@ This page should be a starting point for a discussion on: "What's the next prima
 * some sort of sensors to play with or accessible I/O ports (such as SPI, I2C etc.)
 * device capabilities should match a Class 2 device according to [Terminology for Constrained Node Networks](http://tools.ietf.org/html/draft-ietf-lwig-terminology-01#section-3)
 * USB for flashing
+* Debugging interface (e.g. JTAG)
 
 ## should have
 * first radio is 802.15.4 compliant
@@ -18,10 +19,10 @@ This page should be a starting point for a discussion on: "What's the next prima
 * 32 bit based platform (easier to find) / 16 bit based follows
 * an EXISTING community around this hardware
 * not so expensive (50 € per device?)
-* energy measurement feature
 * open source hardware / software already existing
 
 ## nice to have
+* energy measurement feature
 * Ethernet for debugging, logging, administration
 
 # candidates for RIOT
@@ -54,3 +55,16 @@ This page should be a starting point for a discussion on: "What's the next prima
    * Cortex-M3 (ARM 32 bits) + 802.15.4 radio chip (AT86RF231)
    * Base module is ~30 EUR, but power + serial + JTAG connectors need to be soldered/added
    * Many variations of the board and addons: including processor ARM7 / ATmega / ..., radio 800-900 Mhz / 2.4 Ghz, form factor (USB), extension boards, ... so the right(s) one(s) should be carefully selected, and the final price will be higher
+
+## Spark Core
+   * [Kickstarter](http://www.kickstarter.com/projects/sparkdevices/spark-core-wi-fi-for-everything-arduino-compatible)
+   * ARM Cortex-M3 (STM32) + 802.11b/g radio (CC3000)
+   * 128KB of Flash memory, 20KB of RAM
+   * 2MB of external flash memory
+   * Arduino compatible (through custom integration of Wiring libraries)
+   * 128-bit SSL encryption
+   * 3.3V DC supply voltage (with on board power regulator)
+   * Can be powered and programmed by USB Micro (cable included in box)
+   * 8 digital I/O pins and 8 analog I/O pins
+   * UART (Serial), SPI, and I2C peripherals
+   * no 802.15.4 radio, no existing community, no energy measurements
