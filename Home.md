@@ -21,6 +21,8 @@ and
 * [[Development Procedures]]
 * [[Coding Conventions]]
 * [[Troubleshooting]]
+* [[Using CPP on RIOT]]
+* [[Using the Eclipse IDE for C and CPP|Using the Eclipse IDE for C and CPP Developers, Howto]]
 
 ### Work with Github
 
