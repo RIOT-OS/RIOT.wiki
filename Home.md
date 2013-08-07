@@ -18,6 +18,7 @@ and
 
 ## Developer guide
 
+* [[Development Procedures]]
 * [[Coding Conventions]]
 * [[Troubleshooting]]
 
