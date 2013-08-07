@@ -29,3 +29,17 @@
    code changes. If changes are layered, layer the patches.
 
 8. Describe the technical detail of the change(s) as specific as possible.
+
+### RIOT maintainers
+Current RIOT maintainers are:
+* Heiko Will
+* Thomas Hillebrandt
+* Kaspar Schleiser (https://github.com/kaspar030)
+* Stefan Pfeiffer
+* Stephan Adler
+* Oleg Hahm (https://github.com/OlegHahm)
+* Martin Lenders (https://github.com/authmillenon)
+* Ludwig Ortmann (https://github.com/LudwigOrtmann)
+* Thomas Eichinger (https://github.com/ThomasEichinger)
+* Christian Mehlis (https://github.com/mehlis)
+* Alaeddine Weslati (https://github.com/AlaeddineWeslati)
