@@ -1,5 +1,3 @@
-# Future Hardware Platforms
-
 This page should be a starting point for a discussion on: "What's the next primary Platform for RIOT?"
 
 ## Constraints
@@ -10,12 +8,12 @@ This page should be a starting point for a discussion on: "What's the next prima
 * ARM based
 * low power platform
 * one wireless interface
-* some sort of sensors to play with
-* at least as much ram/rom as the msba2
+* some sort of sensors to play with or accessible I/O ports (such as SPI, I2C etc.)
+* device capabilities should match a Class 2 device according to [Terminology for Constrained Node Networks](http://tools.ietf.org/html/draft-ietf-lwig-terminology-01#section-3)
 * USB for flashing
 
 ## should have
-* first radio is 802.15.4 complaint
+* first radio is 802.15.4 compliant
 * second radio with more throughput than 802.15.4 (perhaps 802.11?)
 * 32 bit based platform (easier to find) / 16 bit based follows
 * an EXISTING community around this hardware
