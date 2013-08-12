@@ -4,6 +4,7 @@
 
 * Avoid dynamic memory allocation (malloc/free, new etc.)! It will break real-time guarantees, increase code complexity, and make it more likely to use more memory than available.
 * Line length: aim for no more than 80 characters per line, the absolute maximum should be 100 characters per line.
+* All line endings shall be set to LF (`\n`). (How to handle line endings in Git: https://help.github.com/articles/dealing-with-line-endings)
 * Please obey the Linux coding style as described in https://www.kernel.org/doc/Documentation/CodingStyle with the following modifications and additions:
 * You can use [astyle](http://astyle.sourceforge.net/) and sed with the provided option files: https://github.com/RIOT-OS/RIOT/blob/master/.astylerc and https://github.com/RIOT-OS/RIOT/blob/master/keyword_space.sed (run `find . -name "*.[c|h]" | xargs astyle --options=.astylerc` and `find . -name "*.[c|h]"  | xargs sed -i -f keyword_space.sed`
 
