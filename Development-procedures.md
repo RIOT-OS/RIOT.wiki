@@ -35,7 +35,7 @@ Current RIOT maintainers are:
 * Heiko Will
 * Thomas Hillebrandt
 * Kaspar Schleiser (https://github.com/kaspar030)
-* Stefan Pfeiffer
+* Stefan Pfeiffer (https://github.com/StefanPfeiffer)
 * Stephan Adler
 * Oleg Hahm (https://github.com/OlegHahm)
 * Martin Lenders (https://github.com/authmillenon)
