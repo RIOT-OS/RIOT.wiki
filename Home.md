@@ -1,6 +1,7 @@
 ## Start the RIOT
 
 * [Getting Started](http://riot-os.org/api/)
+* [[Virtual RIOT network]]
 
 ## Download the source code
 
