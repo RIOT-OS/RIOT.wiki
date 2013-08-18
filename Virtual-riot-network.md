@@ -1,7 +1,7 @@
 RIOT features the native port with networking support. This allows you to run any RIOT application on your Linux or Mac computer and setup a virtual connection between these processes. In order to do this, the
 nativenet module uses TAP devices (https://www.kernel.org/doc/Documentation/networking/tuntap.txt) and provides a simple script to configure an Ethernet bridge connecting these devices.
 
-For the virtualization of the DES-Testbed we developed Python framework called [desvirt](https://github.com/des-testbed/desvirt) ([Virtualizing a testbed](http://www.euroview2010.com/data/abstracts/Session1_2_Hahm_Guenes_Multi-Hop_Testbed.pdf)). Desvirt allows to setup a virtual network, by starting qemu instances, connect them over TAP devices, and implementing the packet loss rates between the interfaces with [ebtables](http://ebtables.sourceforge.net/) and [tc](http://tldp.org/HOWTO/Traffic-Control-HOWTO/software.html#s-iproute2).
+For the virtualization of the DES-Testbed we developed a Python framework called [desvirt](https://github.com/des-testbed/desvirt) ([Virtualizing a testbed](http://www.euroview2010.com/data/abstracts/Session1_2_Hahm_Guenes_Multi-Hop_Testbed.pdf)). Desvirt allows to setup a virtual network, by starting qemu instances, connect them over TAP devices, and implementing the packet loss rates between the interfaces with [ebtables](http://ebtables.sourceforge.net/) and [tc](http://tldp.org/HOWTO/Traffic-Control-HOWTO/software.html#s-iproute2).
 
 Desvirt now also supports RIOT nativenet. You can use the topology_generator to define a virtual network. For example:
 ```
