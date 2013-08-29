@@ -70,7 +70,7 @@ This page should be a starting point for a discussion on: "What's the next prima
    * no 802.15.4 radio, no existing community, no energy measurement
 
 ## DigiX
- * [Kickstarter](http://www.kickstarter.com/projects/digistump/digix-the-ultimate-arduino-compatible-board-with-w')
+ * [Kickstarter](http://www.kickstarter.com/projects/digistump/digix-the-ultimate-arduino-compatible-board-with-w)
  * ARM Cortex-M3 (AT91SAM3X8E) + 802.11b/g/n radio + low-power 2.4GHz radio (nRF24L01)
  * 96KB SRAM, 512KB Flash
  * 99 I/O Pins
