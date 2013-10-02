@@ -5,7 +5,7 @@ For the virtualization of the DES-Testbed we developed a Python framework called
 
 Desvirt now also supports RIOT nativenet. You can use the topology_generator to define a virtual network. For example:
 ```
-topology_creator -e /tmp/default-native.elf -n riot_native -r ieee802154 -s2 -tline -l50
+./topology_creator -e /tmp/default-native.elf -n riot_native -r ieee802154 -s2 -tline -l50 -f .desvirt/line2
 ```
 will create an XML configuration file, for a very basic network, containing two connected RIOT native instances and 50% packet loss. Copy the resulting XML file to .desvirt/, read in the configuration by running 
 ```
