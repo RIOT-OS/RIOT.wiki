@@ -78,3 +78,16 @@ This page should be a starting point for a discussion on: "What's the next prima
  * 2 Analog Output (DAC)
  * Onboard LED (connected to Pin 13)
  * no 802.15.4 radio, no existing community, no energy measurement
+
+## STM32W-RFCKIT
+ * [STM32](http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1532/PF251361)
+ * STM32W System-on-Chip 32-bit ARM® Cortex™-M3 processor
+ * 2.4 GHz IEEE 802.15.4 transceiver and Lower MAC
+ * Flash memory upgrade capability via USB
+ * ARM Serial Wire Debug (SWD) interface (Remote board)
+ * Designed to be powered by USB or with 2 AAA batteries (Remote board)
+ * Two user-defined LEDs (green and yellow)
+ * Five push buttons to create easy-to-use remote functions (Remote board)
+ * Interoperable with other STM32W tool boards to enlarge wireless network capabilities
+ * 802.15.4, ZigBee RF4CE wireless protocols
+ * discontinued
