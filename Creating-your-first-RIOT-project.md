@@ -1,5 +1,3 @@
-#Creating your first RIOT project
-
 *Please note that This HOWTO assumes you're working on a Linux PC.*
 
   
