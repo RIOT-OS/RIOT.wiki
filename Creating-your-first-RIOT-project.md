@@ -118,5 +118,5 @@ You should see the following output:
 
 
 	
-Type help for help. Play around a little. Press ctrl+c to exit. In case you need network functionality, try sending a message from one RIOT instance to the other with the ``txtsnd`` command. If this works, you're good to go.  
+Type help for help. Play around a little. Press ctrl+c to exit. In case you need network functionality, try sending a message from one RIOT instance to the other with the ``txtsnd`` command (`0` is a broadcast address). If this works, you're good to go.  
 Happy Hacking!
