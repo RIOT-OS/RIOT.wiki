@@ -1,15 +1,10 @@
 *Please note that this HOWTO assumes you're working on a Linux PC.*
 
   
-First, you'll need to clone the repository ``projects``
+First, you'll need to clone the repositories ``projects`` and ``RIOT``
 
 	git clone https://github.com/RIOT-OS/projects projects
-
-You'll notice that ``projects`` contains an empty folder called RIOT. This is the RIOT OS code, embedded as a [submodule](http://git-scm.com/book/en/Git-Tools-Submodules). You will need to initialize the submodule and pull the RIOT code in order to be able to compile and run your project.
-
-	cd projects/RIOT
-	git submodule init
-	git submodule update
+	git clone https://github.com/RIOT-OS/RIOT RIOT
 
 Now you can create your own project directory in ``projects/``. In this tutorial, we'll do this by copying the ``default`` project folder, which can easily be used as a template to base your own project on.   
 	
@@ -33,9 +28,9 @@ Your project's name. In our case, you will have to change this line to ``export 
 The board for which you want to compile my_project. ``native`` means that my_project will be compiled to run on your desktop PC.
 
 	# this has to be the absolute path of the RIOT-base dir
-	export RIOTBASE =$(CURDIR)/../RIOT
+	export RIOTBASE =$(CURDIR)/../../RIOT
 
-Your project will be compiled to run as a normal program in your Linux operating system. To enable this, your compiler needs to know where the code for the OS and the board lives. If you've set up the correct file structure, you won't need to adjust this path.
+Your project will be compiled to run as a normal program in your Linux operating system. To enable this, your compiler needs to know where the code for the OS lives. If you've set up the correct file structure, you won't need to adjust this path.
 
 	USEMODULE += posix
 	USEMODULE += uart0
@@ -89,7 +84,7 @@ Instead of ``NULL``, we'll have to pass an array of ``shell_command_t``s, each c
 
 If you want to do any networking, you'll need to create the virtual interfaces that your RIOT instances will use to communicate:
 
-	../RIOT/cpu/native/tapsetup.sh create
+	../../RIOT/cpu/native/tapsetup.sh create
 
 This will set up a bridge for *two* tap devices to communicate over. If you want to use more than two devices, append the number of devices you need to the command above.
 
