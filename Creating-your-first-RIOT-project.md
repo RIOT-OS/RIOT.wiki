@@ -35,7 +35,7 @@ The board for which you want to compile my_project. ``native`` means that my_pro
 	# this has to be the absolute path of the RIOT-base dir
 	export RIOTBASE =$(CURDIR)/../RIOT
 
-Your project will be compiled to run as a normal program in your linux operating system. To enable this, your compiler needs to know where the code for the OS and the board lives. If you've set up the correct file structure, you won't need to adjust this path.
+Your project will be compiled to run as a normal program in your Linux operating system. To enable this, your compiler needs to know where the code for the OS and the board lives. If you've set up the correct file structure, you won't need to adjust this path.
 
 	USEMODULE += auto_init
 
