@@ -2,6 +2,7 @@
 
 * [Getting Started](http://riot-os.org/api/)
 * [[Virtual RIOT network]]
+* [[Creating your first RIOT project]]
 
 ## Download the source code
 
