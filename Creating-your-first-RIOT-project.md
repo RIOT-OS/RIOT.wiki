@@ -66,7 +66,7 @@ The ``INCLUDES`` tell the compiler where the header files of all included module
     
 This is the heart of your ``main.c`` file. If you run your compiled project later on, you'll notice that you will be greeted by an interactive shell. The two function calls above will start the shell. To extend the default commands with custom ones, you will have to pass a struct with name, description and pointers to your custom functions. ``my_project`` doesn't do this just yet, so let's add a little "Hello World".  
 
-Instead of ``NULL``, we'll have to pass an array of ``shell_command_t``s, each containing the command name, command description and the function that the command should call, like so:
+Instead of ``NULL``, we'll have to pass an array of ``shell_command_t``s, each containing the command name, command description and the function that the command should call, as well as an all-null line to terminate the list like so:
 
 	void hello_world(char *str){
     	printf("hello world!\n");
