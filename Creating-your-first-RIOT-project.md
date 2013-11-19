@@ -14,7 +14,7 @@ You'll notice that ``projects`` contains an empty folder called RIOT. This is th
 Now you can create your own project directory in ``projects/``. In this tutorial, we'll do this by copying the ``default`` project folder, which can easily be used as a template to base your own project on.   
 	
 	cd projects
-	cp default my_project
+	cp -R default my_project
 	cd my_project
 
 From this directory, you will compile everything you need, including the RIOT OS itself– one small make and everything is ready.
