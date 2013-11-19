@@ -1,4 +1,4 @@
-*Please note that This HOWTO assumes you're working on a Linux PC.*
+*Please note that this HOWTO assumes you're working on a Linux PC.*
 
   
 First, you'll need to clone the repository ``projects``
