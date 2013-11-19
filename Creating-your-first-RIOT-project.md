@@ -37,26 +37,25 @@ The board for which you want to compile my_project. ``native`` means that my_pro
 
 Your project will be compiled to run as a normal program in your Linux operating system. To enable this, your compiler needs to know where the code for the OS and the board lives. If you've set up the correct file structure, you won't need to adjust this path.
 
-	USEMODULE += auto_init
-
-	USEMODULE += config
-	USEMODULE += hwtimer
-	USEMODULE += ltc4150 # depends on hwtimer
-	USEMODULE += nativenet
 	USEMODULE += posix
-	USEMODULE += ps
-	USEMODULE += rtc
+	USEMODULE += uart0
 	USEMODULE += shell
 	USEMODULE += shell_commands
-	USEMODULE += transceiver
-	USEMODULE += uart0
+	USEMODULE += ps
 	USEMODULE += vtimer
+	USEMODULE += auto_init
+	...
+	ifneq (,$(findstring native,$(BOARD)))
+		USEMODULE += ltc4150
+		USEMODULE += rtc
+		USEMODULE += nativenet
+		USEMODULE += transceiver
+		USEMODULE += config
+	endif
 
 RIOT contains modules that enable you to add certain functionalities to your RIOT kernel. To keep your RIOT binary nice and small, you can selectively include only those that you need to be compiled into your executable. This is done by adding the name of every module you need to the ``USEMODULE`` string, as shown above.
 
-	export INCLUDES = 	-I$(RIOTBOARD)/$(BOARD)/include -I$(RIOTBASE)/core/include\
-					-I$(RIOTBASE)/cpu/$(CPU)/include -I$(RIOTBASE)/sys/lib \
-					-I$(RIOTBASE)/sys/include/ -I$(RIOTBASE)/drivers/include/
+	export INCLUDES += -I${RIOTBASE}/core/include/ -I${RIOTBASE}/sys/include/ -I${RIOTBASE}/drivers/include/
 
 The ``INCLUDES`` tell the compiler where the header files of all included modules live. 
 
