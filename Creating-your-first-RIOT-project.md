@@ -113,26 +113,10 @@ You should see the following output:
 	uart0_init() [OK]
 	native rtc initialized
 	Native LTC4150 initialized.
+	Welcome to RIOT!
+	>  
 
-	main(): initializing transceiver
 
-	main(): starting transceiver
-
-	main(): starting radio thread
-	UART0 thread started.
-	uart0_init() [OK]
-
-			Welcome to RIOT
-
-	The time is now: Wed Oct 23 17:30:16 2013
-
-	Hold on half a second...
-	LED_RED_TOGGLE
-	LED_RED_TOGGLE
-	LED_GREEN_ON
-	LED_GREEN_OFF
-	You may use the shell now.
-	Type help for help, ctrl+c to exit.
 	
-Play around a little. In case you need network functionality, try sending a message from one RIOT instance to the other with the ``txtsnd`` command. If this works, you're good to go.  
+Type help for help. Play around a little. Press ctrl+c to exit. In case you need network functionality, try sending a message from one RIOT instance to the other with the ``txtsnd`` command. If this works, you're good to go.  
 Happy Hacking!
