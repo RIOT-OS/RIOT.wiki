@@ -74,6 +74,7 @@ Instead of ``NULL``, we'll have to pass an array of ``shell_command_t``s, each c
 
 	const shell_command_t shell_commands[] = {
     	{"hello", "prints hello world", hello_world},
+    	{ NULL, NULL, NULL }
 	};
 	
 	int main(void)
