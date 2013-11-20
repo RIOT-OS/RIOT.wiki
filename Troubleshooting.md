@@ -32,3 +32,8 @@ I run `make` from a project folder but get something like: `"make: *** /home/ole
 Make sure that there is no trailing white space after your BOARD define in the Makefile.
 </pre>
 `
+***
+### Question:
+My MSB-A2 hangs in a reset loop and remains unflashable. How can I recover this node?
+### Answer:
+Please visit [[RecoverMSBA2]]
