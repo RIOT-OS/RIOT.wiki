@@ -13,7 +13,8 @@ ft232r_prog --invert_rts
 First step to reprogram the FTDI232R:
  * Tools->Read and parse
  * File->Save As bla.ept 
- * File->Edit 
+ * File->Edit
+
 to prevent the MSB-A2 from running user application your have to program the "Device Type" FT232R lowering the RTS line on poweron (uncheck the "Invert RTS#" box in the "Invert RS232 Signals" -Tab). 
 If the checkbox "Load D2XX driver is not yet checked please download and install the <a href="http://www.ftdichip.com/Drivers/D2XX.htm"> D2XX-Driver . (if it does not work with the standard VCP driver) 
 Device->Program 
