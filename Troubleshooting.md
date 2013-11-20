@@ -36,4 +36,4 @@ Make sure that there is no trailing white space after your BOARD define in the M
 ### Question:
 My MSB-A2 hangs in a reset loop and remains unflashable. How can I recover this node?
 ### Answer:
-Please visit [[RecoverMSBA2]]
+Please visit [How to Recover a unflashable MSB-A2](How-to-recover-an-unflashable-MSB-A2)
