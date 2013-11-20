@@ -4,7 +4,7 @@ This HOWTO may help your bring a unflashable MSB-A2 flashable
 ## Prerequisites 
 You need a tool to configure the FTDI chip (for Linux: http://rtr.ca/ft232r/, for Windows MProg from [http://www.ftdichip.com/Support/Utilities.htm]) and a terminal program like (HTerm)[http://www.der-hammer.info/terminal/] that lets you control the RTS/CTS lines.
 
-## Linuy: ft232r_prog
+## Linux: ft232r_prog
 ```
 ft232r_prog --invert_rts
 ```
