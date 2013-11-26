@@ -104,8 +104,8 @@ An examplary doxygen documentation in a header file can look like this.
      * foobar.h - Definitions for foo and bar functions.
      * Copyright (C) 2013 Peter Schmerzl <peter@schmerzl-os.org>
      *
-     * This file is subject to the terms and conditions of the LGPLv2 License. See the file LICENSE in the  
-     * top level directory for more details.
+     * This file is subject to the terms and conditions of the LGPLv2 License. See
+     * the file LICENSE in the top level directory for more details.
      */
 
     /**
