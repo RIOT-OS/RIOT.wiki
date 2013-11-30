@@ -3,6 +3,7 @@
 * [Getting Started](http://riot-os.org/api/)
 * [[Virtual RIOT network]]
 * [[Creating your first RIOT project]]
+* meet other RIOT developers in #riot-os on freenode.net
 
 ## Download the source code
 
