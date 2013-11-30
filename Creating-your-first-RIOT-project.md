@@ -1,5 +1,10 @@
 *Please note that this HOWTO assumes you're working on a Linux PC.*
 
+Step zero is installing the dependencies for building RIOT on your native platform:
+- RIOT only needs a c compiler, that can handle gnu99, *gcc* and *clang* are proved to work!
+
+Requirements for x86-64 (64 bit) operation systems:
+- you need at least *glibc-dev* and *libgcc* in the 32 bit edition
   
 First, you'll need to clone the repositories ``projects`` and ``RIOT``
 
