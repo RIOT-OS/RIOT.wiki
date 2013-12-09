@@ -30,6 +30,16 @@
 
 8. Describe the technical detail of the change(s) as specific as possible.
 
+9. When updating a pull request, push the changes as individual commits so the
+   reviewers can tell how their comments have been addressed. (I.e. Refrain from
+   squashing/amending changes to the pull request immediately.)
+
+   E.g.: "address comment by @UserName - fix license header
+          comment URL"
+
+   Once the pull request gets acknowledged, these follow up commits can be squashed
+   in a reasonable manner before merging.
+
 ### RIOT maintainers
 Current RIOT maintainers are:
 * Heiko Will
