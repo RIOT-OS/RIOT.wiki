@@ -4,9 +4,9 @@ You reached this page because you want to contribute to the RIOT-OS project? GRE
 
 We created so infrastructure to organize our self:
 
-1. for code hosting we choose to use github
-1. we are using githubs bug tracker ([issue tracker](https://github.com/RIOT-OS/RIOT/issues?milestone=5&state=open))
-1. we are using githubs [pull request](https://github.com/RIOT-OS/RIOT/pulls) system to review and integrate new code 
+1. for code hosting we chose to use github
+1. we are using github's bug tracker ([issue tracker](https://github.com/RIOT-OS/RIOT/issues?state=open))
+1. we are using github's [pull request](https://github.com/RIOT-OS/RIOT/pulls) system to review and integrate new code 
 1. we have an IRC channel: #RIOT-OS on [freenode.net](https://webchat.freenode.net/)
 1. we have some [mailing lists](http://lists.riot-os.org/)
 1. we are doing f2f meetups, the invitation is always published on the mailing lists.
@@ -27,7 +27,7 @@ We created so infrastructure to organize our self:
   1. other RIOT members will provide feedback
   1. address this feedback
   1. your code is merged in RIOT master branch
-1. in case you have problems with RIOT or you you need to clarify something
+1. in case you have problems with RIOT or you need to clarify something
   1. use the mailing list
-  1. create an issue (just in case your problem is specific an/or you can provide a test case)
+  1. create an issue (just in case your problem is specific and/or you can provide a test case)
   1. ask in the IRC for help
