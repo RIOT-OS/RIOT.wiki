@@ -9,6 +9,7 @@ We created so infrastructure to organize our self:
 1. we are using githubs [pull request](https://github.com/RIOT-OS/RIOT/pulls) system to review and integrate new code 
 1. we have an IRC channel: #RIOT-OS on [freenode.net](https://webchat.freenode.net/)
 1. we have some [mailing lists](http://lists.riot-os.org/)
+1. we are doing f2f meetups, the invitation is always published on the mailing lists.
 
 ## What should I do to interegrate myself in the RIOT community
 
