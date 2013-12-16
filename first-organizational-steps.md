@@ -24,6 +24,9 @@ We created so infrastructure to organize our self:
   1. make commits
   1. push this branch to your fork on github
   1. do a [pull request](https://help.github.com/articles/using-pull-requests)
+  1. other RIOT members will provide feedback
+  1. address this feedback
+  1. your code is merged in RIOT master branch
 1. in case you have problems with RIOT or you you need to clarify something
   1. use the mailing list
   1. create an issue (just in case your problem is specific an/or you can provide a test case)
