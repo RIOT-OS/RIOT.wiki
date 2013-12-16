@@ -15,7 +15,7 @@ We created so infrastructure to organize our self:
 
 1. create a github account
 1. register yourself on the RIOT/prjects information thread (click the watch button)
-1. [fork](https://help.github.com/articles/fork-a-repo) the RIOT and the project repository to your github account] (this is a github feature [fork button])
+1. [fork](https://help.github.com/articles/fork-a-repo) the RIOT and the project repository to your github account (this is a github feature [fork button])
 1. clone your fork of RIOT to your local machine
 1. hack
 1. debug
