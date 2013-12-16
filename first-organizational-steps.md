@@ -1,6 +1,6 @@
 ## Welcome to RIOT development!
 
-You reached this page because you want to contribute to the RIOT-OS project? great!
+You reached this page because you want to contribute to the RIOT-OS project? GREAT!
 
 We created so infrastructure to organize our self:
 
@@ -11,15 +11,15 @@ We created so infrastructure to organize our self:
 1. we have some [mailing lists](http://lists.riot-os.org/)
 1. we are doing f2f meetups, the invitation is always published on the mailing lists.
 
-## What should I do to interegrate myself in the RIOT community
+## What should I do to integrate myself in the RIOT community
 
 1. create a github account
-1. register yourself on the github information system (click the watch button)
+1. register yourself on the RIOT/prjects information thread (click the watch button)
 1. [fork](https://help.github.com/articles/fork-a-repo) the RIOT and the project repository to your github account] (this is a github feature [fork button])
-1. clone your fork of RIOT to your local maschine
+1. clone your fork of RIOT to your local machine
 1. hack
 1. debug
-1. if you think your work should be integrated in the main RIOT resository
+1. if you think your work should be integrated in the main RIOT repository
   1. create a branch
   1. make commits
   1. push this branch to your fork on github
