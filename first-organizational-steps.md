@@ -11,7 +11,7 @@ We created so infrastructure to organize our self:
 1. we have some [mailing lists](http://lists.riot-os.org/)
 1. we are doing f2f meetups, the invitation is always published on the mailing lists.
 
-## What should I do to integrate myself in the RIOT community
+## What should I do to integrate myself in the RIOT community?
 
 1. create a github account
 1. register yourself on the RIOT/prjects information thread (click the watch button)
