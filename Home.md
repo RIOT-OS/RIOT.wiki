@@ -35,8 +35,6 @@ and
 * [Make A Pull Request](https://help.github.com/articles/using-pull-requests)
 * [[Git cheatsheet]]
 
-## Outdated information about µkleos
-Some tutorial slides (partly in German):
-* http://riot-os.org/files/01.Introduction.pdf
-* http://riot-os.org/files/02.Stacks.Tasks.Messages.pdf
-* http://riot-os.org/files/03.Jam.Interrupts.pdf
+## Further information
+
+* a short presentation of RIOT [[pdf](http://riot-os.org/files/RIOT.pdf)] [[pptx](http://riot-os.org/files/RIOT.pptx)]
