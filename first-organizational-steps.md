@@ -22,7 +22,7 @@ We are looking forward to your code contribution, please consider the following 
 1. Clone your fork of RIOT to your local machine
 1. Hack based on the [coding styles](https://github.com/RIOT-OS/RIOT/wiki/Coding-conventions)
 1. Debug
-1. If you think your work should be integrated in the main RIOT repository
+1. If you think your work should be integrated in the main RIOT repository (short version, a more detailed version is available [here](https://github.com/RIOT-OS/RIOT/wiki/Development-procedures))
   1. Create a branch
   1. Make commits
   1. Push this branch to your fork on GitHub
