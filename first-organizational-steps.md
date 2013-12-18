@@ -1,6 +1,6 @@
 ## Welcome to RIOT development!
 
-You reached this page because you want to contribute to the RIOT-OS project? GREAT!
+You reached this page because you want to contribute to the RIOT-OS project? GREAT! 
 
 We use the following tools to organize ourselves:
 
@@ -13,11 +13,14 @@ We use the following tools to organize ourselves:
 
 ## What should I do to participate in the RIOT community?
 
+We are looking forward to your code contribution, please consider the following advices
+
+1. Subscribe to the [developer mailing list](http://lists.riot-os.org/mailman/listinfo/devel)
 1. Create a GitHub account
 1. Register yourself with the [RIOT Git repository](https://github.com/RIOT-OS/) of interest to receive notifications for all conversations in the repository (i.e., click the watch button). Usually, this is either [RIOT](https://github.com/RIOT-OS/RIOT) or [projects](https://github.com/RIOT-OS/projects).
 1. [Fork](https://help.github.com/articles/fork-a-repo) the RIOT and the project repository to your GitHub account (this is a GitHub feature [fork button])
 1. Clone your fork of RIOT to your local machine
-1. Hack
+1. Hack based on the [coding styles](https://github.com/RIOT-OS/RIOT/wiki/Coding-conventions)
 1. Debug
 1. If you think your work should be integrated in the main RIOT repository
   1. Create a branch
