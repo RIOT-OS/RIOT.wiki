@@ -53,10 +53,11 @@ Your project will be compiled to run as a normal program in your Linux operating
 	endif
 
 RIOT contains modules that enable you to add certain functionalities to your RIOT kernel. To keep your RIOT binary nice and small, you can selectively include only those that you need to be compiled into your executable. This is done by adding the name of every module you need to the ``USEMODULE`` string, as shown above.
+For your first project you should throw out at least the `transceiver` and `nativenet` modules. For a shell project you need ``posix`, `uart0` and `shell`.
 
 	export INCLUDES += -I${RIOTBASE}/core/include/ -I${RIOTBASE}/sys/include/ -I${RIOTBASE}/drivers/include/
 
-The ``INCLUDES`` tell the compiler where the header files of all included modules live. 
+The ``INCLUDES`` tell the compiler where the header files of all included modules live.
 
 ## main.c
 
