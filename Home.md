@@ -14,10 +14,6 @@ Clone your copy from Github:
 
 and optional:
 
-`git clone https://github.com/RIOT-OS/boards.git`
-
-and
-
 `git clone  https://github.com/RIOT-OS/projects.git`
 
 ## Developer guide
