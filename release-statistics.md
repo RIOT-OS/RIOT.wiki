@@ -6,7 +6,7 @@
         <td>development time</td>
         <td>commits (3)</td>
         <td>diffstat (4)</td>
-        <td>top 5 commiters</td>
+        <td>top 5 commiters (5)</td>
     </tr>
     <tr>
         <td>2013.08</td>
