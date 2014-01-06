@@ -28,6 +28,7 @@ Device->Program
 1. start HTerm
     1. press the `B` button to refresh the device list
     1. select your device from the list (typically `/dev/ttypUSB0`)
+    1. set baud rate to `115200`
     1. click connect
     1. set the line breaks to `CR-LF`
         1. once for the sending part in `send on enter`
