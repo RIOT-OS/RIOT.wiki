@@ -1,15 +1,18 @@
 ## Overview
-This HOWTO may help your bring a unflashable MSB-A2 flashable
+This HOWTO may help your bring a unflashable MSB-A2 flashable.
 
-## Prerequisites 
-You need a tool to configure the FTDI chip (for Linux: http://rtr.ca/ft232r/, for Windows MProg from [http://www.ftdichip.com/Support/Utilities.htm]) and a terminal program like (HTerm)[http://www.der-hammer.info/terminal/] that lets you control the RTS/CTS lines.
+This is done in two steps:
+1. invert RTS pin (done by ft232r_prog (Linux) or mProg (Windows)
+2. erase first block of the ROM to prevent the MSBA2 from booting 
 
-## Linux: ft232r_prog
-```
-ft232r_prog --invert_rts
-```
+## Linux: (ft232r_prog)[http://rtr.ca/ft232r/]
+1. Connect MSBA2 to your machine
+1. Check for pin state: `ft232r_prog --dump`
+    1. if `rts_inverted = 1` you need to invert this pin (set to 0)
+    1. run `ft232r_prog --invert_rts` to invert this pin
+    1. check for pin state: `ft232r_prog --dump`
 
-## Windows: mProg 
+## Windows: (mProg)[http://www.ftdichip.com/Support/Utilities.htm] 
 First step to reprogram the FTDI232R:
  * Tools->Read and parse
  * File->Save As bla.ept 
@@ -19,12 +22,20 @@ to prevent the MSB-A2 from running user application your have to program the "De
 If the checkbox "Load D2XX driver is not yet checked please download and install the <a href="http://www.ftdichip.com/Drivers/D2XX.htm"> D2XX-Driver . (if it does not work with the standard VCP driver) 
 Device->Program 
 
-## HTerm 
-Now connect the device (115200 8N1), try input something and watch the output. If the output corresponds with the input the baudrate is correct. If not, try lowering this value until the connection is correct. Then activate RTS.
- Let's speak a little bit "bootloader" (maybe a ASCII table is useful).
+## HTerm
+1. reconnect the device
+    1. you should notice that the MSB2 does not reboot anymore
+1. start HTerm
+    1. press the `B` button to refresh the device list
+    1. select your device from the list (typically `/dev/ttypUSB0`)
+    1. click connect
+    1. set the line breaks to `CR-LF`
+        1. once for the sending part in `send on enter`
+        2. and on the receiving part in `Newline at`
+1. reprogram the ROM by entering these commands:
 
 ```
-comand	              response	                         comment
+command	              response	                         comment
 ================================================================================
 "?"CRNL	             "Synchronized"CRNL	 
 "Synchronized"CRNL   "Synchonized"CRNL"OK"CRNL	
