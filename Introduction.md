@@ -121,7 +121,7 @@ information needs to be added to RIOT's `Makefile.dep`.
 After the board is initialized, RIOT starts two threads: the idle thread and the
 main thread. The idle thread has the lowest priority and will run, whenever no
 other thread is ready to run. It will automatically use the lowest possible
-power modei for the device. The main thread - configured with a default priority
+power mode for the device. The main thread - configured with a default priority
 that is right in the middle between the lowest and the highest available
 priority - is the first thread that runs and calls the main function. This
 function needs to be defined by the project.
