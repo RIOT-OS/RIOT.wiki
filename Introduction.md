@@ -114,7 +114,7 @@ USEMODULE += sixlowpan
 ```
 To contribute a new module to RIOT, your module's Makefile needs to set the
 variable `MODULE` to a unique name. If the module depends on other modules, this
-information needs to be added to RIOT`s `Makefile.dep`.
+information needs to be added to RIOT's `Makefile.dep`.
 
 ####The main function
 
