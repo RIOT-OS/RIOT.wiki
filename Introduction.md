@@ -202,8 +202,7 @@ be obtained
 
 Direct links for Linux are 
 
-http://www.codesourcery.com/sgpp/lite/arm/portal/package3688/public/arm-none-eabi/arm-2008q3-66-arm-none-eabi.bin
-(with installer)
+http://www.codesourcery.com/sgpp/lite/arm/portal/package3688/public/arm-none-eabi/arm-2008q3-66-arm-none-eabi.bin (with installer)
 
  or
 
@@ -225,8 +224,13 @@ http://www.codesourcery.com/sgpp/lite/arm/portal/package3689/public/arm-none-eab
 
 ####For Mac OS X
 
-There is a tutorial to install the CodeSourcery toolchain on Mac OS X:
+There is a tutorial to install the CodeSourcery toolchain on Mac OS X:  
 https://gist.github.com/errordeveloper/1854389.
+
+Alternatively there is a tap repository for [Homebrew](http://brew.sh) package manager that can be used to install the CodeSourcery toolchain.  
+https://github.com/thomaseichinger/homebrew-embedded  
+For further instructions see the [README](https://github.com/thomaseichinger/homebrew-embedded/blob/master/README.md)  
+
 
 ####Build the toolchain from sources
 
