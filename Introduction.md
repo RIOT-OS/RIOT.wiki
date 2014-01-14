@@ -52,8 +52,8 @@ The RIOT repository contains the following ten subdirectories:
 
 The `boards` directory provides the configurations and initialization code for
 supported IoT platforms. In `core` you can find the kernel, while `cpu`
-comprises microcontroller specific stuff like startup code and exception
-handlers. The folder `dist` contains a template for an application's Makefile
+comprises microcontroller specific code like startup- and exception
+handling code. The folder `dist` contains a template for an application's Makefile
 and external utilities like the terminal program `pyterm` or a script to build
 your own toolchain for ARM microcontrollers. Not very surprisingly you will find
 the (doxygen) documentation in `doc` and peripheral driver code in `drivers`.
