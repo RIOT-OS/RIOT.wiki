@@ -2,7 +2,7 @@
 
 ## General
 
-* Code shall be [C99](http://www.open-std.org/jtc1/sc22/WG14/www/docs/n1256.pdf) compliant. .
+* Code shall be [C99](http://www.open-std.org/jtc1/sc22/WG14/www/docs/n1256.pdf) compliant.
 * Avoid dynamic memory allocation (malloc/free, new etc.)! It will break real-time guarantees, increase code complexity, and make it more likely to use more memory than available.
 * Line length: aim for no more than 80 characters per line, the absolute maximum should be 100 characters per line.
 * All line endings shall be set to LF (`\n`). (How to handle line endings in Git: https://help.github.com/articles/dealing-with-line-endings)
