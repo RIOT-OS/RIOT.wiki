@@ -192,7 +192,7 @@ For platforms based on ARM microcontrollers (such as the
 [MSB-A2](http://www.inf.fu-berlin.de/publications/techreports/tr2008/B-08-15/tr-b-08-15.pdf),
 the [STM32 Discovery
 Board](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF252419) series
-or the [HiKoB Fox](http://www.hikob.com/hikob-fox) we recommend an older
+or the [HiKoB Fox](http://www.hikob.com/hikob-fox)) we recommend an older
 version (2008q3) of CodeBench (formerly CodeSourcery) from [Mentor
 Graphics](http://www.mentor.com/). It can
 be obtained
