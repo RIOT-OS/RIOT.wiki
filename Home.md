@@ -1,6 +1,6 @@
 ## Start the RIOT
 
-* [Getting Started](http://riot-os.org/api/)
+* [Getting Started](Introduction)
 * [[First organizational steps]]
 * [[Virtual RIOT network]]
 * [[Creating your first RIOT project]]
