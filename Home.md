@@ -1,6 +1,6 @@
 ## Start the RIOT
 
-* [Getting Started](Introduction)
+* [Getting Started](https://github.com/RIOT-OS/RIOT/wiki/Introduction)
 * [[First organizational steps]]
 * [[Virtual RIOT network]]
 * [[Creating your first RIOT project]]
