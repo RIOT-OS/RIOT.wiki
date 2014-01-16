@@ -8,6 +8,7 @@ There are two ways to get memory in your c code:
 2. use dynamic memory (call malloc/free to get memory from the heap)
 
 Both ways have some drawbacks which are listed here.
+If you want to analyze the static memory consumption of your code you can use [otm](https://github.com/LudwigOrtmann/otm).
 
 static memory
 -------------
