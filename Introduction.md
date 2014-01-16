@@ -1,5 +1,12 @@
 #Introduction into RIOT
 
+##Table of contents
+
+ * [Overview](Introduction#overview)
+ * [Getting the source code](Introduction#getting-the-source-code)
+ * [Compiling RIOT](Introduction#compiling-riot)
+ * [Special features](Introduction#special-features)
+
 ##Overview
 
 RIOT is an operating system designed for the particular requirements of Internet
@@ -62,6 +69,105 @@ Makefiles to integrate external libraries into RIOT, and `sys` system libraries
 as well as the implementation of the network stacks which are located in
 `sys/net`. Finally, the subdirectory `tests` contains test applications,
 including also a few expect scripts to automatically validate some of them.
+
+##Getting the source code
+
+You can obtain the latest RIOT code from our
+[Github](https://github.com/RIOT-OS/) account either by downloading the latest
+tarball or by cloning the [git repository](https://github.com/RIOT-OS/RIOT).
+
+In order to clone the RIOT repository, you need the [Git revision control
+system](http://git-scm.com/) and run the following command:
+```
+git clone git://github.com/RIOT-OS/RIOT.git
+```
+
+The repository contains the kernel, support for different CPUs and platforms,
+device drivers, system libraries, and network stack implementations. In
+addition it comprises various example applications to demonstrate the usage of
+some important features.
+
+It also provides you with useful tools like a terminal program and scripts to
+setup a toolchain.
+
+##Compiling RIOT
+
+Depending on the hardware you want to use, you need to first install a
+corresponding toolchain.
+
+###Platforms based on ARM
+
+For platforms based on ARM microcontrollers (such as the
+[MSB-A2](http://www.inf.fu-berlin.de/publications/techreports/tr2008/B-08-15/tr-b-08-15.pdf),
+the [STM32 Discovery
+Board](ftp://ftp.inf.fu-berlin.de/pub/reports/tr-b-08-15.pdf) series
+or the [HiKoB Fox](http://www.hikob.com/hikob-fox)) we recommend the current
+version (2013.11) of CodeBench (formerly CodeSourcery) from [Mentor
+Graphics](http://www.mentor.com/).
+
+####For Linux
+
+Direct links for Linux are
+
+https://sourcery.mentor.com/public/gnu_toolchain/arm-none-eabi/arm-2013.11-arm-none-eabi.bin
+(with installer)
+
+ or
+
+http://www.codesourcery.com/sgpp/lite/arm/portal/package3686/public/arm-none-eabi/arm-2013.11-24-arm-none-eabi-i686-pc-linux-gnu.tar.bz2
+
+Please note that you will have to add the directory with executables
+(arm-none-eabi-gcc, arm-none-eabi-as etc.) to your PATH variable in both
+cases. On a typical shell like bash or zsh this can be done using export,
+e.g.
+```
+export PATH=${PATH}:/path/to/arm-none-eabi-gcc
+```
+
+####For Windows
+
+The direct link for the Windows version is
+
+https://sourcery.mentor.com/public/gnu_toolchain/arm-none-eabi/arm-2013-24-arm-none-eabi.exe
+
+####For Mac OS X
+
+There is a [tutorial](https://gist.github.com/errordeveloper/1854389) to install the CodeSourcery toolchain on Mac OS X.
+
+Alternatively there is a [tap repository](https://github.com/thomaseichinger/homebrew-embedded) for [Homebrew](http://brew.sh) package manager that can be used to install the CodeSourcery toolchain. For further instructions see the [README](https://github.com/thomaseichinger/homebrew-embedded/blob/master/README.md).
+
+
+####Build the toolchain from sources
+
+There is also the possibility to build the toolchain from the sources,
+allowing for newer versions of GCC, binutils, and Newlib. A script to build a
+toolchain for the MSB-A2 is available in the RIOT git repository at 
+```
+dist/tools/toolchains/build_gnuarm.sh
+```
+
+###Platforms based on TI MSP430
+
+Download and install [GCC toolchain for
+MSP430](http://sourceforge.net/projects/mspgcc/) according to the information
+provided on the website.
+
+###For the native port
+
+In order to build RIOT for the native port, you just need the GNU Compiler
+Collection.
+
+There is a README that explains how to use natives network controller.
+Once you have set up the toolchain, you can create your own project. Apart from
+the C file(s) containing your source code you need a Makefile. A template
+Makefile is available in the `dist` folder of the [RIOT
+repository](https://github.com/RIOT-OS/RIOT).
+
+Within your project's Makefile, you can define the target hardware as well as
+the modules you want to use.
+
+Unless specified otherwise, make will create an elf-file as well as an Intel
+hex file in the `bin` folder of your project directory.
 
 ###Special features
 
@@ -161,97 +267,3 @@ notification message contains a pointer to the packet struct. After processing
 the packet, the registered thread needs to decrease this struct's member
 `processing` which acts as a semaphore for the packet's memory buffer.
 
-##Getting the source code
-
-You can obtain the latest RIOT code from our
-[Github](https://github.com/RIOT-OS/) account either by downloading the latest
-tarball or by cloning the [git repository](https://github.com/RIOT-OS/RIOT).
-
-In order to clone the RIOT repository, you need the [Git revision control
-system](http://git-scm.com/) and run the following command:
-```
-git clone git://github.com/RIOT-OS/RIOT.git
-```
-
-The repository contains the kernel, support for different CPUs and platforms,
-device drivers, system libraries, and network stack implementations. In
-addition it comprises various example applications to demonstrate the usage of
-some important features.
-
-It also provides you with useful tools like a terminal program and scripts to
-setup a toolchain.
-
-##Compiling RIOT
-
-Depending on the hardware you want to use, you need to first install a
-corresponding toolchain.
-
-###Platforms based on ARM
-
-For platforms based on ARM microcontrollers (such as the
-[MSB-A2](http://www.inf.fu-berlin.de/publications/techreports/tr2008/B-08-15/tr-b-08-15.pdf),
-the [STM32 Discovery
-Board](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF252419) series
-or the [HiKoB Fox](http://www.hikob.com/hikob-fox)) we recommend an older
-version (2008q3) of CodeBench (formerly CodeSourcery) from [Mentor
-Graphics](http://www.mentor.com/). It can
-be obtained
-[here](http://www.codesourcery.com/sgpp/lite/arm/portal/release642).
-
-####For Linux
-
-You can get the Linux version from CodeSourcery 
-[with installer](http://www.codesourcery.com/sgpp/lite/arm/portal/package3688/public/arm-none-eabi/arm-2008q3-66-arm-none-eabi.bin)
-or
-[source code only](http://www.codesourcery.com/sgpp/lite/arm/portal/package3686/public/arm-none-eabi/arm-2008q3-66-arm-none-eabi-i686-pc-linux-gnu.tar.bz2).
-
-Please note that you will have to add the directory with executables
-(arm-none-eabi-gcc, arm-none-eabi-as etc.) to your PATH variable in both
-cases. On a typical shell like bash or zsh this can be done using export,
-e.g.
-```
-export PATH=${PATH}:/path/to/arm-none-eabi-gcc
-```
-
-####For Windows
-
-The direct link for the Windows [Installer](http://www.codesourcery.com/sgpp/lite/arm/portal/package3689/public/arm-none-eabi/arm-2008q3-66-arm-none-eabi.exe).
-
-####For Mac OS X
-
-There is a [tutorial](https://gist.github.com/errordeveloper/1854389) to install the CodeSourcery toolchain on Mac OS X.
-
-Alternatively there is a [tap repository](https://github.com/thomaseichinger/homebrew-embedded) for [Homebrew](http://brew.sh) package manager that can be used to install the CodeSourcery toolchain. For further instructions see the [README](https://github.com/thomaseichinger/homebrew-embedded/blob/master/README.md).
-
-
-####Build the toolchain from sources
-
-There is also the possibility to build the toolchain from the sources,
-allowing for newer versions of GCC, binutils, and Newlib. A script to build a
-toolchain for the MSB-A2 is available in the RIOT git repository at 
-```
-dist/tools/toolchains/build_gnuarm.sh
-```
-
-###Platforms based on TI MSP430
-
-Download and install [GCC toolchain for
-MSP430](http://sourceforge.net/projects/mspgcc/) according to the information
-provided on the website.
-
-###For the native port
-
-In order to build RIOT for the native port, you just need the GNU Compiler
-Collection.
-
-There is a README that explains how to use natives network controller.
-Once you have set up the toolchain, you can create your own project. Apart from
-the C file(s) containing your source code you need a Makefile. A template
-Makefile is available in the `dist` folder of the [RIOT
-repository](https://github.com/RIOT-OS/RIOT).
-
-Within your project's Makefile, you can define the target hardware as well as
-the modules you want to use.
-
-Unless specified otherwise, make will create an elf-file as well as an Intel
-hex file in the `bin` folder of your project directory.
