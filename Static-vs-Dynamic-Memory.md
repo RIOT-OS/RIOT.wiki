@@ -18,7 +18,7 @@ static memory
 
 dynamic memory
 --------------
-* malloc and free are implemented in your libc (RIOT: newlibc)
+* malloc and free are implemented in your libc (RIOT: newlib)
   * run time behavior not predictable
 * code can request the amount of memory it needs on run time
 * MSBA2: the size of the heap is sizeof(RAM)-sizeof(static memory)
