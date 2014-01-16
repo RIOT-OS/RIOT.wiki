@@ -5,14 +5,13 @@ First, make sure you've installed the dependencies for building RIOT on your nat
 - RIOT only needs a c compiler that can handle gnu99, ``gcc`` and ``clang`` are proved to work!
 - for x86-64 (64 bit) operation systems, you'll need at least ``glibc-dev`` and ``libgcc`` in the 32 bit edition
   
-Then, you'll need to clone the repositories ``projects`` and ``RIOT``
+Then, you'll need to clone the ``RIOT`` repository
 
-	git clone https://github.com/RIOT-OS/projects projects
 	git clone https://github.com/RIOT-OS/RIOT RIOT
 
-Now you can create your own project directory in ``projects/``. In this tutorial, we'll do this by copying the ``default`` project folder, which can easily be used as a template to base your own project on.   
+Now you can create your own project directory in ``RIOT/examples/``. In this tutorial, we'll do this by copying the ``default`` project folder, which can easily be used as a template to base your own project on.   
 	
-	cd projects
+	cd RIOT/examples
 	cp -R default my_project
 	cd my_project
 
