@@ -15,11 +15,14 @@ static memory
 * access the memory in one operation O(1) -> real time condition
 * programmer needs to know the amount of memory on compile time
   * leads to over and undersized buffers
+* forces the programmer to think about the amount of need memory at compile time
 
 dynamic memory
 --------------
-* malloc and free are implemented in your libc (RIOT: newlib)
+* malloc and free are implemented in your libc (RIOT on ARM: newlib)
   * run time behavior not predictable
 * code can request the amount of memory it needs on run time
-* MSBA2: the size of the heap is sizeof(RAM)-sizeof(static memory)
+* on most platforms: the size of the heap is sizeof(RAM)-sizeof(static memory)
   * if you reduce your usage of static memory your heap gets bigger
+* on some platforms calling  `free()` will not or not always make heap memory available again (see onetime_malloc() on MSP430 or the implementation of sbrk() for lpc2387)
+* programmer needs to handle failed memory allocation calls at runtime
