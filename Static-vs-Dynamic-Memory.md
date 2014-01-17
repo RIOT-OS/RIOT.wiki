@@ -26,3 +26,4 @@ dynamic memory
   * if you reduce your usage of static memory your heap gets bigger
 * on some platforms calling  `free()` will not or not always make heap memory available again (see onetime_malloc() on MSP430 or the implementation of sbrk() for lpc2387)
 * programmer needs to handle failed memory allocation calls at runtime
+* static code analysis is unable to find errors regarding memory management
