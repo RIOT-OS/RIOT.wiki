@@ -1,4 +1,4 @@
-This page discusses the usage of memory on constrained devices
+This page discusses the usage of memory on restricted devices
 =============================================================
 
 In your c program you have to decide where the memory you want to use comes from.
