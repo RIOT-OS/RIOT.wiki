@@ -5,7 +5,7 @@
  * [Overview](Introduction#overview)
  * [Getting the source code](Introduction#getting-the-source-code)
  * [Compiling RIOT](Introduction#compiling-riot)
- * [Special features](Introduction#special-features)
+ * [Selected features](Introduction#selected-features)
 
 ##Overview
 
@@ -169,7 +169,7 @@ the modules you want to use.
 Unless specified otherwise, make will create an elf-file as well as an Intel
 hex file in the `bin` folder of your project directory.
 
-###Special features
+###Selected features
 
 ####The build system
 
@@ -231,6 +231,19 @@ power mode for the device. The main thread - configured with a default priority
 that is right in the middle between the lowest and the highest available
 priority - is the first thread that runs and calls the main function. This
 function needs to be defined by the project.
+
+####Choosing the right stack size
+
+Choosing the right stack size for a new thread is not an easy, but a very crucial task. Since memory is usually a scarce resource in IoT scenarios, one most be careful not to assign too much stack to a single thread. However, if you allocate too little memory for a stack, your application will probably crash. The minimum stack size depends also on some RIOT internal structs and is hardware dependent. In order to help developers finding the right stack size, RIOT defines some typical stack sizes in `cpu-conf.` (which should be provided by the implementation for all supported MCUs). The constants for these stack sizes are
+
+ * `KERNEL_CONF_STACKSIZE_IDLE`
+ * `KERNEL_CONF_STACKSIZE_DEFAULT`
+ * `KERNEL_CONF_STACKSIZE_PRINTF`
+ * `KERNEL_CONF_STACKSIZE_MAIN`
+
+and can be used by including `kernel.h`. ARM based platforms additionally define `KERNEL_CONF_STACKSIZE_PRINTF_FLOAT`, because newlibs printf implementation uses more memory for printing floating point numbers.
+
+`KERNEL_CONF_STACKSIZE_IDLE` is the stack size for the idle thread and probably the smallest sensible stack size. `KERNEL_CONF_STACKSIZE_DEFAULT` is a default size for any typical thread, _not_ using printf. `KERNEL_CONF_STACKSIZE_PRINTF` defines additional stack space needed if the thread needs to call printf (which requires additional memory when using newlib. `KERNEL_CONF_STACKSIZE_MAIN` is the stack size for the main thread and probably a good size for your application. (Note, that on most non-newlib dependent platforms this will probably equal `KERNEL_CONF_STACKSIZE_DEFAULT`.)
 
 ####The IPC
 
