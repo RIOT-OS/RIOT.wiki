@@ -60,7 +60,7 @@ The ``INCLUDES`` tell the compiler where the header files of all included module
 
 ## main.c
 
-    shell_init(&shell, NULL, uart0_readc, uart0_putc);
+    shell_init(&shell, NULL, UART0_BUFSIZE, uart0_readc, uart0_putc);
     shell_run(&shell);
     
 This is the heart of your ``main.c`` file. If you run your compiled project later on, you'll notice that you will be greeted by an interactive shell. The two function calls above will start the shell. To extend the default commands with custom ones, you will have to pass a struct with name, description and pointers to your custom functions. ``my_project`` doesn't do this just yet, so let's add a little "Hello World".  
