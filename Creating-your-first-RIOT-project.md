@@ -88,7 +88,7 @@ Instead of ``NULL``, we'll have to pass an array of ``shell_command_t``s, each c
 
 If you want to do any networking, you'll need to create the virtual interfaces that your RIOT instances will use to communicate:
 
-	../../RIOT/cpu/native/tapsetup.sh create
+	../../cpu/native/tapsetup.sh create
 
 This will set up a bridge for *two* tap devices to communicate over. If you want to use more than two devices, append the number of devices you need to the command above.
 
