@@ -9,7 +9,7 @@ We use the following tools to organize ourselves:
 1. Reviewing and integrating code: [GitHub's pull request system](https://github.com/RIOT-OS/RIOT/pulls) 
 1. Live chat: IRC channel #RIOT-OS on [freenode.net](https://webchat.freenode.net/)
 1. Mailing: [Several mailing lists](http://lists.riot-os.org/)
-1. F2f meetings: Invitations are always published on the mailing lists. For remote participation we use Skype.
+1. F2f meetings: We meet every Monday at 11:30am for updates on current development, urgent issues, and maintenance topics. Additionally, we organize bigger meetings to discuss the general direction of RIOT development, goals for the next release, and organizational topics. Scheduling these meetings and invitations are always published on the mailing lists. The meetings usually take place at the Institute of Computer Science, Freie Universität Berlin. For remote participation we use Skype.
 
 ## What should I do to participate in the RIOT community?
 
