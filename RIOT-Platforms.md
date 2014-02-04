@@ -2,7 +2,7 @@ The following table lists the platforms currently supported by RIOT:
 
 | Board         | Supplier    | MCU (cpu)       | Family     | Vendor   | Status |
 |---------------|-----------------|------------|-----------------|----|----|
-| native | n/a | all that support linux | native | n/a | full support |
+| native | n/a | Linux/OSX on x86 | native | n/a | full support |
 ||
 | msb-430 | FU Berlin | MSP430x16x | MSP430 | TI | full support |
 | msb-430h | FU Berlin | MSP430x16x | MSP430 | TI | full support |
