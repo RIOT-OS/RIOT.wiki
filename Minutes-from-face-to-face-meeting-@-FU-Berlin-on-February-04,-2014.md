@@ -26,6 +26,9 @@ Agenda
  * optional: improved RPL structure and non-storing mode, AODVv2 and OLSRv2
  * optional: pthreads
 * Makefile structure
+ * how to set the include paths
+ * include dependency information in Makefile.include (instead of Makefile.dep) -> Makefile guard required to avoid loops
+ * module naming scheme (e.g. sys_crypto_sha256)
 * Open discussion
 
 OpenWSN: Status and Outlook
