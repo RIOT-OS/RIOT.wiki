@@ -1,0 +1,7 @@
+## Face-to-face developer meetings
+
+[[Minutes from the RIOT meeting @ IETF 87]]
+[[Minutes from face-to-face meeting @ FU Berlin on August 29, 2013]]
+[[Minutes from face-to-face meeting @ FU Berlin on September 27, 2013]]
+[[Minutes from face-to-face meeting @ FU Berlin on November 12, 2013]]
+[[Minutes from face-to-face meeting @ FU Berlin on February 04, 2014]]
