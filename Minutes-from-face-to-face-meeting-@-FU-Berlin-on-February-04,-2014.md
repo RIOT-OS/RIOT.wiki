@@ -11,13 +11,13 @@ Agenda
 * OpenWSN: Status and Outlook
  * current state of the implementation
  * next steps and towards the IETF plugtest
- * strategy for joint development with OpenWSN team and better integration of both projects
+ * strategy for joint development and optimized integration
 * Features for the Next Release
  * documentation and cleanup
    * Doxygen documentation in (at least) all public headers
-   * License headers for all c files
-   * CI up and running and verifying this process
-   * platform support table
+    * License headers for all c files
+     * CI up and running and verifying this process
+      * platform support table
  * new driver model
    * Hauke will give a short presentation
  * porting guide and platform interface, particular for the STM32
