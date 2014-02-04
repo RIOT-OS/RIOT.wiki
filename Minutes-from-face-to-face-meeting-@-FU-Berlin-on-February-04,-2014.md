@@ -12,7 +12,7 @@ Agenda
  * current state of the implementation
  * next steps and towards the IETF plugtest
  * strategy for joint development and optimized integration
-* Features for the Next Release
+* Features for the Next Release (aimed for end of March)
  * documentation and cleanup
    * Doxygen documentation in (at least) all public headers
     * License headers for all c files
@@ -22,7 +22,8 @@ Agenda
    * Hauke will give a short presentation
  * porting guide and platform interface, particular for the STM32
  * network stack fixes gathered from the upcoming plugtests
- * optional: new RPL structure and non-storing mode, AODVv2 and OLSRv2
+ * optional: new concept for forwarding table
+ * optional: improved RPL structure and non-storing mode, AODVv2 and OLSRv2
  * optional: pthreads
 * Makefile structure
 * Open discussion
