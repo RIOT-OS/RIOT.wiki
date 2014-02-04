@@ -38,11 +38,12 @@ If you're not sure about the correct way to submit your writing, please ask on t
 If RIOT behaves oddly, please do not hesitate to [open an issue](https://github.com/RIOT-OS/RIOT/issues?state=open). Other RIOT developers will be happy to help figure out what the problem is and fix possible bugs. 
 
 ### contribute code
-If you think your work should be integrated in the main RIOT repository (short version, a more detailed version is available [here](https://github.com/RIOT-OS/RIOT/wiki/Development-procedures))
+If you think your work should be integrated in the main RIOT repository, take the following steps: (short version, a more detailed version is available [here](https://github.com/RIOT-OS/RIOT/wiki/Development-procedures))
 
   0. Fork the RIOT git repository (if you haven't done this already)
   1. Create a branch
   2. Make commits
+  3. make sure your code is in compliance with RIOTs [coding conventions](https://github.com/RIOT-OS/RIOT/wiki/Coding-conventions)
   1. Push this branch to your fork on GitHub
   1. Do a [pull request](https://help.github.com/articles/using-pull-requests)
   1. Other RIOT members will provide feedback
