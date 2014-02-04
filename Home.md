@@ -35,7 +35,7 @@ and optional:
 
 ## Further information
 
-* a short presentation of RIOT [[pdf](http://riot-os.org/files/RIOT.pdf)] [[pptx](http://riot-os.org/files/RIOT.pptx)]
 * [[Meetings]]
 * [[RIOT-Platforms]]
 * [[Future-Hardware-Platforms]]
+* a short presentation of RIOT [[pdf](http://riot-os.org/files/RIOT.pdf)] [[pptx](http://riot-os.org/files/RIOT.pptx)]
