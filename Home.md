@@ -1,7 +1,7 @@
 ## Start the RIOT
 
 * [Introduction to RIOT](https://github.com/RIOT-OS/RIOT/wiki/Introduction-to-RIOT)
-* [[First organizational steps]]
+* [[Contributing to RIOT OS]]
 * [[Virtual RIOT network]]
 * [[Creating your first RIOT project]]
 * meet other RIOT developers in #riot-os on freenode.net
