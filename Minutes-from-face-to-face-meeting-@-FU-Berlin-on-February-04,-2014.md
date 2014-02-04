@@ -1,9 +1,11 @@
 Minutes from the Face-to-Face Developer Meeting @ FU Berlin on February 04, 2014
 =================================================================================
 Local participants:
+
 Skype participants:
 
 Minute taker:
+
 IRC scriber:
 
 Agenda
