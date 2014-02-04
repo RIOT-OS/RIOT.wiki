@@ -1,5 +1,3 @@
-#Introduction into RIOT
-
 ##Table of contents
 
  * [Overview](Introduction#overview)
