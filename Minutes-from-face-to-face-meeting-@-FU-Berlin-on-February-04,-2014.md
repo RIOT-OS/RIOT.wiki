@@ -21,7 +21,7 @@ Agenda
      * CI up and running and verifying this process
       * platform support table
  * new driver model
-   * Hauke will give a short presentation
+   * Hauke will give a short presentation: http://riot-os.org/files/Driverlayer.pdf
  * porting guide and platform interface, particular for the STM32
  * network stack fixes gathered from the upcoming plugtests
  * optional: new concept for forwarding table
