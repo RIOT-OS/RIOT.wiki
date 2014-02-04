@@ -25,5 +25,10 @@ The server is reachable via SSH under ``stedten.imp.fu-berlin.de``
 ## Updating Jenkins
 If under [Manage jenkins](https://stedten.imp.fu-berlin.de/jenkins/manage) a new update of Jenkins is announced don't bother to click download (it will just download the current *.war file to your PC). It needs to be updated via APT on the machine:
 ```bash
-sudo apt-get update && sudo apt-get upgrade && sudo service tomcat6 restart
+sudo apt-get update && sudo apt-get upgrade && sudo service tomcat6 restart && sudo apt-get clean
 ```
+
+## Troubleshooting
+### Jobs don't get executed
+#### pending - waiting for next executor
+Most likely problem: The master node is down. Go to [Manage jenkins -> Manage nodes](https://stedten.imp.fu-berlin.de/jenkins/computer/) and click on [configure](https://stedten.imp.fu-berlin.de/jenkins/computer/(master)/configure), then save and then *Bring node back online*. If the problem stays ask the SSH maintainers to make room on the disk drive.
