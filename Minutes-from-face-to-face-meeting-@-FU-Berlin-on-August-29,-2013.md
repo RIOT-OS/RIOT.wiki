@@ -87,8 +87,9 @@ some examples.
 As a side note it was agreed that working code shall not include any TODOs.
 
 [1] https://github.com/RIOT-OS/RIOT/issues?milestone=5
+
 [2] https://trello.com/b/ROgsipto
-[3]
-+https://shop.dresden-elektronik.de/funkmodule/funkmodule-2-4-ghz/minimodul-sam3
-+-23t02-2.html
+
+[3] https://shop.dresden-elektronik.de/funkmodule/funkmodule-2-4-ghz/minimodul-sam3-23t02-2.html
+
 [4] http://pubs.opengroup.org/onlinepubs/009695399/basedefs/sys/time.h.html
