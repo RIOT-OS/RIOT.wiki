@@ -6,15 +6,15 @@ Right now this howto is focused on the `native` and the `msba2` board.
 Before we start it is assumed that:
  
 * the OS used for development is equipped with a working and somehow current GCC toolchain (`native`)
-* the OS used for development is equipped with a working and somehow current gcc-arm-none-eabi cross toolchain (`msba2`)
-* the RIOT GIT-repositories including RIOT, boards and projects have been cloned,
+* the OS used for development is equipped with the recommended or somehow current gcc-arm-none-eabi cross toolchain (`msba2`)
+* the RIOT GIT-repositories including `RIOT` and `projects` have been cloned,
 * and the Eclipse IDE for C/C++ Developers is installed/available.
 
-### The host System of the Howto
+### The host system of the howto
 * The machine used in this howto is a x86 running Ubuntu 10.04 on it.
 * The used toolchain is a gcc-4.6 obtained by using the Ubuntu **apt-get** command:
 `sudo apt-get install build-essential` for the `native` port and
-* a gcc-arm-none-eabi cross toolchain for the `msba2` port.
+* a gcc-arm-none-eabi cross toolchain for the `msba2` port. (a GCC 4.7 arm toolchain)
 * The RIOT repos have been cloned to `/home/riotdev/Desktop/devRIOT/`.
 Head over to the [getting started guide](http://riot-os.org/doc/getting_started.html) for a quick guide how to get the required RIOT sources used in this tutorial.
 * And the Eclipse IDE for C/C++ Developers is used, which can be downloaded from here: [eclipse download](http://www.eclipse.org/downloads/).
@@ -37,34 +37,29 @@ types.
 We have to set the location of the currently unresolvable types and includes appeared after adding the
 new **Makefile project with existing code**
 
-1. We go to the **Project→Properties**
+1. Using a terminal, we switch to the RIOT main directory `/home/riotdev/Desktop/devRIOT/RIOT/` and type: ``find `pwd` -type d \( -path */boards -o -path */cpu \) -prune -o -type f -name '*.h'  |sed 's#\(.*\)/.*#\1#' |sort -u``, to list all locations of common used `.h` files
+1. Back to eclipse, we go to the **Project→Properties**
 1. There we navigate to **C/C++ General→Paths and Symbols**
+1. and we **Add...** all the listed directories in the presented view
+ 
+Now we **Add...** the specific header directories used by the `default-native` project or the `msba2` project respectively to enable the eclipse IDE to also find them.
 
-Here we setup the include directories of the header files used by the `default-native` project or the `msba2` project respectively to enable the eclipse IDE to find them.
-The necessary include paths can be viewed (recognized) from the `Makefile` of either project, in the line
-which starts with `export INCLUDES =` (one of the lines close to the end)
+_Note: use only the specific includes for `native` **OR** `msba2` (this applies for every board)_
 
 The following specific include paths for `native` in this howto would be:
-* /home/riotdev/Desktop/devRIOT/boards/native/include
+* /home/riotdev/Desktop/devRIOT/RIOT/boards/native/include
 * /home/riotdev/Desktop/devRIOT/RIOT/cpu/native/include
 
 and the specific include paths for `msba2` would be:
-* /home/riotdev/Desktop/devRIOT/boards/msba2/include
-* /home/riotdev/Desktop/devRIOT/boards/msba2-common/include
+* /home/riotdev/Desktop/devRIOT/RIOT/boards/msba2/include
+* /home/riotdev/Desktop/devRIOT/RIOT/boards/msba2-common/include
 * /home/riotdev/Desktop/devRIOT/RIOT/cpu/lpc2387/include   **(Note: [lpc2387](https://github.com/RIOT-OS/RIOT/tree/master/cpu/lpc2387) is the msba2 cpu)**
 * /home/riotdev/Desktop/devRIOT/boards/arm_common/include
 
-_Note: use only the includes for `native` **OR** `msba2`_
 
-For either configuration the following common paths have to be set:
-* /home/riotdev/Desktop/devRIOT/RIOT/core/include
-* /home/riotdev/Desktop/devRIOT/RIOT/sys/lib
-* /home/riotdev/Desktop/devRIOT/RIOT/sys/include
-* /home/riotdev/Desktop/devRIOT/RIOT/drivers/include
-* /home/riotdev/Desktop/devRIOT/RIOT/drivers/cc110x ng/include
 
 As we chosen **\<none\>** in the **Toolchain and indexer Settings** for `default` (`msba2`) we have to add paths for the cross toolchain includes: 
-_Note: the cross compiler toolchain is not installed into the tutorial host's default location but in `/home/riotdev/Desktop/devRIOT/gcc-arm-none-eabi-4_7/`._
+_Note: the tutorial configuration cross compiler toolchain is not installed into the default location, but in:_ `/home/riotdev/Desktop/devRIOT/gcc-arm-none-eabi-4_7/`.
 
 * /home/riotdev/Desktop/devRIOT/gcc-arm-none-eabi-4_7/include
 * /home/riotdev/Desktop/devRIOT/gcc-arm-none-eabi-4_7/gcc-arm-none-eabi/include
