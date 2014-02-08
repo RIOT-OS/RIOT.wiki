@@ -28,7 +28,9 @@ Addionaly there are a number of platforms for which support is planned or curren
 | betty | various suppliers | LPC2220 | | ARM7 | NXP | planned |
 ||
 | stm32f0discovery | STM | STM32F051R8 | ? | ARM Cortex-M0 | STM | in progress |
+||
 | stm32f3discovery | STM | STM32F303VC | ? | ARM Cortex-M4 | STM | in progress |
 | stm32f4discovery | STM | STM32F407VG | ? | ARM Cortex-M4 | STM | in progress |
 | f4vil | FU Berlin | STM32F415RG | ? | ARM Cortex-M4 | STM | in progress |
+||
 | arduino-due | Arduino | SAM3X8E | ? | ARM Cortex-M3 | Atmel | planned |
