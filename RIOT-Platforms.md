@@ -1,34 +1,34 @@
 The following table lists the platforms currently supported by RIOT:
 
-| Board         | Supplier    | MCU (cpu)       | Family     | Vendor   | Status |
-|---------------|-----------------|------------|-----------------|----|----|
-| native | n/a | Linux/OSX on x86 | native | n/a | full support |
+| Board | Supplier | MCU (cpu) | Radio | Family | Vendor | Status |
+|-------|----------|-----------|-------|--------|--------|--------|
+| native | n/a | Linux/OSX on x86 | tap | native | n/a | full support |
 ||
-| msb-430 | FU Berlin | MSP430x16x | MSP430 | TI | full support |
-| msb-430h | FU Berlin | MSP430x16x | MSP430 | TI | full support |
-| chronos | TI | CC430 | MSP430 | TI | full support |
-| telosb | Memsic | MSP430x16x | MSP430 | TI | full support |
-| wsn430-v1_3b | INRIA | MSP430x16x | MSP430 | TI | full support |
-| wsn430-v1_4 | INRIA | MSP430x16x | MSP430 | TI | full support |
+| msb-430 | FU Berlin | MSP430x16x | cc1020 | MSP430 | TI | full support |
+| msb-430h | FU Berlin | MSP430x16x | ? | MSP430 | TI | full support |
+| chronos | TI | CC430 | ? | MSP430 | TI | full support |
+| telosb | Memsic | MSP430x16x | ? | MSP430 | TI | full support |
+| wsn430-v1_3b | INRIA | MSP430x16x | ? | MSP430 | TI | full support |
+| wsn430-v1_4 | INRIA | MSP430x16x | cc1100 | MSP430 | TI | full support |
 ||
-| avsextrem | FU Berlin | LPC2387 | ARM7 | NXP | full support |
-| msba2 | FU Berlin | LPC2387 | ARM7 | NXP | full support |
-| pttu | ? | LPC2387 | ARM7 | NXP | ? |
-| olimex_lpc2148 | Olimex | LPC2148 | ARM7 | NXP | ? |
-| redbee-econotag | Redwire | MC1322x | ARM7 | Freescale | full support |
+| avsextrem | FU Berlin | LPC2387 | ? | ARM7 | NXP | full support |
+| msba2 | FU Berlin | LPC2387 | cc1100 | ARM7 | NXP | full support |
+| pttu | ? | LPC2387 | cc1100 | ARM7 | NXP | ? |
+| olimex_lpc2148 | Olimex | LPC2148 | ? | ARM7 | NXP | ? |
+| redbee-econotag | Redwire | MC1322x | ? | ARM7 | Freescale | full support |
 ||
-| embed_lpc1768 | embed | LPC1768 | ARM Cortex-M3 | NXP | partly supported |
-| HiKoB Fox | HiKoB | STM32F103RE | ARM Cortex-M3 | STM | partly supported |
-| IoT-LAB node (FIT) | HiKoB | STM32F103RE | ARM Cortex-M3 | STM | partly supported |
+| embed_lpc1768 | embed | LPC1768 | ? | ARM Cortex-M3 | NXP | partly supported |
+| HiKoB Fox | HiKoB | STM32F103RE | ? | ARM Cortex-M3 | STM | partly supported |
+| IoT-LAB node (FIT) | HiKoB | STM32F103RE | ? | ARM Cortex-M3 | STM | partly supported |
 
 Addionaly there are a number of platforms for which support is planned or currently in progress:
 
-| Board         | Supplier    | MCU (cpu)       | Family     | Vendor   | Status |
-|---------------|-----------------|------------|-----------------|----|----|
-| betty | various suppliers | LPC2220 | ARM7 | NXP | planned |
+| Board | Supplier | MCU (cpu) | Radio | Family | Vendor | Status |
+|-------|----------|-----------|-------|--------|--------|--------|
+| betty | various suppliers | LPC2220 | | ARM7 | NXP | planned |
 ||
-| stm32f0discovery | STM | STM32F051R8 | ARM Cortex-M0 | STM | in progress |
-| stm32f3discovery | STM | STM32F303VC | ARM Cortex-M4 | STM | in progress |
-| stm32f4discovery | STM | STM32F407VG | ARM Cortex-M4 | STM | in progress |
-| f4vil | FU Berlin | STM32F415RG | ARM Cortex-M4 | STM | in progress |
-| arduino-due | Arduino | SAM3X8E | ARM Cortex-M3 | Atmel | planned |
+| stm32f0discovery | STM | STM32F051R8 | ? | ARM Cortex-M0 | STM | in progress |
+| stm32f3discovery | STM | STM32F303VC | ? | ARM Cortex-M4 | STM | in progress |
+| stm32f4discovery | STM | STM32F407VG | ? | ARM Cortex-M4 | STM | in progress |
+| f4vil | FU Berlin | STM32F415RG | ? | ARM Cortex-M4 | STM | in progress |
+| arduino-due | Arduino | SAM3X8E | ? | ARM Cortex-M3 | Atmel | planned |
