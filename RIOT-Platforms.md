@@ -34,3 +34,5 @@ Addionaly there are a number of platforms for which support is planned or curren
 | f4vil | FU Berlin | STM32F415RG | ? | ARM Cortex-M4 | STM | in progress |
 ||
 | arduino-due | Arduino | SAM3X8E | ? | ARM Cortex-M3 | Atmel | planned |
+
+"Supplier" denotes a source for purchasing, "Vendor" is the MCU manufacturer (i.e. the source for data sheets).
