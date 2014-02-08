@@ -25,7 +25,7 @@ Addionaly there are a number of platforms for which support is planned or curren
 
 | Board | Supplier | MCU (cpu) | Radio | Family | Vendor | Status |
 |-------|----------|-----------|-------|--------|--------|--------|
-| betty | various suppliers | LPC2220 | | ARM7 | NXP | planned |
+| betty | various suppliers | LPC2220 | cc1100 | ARM7 | NXP | planned |
 ||
 | stm32f0discovery | STM | STM32F051R8 | ? | ARM Cortex-M0 | STM | in progress |
 ||
