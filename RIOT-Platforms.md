@@ -18,8 +18,8 @@ The following table lists the platforms currently supported by RIOT:
 | redbee-econotag | Redwire | MC1322x | ? | ARM7 | Freescale | full support |
 ||
 | embed_lpc1768 | embed | LPC1768 | ? | ARM Cortex-M3 | NXP | partly supported |
-| HiKoB Fox | HiKoB | STM32F103RE | ? | ARM Cortex-M3 | STM | partly supported |
-| IoT-LAB node (FIT) | HiKoB | STM32F103RE | ? | ARM Cortex-M3 | STM | partly supported |
+| HiKoB Fox | HiKoB | STM32F103RE | Atmel AT86RF231 | ARM Cortex-M3 | STM | partly supported |
+| IoT-LAB node (FIT) | HiKoB | STM32F103RE | Atmel AT86RF231 | ARM Cortex-M3 | STM | partly supported |
 
 Addionaly there are a number of platforms for which support is planned or currently in progress:
 
