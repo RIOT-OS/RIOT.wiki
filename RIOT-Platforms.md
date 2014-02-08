@@ -6,12 +6,12 @@ The following table lists the platforms currently supported by RIOT:
 ||
 | msb-430 | FU Berlin | MSP430x16x | cc1020 | MSP430 | TI | full support |
 | msb-430h | FU Berlin | MSP430x16x | ? | MSP430 | TI | full support |
-| chronos | TI | CC430 | ? | MSP430 | TI | full support |
+| chronos | TI | CC430 | cc1100 | MSP430 | TI | full support |
 | telosb | Memsic | MSP430x16x | ? | MSP430 | TI | full support |
 | wsn430-v1_3b | INRIA | MSP430x16x | ? | MSP430 | TI | full support |
 | wsn430-v1_4 | INRIA | MSP430x16x | cc1100 | MSP430 | TI | full support |
 ||
-| avsextrem | FU Berlin | LPC2387 | ? | ARM7 | NXP | full support |
+| avsextrem | FU Berlin | LPC2387 | cc1100 | ARM7 | NXP | full support |
 | msba2 | FU Berlin | LPC2387 | cc1100 | ARM7 | NXP | full support |
 | pttu | ? | LPC2387 | cc1100 | ARM7 | NXP | ? |
 | olimex_lpc2148 | Olimex | LPC2148 | ? | ARM7 | NXP | ? |
