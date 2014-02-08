@@ -15,7 +15,7 @@ The following table lists the platforms currently supported by RIOT:
 | msba2 | FU Berlin | LPC2387 | cc1100 | ARM7 | NXP | full support |
 | pttu | ? | LPC2387 | cc1100 | ARM7 | NXP | ? |
 | olimex_lpc2148 | Olimex | LPC2148 | ? | ARM7 | NXP | ? |
-| redbee-econotag | Redwire | MC1322x | ? | ARM7 | Freescale | full support |
+| redbee-econotag | Redwire | MC13224 | MC13224 (on die) | ARM7 | Freescale | full support |
 ||
 | embed_lpc1768 | embed | LPC1768 | ? | ARM Cortex-M3 | NXP | partly supported |
 | HiKoB Fox | HiKoB | STM32F103RE | Atmel AT86RF231 | ARM Cortex-M3 | STM | partly supported |
