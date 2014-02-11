@@ -43,12 +43,12 @@ OpenWSN: Status and Outlook
 Thomas (local):
 
 - right now, it runs inside the RIOT threading model with own thread & event loop
-- started developing for the ?? board
-- removing hardware dependencies to the ?? part
-- removed timer?
-- next step: integrate RIOT radio driver & timer (which RIOT doesn't implement yet)
+- started developing for the TelosB board
+- removing hardware dependencies from the openwsn part
+- removed bsptimer
+- next step: integrate RIOT radio driver & radio timer (which RIOT doesn't implement yet)
 - Question: to which extent/abstraction layer do we want to integrate openWSN?
-- aiming to run it on ?? board for plugtest in London
+- aiming to run it on iot_lab-M3 board for plugtest in London
 - interesting idea: exchange vtimer & opentimer
 
 Oleg: vtimer is not fitting the requirements  
@@ -96,7 +96,7 @@ Features for the Next Release
 
 - towards a more professional porting & debugging workflow
 - all the old drivers will continue to work, it's just an add-on for the future
-- ?? implementation is not usable because of license issues; idea: use startup files of libopencm3; include them as an external package like we did with libcoap  
+- stm stdlib implementation is not usable because of license issues; idea: use startup files of libopencm3; include them as an external package like we did with libcoap  
 *note: I fear I didn't know enough to follow this conversation properly, so it'd be great if someone with more background knowledge could smooth this out.*
 - still needs work
 
