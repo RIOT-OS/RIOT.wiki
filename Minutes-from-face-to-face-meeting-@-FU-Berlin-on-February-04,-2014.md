@@ -1,6 +1,6 @@
 Minutes from the Face-to-Face Developer Meeting @ FU Berlin on February 04, 2014
 =================================================================================
-* Local participants: Lotte, Emmanuel, Christian, Martine, Thomas Eichinger, Ludwig, Oleg
+* Local participants: Lotte, Emmanuel, Christian, Martine, Thomas Eichinger, Ludwig, Hauke, Oleg
 * Skype participants: Thomas Watteyne, Mic Musk
 * Minute taker: Lotte
 * IRC scriber: Emmanuel
