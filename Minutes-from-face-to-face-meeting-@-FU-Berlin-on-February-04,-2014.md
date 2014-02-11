@@ -41,10 +41,10 @@ Thomas (local):
 
 - right now, it runs inside the RIOT threading model with own thread & event loop
 - started developing for the TelosB board
-- removing hardware dependencies from the openwsn part
+- removing hardware dependencies from the OpenWSN part
 - removed bsptimer
 - next step: integrate RIOT radio driver & radio timer (which RIOT doesn't implement yet)
-- Question: to which extent/abstraction layer do we want to integrate openWSN?
+- Question: to which extent/abstraction layer do we want to integrate OpenWSN?
 - aiming to run it on iot_lab-M3 board for plugtest in London
 - interesting idea: exchange vtimer & opentimer
 
@@ -85,7 +85,7 @@ Features for the Next Release
 - code is in the pull requests
    
 - Mic Musk comment: increasing the footprint size is problematic. how do we keep the balance between features & minimal memory footprint
-- Hauke: Scaling for portability is very important for RIOT. We're conscious of that and tried to kep the footprint additions as minimal as possible
+- Hauke: Scaling for portability is very important for RIOT. We're conscious of that and tried to keep the footprint additions as minimal as possible
 - Oleg: can you state the added overhead in your pull request?
 - Hauke: yes. ROM depends on hardware, but RAM: of course
    
@@ -130,17 +130,17 @@ Open discussion
 ==================
 
 - Mic Musk: what's the positioning of RIOT? What is RIOT going to be like? 
-- Emmanuel: there are characteristics that make it interesting, but they're kind of generic. We've started to build things on top of the microkernel that go into different directions. So starting from the kernel, there are various possibilities. It remans to be seen what people to with the modules and also the kernel. People were talking about using RIOT for virtualization to replace hypervisors & such, whch is a very unusual approch. tl;dr: pretty diverse, but they all have the microkernel in common. What direction do you see or what are you interested in?
-- Mic Musk: I'm researching robotocs & WSN, have been doing that for years. My startup (CrabxLab) is building communication devices for the IoT. We're interested in developing really low-power nodes which will only do amchine-to machine communication for real-world applications and I see RIOT as promising for us to use in the near future. But it might not be ready for a commercial product yet
-- Hauke: that's stll aligned with the way we thin about RIOT. of course we have the academic approach, usng it as an experimenting system (anforderungen: open, flexible, not so much stable). New Target: hobbyists. We talked about commercialization and the next release is a step towards stability.
-- Ludwig: most of the RIOT devs feel this is a true Open Source project that wnats to be a community project
-- Oleg: we aim to bring a proper OS to places where you can't (or don't want to) squeeze in linux
-- mic musk RIOT is lacking methodology and tests
+- Emmanuel: there are characteristics that make it interesting, but they're kind of generic. We've started to build things on top of the microkernel that go into different directions. So starting from the kernel, there are various possibilities. It remains to be seen what people do with the modules and also the kernel. People were talking about using RIOT for virtualization to replace hypervisors & such, which is a very unusual approach. tl;dr: pretty diverse, but they all have the microkernel in common. What direction do you see or what are you interested in?
+- Mic Musk: I'm researching robotics & WSN, have been doing that for years. My startup (CrabxLab) is building communication devices for the IoT. We're interested in developing really low-power nodes which will only do machine-to machine communication for real-world applications and I see RIOT as promising for us to use in the near future. But it might not be ready for a commercial product yet
+- Hauke: that's still aligned with the way we thin about RIOT. of course we have the academic approach, using it as an experimenting system (requirements: open, flexible, not so much stable). New Target: hobbyists. We talked about commercialization and the next release is a step towards stability.
+- Ludwig: most of the RIOT developers feel this is a true Open Source project, that it wants to be a community project
+- Oleg: we aim to bring a proper OS to places where you can't (or don't want to) squeeze in Linux
+- Mic Musk RIOT is lacking methodology and tests
 - Emmanuel: we have a pretty strict methodology already, the FU has a real world testbed, you can test very quick & easy with the native port. The culture  is involving in this direction
 - Mic Musk suggestion: pick out 1 or two recommend platforms for the community so interested people can get started easily.
 - Emmanuel: true, we took a long time to decide. Hoping to pick out one soon. Open to any suggestions
 - Emmanuel: curious: Why are you not considering contiki?
-- Mic Musk : the kernel and the scheduling will limit the processing capabilities of the entire system. we need somethng that can support real-tme as well as powerful scheduling. rigth ow, we're considering commercial systems as well, but we're interested in something brand new, that's why we're interested in RIOT
-- Thomas (remote): does RIOT have any plans to implement securty systems?
+- Mic Musk : the kernel and the scheduling will limit the processing capabilities of the entire system. we need something that can support real-time as well as powerful scheduling. right now, we're considering commercial systems as well, but we're interested in something brand new, that's why we're interested in RIOT
+- Thomas (remote): does RIOT have any plans to implement security systems?
 - Emmanuel: There is an ongoing implementation of dtls, but the guy who's doing that is not very responsive
 - Thomas (remote): I've got an army of undergrads that need projects and security problems are very fun, so I just wanted to know what the status is for the next meeting with them
