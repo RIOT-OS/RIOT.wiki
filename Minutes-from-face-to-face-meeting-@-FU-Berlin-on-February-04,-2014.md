@@ -49,13 +49,13 @@ Thomas (local):
 - interesting idea: exchange vtimer & opentimer
 
 Oleg: vtimer is not fitting the requirements  
-Thomas (local): yes, it is
+Thomas (local): yes, it is, because opentimers have a similar purpose as vtimers
 
 ## next steps and towards the IETF plugtest
 Thomas (remote):
 
-- agrees with Thomas (local) on the timers, two types are perfecly aligned with the ones from openWSN
-- openWSNs scheduler is not optimal; having scheduler & timers from RIOT will be interesting
+- agrees with Thomas (local) on the timers, two types are perfectly aligned with the ones from OpenWSN
+- OpenWSNs scheduler is not optimal; having scheduler & timers from RIOT will be interesting
 - looking forward to the plugtest in London
 
 ## strategy for joint development and optimized integration
