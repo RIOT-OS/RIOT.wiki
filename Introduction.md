@@ -194,8 +194,13 @@ make BOARD=telosb
 Besides typical targets like `clean`, `all`, or `doc`, RIOT provides the special
 targets `flash` and `term` to invoke the configured flashing and terminal tools
 for the specified platform. These targets use the variable `PORT` for the serial
-communication to the device. Neither this variable nor the targets `flash` and
-`term` are mandatory for the native port.
+communication to the device. For the native port, `PORT` has a special meaning,
+it is used to identify the tap interface if the nativenet module is used.
+The target `debug` can be used to invoke a debugger on some platforms.
+For the native port the additional targets `all-valgrind` and `valgrind` exist.
+The `all-valgrind` target can be used instead of `all` to build the application
+for later use with the valgrind memory analyzer. This can be done with the
+`valgrind` target.
 
 Some RIOT folders contain special Makefiles like `Makefile.base`,
 `Makefile.include` or `Makefile.dep`. The first one can be included into other
