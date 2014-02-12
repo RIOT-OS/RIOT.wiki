@@ -1,10 +1,9 @@
 ## colored diff
 
-add
+To have a colored output for all git projects execute:
+```bash
+git config --global color.ui auto
+```
+If you only want a colored output for your current git project, then omit the `--global` attribute.
 
-`
-[color]
-    diff = auto
-`
-
-to your `.gitconfig` to have coloured `git diff` output. This also shows whitespace errors in red.
+This also shows whitespace errors in red.
