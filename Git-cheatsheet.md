@@ -45,11 +45,21 @@ git branch --track stable origin/stable
 
 * (Examples are for release 0.01a)
 
-# Tag it using git tag:
+#### Tag it using git tag:
 <pre>
   git tag -s 0.01a
 </pre>
-# Export the tag:
+#### Export the tag:
 <pre>
   git archive --format=tar --prefix=riot-0.01a/ 0.01a | gzip > riot-0.01a.tar.gz
 </pre>
+
+## colored diff
+
+To have a colored output for all git projects execute:
+```bash
+git config --global color.ui auto
+```
+If you only want a colored output for your current git project, then omit the `--global` attribute.
+
+This also shows whitespace errors in red.
