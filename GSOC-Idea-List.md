@@ -1,5 +1,8 @@
 Below is a list of projects that are relevant for the Google Summer of Code 2014.
-There are 3 categories of projects: System, Network, and Application.
+There are 3 categories of projects: 
+* System
+* Network
+* Application
 
 ##  Project: Dynamic linking support for RIOT
 
