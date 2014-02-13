@@ -88,6 +88,39 @@ Skill level: high.
 
 Mentor: Kaspar Schleiser, Hauke Petersen
 
+## Project: ARM Cortex A8 port for RIOT 
+
+Project Category: System
+
+Brief explanation: 
+RIOT supports several 32bit ARM Cortex platforms, such as M3 and M4, but not yet platforms based on ARM Cortex A8 such as the [BeagleBone](http://beagleboard.org/Products/BeagleBone). The goal of the project is to support this platform.
+
+Expected results: 
+RIOT kernel runs on BeagleBone.
+
+Knowledge Prerequisite: C, Assembler, git
+
+Skill level: high.
+
+Mentor: Kaspar Schleiser, Hauke Petersen
+
+
+## Project: Atmel ATmega328 port for RIOT 
+
+Project Category: System
+
+Brief explanation: 
+RIOT runs on 16bit platforms (e.g. TI MSP430) and on 32bit platforms (e.g. ARM Cortex) but not yet on 8 bit platforms such as Atmel ATmega328 which powers popular tiny boards including [Arduino Uno](http://arduino.cc/en/Main/arduinoBoardUno). This project aims at providing support for such boards.
+
+Expected results: 
+RIOT kernel runs on Arduino Uno.
+
+Knowledge Prerequisite: C, Assembler, git.
+
+Skill level: high.
+
+Mentor: Hauke Petersen, Kaspar Schleiser
+
 
 ## Project: Support for umbrella platform Thingspeak 
 
@@ -102,5 +135,4 @@ Knowledge Prerequisite: C, git
 Skill level: high.
 
 Mentor: Matthias Wählisch
-
 
