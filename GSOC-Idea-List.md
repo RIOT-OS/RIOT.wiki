@@ -60,15 +60,15 @@ Mentor: Martine Lenders, Matthias Wählisch
 
 Project Category: System
 
-Brief explanation: Python is used for simple object oriented programming. The goal of this project is to allow easier application programming in RIOT.
+Brief explanation: Python is used for simple object oriented programming. The goal of this project is two-fold (i) to allow easier application programming in RIOT and (ii) in a second optional phase, to provide a generic way to access sensor data through Python scripts.
 
-Expected results: standard Python scripts can run on RIOT.
+Expected results: implement the C API (and an interpreter) of Python to allow the standard libraries of Python and Python scripts to run on RIOT.
 
-Knowledge Prerequisite: C, Python, git.
+Knowledge Prerequisite: C, Python, git, some notions of programming theory, and embedded programming.
 
 Skill level: high.
 
-Mentor: Hauke Petersen, Kaspar Schleiser
+Mentor: Kaspar Schleiser, Martine Lenders
 
 ## Project: eLua port for RIOT 
 
