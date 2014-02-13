@@ -1,5 +1,5 @@
 ## Describe your organization.
-TODO
+RIOT is an open source operating system for Internet of Things devices. RIOT enables any programmer to develop applications on typical IoT devices with zero learning curve and shortened development life-cycle, using standard languages (C or C++), full multithreading and well-known tools such as gdb, Valgrind etc. RIOT implements a micro-kernel architecture that provides built-in robustness, real-time capabilities and energy efficiency with low memory footprint (needs only a minimum of 1.5 kB of RAM). On top of it sit cutting-edge network stacks (6LoWPAN, IPv6, CCN), and POSIX APIs. RIOT thus offers a modular solution that can adapt to most IoT scenarios, and take full advantage of a large range IoT hardware, from 16bit architectures (e.g. MSP430) to 32bit architectures (e.g. ARM Cortex).
 
 ## Why is your organization applying to participate in Google Summer of Code 2014? What do you hope to gain by participating?
 The RIOT community applies to GSOC 2014 in order to get in touch with the best students from different countries, whom might not be reachable otherwise.
@@ -11,7 +11,7 @@ Most of the projects we propose are in fact the first phases of longer terms pro
 No.
 
 ## Have you applied in the past? If so, for what year(s)?
-TODO
+No.
 
 ## What Open Source Initiative approved license(s) does your project use?
 LGPLv2.
@@ -26,19 +26,20 @@ http://lists.riot-os.org/mailman/listinfo/devel
 \#riot-os at irc.freenode.net: [irc://irc.freenode.net/#riot-os](irc://irc.freenode.net/#riot-os)
 
 ## Who will be your backup organization administrator?
-TODO
+Oliver Hahm
 
 ## How many potential mentors do you have for this year's program? What criteria did you use to select them?*
 
 We selected our potential mentors from the core developers and contributors to RIOT. Mentors were selected based on (i) how well they know the code area they're volunteering to mentor, and (ii) how they interact with others in the community, and (iii) how much time available they have to adequately mentor their student(s).
 
 The potential mentors :
-* Kaspar Schleiser, who developed the micro-kernel on which is based RIOT.
-* Ludwig Ortmann, who developed most of the the virtualization of RIOT on Linux, the native port.
-* Hauke Petersen, who developed the driver model for RIOT.
-* Martine Lenders, who developed most of the 6LoWPAN network stack and POSIX APIs.
-* Emmanuel Baccelli, who is an expert in IPv6 protocols stack, and an author of several RFCs.
-* Matthias Wählisch, who is an expert in network communication, and an author of several RFCs.
+* Kaspar Schleiser, who developed the micro-kernel on which is based RIOT, and is part of the RIOT steering committee.
+* Ludwig Ortmann, who developed most of the the virtualization of RIOT on Linux, the native port, and is part of the RIOT steering committee.
+* Hauke Petersen, who developed the driver model for RIOT, and is part of the RIOT steering committee.
+* Martine Lenders, who developed most of the 6LoWPAN network stack and POSIX APIs in RIOT, and is part of the RIOT steering committee.
+* Emmanuel Baccelli, who is an expert in IPv6 protocols stack, an author of several RFCs, and is part of the RIOT steering committee.
+* Matthias Wählisch, who is an expert in network communication, an author of several RFCs, and is part of the RIOT steering committee.
+* Christian Mehlis, who is one of the main maintainers of the RIOT code base leads CCN network stack developments in RIOT, and is part of the RIOT steering committee.
 
 All the potential mentors work together in different projects since several years. They have academic as well as industry background, and have extensive experience dealing with students as they all mentored (or are still mentoring) a number of students in various software projects in the recent years. It is worth noting explicitly that the selected mentors are used to educate students, which not only reduces the risk of disappearing students but also improves the learning curve of potential GSOC students.
 All potential mentors listed above have extensive experience in embedded design programming and/or network stack design and programming.
@@ -56,7 +57,7 @@ It is very important to leverage the spirit of joint work, so that people do not
 
 
 ## What is your plan for dealing with disappearing mentors?*
-We provide a "backup mentor" for each project that briefly monitors the mentoring process and can jump in quickly if needed. The admin (Oliver Hahm) will also ensure that the mentors are indeed keeping track of what their students are up to. 
+We provide a "backup mentor" for each project that briefly monitors the mentoring process and can jump in quickly if needed. The admin (Oliver Hahm, who is part of the RIOT steering committee) will also ensure that the mentors are indeed keeping track of what their students are up to. 
 
 
 ## What steps will you take to encourage students to interact with your project's community before and during the program?*
