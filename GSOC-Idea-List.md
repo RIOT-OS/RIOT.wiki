@@ -105,6 +105,22 @@ Skill level: high.
 Mentor: Kaspar Schleiser, Hauke Petersen
 
 
+## Project: Arduino Due port for RIOT 
+
+Project Category: System
+
+Brief explanation: 
+The goal of this project is to port RIOT to the [Arduino Due](http://arduino.cc/en/Main/arduinoBoardDue). RIOT already support boards based on ARM Cortex M3 (e.g, STM Discovery Board).
+
+Expected results: 
+RIOT runs on Arduino Due.
+
+Knowledge Prerequisite: C, Assembler, git
+
+Skill level: medium.
+
+Mentor: Kaspar Schleiser, Hauke Petersen
+
 ## Project: Atmel ATmega328 port for RIOT 
 
 Project Category: System
@@ -135,4 +151,3 @@ Knowledge Prerequisite: C, git
 Skill level: high.
 
 Mentor: Matthias Wählisch
-
