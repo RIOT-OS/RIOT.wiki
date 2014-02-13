@@ -113,7 +113,7 @@ Brief explanation:
 The goal of this project is to port RIOT to the [Arduino Due](http://arduino.cc/en/Main/arduinoBoardDue). RIOT already support boards based on ARM Cortex M3 (e.g, STM Discovery Board).
 
 Expected results: 
-RIOT runs on Arduino Due.
+RIOT runs on Arduino Due, with a simple application controlling an external device to be determined with the mentors.
 
 Knowledge Prerequisite: C, Assembler, git
 
