@@ -43,17 +43,17 @@ Mentor: Ludwig Ortmann, Christian Mehlis
 
 Project Category: Network
 
-Brief explanation: 
+Brief explanation: Security is essential to protect the communication between IoT devices. Datagram Transport Layer Security (DTLS) [RFC 6347](http://tools.ietf.org/html/rfc6347) is the mandatory standard to provide security in this context. There are several implementation [challenges of DTLS on embedded systems](http://tools.ietf.org/html/draft-keoh-dice-dtls-profile-iot) that one needs to keep in mind.
 
-Expected results: 
+Expected results: Transport Layer Security can be used over the available UDP implementation in RIOT.
 
-Knowledge Prerequisite: C, git
+Knowledge Prerequisite: C, git, COAP, some notions of cryptography
 
 Any of these are optional but not all of them.
 
 Skill level: high.
 
-Mentor: Ludwig Ortmann
+Mentor: Martine Lenders, Matthias Wählisch
 
 
 ## Project: Python interpreter for RIOT 
