@@ -142,12 +142,14 @@ Mentor: Hauke Petersen, Kaspar Schleiser
 
 Project Category: Application
 
-Brief explanation: www.thingspeak.com
+Brief explanation:
+Cloud platforms such as www.thingspeak.com provide not only a unified access to several IoT platforms but also ease the development of IoT applications. This project aims at implementing a thingspeak client for RIOT.
 
 Expected results: 
+A RIOT application is able to communicate with open application platform thingspeak.
 
-Knowledge Prerequisite: C, git
+Knowledge Prerequisite: C, HTTP, git
 
 Skill level: high.
 
-Mentor: Matthias Wählisch
+Mentor: Matthias Wählisch, Emmanuel Baccelli
