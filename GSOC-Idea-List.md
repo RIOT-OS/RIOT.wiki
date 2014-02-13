@@ -8,51 +8,35 @@ There are 3 categories of projects:
 
 Project Category: System
 
-Brief explanation: 
+Brief explanation: The goal of dynamic linking support in RIOT is two-fold, (i)
+enable loading and unloading of modules/functionalities at runtime, and (ii) implement the first phase of an approach towards enabling (automatic) software updates.
 
-Expected results: 
+Expected results: concept and prototype implementation of dynamic linker.
 
-Knowledge Prerequisite: C, git
+Knowledge Prerequisite: C, Assembler, git, notions of how compiler and linker work.
 
 Any of these are optional but not all of them.
 
 Skill level: high.
 
-Mentor: Kaspar Schleiser
+Mentor: Kaspar Schleiser, Emmanuel Baccelli
 
 
-## Project: Automatic software update for RIOT 
+## Project: Supporting RIOT in ns3
 
 Project Category: System
 
-Brief explanation: 
+Brief explanation: RIOT can already run as a process in Linux via the [native port](https://github.com/RIOT-OS/RIOT/blob/master/cpu/native/README) and several RIOT instances can be networked on the same Linux machine via dedicated tools ([nativenet](https://github.com/RIOT-OS/RIOT/blob/master/cpu/native/README) and [desvirt](https://github.com/des-testbed/desvirt)). However, RIOT support within [ns3](http://www.nsnam.org) is expected to enable the community to simulate larger networks of RIOT instances and finer grained network characteristics -- before deployment of the exact same code base on real hardware.
 
-Expected results: 
+Expected results: multiple, networked instances of RIOT can be simulated within ns3.
 
-Knowledge Prerequisite: C, git
-
-Any of these are optional but not all of them.
-
-Skill level: high.
-
-Mentor: Kaspar Schleiser
-
-
-## Project: ns-3 support for RIOT 
-
-Project Category: System
-
-Brief explanation: 
-
-Expected results: 
-
-Knowledge Prerequisite: C, C++, Python, git
+Knowledge Prerequisite: C, C++, Python, git, ns3.
 
 Any of these are optional but not all of them.
 
 Skill level: high.
 
-Mentor: Ludwig Ortmann
+Mentor: Ludwig Ortmann, Christian Mehlis
 
 
 ## Project: DTLS implementation
@@ -134,3 +118,20 @@ Knowledge Prerequisite: C, git
 Skill level: high.
 
 Mentor: Matthias Wählisch
+
+
+## Project: Software update distribution 
+
+Project Category: System
+
+Brief explanation: 
+
+Expected results: 
+
+Knowledge Prerequisite: C, git
+
+Any of these are optional but not all of them.
+
+Skill level: high.
+
+Mentor: Kaspar Schleiser
