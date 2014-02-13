@@ -42,4 +42,4 @@ Many of the projects we propose are explicitly the first phases of longer terms 
 
 
 ## Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
-The veteran organization ns3 (nsnam) vouches for RIOT.
+The veteran organization ns3 (http://www.nsnam.org) vouches for RIOT.
