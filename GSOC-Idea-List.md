@@ -88,20 +88,6 @@ Skill level: high.
 
 Mentor: Kaspar Schleiser, Hauke Petersen
 
-## Project: Bluetooth LE driver
-
-Project Category: Network
-
-Brief explanation: 
-
-Expected results: 
-
-Knowledge Prerequisite: C, git
-
-Skill level: high.
-
-Mentor: Hauke Petersen
-
 
 ## Project: Support for umbrella platform Thingspeak 
 
@@ -118,18 +104,3 @@ Skill level: high.
 Mentor: Matthias Wählisch
 
 
-## Project: Software update distribution 
-
-Project Category: System
-
-Brief explanation: 
-
-Expected results: 
-
-Knowledge Prerequisite: C, git
-
-Any of these are optional but not all of them.
-
-Skill level: high.
-
-Mentor: Kaspar Schleiser
