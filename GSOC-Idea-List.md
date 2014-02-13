@@ -86,7 +86,7 @@ Any of these are optional but not all of them.
 
 Skill level: high.
 
-Mentor: Kaspar Schleiser
+Mentor: Kaspar Schleiser, Hauke Petersen
 
 ## Project: Bluetooth LE driver
 
