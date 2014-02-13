@@ -19,7 +19,7 @@ Any of these are optional but not all of them.
 
 Skill level: high.
 
-Mentor: Kaspar Schleiser, Emmanuel Baccelli
+Mentor: Kaspar Schleiser, Hauke Petersen
 
 
 ## Project: Supporting RIOT in ns3
@@ -51,7 +51,7 @@ Knowledge Prerequisite: C, git, COAP, some notions of cryptography
 
 Any of these are optional but not all of them.
 
-Skill level: high.
+Skill level: medium high.
 
 Mentor: Martine Lenders, Matthias Wählisch
 
@@ -102,7 +102,7 @@ Knowledge Prerequisite: C, Assembler, git
 
 Skill level: high.
 
-Mentor: Kaspar Schleiser, Hauke Petersen
+Mentor: Ludwig Ortmann, Hauke Petersen
 
 
 ## Project: Arduino Due port for RIOT 
@@ -119,7 +119,7 @@ Knowledge Prerequisite: C, Assembler, git
 
 Skill level: medium.
 
-Mentor: Kaspar Schleiser, Hauke Petersen
+Mentor: Hauke Petersen, Christian Mehlis
 
 ## Project: Atmel ATmega328 port for RIOT 
 
@@ -146,10 +146,10 @@ Brief explanation:
 Cloud platforms such as www.thingspeak.com provide not only a unified access to several IoT platforms but also ease the development of IoT applications. This project aims at implementing a thingspeak client for RIOT.
 
 Expected results: 
-Library that runs on RIOT to communicate with open application platform thingspeak. Example RIOT application integrated into thingspeak.
+Library that runs on RIOT to communicate with the open application platform thingspeak. Example RIOT application integrated into thingspeak.
 
 Knowledge Prerequisite: C, HTTP, git
 
-Skill level: high.
+Skill level: medium high.
 
 Mentor: Matthias Wählisch, Emmanuel Baccelli
