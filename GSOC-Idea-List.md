@@ -88,6 +88,23 @@ Skill level: high.
 
 Mentor: Hauke Petersen
 
+## Project: eLua port for RIOT 
+
+Project Category: System
+
+Brief explanation: 
+eLua is a bare-metal embedded distribution of the Lua programming language. It sports a minimal MCU specific layer on top of which embedded devices can be programmed in Lua. This project aims to create a generic port of eLua to RIOT so that eLua's extensive Lua interpreter, libraries and applications can be run on any RIOT powered device with enough ressources.
+
+Expected results: 
+eLua runs as an application on top of RIOT.
+
+Knowledge Prerequisite: C, Lua, git
+
+Any of these are optional but not all of them.
+
+Skill level: high.
+
+Mentor: Kaspar Schleiser
 
 ## Project: Bluetooth LE driver
 
