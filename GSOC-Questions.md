@@ -47,7 +47,7 @@ All potential mentors listed above have extensive experience in embedded design 
 We believe that our selection strategy of the mentors tackles the two crucial challenges for the success of the project: disappearing students and disappearing mentors.
 
 ## What is your plan for dealing with disappearing students?*
-We learned from previous experience that one cannot avoid disappearing students. However, we can take steps to minimize the number of students lagging behind in terms of technical and social skills - a very important factor to maintain student involvement and decrease failure rate.
+We learned from previous experiences that one cannot entirely avoid disappearing students. However, we can take steps to minimize the number of students lagging behind in terms of technical and social skills - a very important factor to maintain student involvement and decrease failure rate.
 
 All the potential mentors have extensive experience dealing with students. They educated, trained, and supervised students, or still doing this, in several software projects such as programming labs and software competitions. 
 
