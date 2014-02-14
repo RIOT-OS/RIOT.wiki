@@ -1,4 +1,3 @@
-
 ***
 
 * Under what licence is RIOT code released?
@@ -15,7 +14,9 @@ We want to ensure that improvements to RIOT itself find their way back to the pr
 
 * How is RIOT development organized?
 
-Check out the dedicated page on [development procedures](https://github.com/RIOT-OS/RIOT/wiki/Development-procedures).
+In short there are certain [Coding Conventions](https://github.com/RIOT-OS/RIOT/wiki/Coding-conventions) to follow and we are using github's forks for code review. so for new features and fixes create a fork of the [RIOT repository](https://github.com/RIOT-OS/RIOT) and open a pull request with a detailed description of your changes.
+
+For a more in depth description check out the dedicated page on [development procedures](https://github.com/RIOT-OS/RIOT/wiki/Development-procedures).
 
 ***
 
