@@ -22,7 +22,8 @@ For a more in depth description check out the dedicated page on [development pro
 
 * What should be my first steps to get started?
 
-Check out this [introduction](https://github.com/RIOT-OS/RIOT/wiki/Introduction).
+So we attracted your attention? That's great!  
+There is an [introduction](https://github.com/RIOT-OS/RIOT/wiki/Introduction) to RIOT giving a short overview of its structure, some example toolchains for different platforms and a more in depth introduction to selected features of RIOT. All to get you up and running quickly.
 
 ***
 
