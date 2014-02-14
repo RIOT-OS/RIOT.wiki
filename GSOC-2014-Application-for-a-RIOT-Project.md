@@ -22,7 +22,7 @@
 * Sketch of bi-weekly plan
 * Future work (after GSOC 2014)
 
-### Complementary info
+### Complementary Info
 
 * Your timezone?
 * Other commitments during GSOC 2014?
