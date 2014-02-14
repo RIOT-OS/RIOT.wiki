@@ -30,7 +30,7 @@ There is an [introduction](https://github.com/RIOT-OS/RIOT/wiki/Introduction) to
 * I want to contribute. How should I proceed?
 
 First of all, welcome to the RIOT community!
-There is a dedicated page on [contributing](https://github.com/RIOT-OS/RIOT/wiki/Contributing-to-RIOT) listing opportunities to interact with other people contributing and some suggestions how to get started. While developing keep the [development procedures](https://github.com/RIOT-OS/RIOT/wiki/Development-procedures) under your pillow.
+There is a dedicated page on [contributing](https://github.com/RIOT-OS/RIOT/wiki/Contributing-to-RIOT) listing opportunities to interact with fellow RIOT enthusiasts and some suggestions how to get started. 
 
 ***
 
