@@ -159,7 +159,7 @@ Mentor: Matthias Wählisch, Emmanuel Baccelli
 Project Category: System
 
 Brief explanation: RPython is a subset of the Python language that can
-be compiled to C. The goal of this project is two-fold (i) to use PyPy
+be compiled to C. The goal of this project is two-fold (i) to use [PyPy](http://pypy.org/)
 to compile RPython to C which can be compiled along with RIOT for
 embedded devices, and (ii) to develop an RPython module to interface
 with RIOT.
