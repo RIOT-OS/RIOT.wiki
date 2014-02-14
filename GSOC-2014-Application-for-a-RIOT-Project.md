@@ -1,4 +1,3 @@
-
 ### About You
 * Name. 
 * Email.
@@ -20,12 +19,11 @@
 * Approach
 * Deliverables (midterm and final)
 * Sketch of bi-weekly plan
-* Timezone
-
-### Future work
+* Future work (after GSOC 2014)
 
 ### Complementary info
 
+* Timezone
 * Other commitments during GSOC 2014?
 * Any other things we should know?
 * Patch Requirement
