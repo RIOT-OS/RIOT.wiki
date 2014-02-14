@@ -23,7 +23,7 @@
 
 ### Complementary info
 
-* Timezone
+* Your timezone?
 * Other commitments during GSOC 2014?
 * Any other things we should know?
 * Patch Requirement
