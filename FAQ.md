@@ -27,9 +27,10 @@ There is an [introduction](https://github.com/RIOT-OS/RIOT/wiki/Introduction) to
 
 ***
 
-* I want to contribute to the code base. How should I proceed?
+* I want to contribute. How should I proceed?
 
-Check out this dedicated page on [contributing](https://github.com/RIOT-OS/RIOT/wiki/Contributing-to-RIOT).
+First of all, welcome to the RIOT community!
+There is a dedicated page on [contributing](https://github.com/RIOT-OS/RIOT/wiki/Contributing-to-RIOT) listing opportunities to interact with other people contributing and some suggestions how to get started. While developing keep the [development procedures](https://github.com/RIOT-OS/RIOT/wiki/Development-procedures) under your pillow.
 
 ***
 
