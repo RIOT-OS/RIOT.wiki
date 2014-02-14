@@ -2,7 +2,7 @@
 RIOT is an open source operating system for Internet of Things devices. RIOT enables any programmer to develop applications on typical IoT devices with zero learning curve and shortened development life-cycle, using standard languages (C or C++), full multithreading and well-known tools such as gdb, Valgrind etc. RIOT implements a micro-kernel architecture that provides built-in robustness, real-time capabilities and energy efficiency with low memory footprint (needs only a minimum of 1.5 kB of RAM). On top of it sit cutting-edge network stacks (6LoWPAN, IPv6, CCN), and POSIX APIs. RIOT thus offers a modular solution that can adapt to most IoT scenarios, and take full advantage of a large range IoT hardware, from 16bit architectures (e.g. MSP430) to 32bit architectures (e.g. ARM Cortex).
 
 ## Why is your organization applying to participate in Google Summer of Code 2014? What do you hope to gain by participating?
-The RIOT community applies to GSOC 2014 in order to get in touch with the best students from different countries, whom might not be reachable otherwise.
+The RIOT community applies to GSOC 2014 in order to get in touch with the best students from different countries interested in distributed, embedded systems and IoT scenarios. 
 Our approach is inclusive in the sense that we want such students to become real members of the community, with ongoing contributions on GitHub etc.
 There are a number of projects for which we need additional help, and we think that some talented students could help us achieve significant goals.
 Most of the projects we propose are in fact the first phases of longer terms projects that the students may choose to contribute to after GSOC is over.
