@@ -1,10 +1,15 @@
 
-
 ***
 
 * Under what licence is RIOT code released?
 
 LGPLv2
+
+***
+
+* Why LGPL?
+
+We want to ensure that improvements to RIOT itself find their way back to the project, but we'd also allow proprietary projects to use RIOT without GPLing their code. LGPL allows linking proprietary code to RIOT code whithout tainting the proprietary code's license.
 
 ***
 
@@ -28,7 +33,8 @@ Check out this dedicated page on [contributing](https://github.com/RIOT-OS/RIOT/
 
 * I have an issue with RIOT code I can't solve. How can I get help?
 
-Log an issue in github. Then post to the mailing list devel@riot-os.org and/or users@riot-os.org. If real-time interaction becomes necessary, tune in the IRC channel #riot-os at irc.freenode.net.
+Log an issue in github. Then post to the mailing list devel@riot-os.org and/or users@riot-os.org.
+You're also welcome to ask in the IRC channel #riot-os at irc.freenode.net, but don't be disappointed if everyone there is busy.
 
 ***
 
