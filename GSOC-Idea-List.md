@@ -153,3 +153,24 @@ Knowledge Prerequisite: C, HTTP, git
 Skill level: medium high.
 
 Mentor: Matthias Wählisch, Emmanuel Baccelli
+
+## Project: RIOT as an RPython module
+
+Project Category: System
+
+Brief explanation: RPython is a subset of the Python language that can
+be compiled to C. The goal of this project is two-fold (i) to use PyPy
+to compile RPython to C which can be compiled along with RIOT for
+embedded devices, and (ii) to develop an RPython module to interface
+with RIOT.
+
+Expected results: Implementation of an RPython module to allow the
+development of RPython applications that interface with RIOT.
+Integration of PyPy for embedded devices.
+
+Knowledge Prerequisite: C, Python, git, some notions of programming
+theory, and embedded programming.
+
+Skill level: high.
+
+Mentor: Ludwig Ortmann, Kaspar Schleiser
