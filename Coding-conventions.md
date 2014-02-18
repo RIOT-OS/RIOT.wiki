@@ -68,6 +68,7 @@
 ## Indentation and braces
 
 * Indentations are four spaces (i.e., NO tab characters).
+* As an exception to the Linux coding style, the closing brace is empty on a line of its own when followed by an else, too. When followed by a `while` in a `do`-statement, it goes into the same line.
 * Use curly braces even for one-line blocks. This improves debugging and later additions.
 ```
     /* instead of: */
