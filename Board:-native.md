@@ -12,7 +12,8 @@
 ## Toolchains
 
 Working:
- - gnu libc 2.13
+- gnu libc 2.13
+- gcc 4.4.6
 
 ## Host Systems
 As a rule of thumb: native is developed primarily on Arch Linux, so this should always be the most reliable platform.
