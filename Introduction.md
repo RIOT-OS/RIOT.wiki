@@ -37,7 +37,7 @@ platforms](Introduction#platforms-based-on-ti-msp430)).
 
 As a special platform, you will find a CPU and board called `native` in the
 repository. This target allows you to run RIOT as a process on Linux on most
-supported hardware platforms. Just set CPU and BOARD to `native` in your
+supported hardware platforms. Just set BOARD to `native` in your
 project's Makefile, call `make`, and execute the resulting elf-file. Further
 documentation about the native port can be found in `cpu/native/README`.
 
