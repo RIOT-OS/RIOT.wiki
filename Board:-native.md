@@ -19,9 +19,10 @@ Working:
 As a rule of thumb: native is developed primarily on Arch Linux, so this should always be the most reliable platform.
 
 Working:
-- Ubuntu 12.04
-- Debian Stable
 - Arch Linux
+- Debian 7 Wheezy (Stable)
+- Ubuntu 12.04 Precise Pangloin (LTS)
+- Ubuntu 13.10 Saucy Salamander
 - OS X 10.8 Mountain Lion
 - OS X 10.9 Mavericks
 
