@@ -7,7 +7,7 @@
 - RAM: Host RAM
 - Flash: Host file system
 - Network: Tap Interface
-- Energy Meter: LTC1450 emulator
+- Energy Meter: LTC1450 emulation
 
 ## Toolchains
 
