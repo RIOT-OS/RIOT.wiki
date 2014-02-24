@@ -1,3 +1,8 @@
+- [[Hardware|Board:-native#wiki-hardwareHardware]]
+- [[Toolchains|Board:-native#wiki-toolchains]]
+- [[Known Issues|Board:-native#wiki-known-issues]]
+- [[Dependencies|Board:-native#wiki-dependencies]]
+
 ## Overview
 ![native image](http://riot-os.org/images/hardware-notebook.png)
 
@@ -75,6 +80,3 @@ and execute
     sudo dpkg --add-architecture i386
     sudo apt-get update
     sudo apt-get install libc6-dbg:i386
-
-
-
