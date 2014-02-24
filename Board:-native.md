@@ -1,7 +1,7 @@
-- [[Hardware|Board:-native#wiki-hardwareHardware]]
-- [[Toolchains|Board:-native#wiki-toolchains]]
-- [[Known Issues|Board:-native#wiki-known-issues]]
-- [[Dependencies|Board:-native#wiki-dependencies]]
+- [Hardware](#wiki-hardwareHardware)
+- [Toolchains](#wiki-toolchains)
+- [Known Issues](#wiki-known-issues)
+- [Dependencies](#wiki-dependencies)
 
 ## Overview
 ![native image](http://riot-os.org/images/hardware-notebook.png)
