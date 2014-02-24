@@ -1,4 +1,4 @@
-- [Hardware](#wiki-hardwareHardware)
+- [Hardware](#wiki-hardware)
 - [Toolchains](#wiki-toolchains)
 - [Known Issues](#wiki-known-issues)
 - [Dependencies](#wiki-dependencies)
