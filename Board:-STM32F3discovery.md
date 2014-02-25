@@ -113,7 +113,7 @@ The STM32F3discovery board includes an on-board ST-LINK V2 programmer. To progra
 
 ### Installing the 'stlink' tool under Linux/OSX
 
-1. First of all you have to download the st-flash tool from [TODO: LINK](todo):
+1. First of all you have to download the st-flash tool from [texane's github repository](https://github.com/texane/stlink):
 
 ``` # git clone https://github.com/TODO/blubb.git stlink```
 
