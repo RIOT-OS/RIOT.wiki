@@ -55,7 +55,8 @@ The board has an on-board MEMS-chip that is an integrated accelerometer and e-co
 |:------------- |:--------------------- |
 | Type		| Accelerometer and magnetometer |
 | Vendor	| ST Microelectronics	|
-| Datasheet	| TODO: Link		|
+| Datasheet	| [Datasheet](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datasheet/DM00027543.pdf)		|
+| Errata Sheet  | [Errata Sheet](http://www.st.com/st-web-ui/static/active/en/fragment/legal/statements/disclaimer/disclaimer_errata.pdf) |
 | Connected to	| I2C_0			|
 | Pin Config:	||
 | Device	| I2C1			|
@@ -75,7 +76,8 @@ An 3-axis gyroscope is soldered on the board.
 |:------------- |:--------------------- |
 | Type		| Gyroscope		|
 | Vendor	| ST Microelectronics	|
-| Datasheet	| TODO: Link		|
+| Datasheet	| [Datasheet](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datasheet/DM00036465.pdf)	|
+| Errata Sheet  | [Errata Sheet](http://www.st.com/st-web-ui/static/active/en/fragment/legal/statements/disclaimer/disclaimer_errata.pdf) |
 | Connected to 	| SPI_0			|
 | Pin Config:	||
 | Device	| SPI1			|
