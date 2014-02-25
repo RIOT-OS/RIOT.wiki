@@ -150,7 +150,7 @@ You can alternatively flash your discovery board manually by using the `st-flash
 
 
 ## Supported Toolchains
-See [ARM](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM)
+See: [ARM](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM)
 
 | Name 				| Version 		| Vendor 		| Status 			| Comments 			|
 |:----------------- |:------------- |:------------- |:----------------- |:----------------- |
