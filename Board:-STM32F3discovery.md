@@ -27,7 +27,7 @@ The board does however not provide any radio capabilities, radio devices have to
 | Vcc		| 2.0V - 3.6V			|
 | Datasheet 	| TODO: Link 			|
 | Reference Manual | TODO: Link			|
-| Board Manual	| TODO: Link			|
+| Board Manual	| [Board Manual](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/DM00063382.pdf)|
 
 ### User Interface
 
