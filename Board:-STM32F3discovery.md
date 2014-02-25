@@ -9,10 +9,7 @@ The board does however not provide any radio capabilities, radio devices have to
 
 ## Hardware
 
-
-
-IMG of the Board (with pin configuration layouted to it)
-
+![STM32F3discovery image](http://www.st.com/st-web-ui/static/active/en/fragment/product_related/rpn_information/board_photo/stm32f3discovery.jpg)
 
 
 ### MCU
