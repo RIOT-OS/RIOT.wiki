@@ -34,6 +34,7 @@ This page should be a starting point for a discussion on: "What's the next prima
    * has good old TI CC2420 as radio transceiver
    * has interesting sensors built-in (accelerometer, temperature)
    * has a built-in USB port, and an optional JTAG port compatible with TI's MSP430-UIF debugger (something TelosB cruelly lacks)
+   * platform used "in production" (industrially) with other OSes
    * quite expensive (but is still reasonable for an industrial, production-oriented device)
 
 ## Arduino due
