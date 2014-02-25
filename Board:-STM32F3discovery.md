@@ -25,8 +25,8 @@ The board does however not provide any radio capabilities, radio devices have to
 | SPIs		| 3					|
 | I2Cs		| 2 				|
 | Vcc		| 2.0V - 3.6V			|
-| Datasheet 	| TODO: Link 			|
-| Reference Manual | TODO: Link			|
+| Datasheet 	| [Datasheet](http://www.st.com/web/en/resource/technical/document/datasheet/DM00058181.pdf) |
+| Reference Manual | [Reference Manual](http://www.st.com/web/en/resource/technical/document/reference_manual/DM00043574.pdf) |
 | Programming Manual | [Programming Manual](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/programming_manual/DM00046982.pdf) |
 | Board Manual	| [Board Manual](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/DM00063382.pdf)|
 
