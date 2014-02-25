@@ -94,55 +94,7 @@ Depending on the hardware you want to use, you need to first install a
 corresponding toolchain.
 
 ###Platforms based on ARM
-
-For platforms based on ARM microcontrollers (such as the
-[MSB-A2](http://www.inf.fu-berlin.de/publications/techreports/tr2008/B-08-15/tr-b-08-15.pdf),
-the [STM32 Discovery
-Board](ftp://ftp.inf.fu-berlin.de/pub/reports/tr-b-08-15.pdf) series
-or the [HiKoB Fox](http://www.hikob.com/hikob-fox)) we recommend the current
-version (2013.11) of CodeBench (formerly CodeSourcery) from [Mentor
-Graphics](http://www.mentor.com/).
-
-####For Linux
-
-Direct links for Linux are
-
-https://sourcery.mentor.com/public/gnu_toolchain/arm-none-eabi/arm-2013.11-arm-none-eabi.bin
-(with installer)
-
- or
-
-http://www.codesourcery.com/sgpp/lite/arm/portal/package3686/public/arm-none-eabi/arm-2013.11-24-arm-none-eabi-i686-pc-linux-gnu.tar.bz2
-
-Please note that you will have to add the directory with executables
-(arm-none-eabi-gcc, arm-none-eabi-as etc.) to your PATH variable in both
-cases. On a typical shell like bash or zsh this can be done using export,
-e.g.
-```
-export PATH=${PATH}:/path/to/arm-none-eabi-gcc
-```
-
-####For Windows
-
-The direct link for the Windows version is
-
-https://sourcery.mentor.com/public/gnu_toolchain/arm-none-eabi/arm-2013-24-arm-none-eabi.exe
-
-####For Mac OS X
-
-There is a [tutorial](https://gist.github.com/errordeveloper/1854389) to install the CodeSourcery toolchain on Mac OS X.
-
-Alternatively there is a [tap repository](https://github.com/thomaseichinger/homebrew-embedded) for [Homebrew](http://brew.sh) package manager that can be used to install the CodeSourcery toolchain. For further instructions see the [README](https://github.com/thomaseichinger/homebrew-embedded/blob/master/README.md).
-
-
-####Build the toolchain from sources
-
-There is also the possibility to build the toolchain from the sources,
-allowing for newer versions of GCC, binutils, and Newlib. A script to build a
-toolchain for the MSB-A2 is available in the RIOT git repository at 
-```
-dist/tools/toolchains/build_gnuarm.sh
-```
+see: [ARM](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM)
 
 ###Platforms based on TI MSP430
 
