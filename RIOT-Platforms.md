@@ -11,28 +11,28 @@ The following table lists the platforms currently supported by RIOT:
 | wsn430-v1_3b | INRIA | MSP430x16x | cc1100 | MSP430 | TI | full support |
 | wsn430-v1_4 | INRIA | MSP430x16x | cc2420 | MSP430 | TI | full support |
 ||
-| avsextrem | FU Berlin | LPC2387 | cc1100 | ARM7 | NXP | full support |
-| [msba2](https://github.com/RIOT-OS/RIOT/wiki/Board:-MSBA2) | FU Berlin | LPC2387 | cc1100 | ARM7 | NXP | full support |
-| pttu | ? | LPC2387 | cc1100 | ARM7 | NXP | ? |
-| olimex_lpc2148 | Olimex | LPC2148 | ? | ARM7 | NXP | ? |
-| redbee-econotag | Redwire | MC13224 | MC13224 (on die) | ARM7 | Freescale | full support |
+| avsextrem | FU Berlin | LPC2387 | cc1100 | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | full support |
+| [msba2](https://github.com/RIOT-OS/RIOT/wiki/Board:-MSBA2) | FU Berlin | LPC2387 | cc1100 | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | full support |
+| pttu | ? | LPC2387 | cc1100 | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | ? |
+| olimex_lpc2148 | Olimex | LPC2148 | ? | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | ? |
+| redbee-econotag | Redwire | MC13224 | MC13224 (on die) | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Freescale | full support |
 ||
-| mbed_lpc1768 | embed | LPC1768 | ethernet (on die) | ARM Cortex-M3 | NXP | partly supported |
-| HiKoB Fox | HiKoB | STM32F103RE | Atmel AT86RF231 | ARM Cortex-M3 | STM | partly supported |
-| IoT-LAB node (FIT) | HiKoB | STM32F103RE | Atmel AT86RF231 | ARM Cortex-M3 | STM | partly supported |
+| mbed_lpc1768 | embed | LPC1768 | ethernet (on die) | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | partly supported |
+| HiKoB Fox | HiKoB | STM32F103RE | Atmel AT86RF231 | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | partly supported |
+| IoT-LAB node (FIT) | HiKoB | STM32F103RE | Atmel AT86RF231 | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | partly supported |
 
 Addionaly there are a number of platforms for which support is planned or currently in progress:
 
 | Board | Supplier | MCU (cpu) | Radio | Family | Vendor | Status |
 |-------|----------|-----------|-------|--------|--------|--------|
-| betty | various suppliers | LPC2220 | cc1100 | ARM7 | NXP | planned |
+| betty | various suppliers | LPC2220 | cc1100 | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | planned |
 ||
-| stm32f0discovery | STM | STM32F051R8 | n/a | ARM Cortex-M0 | STM | in progress |
+| stm32f0discovery | STM | STM32F051R8 | n/a | [ARM Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | in progress |
 ||
-| [stm32f3discovery](https://github.com/RIOT-OS/RIOT/wiki/Board:-STM32F3discovery) | STM | STM32F303VC | n/a | ARM Cortex-M4 | STM | in progress |
-| stm32f4discovery | STM | STM32F407VG | n/a | ARM Cortex-M4 | STM | in progress |
-| f4vil | FU Berlin | STM32F415RG | ? | ARM Cortex-M4 | STM | in progress |
+| [stm32f3discovery](https://github.com/RIOT-OS/RIOT/wiki/Board:-STM32F3discovery) | STM | STM32F303VC | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | in progress |
+| stm32f4discovery | STM | STM32F407VG | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | in progress |
+| f4vil | FU Berlin | STM32F415RG | ? | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | in progress |
 ||
-| arduino-due | Arduino | SAM3X8E | n/a | ARM Cortex-M3 | Atmel | planned |
+| arduino-due | Arduino | SAM3X8E | n/a | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Atmel | planned |
 
 "Supplier" denotes a source for purchasing, "Vendor" is the MCU manufacturer (i.e. the source for data sheets).
