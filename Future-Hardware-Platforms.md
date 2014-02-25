@@ -27,6 +27,15 @@ This page should be a starting point for a discussion on: "What's the next prima
 
 # candidates for RIOT
 
+## Zolertia Z1
+   * [shop](http://webshop.zolertia.com/product_info.php/cPath/23/products_id/32)
+   * "well-known" architecture, since it's some kind of "TelosB/SkyMote on steroids"
+   * is a low-power platform
+   * has good old TI CC2420 as radio transceiver
+   * has interesting sensors built-in (accelerometer, temperature)
+   * has a built-in USB port, and an optional JTAG port compatible with TI's MSP430-UIF debugger (something TelosB cruelly lacks)
+   * quite expensive (but is still reasonable for an industrial, production-oriented device)
+
 ## Arduino due
    * [shop](http://store.arduino.cc/eu/index.php?main_page=product_info&cPath=11_12&products_id=243)
    * no radio, no sensors -> buy extra
