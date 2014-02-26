@@ -1,0 +1,1 @@
+There's currently only one cpu/board in this family - check [Board: native](https://github.com/RIOT-OS/RIOT/wiki/Board:-native)
