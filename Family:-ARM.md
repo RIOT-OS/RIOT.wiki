@@ -43,6 +43,7 @@ allowing for newer versions of GCC, binutils, and Newlib. A script to build a
 toolchain for the MSB-A2 is available in the RIOT git repository at 
 ```
 dist/tools/toolchains/build_gnuarm.sh
+```
 
 ## Linaro toolchain
 
