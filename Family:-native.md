@@ -10,7 +10,7 @@ The RIOT native port uses system calls and signals to emulate hardware at the AP
 - You are developing an application or driver for RIOT and want to test and debug it without the limitations and requirements of debugging on actual hardware
 - You want to experiment with network protocols in a controlled environment
 
-There is support for networking through tap interfaces. Implementations for some typical device drivers exist.
+There is support for networking through tap interfaces. Emulators for some typical devices exist. If you are missing one it should be easy to add it.
 
 # Known Issues
 Check the list of open issues labeled native in the [github issue tracker](https://github.com/RIOT-OS/RIOT/issues?direction=desc&labels=native&page=1&sort=created&state=open)
