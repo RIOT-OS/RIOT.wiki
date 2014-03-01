@@ -26,7 +26,8 @@ As a rule of thumb: native is developed primarily on Arch Linux, so this should 
 - OS X 10.9 Mavericks
 
 ## Not Working:
-- Windows (any version)
+- Windows - no plans for support exist
+- FreeBSD - currently has some bugs but is supported in principal
 
 # Dependencies
 ## Ubuntu 13.10 Saucy Salamander
