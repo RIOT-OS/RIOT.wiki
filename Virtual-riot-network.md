@@ -3,7 +3,7 @@ nativenet module uses TAP devices (https://www.kernel.org/doc/Documentation/netw
 
 For the virtualization of the DES-Testbed we developed a Python framework called [desvirt](https://github.com/des-testbed/desvirt) ([Virtualizing a testbed](http://www.euroview2010.com/data/abstracts/Session1_2_Hahm_Guenes_Multi-Hop_Testbed.pdf)). Desvirt allows to setup a virtual network, by starting qemu instances, connect them over TAP devices, and implementing the packet loss rates between the interfaces with [ebtables](http://ebtables.sourceforge.net/) and [tc](http://tldp.org/HOWTO/Traffic-Control-HOWTO/software.html#s-iproute2).
 
-Desvirt now also supports RIOT nativenet. You can use the topology_generator to define a virtual network. For example:
+Desvirt also supports RIOT nativenet. You can use the topology_generator to define a virtual network. For example:
 ```
 ./topology_creator -e /tmp/default-native.elf -n riot_native -r ieee802154 -s2 -tline -l50 -f .desvirt/line2
 ```
