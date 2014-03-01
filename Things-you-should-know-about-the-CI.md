@@ -19,6 +19,7 @@ Plugins can be updated and installed via [Manage jenkins -> Manage plugins -> Up
 Sometimes SSH access to the CI server is needed (for software installation and software updates, mainly). This access is restricted to the following maintainers currently:
 * Christian Mehlis (@mehlis)
 * Martin Lenders (@authmillenon)
+* Ludwig Ortmann (@LudwigOrtmann)
 
 Please contact them for help concerning those issues.
 The server is reachable via SSH under ``stedten.imp.fu-berlin.de``
