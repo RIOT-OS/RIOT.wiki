@@ -1,4 +1,4 @@
-[Family: native](https://github.com/RIOT-OS/RIOT/wiki/Board:-native)
+[Family: native](https://github.com/RIOT-OS/RIOT/wiki/Family:-native)
 
 # Overview
 ![native image](http://riot-os.org/images/hardware-notebook.png)
