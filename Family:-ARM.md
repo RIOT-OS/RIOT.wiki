@@ -29,6 +29,8 @@ The direct link for the Windows version is
 
 updated 03/01/2014: if you have or need this peace of software, please contact RIOTs devel mailing list (devel@riot-os.org).
 
+updated 03/01/2014: use linaro or gnu-arm-toolchain
+
 ### CodeBench For Mac OS X
 
 There is a [tutorial](https://gist.github.com/errordeveloper/1854389) to install the CodeSourcery toolchain on Mac OS X.
@@ -49,7 +51,23 @@ dist/tools/toolchains/build_gnuarm.sh
 
 Linux/Windows: https://launchpad.net/linaro-toolchain-binaries
 
+Please note that you will have to add the directory with executables
+(arm-none-eabi-gcc, arm-none-eabi-as etc.) to your PATH variable in both
+cases. On a typical shell like bash or zsh this can be done using export,
+e.g.
+```
+export PATH=${PATH}:/path/to/arm-none-eabi-gcc
+```
+
 ## gcc-arm-embedded toolchain
 
 Linux/Windows: https://launchpad.net/gcc-arm-embedded
 https://launchpad.net/gcc-arm-embedded
+
+Please note that you will have to add the directory with executables
+(arm-none-eabi-gcc, arm-none-eabi-as etc.) to your PATH variable in both
+cases. On a typical shell like bash or zsh this can be done using export,
+e.g.
+```
+export PATH=${PATH}:/path/to/arm-none-eabi-gcc
+```
