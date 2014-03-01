@@ -25,7 +25,7 @@ The direct link for the Windows version is
 
 ~~https://sourcery.mentor.com/public/gnu_toolchain/arm-none-eabi/arm-2013-24-arm-none-eabi.exe~~
 
-updated 03/01/2014: if you have or need this peace of software, please contact [RIOTs devel mailing list](devel@riot-os.org).
+updated 03/01/2014: if you have or need this peace of software, please contact RIOTs devel mailing list (devel@riot-os.org).
 
 ### CodeBench For Mac OS X
 
