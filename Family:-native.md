@@ -83,6 +83,8 @@ and execute
     sudo apt-get update
     sudo apt-get install libc6-dbg:i386
 
+## OS X
+In order to use the nativenet network device, you will need to install [TunTap](http://tuntaposx.sourceforge.net/).
 
 # Profiling
 
