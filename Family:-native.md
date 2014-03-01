@@ -96,7 +96,7 @@ Usage:
 ```
 make -B clean all-valgrind
 valgrind --tool=cachegrind ./bin/native/default.elf tap0
-cg_annotate cachegrind.out.18541
+cg_annotate cachegrind.out.PID
 ```
 
 The cachegrind file name contains the process ID as a suffix, so you can create profiles for several instances at the same time.
