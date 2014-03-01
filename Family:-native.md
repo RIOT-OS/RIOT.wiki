@@ -5,7 +5,7 @@
 
 There's currently only one cpu/board in this family: [Board: native](https://github.com/RIOT-OS/RIOT/wiki/Board:-native)
 
-The RIOT native port uses system calls and signals to emulate hardware at the API level. That means that you can compile the complete RIOT software stack for your *NIX system and run it as a process. The reason you might want to do that are:
+The RIOT native port uses system calls and signals to emulate hardware at the API level. That means that you can compile the complete RIOT software stack for your *NIX system and run it as a process. Reasons why you might want to do that are:
 - You want to try out RIOT but don't have one of the supported hardware platforms
 - You are developing an application or driver for RIOT and want to test and debug it without the limitations and requirements of debugging on actual hardware
 - You want to experiment with network protocols in a controlled environment
