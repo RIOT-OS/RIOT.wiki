@@ -1,9 +1,11 @@
 #Toolchains
 
+## CodeBench
+
 For platforms based on ARM microcontrollers we recommend the current version (2013.11) of CodeBench (formerly CodeSourcery) from [Mentor Graphics](http://www.mentor.com/).
 
-## CodeBench
 ### CodeBench For Linux
+
 
 Seems like this toolchain is now registration ware: http://www.mentor.com/embedded-software/sourcery-tools/sourcery-codebench/evaluations/arm-gnulinux?cmpid=7152
 
@@ -41,3 +43,12 @@ allowing for newer versions of GCC, binutils, and Newlib. A script to build a
 toolchain for the MSB-A2 is available in the RIOT git repository at 
 ```
 dist/tools/toolchains/build_gnuarm.sh
+
+## Linaro toolchain
+
+Linux/Windows: https://launchpad.net/linaro-toolchain-binaries
+
+## gcc-arm-embedded toolchain
+
+Linux/Windows: https://launchpad.net/gcc-arm-embedded
+https://launchpad.net/gcc-arm-embedded
