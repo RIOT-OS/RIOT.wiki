@@ -1,10 +1,8 @@
-#Toolchains
-
-## CodeBench
+# CodeBench toolchain
 
 For platforms based on ARM microcontrollers we recommend the current version (2013.11) of CodeBench (formerly CodeSourcery) from [Mentor Graphics](http://www.mentor.com/).
 
-### CodeBench For Linux
+## CodeBench For Linux
 
 
 Seems like this toolchain is now registration ware: http://www.mentor.com/embedded-software/sourcery-tools/sourcery-codebench/evaluations/arm-gnulinux?cmpid=7152
@@ -21,7 +19,7 @@ e.g.
 export PATH=${PATH}:/path/to/arm-none-eabi-gcc
 ```
 
-### CodeBench For Windows
+## CodeBench For Windows
 
 The direct link for the Windows version is
 
@@ -31,14 +29,13 @@ updated 03/01/2014: if you have or need this peace of software, please contact R
 
 updated 03/01/2014: use linaro or gnu-arm-toolchain
 
-### CodeBench For Mac OS X
+## CodeBench For Mac OS X
 
 There is a [tutorial](https://gist.github.com/errordeveloper/1854389) to install the CodeSourcery toolchain on Mac OS X.
 
 Alternatively there is a [tap repository](https://github.com/thomaseichinger/homebrew-embedded) for [Homebrew](http://brew.sh) package manager that can be used to install the CodeSourcery toolchain. For further instructions see the [README](https://github.com/thomaseichinger/homebrew-embedded/blob/master/README.md).
 
-
-### Build the CodeBench toolchain from sources
+## Build the CodeBench toolchain from sources
 
 There is also the possibility to build the toolchain from the sources,
 allowing for newer versions of GCC, binutils, and Newlib. A script to build a
@@ -47,7 +44,7 @@ toolchain for the MSB-A2 is available in the RIOT git repository at
 dist/tools/toolchains/build_gnuarm.sh
 ```
 
-## Linaro toolchain
+# Linaro toolchain
 
 Linux/Windows: https://launchpad.net/linaro-toolchain-binaries
 
@@ -59,7 +56,7 @@ e.g.
 export PATH=${PATH}:/path/to/arm-none-eabi-gcc
 ```
 
-## gcc-arm-embedded toolchain
+# gcc-arm-embedded toolchain
 
 Linux/Windows: https://launchpad.net/gcc-arm-embedded
 https://launchpad.net/gcc-arm-embedded
