@@ -106,3 +106,6 @@ Profiling with callgrind is not working at the moment.
 
 ## gprof
 Profiling with gprof will be supported when https://github.com/RIOT-OS/RIOT/pull/789 is merged.
+
+# Networking
+See here: [Virtual riot network](https://github.com/RIOT-OS/RIOT/wiki/Virtual-riot-network)
