@@ -3,7 +3,7 @@
 - [Dependencies](#wiki-dependencies)
 - [Profiling](#wiki-profiling)
 
-There's currently only one cpu/board in this family - check [Board: native](https://github.com/RIOT-OS/RIOT/wiki/Board:-native)
+There's currently only one cpu/board in this family: [Board: native](https://github.com/RIOT-OS/RIOT/wiki/Board:-native)
 
 # Known Issues
 Check the list of open issues labeled native in the [github issue tracker](https://github.com/RIOT-OS/RIOT/issues?direction=desc&labels=native&page=1&sort=created&state=open)
