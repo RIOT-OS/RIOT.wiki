@@ -5,12 +5,9 @@ For platforms based on ARM microcontrollers we recommend the current version (20
 ## CodeBench
 ### CodeBench For Linux
 
-Direct links for Linux are
+Seems like this toolchain is now registration ware: http://www.mentor.com/embedded-software/sourcery-tools/sourcery-codebench/evaluations/arm-gnulinux?cmpid=7152
 
-https://sourcery.mentor.com/public/gnu_toolchain/arm-none-eabi/arm-2013.11-arm-none-eabi.bin
-(with installer)
-
- or
+Direct links for Linux:
 
 http://www.codesourcery.com/sgpp/lite/arm/portal/package3686/public/arm-none-eabi/arm-2013.11-24-arm-none-eabi-i686-pc-linux-gnu.tar.bz2
 
@@ -26,7 +23,9 @@ export PATH=${PATH}:/path/to/arm-none-eabi-gcc
 
 The direct link for the Windows version is
 
-https://sourcery.mentor.com/public/gnu_toolchain/arm-none-eabi/arm-2013-24-arm-none-eabi.exe
+~~https://sourcery.mentor.com/public/gnu_toolchain/arm-none-eabi/arm-2013-24-arm-none-eabi.exe~~
+
+updated 03/01/2014: if you have or need this peace of software, please contact [RIOTs devel mailing list](mail:devel@riot-os.org).
 
 ### CodeBench For Mac OS X
 
