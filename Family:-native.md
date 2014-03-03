@@ -3,6 +3,7 @@
 - [Dependencies](#wiki-dependencies)
 - [Profiling](#wiki-profiling)
 - [Networking](#wiki-networking)
+- [Daemonization](#wiki-daemonization)
 - [UART](#wiki-uart)
 
 There's currently only one cpu/board in this family: [Board: native](https://github.com/RIOT-OS/RIOT/wiki/Board:-native)
@@ -127,6 +128,22 @@ Profiling with gprof will be supported when https://github.com/RIOT-OS/RIOT/pull
 
 # Networking
 See here: [Virtual riot network](https://github.com/RIOT-OS/RIOT/wiki/Virtual-riot-network)
+
+# Daemonization
+You can use the `-d` option to daemonize a RIOT process.
+
+Example:
+```
+/bin/native/default.elf tap0 -d 
+RIOT pid: 14363
+```
+
+The program prints the PID of the daemon process. A daemonized process is detached from the terminal in which is was created. You can use [UART redirection](#wiki-uart) to communicate with it. To stop the process, you can send a `TERM` signal to the process.
+
+Example:
+```
+kill -SIGTERM 14363
+```
 
 # UART
 The native UART can be configured at runtime for IO redirection via sockets.
