@@ -3,6 +3,7 @@
 - [Dependencies](#wiki-dependencies)
 - [Profiling](#wiki-profiling)
 - [Networking](#wiki-networking)
+- [UART](#wiki-uart)
 
 There's currently only one cpu/board in this family: [Board: native](https://github.com/RIOT-OS/RIOT/wiki/Board:-native)
 
@@ -12,6 +13,22 @@ The RIOT native port uses system calls and signals to emulate hardware at the AP
 - You want to experiment with network protocols in a [controlled environment](#wiki-networking)
 
 There is support for networking through tap interfaces. Emulators for some typical devices exist. If you are missing one it should be easy to add it.
+
+Some aspects of a native RIOT instance can be configured at runtime. To get an overview invoke the program with the `-h` option. Example:
+```
+./bin/native/default.elf tap0 -h
+usage: ./bin/native/default.elf <tap interface> [-t <port>|-u] [-d] [-e|-E] [-o]
+
+Options:
+-d      daemonize
+-e      redirect stderr to file
+-E      do not redirect stderr (i.e. leave sterr unchanged despite socket/daemon io)
+-o      redirect stdout to file when not attached to socket
+-u      redirect stdio to UNIX socket
+-t      redirect stdio to TCP socket
+
+The order of command line arguments matters.
+```
 
 # Known Issues
 Check the list of open issues labeled native in the [github issue tracker](https://github.com/RIOT-OS/RIOT/issues?direction=desc&labels=native&page=1&sort=created&state=open)
@@ -110,3 +127,73 @@ Profiling with gprof will be supported when https://github.com/RIOT-OS/RIOT/pull
 
 # Networking
 See here: [Virtual riot network](https://github.com/RIOT-OS/RIOT/wiki/Virtual-riot-network)
+
+# UART
+The native UART can be configured at runtime for IO redirection via sockets.
+
+## TCP
+Use the `-t` parameter to specify a TCP port to listen at.
+
+Example:
+```
+./bin/native/default.elf tap0 -d -t 4711
+RIOT pid: 13704
+```
+Now you can connect to the processes UART by connecting to the TCP socket at the specified port.
+
+Example:
+```
+nc localhost 4711
+help
+Command              Description
+---------------------------------------
+reboot               Reboot the node
+id                   Gets or sets the node's id.
+ps                   Prints information about running threads.
+date                 Gets or sets current date and time.
+cur                  Prints current and average power consumption.
+rstcur               Resets coulomb counter.
+addr                 Gets or sets the address for the transceiver
+eui64                Gets or sets the EUI-64 for the transceiver
+chan                 Gets or sets the channel for the transceiver
+txtsnd               Sends a text message to a given node via the transceiver
+pan                  Gets or sets the pan id for the transceiver
+monitor              Enables or disables address checking for the transceiver
+mersenne_init        initializes the PRNG
+mersenne_get         returns 32 bit of pseudo randomness
+>
+```
+
+## UNIX
+Use the `-u` option to redirect IO to a UNIX socket.
+
+Example:
+```
+./bin/native/default.elf tap0 -u -d
+RIOT pid: 13902
+```
+
+Now you can connect to the processes UART by connecting to the UNIX socket which is created in `/tmp/riot.tty.PID`
+
+Example:
+```
+nc -U /tmp/riot.tty.13902
+help
+Command              Description
+---------------------------------------
+reboot               Reboot the node
+id                   Gets or sets the node's id.
+ps                   Prints information about running threads.
+date                 Gets or sets current date and time.
+cur                  Prints current and average power consumption.
+rstcur               Resets coulomb counter.
+addr                 Gets or sets the address for the transceiver
+eui64                Gets or sets the EUI-64 for the transceiver
+chan                 Gets or sets the channel for the transceiver
+txtsnd               Sends a text message to a given node via the transceiver
+pan                  Gets or sets the pan id for the transceiver
+monitor              Enables or disables address checking for the transceiver
+mersenne_init        initializes the PRNG
+mersenne_get         returns 32 bit of pseudo randomness
+>
+```
