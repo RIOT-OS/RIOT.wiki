@@ -214,3 +214,14 @@ mersenne_init        initializes the PRNG
 mersenne_get         returns 32 bit of pseudo randomness
 >
 ```
+
+## File Output
+To save output that happens while no socket is connected, you can use the `-o` option.
+
+Example:
+```
+./bin/native/default.elf tap0 -d -u -o
+RIOT pid: 14924
+```
+
+Now the process writes its output to `/tmp/riot.stdout.PID` where `PID` is the process ID. Note that the output is not written to the file while a socket is connected.
