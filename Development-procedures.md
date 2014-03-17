@@ -53,3 +53,4 @@ Current RIOT maintainers are:
 * Thomas Eichinger (https://github.com/ThomasEichinger)
 * Christian Mehlis (https://github.com/mehlis)
 * Alaeddine Weslati (https://github.com/AlaeddineWeslati)
+* Kévin Roussel (https://github.com/rousselk)
