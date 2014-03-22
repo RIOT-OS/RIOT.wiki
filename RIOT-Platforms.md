@@ -19,7 +19,7 @@ The following table lists the platforms currently supported by RIOT:
 ||
 | mbed_lpc1768 | embed | LPC1768 | ethernet (on die) | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | partly supported |
 | HiKoB Fox | HiKoB | STM32F103RE | Atmel AT86RF231 | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | partly supported |
-| [IoT-LAB M3 node (FIT)] | HiKoB | STM32F103RE | Atmel AT86RF231 | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | partly supported |
+| [IoT-LAB M3 node (FIT)](Board:-MSBA2) | HiKoB | STM32F103RE | Atmel AT86RF231 | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | partly supported |
 
 Addionaly there are a number of platforms for which support is planned or currently in progress:
 
