@@ -67,5 +67,40 @@ The STM32F4discovery board contains a 3-axis MEMS accelerometer that can sample 
 
 ### Digital Microphone
 
+The STM32F4discovery board contains a on-board MEMS audio sensor.
+
+| Sensor	| MP45DT02		|
+|:------------- |:--------------------- |
+| Type		| Audio sensor |
+| Vendor	| ST Microelectronics	|
+| Datasheet	| [Datasheet](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datasheet/DM00025467.pdf)		|
+| Connected to	| n/a			|
+| Pin Config:	||
+| Device	| I2S2			|
+| CLK           | PB10  |
+| DOUT		| PC3 	|
+
+
 ### Audio DAC with integrated class D speaker driver
+
+The board contains an digital analog converter (DAC) with integrated class D speaker driver.
+
+| Device	| CS43L22		|
+|:------------- |:--------------------- |
+| Type		| DAC |
+| Vendor	| Cirrus Logic	|
+| Datasheet	| [Datasheet](http://www.cirrus.com/en/pubs/proDatasheet/CS43L22_F2.pdf)		|
+| Connected to	| DAC + I2C + I2S		|
+| Pin Config:	||
+| Device	| DAC1 + I2C1 + I2S3		|
+| AIN1          | PA4 (DAC1_OUT) |
+| SCL           | PB6 (I2C1_SCL) |
+| SDA           | PB9 (I2C1_SDA) |
+| MCLK          | PC7 (I2S3_MCK) |
+| SCLK          | PC10 (I2S3_CK) |
+| SDIN          | PC12 (I2S3_SD) |
+| RESET         | PD4 (OUT)      |
+
+
+
 
