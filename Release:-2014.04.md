@@ -13,7 +13,7 @@ Aimed release date: Apr. 27, 2014
 | OpenWSN | separate patch files | Thomas | in progress |
 | | write manual, wiki, howto | Thomas | in progress |
 | | sync with plug-test brnach | Thomas | in progress |
-| CC2420, AT86.. radios | implement pre-loading | open | planned |
+| CC2420, AT86.. radios | implement pre-loading | open | open |
 | | port to low-level driver IF (*) | open | open |
 | Neighbor discovery (*) | Centralization | Martine | planned |
 | | error handling | Martine | planned |
