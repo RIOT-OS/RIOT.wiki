@@ -10,6 +10,7 @@
 |:------------- |:--------------------- |
 | Family	| ARM Cortex-M4 	|
 | Vendor	| ST Microelectronics	|
+| Package       | LQFP100 |
 | RAM		| 192Kb 	|
 | Flash		| 1024Kb			|
 | Frequency	| up to 168MHz |
@@ -42,3 +43,29 @@
 | Pin	| PD13	| PD12	| PD14	| PD15	| PA9   | PD5    |
 
 LEDs LD7 and LD8 are used by the USB connector for over-current (LD8) and data (LD7) indication.
+
+
+
+### Accelerometer
+
+The STM32F4discovery board contains a 3-axis MEMS accelerometer that can sample with up to 1.6kHz.
+
+| Sensor	| LIS3DSH		|
+|:------------- |:--------------------- |
+| Type		| Accelerometer |
+| Vendor	| ST Microelectronics	|
+| Datasheet	| [Datasheet](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datasheet/DM00040962.pdf)		|
+| Connected to	| SPI_0			|
+| Pin Config:	||
+| Device	| SPI1			|
+| SCK		| PA5 (OUT, SPI1_SCK)	|
+| MISO		| PA6 (IN, SPI1_MISO)	|
+| MOSI		| PA7 (OUT, SPI1_MOSI)		|
+| INT1		| PE0 (IN)		|
+| INT2		| PE1 (IN)		|
+| CS            | PE3 (OUT)             |
+
+### Digital Microphone
+
+### Audio DAC with integrated class D speaker driver
+
