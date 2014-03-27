@@ -25,6 +25,7 @@ Addionaly there are a number of platforms for which support is planned or curren
 
 | Board | Supplier | MCU (cpu) | Radio | Family | Vendor | Status |
 |-------|----------|-----------|-------|--------|--------|--------|
+| [galileo](https://github.com/RIOT-OS/RIOT/wiki/Board:-Intel-Galileo) | intel | quark | IEEE 802.3 | x86 | Intel | in progress |
 | betty | various suppliers | LPC2220 | cc1100 | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | planned |
 ||
 | [stm32f0discovery](https://github.com/RIOT-OS/RIOT/wiki/Board:-STM32F0discovery) | STM | STM32F051R8 | n/a | [ARM Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | in progress |
