@@ -25,3 +25,18 @@
 | Reference Manual | [Reference Manual](http://www.st.com/web/en/resource/technical/document/reference_manual/DM00031936.pdf) |
 | Programming Manual | [Programming Manual](http://www.st.com/web/en/resource/technical/document/programming_manual/DM00051352.pdf) |
 | Board Manual	| [Board Manual](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/DM00050135.pdf)|
+
+### User Interface
+
+2 Buttons:
+
+| NAME	| USER 	| RESET 	|
+|:----- |:----- |:--------- |
+| Pin 	| PA0 (IN) | NRST	|
+
+2 LEDs:
+
+| NAME	| LD3	| LD4	|
+| -----	| -----	| -----	|
+| Color	| blue	| green	|
+| Pin	| PC8	| PC9	|
