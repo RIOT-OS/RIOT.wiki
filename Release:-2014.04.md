@@ -11,8 +11,9 @@ Aimed release date: Apr. 27, 2014
 | Feature | Details | Assigned to | Status |
 |:------- |:------- |:----------- | ------ |
 | OpenWSN | separate patch files | Thomas | in progress |
-| | write manual, wiki, howto | Thomas | in progress |
-| | sync with plug-test brnach | Thomas | in progress |
+| | write manual, wiki, howto | Thomas | planned |
+| | sync with plug-test openwsn branch | Thomas | in progress |
+| | sync with plug-test iot-lab_M3 branch | Thomas | in progress |
 | CC2420, AT86.. radios | implement pre-loading | open | open |
 | | port to low-level driver IF (*) | open | open |
 | Neighbor discovery (*) | Centralization | Martine | planned |
