@@ -24,3 +24,21 @@
 | Reference Manual | [Reference Manual](http://www.st.com/web/en/resource/technical/document/reference_manual/DM00031020.pdf) |
 | Programming Manual | [Programming Manual](http://www.st.com/web/en/resource/technical/document/programming_manual/DM00023388.pdf) |
 | Board Manual	| [Board Manual](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/DM00039084.pdf)|
+
+
+### User Interface
+
+2 Buttons:
+
+| NAME	| USER 	| RESET 	|
+|:----- |:----- |:--------- |
+| Pin 	| PA0 (IN) | NRST	|
+
+4 LEDs:
+
+| NAME	| LD3	| LD4	| LD5	| LD6	| LD7   | LD8    |
+| -----	| -----	| -----	| -----	| -----	| ----- | ------ |
+| Color	| orange| green	| red   | blue	| green | red    |
+| Pin	| PD13	| PD12	| PD14	| PD15	| PA9   | PD5    |
+
+LEDs LD7 and LD8 are used by the USB connector for over-current (LD8) and data (LD7) indication.
