@@ -129,6 +129,7 @@ An examplary doxygen documentation in a header file can look like this.
      *
      * @return 1 if setting the state was successful, 0 otherwise.
      */
+     int set_foobar(int state, int old_state);
 ```
 
 ## Git
