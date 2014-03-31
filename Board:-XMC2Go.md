@@ -4,6 +4,9 @@ The XMC2Go board is a very cheap and simple evaluation board by Infineon. It fea
 
 The board does not come with any radio transceiver.
 
+## Hardware
+![XMC2Go](http://www.mikrokontroler.pl/system/files/artykuly/Plytka_uruchomieniowa_XMC_2Go_z_mikrokontrolerem_XMC1100_Cortex_M0_pierwsze_kroki/rys3.jpg)
+
 ## Flashing the device
 
 The XMC2Go board is shipped with an on-board JLink debugger. Under Linux, the easiest way flashing the XMC2Go is using the [JLink tool from Segger] (http://www.segger.com/jlink-software.html) as described in [this german Forum Post](http://www.mikrocontroller.net/topic/326188).
