@@ -1,5 +1,5 @@
 ## Overview
-![MSBA2 image](http://www.mi.fu-berlin.de/inf/groups/ag-tech/teaching/2010-11_WS/P_19579_Praktikum_Drahtloser_Sensornetze/msba2-big.jpg?1346662183)
+![MSBA2 image](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/MSBA2_photo.jpg)]
 
 ## Hardware
 
@@ -9,11 +9,11 @@
 | Flash: | 512kb |
 
 ## More info
-[![Board schematics](http://www.mi.fu-berlin.de/inf/groups/ag-tech/projects/Z_Finished_Projects/ScatterWeb/pic/blueprints/tbn_MSB430_A2_b.png?1346661453)](http://www.mi.fu-berlin.de/inf/groups/ag-tech/projects/Z_Finished_Projects/ScatterWeb/pic/blueprints/MSB430_A2_b.png?1346661433)
+![Board schematics](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/MSBA2_layout.png)
 
-[![Circuit Diagram](http://www.mi.fu-berlin.de/inf/groups/ag-tech/projects/Z_Finished_Projects/ScatterWeb/pic/blueprints/tbn_MSB430_A2_s1.png?1346661454)](http://www.mi.fu-berlin.de/inf/groups/ag-tech/projects/Z_Finished_Projects/ScatterWeb/pic/blueprints/MSB430_A2_s1.png?1346661434)
+![Circuit Diagram](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/MSBA2_circuit_front.png)
 
-[![Circuit Diagram II](http://www.mi.fu-berlin.de/inf/groups/ag-tech/projects/Z_Finished_Projects/ScatterWeb/pic/blueprints/tbn_MSB430_A2_s2.png?1346661455)](http://www.mi.fu-berlin.de/inf/groups/ag-tech/projects/Z_Finished_Projects/ScatterWeb/pic/blueprints/MSB430_A2_s2.png?1346661434)
+![Circuit Diagram II](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/MSBA2_circuit_back.png)
 
 [MSB-A2 page @ Freie Universität Berlin/CST](http://www.mi.fu-berlin.de/inf/groups/ag-tech/projects/Z_Finished_Projects/ScatterWeb/modules/mod_MSB-A2.html)
 
