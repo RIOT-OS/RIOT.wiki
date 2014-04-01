@@ -279,6 +279,75 @@ Test *tests_<module>_<header>_tests(void)
 }
 ```
 
+The following assertion macros are available via *embUnit*
+
+<table>
+  <thead>
+    <tr>
+      <th>Assertion</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <code>TEST_ASSERT_EQUAL_STRING(expected,actual)</code>
+      </td>
+      <td>
+        Assert that strings actual and expected are equivalent
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <code>TEST_ASSERT_EQUAL_INT(expected,actual)</code>
+      </td>
+      <td>
+        Assert that integers actual and expected are equivalent
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <code>TEST_ASSERT_NULL(pointer)</code>
+      </td>
+      <td>
+        Assert that <code>pointer == NULL</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <code>TEST_ASSERT_NOT_NULL(pointer)</code>
+      </td>
+      <td>
+        Assert that <code>pointer != NULL</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <code>TEST_ASSERT_MESSAGE(condition, message)</code>
+      </td>
+      <td>
+        Assert that condition is <code>TRUE</code> (non-zero) or output customized <code>message</code> on failure.
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <code>TEST_ASSERT(condition)</code>
+      </td>
+      <td>
+        Assert that condition is <code>TRUE</code> (non-zero)
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <code>TEST_FAIL(message)</code>
+      </td>
+      <td>
+        Register a failed assertion with the specified message. No logical test is performed.
+      </td>
+    </tr>
+  </tbody>
+</table>
+
 #### Update main.c
 Add the following lines somewhere between ``TESTS_START();`` and ``TESTS_END();`` in ``tests/unittests/main.c``:
 
