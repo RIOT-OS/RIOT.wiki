@@ -25,7 +25,7 @@ You then can run the tests by calling
 or flash them to your board as you would flash any RIOT application to the board (see [[board documentation|RIOT-Platforms]]).
 
 ### Other output formats
-Other output formats using embUnit's textui library are available by setting the environment variable ``OUTPUT``:
+Other output formats using *embUnit*'s ``textui`` library are available by setting the environment variable ``OUTPUT``:
 
 * Compiler: ``OUTPUT="COMPILER"``
 * Text: ``OUTPUT="TEXT"``
@@ -89,7 +89,7 @@ OUTPUT="XML" make tests-core
 
 ## Writing unit tests
 ### File struture
-RIOT uses [embUnit](http://embunit.sourceforge.net/) for unit testing.
+RIOT uses [*embUnit*](http://embunit.sourceforge.net/) for unit testing.
 All unit tests are organized in ``tests/unittests`` and can be build module-wise, if needed.
 For each module there exists a ``tests-<modulename>.h`` file and at least one ``tests-<modulename>*.c``.
 It is recommended to add a ``*.c`` file for every header file that defines functions (or macros) implemented in the module named ``tests-<modulename>-<headername>.c``.
