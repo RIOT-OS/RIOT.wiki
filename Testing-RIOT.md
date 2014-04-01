@@ -27,13 +27,13 @@ or flash them to your board as you would flash any RIOT application to the board
 ### Other output formats
 Other output formats using embUnit's textui library are available by setting the environment variable ``OUTPUT``:
 
-* XML: ``OUTPUT="XML"``
-* Text: ``OUTPUT="TEXT"``
 * Compiler: ``OUTPUT="COMPILER"``
+* Text: ``OUTPUT="TEXT"``
+* XML: ``OUTPUT="XML"``
 
 #### Compile example
 ```bash
-OUTPUT=COMPILER make tests-core
+OUTPUT="COMPILER" make tests-core
 ./bin/native/unittests.elf
 ```
 
@@ -41,7 +41,7 @@ OUTPUT=COMPILER make tests-core
 
 #### Text example
 ```bash
-OUTPUT=TEXT make tests-core
+OUTPUT="TEXT" make tests-core
 ./bin/native/unittests.elf
 ```
 
@@ -59,7 +59,7 @@ OK (... tests)
 
 #### XML example
 ```bash
-OUTPUT=XML make tests-core
+OUTPUT="XML" make tests-core
 ./bin/native/unittests.elf
 ```
 
