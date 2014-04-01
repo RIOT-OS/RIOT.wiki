@@ -15,7 +15,7 @@ A template `Makefile` is available in the `dist` folder of the `RIOT` repository
        `# string array of all names of cpp files in dir`
        `SRC = $(wildcard *.cpp)`
 
-   and
+   ,
 
        `# string array of all names replaced .c with .o` 
        `OBJ = $(SRC:%.c=${PROJBINDIR}/%.o)`
@@ -23,6 +23,22 @@ A template `Makefile` is available in the `dist` folder of the `RIOT` repository
     with
        `# string array of all names replaced .cpp with .o` 
        `OBJ = $(SRC:%.cpp=${PROJBINDIR}/%.o)`
+
+    and
+
+    `$(BINDIR)$(PROJECT)/%.o: %.c $(PROJDEPS) $(USEPKG:%=${BINDIR}%.a)`
+        `@mkdir -p ${BINDIR}`
+        `@echo; echo "Compiling.... $*.c"; echo`
+        `@test -d $(BINDIR)$(PROJECT) || mkdir -p $(BINDIR)$(PROJECT)`
+        `$(AD)$(CC) $(CFLAGS) $(INCLUDES) -c $*.c -o $(BINDIR)$(PROJECT)/$*.o`
+
+    with
+
+    `$(BINDIR)$(PROJECT)/%.o: %.cpp $(PROJDEPS) $(USEPKG:%=${BINDIR}%.a)`
+        `@mkdir -p ${BINDIR}`
+        `@echo; echo "Compiling.... $*.cpp"; echo`
+        `@test -d $(BINDIR)$(PROJECT) || mkdir -p $(BINDIR)$(PROJECT)`
+        `$(AD)$(CC) $(CFLAGS) $(INCLUDES) -c $*.cpp -o $(BINDIR)$(PROJECT)/$*.o`
 		
    Finally you have to modify linker and compiler variable in  `../boards/native/Makefile.include` 	to use `g++`
 
