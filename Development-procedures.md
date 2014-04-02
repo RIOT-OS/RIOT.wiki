@@ -40,6 +40,8 @@
    Once the pull request gets acknowledged, these follow up commits can be squashed
    in a reasonable manner before merging.
 
+10. Closing an issue or pull request must always be accompanied by a comment indicating why it gets closed.
+
 ### RIOT maintainers
 Current RIOT maintainers are:
 * Heiko Will
