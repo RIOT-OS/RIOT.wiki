@@ -50,9 +50,11 @@ Current RIOT maintainers are:
 * Stefan Pfeiffer (https://github.com/StefanPfeiffer)
 * Stephan Adler
 * Oleg Hahm (https://github.com/OlegHahm)
-* Martin Lenders (https://github.com/authmillenon)
+* Martine Lenders (https://github.com/authmillenon)
 * Ludwig Ortmann (https://github.com/LudwigOrtmann)
 * Thomas Eichinger (https://github.com/ThomasEichinger)
 * Christian Mehlis (https://github.com/mehlis)
 * Alaeddine Weslati (https://github.com/AlaeddineWeslati)
 * Kévin Roussel (https://github.com/rousselk)
+* Hauke Petersen (https://github.com/HaukePetersen)
+* Martin Landsmann (https://github.com/BytesGalore)
