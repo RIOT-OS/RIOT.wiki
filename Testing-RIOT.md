@@ -259,14 +259,10 @@ static void tests_<module>_<header>_<function2>_<what2>(void) {
 Test *tests_<module>_<header>_tests(void)
 {
     EMB_UNIT_TESTFIXTURES(fixtures) {
-        new_TestFixture("tests_<module>_<header>_<function1>_<what1>",
-                         tests_<module>_<header>_<function1>_<what1>),
-        new_TestFixture("tests_<module>_<header>_<function1>_<what2>",
-                         tests_<module>_<header>_<function1>_<what2>),
-        new_TestFixture("tests_<module>_<header>_<function2>_<what1>",
-                         tests_<module>_<header>_<function2>_<what1>),
-        new_TestFixture("tests_<module>_<header>_<function2>_<what2>",
-                         tests_<module>_<header>_<function2>_<what2>),
+        new_TestFixture(tests_<module>_<header>_<function1>_<what1>),
+        new_TestFixture(tests_<module>_<header>_<function1>_<what2>),
+        new_TestFixture(tests_<module>_<header>_<function2>_<what1>),
+        new_TestFixture(tests_<module>_<header>_<function2>_<what2>),
         /* ... */
     };
 
