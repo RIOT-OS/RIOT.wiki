@@ -47,8 +47,8 @@ OUTPUT="TEXT" make tests-core
 
 ```
 - core_bitarithm_tests
-1) OK tests_core_bitarithm_SETBIT_null_null
-2) OK tests_core_bitarithm_SETBIT_null_limit
+1) OK test_SETBIT_null_null
+2) OK test_SETBIT_null_limit
 3) ...
 - core_clist_tests
 25) ...
@@ -68,16 +68,16 @@ OUTPUT="XML" make tests-core
 <TestRun>
 <core_bitarithm_tests>
 <Test id="1">
-<Name>tests_core_bitarithm_SETBIT_null_null</Name>
+<Name>test_SETBIT_null_null</Name>
 </Test>
 <Test id="2">
-<Name>tests_core_bitarithm_SETBIT_null_limit</Name>
+<Name>test_SETBIT_null_limit</Name>
 </Test>
 ...
 </core_bitarithm_tests>
 <core_clist_tests>
 <Test id="25">
-<Name>tests_core_clist_add_one</Name>
+<Name>test_clist_add_one</Name>
 </Test>
 ...
 </core_clist_tests>
@@ -218,23 +218,23 @@ Every ``tests-<module>*.c`` file you add to ``tests/unittests/`` should have the
 
 /* your global variables */
 
-static void tests_<module>_<header>_set_up(void)
+static void set_up(void)
 {
     /* omit if not needed */
 }
 
-static void tests_<module>_<header>_tear_down(void)
+static void tear_down(void)
 {
     /* omit if not needed */
 }
 
-static void tests_<module>_<header>_<function1>_<what1>(void) {
+static void test_<function1>_<what1>(void) {
     /* ... */
     
     TEST_ASSERT(/* ... */);
 }
 
-static void tests_<module>_<header>_<function1>_<what2>(void) {
+static void test_<function1>_<what2>(void) {
     /* ... */
     
     TEST_ASSERT(/* ... */);
@@ -242,13 +242,13 @@ static void tests_<module>_<header>_<function1>_<what2>(void) {
 
 /* ... */
 
-static void tests_<module>_<header>_<function2>_<what1>(void) {
+static void test_<function2>_<what1>(void) {
     /* ... */
     
     TEST_ASSERT(/* ... */);
 }
 
-static void tests_<module>_<header>_<function2>_<what2>(void) {
+static void test_<function2>_<what2>(void) {
     /* ... */
     
     TEST_ASSERT(/* ... */);
@@ -259,10 +259,10 @@ static void tests_<module>_<header>_<function2>_<what2>(void) {
 Test *tests_<module>_<header>_tests(void)
 {
     EMB_UNIT_TESTFIXTURES(fixtures) {
-        new_TestFixture(tests_<module>_<header>_<function1>_<what1>),
-        new_TestFixture(tests_<module>_<header>_<function1>_<what2>),
-        new_TestFixture(tests_<module>_<header>_<function2>_<what1>),
-        new_TestFixture(tests_<module>_<header>_<function2>_<what2>),
+        new_TestFixture(test_<function1>_<what1>),
+        new_TestFixture(test_<function1>_<what2>),
+        new_TestFixture(test_<function2>_<what1>),
+        new_TestFixture(test_<function2>_<what2>),
         /* ... */
     };
 
