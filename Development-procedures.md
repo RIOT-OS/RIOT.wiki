@@ -58,3 +58,4 @@ Current RIOT maintainers are:
 * Kévin Roussel (https://github.com/rousselk)
 * Hauke Petersen (https://github.com/HaukePetersen)
 * Martin Landsmann (https://github.com/BytesGalore)
+* René Kijewski (https://github.com/Kijewski)
