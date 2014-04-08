@@ -26,6 +26,7 @@ Aimed release date: Apr. 27, 2014
 | | migrate thirdparty repo | open | planned |
 | MSP430 (*) | fix and test current impl. | open | open |
 | | update chronos port | open | open |
+| | add support for Zolertia Z1 | Kévin | in progress |
 | X86 port | document port | Rene | in progress |
 | | port to Intel Galileo (*) | Rene | in progress |
 | Sniffer | generalize current impl. | Oleg | in progress |
