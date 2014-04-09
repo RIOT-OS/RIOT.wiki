@@ -56,6 +56,21 @@ As a rule of thumb: native is developed primarily on Arch Linux, so this should 
 - FreeBSD - currently has some bugs but is supported in principal
 
 # Dependencies
+
+## Arch Linux
+Build requirements: `pacman -S base-devel`
+You probably want to install valgrind as well: `pacman -S valgrind`
+
+### Multilib
+If you have a 64 bit system, you need to enable multilib support.
+Edit `/etc/pacman.conf` and uncomment the multilib repository:
+```
+[multilib]
+Include = /etc/pacman.d/mirrorlist
+```
+Install required packages (you will probably have to answer some questions regarding conflict resolution):
+`pacman -S gcc-multilib valgrind-multilib`
+
 ## Ubuntu 13.10 Saucy Salamander
 ### Valgrind troubleshooting
 You may encounter the following error message, even though ``libc6-dbg`` is installed:
