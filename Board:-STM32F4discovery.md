@@ -35,7 +35,7 @@
 |:----- |:----- |:--------- |
 | Pin 	| PA0 (IN) | NRST	|
 
-4 LEDs:
+6 User controllable LEDs:
 
 | NAME	| LD3	| LD4	| LD5	| LD6	| LD7   | LD8    |
 | -----	| -----	| -----	| -----	| -----	| ----- | ------ |
