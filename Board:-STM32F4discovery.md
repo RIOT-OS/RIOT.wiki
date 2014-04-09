@@ -11,7 +11,7 @@
 | Family	| ARM Cortex-M4 	|
 | Vendor	| ST Microelectronics	|
 | Package       | LQFP100 |
-| RAM		| 192Kb 	|
+| RAM		| 192Kb (128Kb RAM + 64Kb CCMRAM) 	|
 | Flash		| 1024Kb			|
 | Frequency	| up to 168MHz |
 | FPU		| yes				|
