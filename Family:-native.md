@@ -60,7 +60,7 @@ As a rule of thumb: native is developed primarily on Arch Linux, so this should 
 ## Arch Linux
 Build requirements: `pacman -S base-devel`
 
-You probably want to install valgrind as well: `pacman -S valgrind`
+You probably want to install bridge-utils and valgrind as well: `pacman -S valgrind bridge-utils`
 
 ### Multilib
 If you have a 64 bit system, you need to enable multilib support.
