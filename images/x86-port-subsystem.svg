@@ -1,0 +1,1005 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="668.5"
+   height="631.64569"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.48.4 r9939"
+   sodipodi:docname="Zeichnung.svg">
+  <defs
+     id="defs4">
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="-357.14285 : 384.75252 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="744.09448 : 526.18109 : 1"
+       inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
+       id="perspective3177" />
+    <marker
+       inkscape:stockid="Arrow2Mstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Mstart"
+       style="overflow:visible">
+      <path
+         id="path5056"
+         style="fill-rule:evenodd;stroke-width:0.625;stroke-linejoin:round"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="scale(0.6,0.6)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow1Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Sstart"
+       style="overflow:visible">
+      <path
+         id="path5044"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt"
+         transform="matrix(0.2,0,0,0.2,1.2,0)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Lstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Lstart"
+       style="overflow:visible">
+      <path
+         id="path3817"
+         style="fill-rule:evenodd;stroke-width:0.625;stroke-linejoin:round"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(1.1,0,0,1.1,1.1,0)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Mend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Mend"
+       style="overflow:visible">
+      <path
+         id="path3826"
+         style="fill-rule:evenodd;stroke-width:0.625;stroke-linejoin:round"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="scale(-0.6,-0.6)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend"
+       style="overflow:visible">
+      <path
+         id="path3802"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow1Lstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lstart"
+       style="overflow:visible">
+      <path
+         id="path3799"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt"
+         transform="matrix(0.8,0,0,0.8,10,0)"
+         inkscape:connector-curvature="0" />
+    </marker>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.98994951"
+     inkscape:cx="399.94582"
+     inkscape:cy="396.68676"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="true"
+     inkscape:snap-global="false"
+     inkscape:window-width="1280"
+     inkscape:window-height="978"
+     inkscape:window-x="1020"
+     inkscape:window-y="-4"
+     inkscape:window-maximized="1"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0">
+    <inkscape:grid
+       type="xygrid"
+       id="grid3775"
+       empspacing="5"
+       visible="true"
+       enabled="true"
+       snapvisiblegridlinesonly="true"
+       originx="-10.09375px"
+       originy="-333.86218px" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Ebene 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-10.09375,-86.854301)">
+    <rect
+       style="fill:#000000;fill-opacity:0.11372549;fill-rule:evenodd;stroke:#000000;stroke-width:0.64772993;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+       id="rect2985"
+       width="128.51456"
+       height="173.43039"
+       x="10.64195"
+       y="217.82695" />
+    <rect
+       style="fill:#0000ff;fill-opacity:0"
+       id="rect3755"
+       width="58.588848"
+       height="54.548237"
+       x="16.162441"
+       y="86.854301" />
+    <rect
+       style="fill:#000000;fill-opacity:0.11538463;stroke:#000000;stroke-width:1.01688492;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+       id="rect3757"
+       width="128.80159"
+       height="78.006805"
+       x="10.590347"
+       y="92.740509" />
+    <text
+       xml:space="preserve"
+       style="font-size:18px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="18.182747"
+       y="111.19949"
+       id="text3763"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3765"
+         x="18.182747"
+         y="111.19949">Board Startup</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="15"
+       y="122.36218"
+       id="text3767"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3769"
+         x="15"
+         y="122.36218">→provide initial stack</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="15"
+       y="132.36218"
+       id="text3771"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3773"
+         x="15"
+         y="132.36218">→clear .bss</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:100%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="15"
+       y="142.36218"
+       id="text3777"
+       sodipodi:linespacing="100%"><tspan
+         sodipodi:role="line"
+         id="tspan3779"
+         x="15"
+         y="142.36218">→defaults (segmen-</tspan><tspan
+         sodipodi:role="line"
+         x="15"
+         y="153.36218"
+         id="tspan3781">    tation, A20 line,</tspan><tspan
+         sodipodi:role="line"
+         x="15"
+         y="164.36218"
+         id="tspan3783">    protected mode)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:100%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="30"
+       y="237.36218"
+       id="text3785"
+       sodipodi:linespacing="100%"><tspan
+         sodipodi:role="line"
+         id="tspan3787"
+         x="30"
+         y="237.36218">Generic x86</tspan><tspan
+         sodipodi:role="line"
+         x="30"
+         y="253.36218"
+         id="tspan3789">    Startup</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4.19999981;stroke-opacity:1;stroke-dasharray:none;marker-end:url(#Arrow2Mend)"
+       d="m 70.714285,171.64789 0,45"
+       id="path3793"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="-212.94673"
+       y="60.714287"
+       id="text4613"
+       sodipodi:linespacing="125%"
+       transform="matrix(0,-1,1,0,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan4615"
+         x="-212.94673"
+         y="60.714287">yields to</tspan></text>
+    <rect
+       style="fill:#000000;fill-opacity:0.11372549;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect6407"
+       width="170.13547"
+       height="52.278316"
+       x="179.93227"
+       y="222.29445" />
+    <text
+       xml:space="preserve"
+       style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="230"
+       y="242.36218"
+       id="text6409"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan6411"
+         x="230"
+         y="242.36218">Threading</tspan><tspan
+         sodipodi:role="line"
+         x="230"
+         y="262.36218"
+         id="tspan6413" /></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="190"
+       y="252.36218"
+       id="text6415"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan6417"
+         x="190"
+         y="252.36218">→ interface for native threads</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="190"
+       y="262.36218"
+       id="text6419"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan6421"
+         x="190"
+         y="262.36218">→ keeps track of FPU registers</tspan></text>
+    <rect
+       style="fill:#000000;fill-opacity:0.11372549;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect6617"
+       width="170.11357"
+       height="86.374985"
+       x="179.94321"
+       y="302.30539" />
+    <text
+       xml:space="preserve"
+       style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="230"
+       y="322.36218"
+       id="text6619"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         x="230"
+         y="322.36218"
+         id="tspan6623">Interrupts</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow2Mend)"
+       d="m 199.28572,303.07647 0,-30"
+       id="path6627"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="208.84355"
+       y="289.62909"
+       id="text6817"
+       sodipodi:linespacing="125%"
+       transform="matrix(0.99991277,0.01320771,-0.01320771,0.99991277,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan6819"
+         x="208.84355"
+         y="289.62909">Interrupt on #NM (use of FPU)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:100%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="185"
+       y="332.36218"
+       id="text7019"
+       sodipodi:linespacing="100%"><tspan
+         sodipodi:role="line"
+         id="tspan7021"
+         x="185"
+         y="332.36218">→ every interrupt (hard &amp; softw.)</tspan><tspan
+         sodipodi:role="line"
+         x="185"
+         y="343.36218"
+         id="tspan7023">     enters this subsystem</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:100%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="185"
+       y="357.36218"
+       id="text7025"
+       sodipodi:linespacing="100%"><tspan
+         sodipodi:role="line"
+         x="185"
+         y="357.36218"
+         id="tspan7029">→ interrupts have a callback,</tspan><tspan
+         sodipodi:role="line"
+         x="185"
+         y="368.36218"
+         id="tspan7033">     can be attached even before</tspan><tspan
+         sodipodi:role="line"
+         x="185"
+         y="379.36218"
+         id="tspan7035">     this subsystem was &quot;started&quot;</tspan></text>
+    <rect
+       style="fill:#000000;fill-opacity:0.11372549;stroke:#000000;stroke-width:1.01265526;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect7037"
+       width="170.21991"
+       height="60.318878"
+       x="179.89006"
+       y="407.25223" />
+    <text
+       xml:space="preserve"
+       style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="200"
+       y="422.36218"
+       id="text7039"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan7041"
+         x="200"
+         y="422.36218">Prog. Interrupt Cntr</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:100%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="190"
+       y="437.36218"
+       id="text7043"
+       sodipodi:linespacing="100%"><tspan
+         sodipodi:role="line"
+         id="tspan7045"
+         x="190"
+         y="437.36218">→ Hardware interrupts go</tspan><tspan
+         sodipodi:role="line"
+         x="190"
+         y="448.36218"
+         id="tspan7047">     through here</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="190"
+       y="457.36218"
+       id="text7049"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan7051"
+         x="190"
+         y="457.36218">→ Defines callbacks for IRQs</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:none;marker-mid:none;marker-end:url(#Arrow2Mend)"
+       d="m 205,387.36218 0,20"
+       id="path7452"
+       inkscape:connector-curvature="0" />
+    <rect
+       style="fill:#000000;fill-opacity:0.11372549;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect8018"
+       width="160.0728"
+       height="85.930664"
+       x="399.96359"
+       y="222.32578" />
+    <text
+       xml:space="preserve"
+       style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="450"
+       y="242.36218"
+       id="text8020"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan8022"
+         x="450"
+         y="242.36218">Memory</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker-end:url(#Arrow2Mend)"
+       d="m 430,222.36218 -290,-90"
+       id="path8024"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="263.26492"
+       y="80.953239"
+       id="text8402"
+       sodipodi:linespacing="125%"
+       transform="matrix(0.95589935,0.29369446,-0.29369446,0.95589935,0,0)"
+       inkscape:transform-center-x="-5.1298664"
+       inkscape:transform-center-y="-25.600082"><tspan
+         sodipodi:role="line"
+         id="tspan8404"
+         x="263.26492"
+         y="80.953239">gets memory map from</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:100%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="400"
+       y="252.36218"
+       id="text8406"
+       sodipodi:linespacing="100%"><tspan
+         sodipodi:role="line"
+         id="tspan8408"
+         x="400"
+         y="252.36218">→ sets up paging (id. mapped</tspan><tspan
+         sodipodi:role="line"
+         x="400"
+         y="263.36218"
+         id="tspan8410">     for static memory)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="400"
+       y="272.36218"
+       id="text8412"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan8414"
+         x="400"
+         y="272.36218">→ sets up heap using TLSF</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:100%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="400"
+       y="282.36218"
+       id="text8416"
+       sodipodi:linespacing="100%"><tspan
+         sodipodi:role="line"
+         id="tspan8418"
+         x="400"
+         y="282.36218">→ gets called on #PF (page</tspan><tspan
+         sodipodi:role="line"
+         x="400"
+         y="293.36218"
+         id="tspan8420">     fault), every #PF is a fatal err.</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="-26.985371"
+       y="469.35562"
+       id="text8612"
+       sodipodi:linespacing="125%"
+       transform="matrix(0.59813104,-0.80139831,0.80139831,0.59813104,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan8614"
+         x="-26.985371"
+         y="469.35562">Int. on #PF</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:none;marker-end:url(#Arrow2Mend)"
+       d="m 350,322.36218 50,-70"
+       id="path8616"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="208.57143"
+       y="400.93362"
+       id="text8994"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan8996"
+         x="208.57143"
+         y="400.93362">Interrupt on any IRQ</tspan></text>
+    <rect
+       style="fill:#000000;fill-opacity:0.11372549;stroke:#000000;stroke-width:1.05145645;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect9196"
+       width="162.77594"
+       height="110.02905"
+       x="410.02573"
+       y="472.38791" />
+    <text
+       xml:space="preserve"
+       style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="470"
+       y="492.36218"
+       id="text9198"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan9200"
+         x="470"
+         y="492.36218">RTC</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:100%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="420"
+       y="502.36218"
+       id="text9202"
+       sodipodi:linespacing="100%"><tspan
+         sodipodi:role="line"
+         id="tspan9204"
+         x="420"
+         y="502.36218">→ knows the current time</tspan><tspan
+         sodipodi:role="line"
+         x="420"
+         y="513.36218"
+         id="tspan9206">     (who had guessed?)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:100%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="420"
+       y="527.36218"
+       id="text9208"
+       sodipodi:linespacing="100%"><tspan
+         sodipodi:role="line"
+         id="tspan9210"
+         x="420"
+         y="527.36218">→ used for timeouts (even </tspan><tspan
+         sodipodi:role="line"
+         x="420"
+         y="539.36218"
+         id="tspan9212">     for the short ones)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:100%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="420"
+       y="552.36218"
+       id="text9214"
+       sodipodi:linespacing="100%"><tspan
+         sodipodi:role="line"
+         id="tspan9216"
+         x="420"
+         y="552.36218">→ callbacks for alarms:</tspan><tspan
+         sodipodi:role="line"
+         x="420"
+         y="564.36218"
+         id="tspan9218">     periodic, per second,</tspan><tspan
+         sodipodi:role="line"
+         x="420"
+         y="576.36218"
+         id="tspan9220">     specific time</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow2Mend)"
+       d="m 350,447.36218 110,25"
+       id="path9222"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="449.25031"
+       y="354.68466"
+       id="text9412"
+       sodipodi:linespacing="125%"
+       transform="matrix(0.9752437,0.22113282,-0.22113282,0.9752437,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan9414"
+         x="449.25031"
+         y="354.68466">IRQ #8 </tspan></text>
+    <rect
+       style="fill:#000000;fill-opacity:0.11372549;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect9612"
+       width="167.27213"
+       height="79.772133"
+       x="499.93533"
+       y="352.29752" />
+    <text
+       xml:space="preserve"
+       style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="510"
+       y="372.36218"
+       id="text9614"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan9616"
+         x="510"
+         y="372.36218">Prog. Interval Timer</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="505"
+       y="382.36218"
+       id="text9618"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan9620"
+         x="505"
+         y="382.36218">→ has 2 counters (ch. 0 and 2)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="505"
+       y="392.36218"
+       id="text9622"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan9624"
+         x="505"
+         y="392.36218">→ individual overflow values</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:100%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="505"
+       y="402.36218"
+       id="text9626"
+       sodipodi:linespacing="100%"><tspan
+         sodipodi:role="line"
+         id="tspan9628"
+         x="505"
+         y="402.36218">→ different modi for the 1st</tspan><tspan
+         sodipodi:role="line"
+         x="505"
+         y="413.36218"
+         id="tspan9630">     timer (channel 0)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="505"
+       y="422.36218"
+       id="text9632"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan9634"
+         x="505"
+         y="422.36218">→ unused in the port as of now</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow2Mend)"
+       d="m 350,422.36218 150,-40"
+       id="path10222"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="252.08336"
+       y="500.12817"
+       id="text10412"
+       sodipodi:linespacing="125%"
+       transform="matrix(0.9613681,-0.27526601,0.27526601,0.9613681,0,0)"
+       inkscape:transform-center-x="-5.2264816"
+       inkscape:transform-center-y="-8.3916368"><tspan
+         sodipodi:role="line"
+         id="tspan10414"
+         x="252.08336"
+         y="500.12817">IRQ #0</tspan></text>
+    <rect
+       style="fill:#000000;fill-opacity:0.11372549;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect10612"
+       width="168.81993"
+       height="96.677071"
+       x="509.28403"
+       y="621.32935" />
+    <text
+       xml:space="preserve"
+       style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="550"
+       y="642.36218"
+       id="text10614"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan10616"
+         x="550"
+         y="642.36218">HW-Timer</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="515"
+       y="657.36218"
+       id="text10618"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan10620"
+         x="515"
+         y="657.36218">→ arch. interface for hwtimer</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:100%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="515"
+       y="667.36218"
+       id="text10622"
+       sodipodi:linespacing="100%"><tspan
+         sodipodi:role="line"
+         id="tspan10624"
+         x="515"
+         y="667.36218">→ programs the RTC callbacks</tspan><tspan
+         sodipodi:role="line"
+         x="515"
+         y="678.36218"
+         id="tspan10626">     to do timeouts</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="515"
+       y="692.36218"
+       id="text3098"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3100"
+         x="515"
+         y="692.36218">→ will use PIT for timeouts of</tspan><tspan
+         sodipodi:role="line"
+         x="515"
+         y="706.11218"
+         id="tspan3102">     &lt; 122µs</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:url(#Arrow2Mstart);marker-end:url(#Arrow2Mend)"
+       d="m 520,582.36218 60,40"
+       id="path3104"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="582.71277"
+       y="472.16397"
+       id="text5674"
+       sodipodi:linespacing="125%"
+       transform="matrix(0.97377209,0.22752565,-0.22752565,0.97377209,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan5676"
+         x="582.71277"
+         y="472.16397">Programm and callback</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:url(#Arrow2Mstart);marker-end:url(#Arrow2Mend)"
+       d="m 620,432.36218 -10,190"
+       id="path5678"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="-558.37329"
+       y="652.05829"
+       id="text6064"
+       sodipodi:linespacing="125%"
+       transform="matrix(0.0533473,-0.99857602,0.99857602,0.0533473,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan6066"
+         x="-558.37329"
+         y="652.05829">Programm and callback</tspan></text>
+    <rect
+       style="fill:#000000;fill-opacity:0.11372549;stroke:#000000;stroke-width:0.99686193;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect6068"
+       width="170.00313"
+       height="129.18297"
+       x="179.99843"
+       y="502.3606" />
+    <text
+       xml:space="preserve"
+       style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="250"
+       y="522.36218"
+       id="text6070"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan6072"
+         x="250"
+         y="522.36218">PCI</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:100%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="190"
+       y="532.36218"
+       id="text6074"
+       sodipodi:linespacing="100%"><tspan
+         sodipodi:role="line"
+         x="190"
+         y="532.36218"
+         id="tspan6078">→ programs 4 IRQs in the PIC</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:100%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="190"
+       y="547.36218"
+       id="text6080"
+       sodipodi:linespacing="100%"><tspan
+         sodipodi:role="line"
+         id="tspan6082"
+         x="190"
+         y="547.36218">→ basic setup (enumeration,</tspan><tspan
+         sodipodi:role="line"
+         x="190"
+         y="558.36218"
+         id="tspan6084">     keeping track of the BARs)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:100%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="190"
+       y="572.36218"
+       id="text6086"
+       sodipodi:linespacing="100%"><tspan
+         sodipodi:role="line"
+         id="tspan6088"
+         x="190"
+         y="572.36218">→ hardware drivers are suppo-</tspan><tspan
+         sodipodi:role="line"
+         x="190"
+         y="583.36218"
+         id="tspan6090">    sed to enumerate yet unma-</tspan><tspan
+         sodipodi:role="line"
+         x="190"
+         y="594.36218"
+         id="tspan6092">    naged hardware in autoinit</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="190"
+       y="607.36218"
+       id="text6094"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan6096"
+         x="190"
+         y="607.36218">→ provides callbacks in the PCI</tspan><tspan
+         sodipodi:role="line"
+         x="190"
+         y="621.11218"
+         id="tspan6098">    device structure</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow2Mend)"
+       d="m 203.53553,467.36218 0,35"
+       id="path6100"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="208.5965"
+       y="490.21231"
+       id="text6296"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan6298"
+         x="208.5965"
+         y="490.21231">Interrupt on IRQ #5, #9, #10, #11</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:100%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="20"
+       y="267.36218"
+       id="text3137"
+       sodipodi:linespacing="100%"><tspan
+         sodipodi:role="line"
+         id="tspan3139"
+         x="20"
+         y="267.36218">→ starts all the basic</tspan><tspan
+         sodipodi:role="line"
+         x="20"
+         y="278.36218"
+         id="tspan3141">    x86 &quot;subsystems&quot;:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:100%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="19.192898"
+       y="296.263"
+       id="text3143"
+       sodipodi:linespacing="100%"><tspan
+         sodipodi:role="line"
+         id="tspan3145"
+         x="19.192898"
+         y="296.263">→ in that order:</tspan><tspan
+         sodipodi:role="line"
+         x="19.192898"
+         y="307.263"
+         id="tspan3149">     threading,</tspan><tspan
+         sodipodi:role="line"
+         x="19.192898"
+         y="318.263"
+         id="tspan3147">     interrupts,</tspan><tspan
+         sodipodi:role="line"
+         x="19.192898"
+         y="329.263"
+         id="tspan3165">     PIC,</tspan><tspan
+         sodipodi:role="line"
+         x="19.192898"
+         y="340.263"
+         id="tspan3169">     memory,</tspan><tspan
+         sodipodi:role="line"
+         x="19.192898"
+         y="351.263"
+         id="tspan3171">     PIT,</tspan><tspan
+         sodipodi:role="line"
+         x="19.192898"
+         y="362.263"
+         id="tspan3173">     hwtimer,</tspan><tspan
+         sodipodi:role="line"
+         x="19.192898"
+         y="373.263"
+         id="tspan3175">     PCI</tspan></text>
+    <rect
+       style="fill:#000000;fill-opacity:0.11372549;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+       id="rect3207"
+       width="129.99998"
+       height="159.99985"
+       x="14.285714"
+       y="471.64789" />
+    <text
+       xml:space="preserve"
+       style="font-size:16px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:100%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="23.571428"
+       y="494.50507"
+       id="text3211"
+       sodipodi:linespacing="100%"><tspan
+         sodipodi:role="line"
+         id="tspan3213"
+         x="23.571428"
+         y="494.50507">RIOT's Startup</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:100%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="22.857143"
+       y="513.07648"
+       id="text3215"
+       sodipodi:linespacing="100%"><tspan
+         sodipodi:role="line"
+         id="tspan3217"
+         x="22.857143"
+         y="513.07648">→ including autoinit()</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:30px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:100%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="62.857143"
+       y="535.2193"
+       id="text3219"
+       sodipodi:linespacing="100%"><tspan
+         sodipodi:role="line"
+         id="tspan3221"
+         x="62.857143"
+         y="535.2193">…</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;marker-end:url(#Arrow2Mend)"
+       d="m 72.857142,392.36219 0,78.57143"
+       id="path3223"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:100%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Liberation Sans;-inkscape-font-specification:Liberation Sans"
+       x="-447.92615"
+       y="65.020576"
+       id="text4221"
+       sodipodi:linespacing="100%"
+       transform="matrix(0,-1,1,0,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan4223"
+         x="-447.92615"
+         y="65.020576">yields to</tspan></text>
+  </g>
+</svg>
