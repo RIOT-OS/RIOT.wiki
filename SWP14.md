@@ -249,7 +249,7 @@ Knowledge Prerequisite: C, git, basic computer network knowledge, 6LoWPAN, and C
 Project Category: System
 
 Brief explanation: 
-Go is programming language that targets multicore and networked machines, based on a specific type system that enables flexible and modular program construction. 
+[Go](http://golang.org/) is programming language that targets multicore and networked machines, based on a specific type system that enables flexible and modular program construction. 
 
 Expected results: you can link a simple Go application with RIOT.
 
