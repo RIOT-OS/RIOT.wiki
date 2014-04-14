@@ -190,19 +190,6 @@ Expected results: Definition of a consistent interface and it's implementation o
 Knowledge Prerequisite: C, git, microcontroller architecture
 
 
-
-## Project: RIOT as an RPython module
-
-Project Category: System
-
-Brief explanation: 
-
-Expected results: 
-
-Knowledge Prerequisite: 
-
-
-
 ## Project: Energy Profiler
 
 Project Category: System
@@ -216,7 +203,7 @@ Knowledge Prerequisite: C, git, software profiling, understanding of electrotech
 
 ## Project: Time-slotted and Channel Hopping Link Layer
 
-Project Category: System
+Project Category: Network
 
 Brief explanation: Scheduling strategies for IPv6 over Time-slotted and Channel Hopping [6Tisch](http://tools.ietf.org/wg/6tisch/) are an interesting approaches to provide delay guarantees while keeping energy consumption down. However, TDMA has high requirements to the time synchronization of the nodes.
 
@@ -226,4 +213,23 @@ Knowledge Prerequisite: C, git, 6LoWPAN and IEEE802.15.4(e), some elements of gr
 
 
 
+## Project: Advanced Network Visualization and Configuration Tool 
 
+Project Category: Application
+
+Brief explanation: [RIOT TV](https://github.com/RIOT-OS/Riot-TV) is a visualization tool for RIOT based on node.js, but so far rather static. the goal of this project is to collect the required data for visualization in a non-invasive manner and visualize a priori unknown topologies.
+
+Expected results: Visualize different types of RIOT networks without changes to the operating system in flexible way
+
+Knowledge Prerequisite: C, git, radio sniffers, node.js, graph visualization
+
+
+## Project: 
+
+Project Category: System
+
+Brief explanation: 
+
+Expected results: 
+
+Knowledge Prerequisite: 
