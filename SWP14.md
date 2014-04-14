@@ -1,4 +1,4 @@
-Below is a list of projects that are relevant for SWP 2014.
+Below is a list of topics proposed for SWP 2014.
 There are 3 categories of projects: 
 * System
 * Network
@@ -259,10 +259,21 @@ Knowledge Prerequisite: C, Go, git
 
 ## Project: Routing Protocol Evaluation in Spontaneous Wireless Network Testbeds
 
-Project Category: System
+Project Category: Network
 
 Brief explanation: Spontaneous wireless network testbeds such as [IoT-Labs](https://www.iot-lab.info) have been designed to be open to the public and accessible through web interfaces. Such interfaces allow anyone to schedule, carry out and analyse experiments on various hardware, falshable remotely with configurable firmware based on RIOT for instance.
 
 Expected results: Compare the performance of several routing protocols including RPL, AODVv2, OLSRv2 in terms of control traffic overhead, packet delivery ratio etc. on topologies of hundreds of nodes on IoT-Labs and/or DES testbed.
+
+Knowledge Prerequisite: C, git, basic knowledge of wireless networks and ad hoc routing protocols
+
+
+## Project: P2P-RPL implementation
+
+Project Category: Network
+
+Brief explanation: P2P-RPL ([RFC 6997](http://tools.ietf.org/html/rfc6997)) is an extension of the standard routing protocol RPL, providing on-demand route discovery.
+
+Expected results: P2P-RPL in RIOT. Demonstrate the functionality of reactive, sensor-to-sensor path discovery without support of the basic RPL tree. Demonstration should happen both on a virtual network (with nativenet) on appropriate toy topologies, and on an open testbed such as [IoT-Labs](https://www.iot-lab.info) or DES testbed.
 
 Knowledge Prerequisite: C, git, basic knowledge of wireless networks and ad hoc routing protocols
