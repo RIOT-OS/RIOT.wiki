@@ -257,7 +257,7 @@ Knowledge Prerequisite: C, Go, git
 
 
 
-## Project: Routing Protocol Evaluation in Spontaneous Wireless Network Testbeds
+## Project: Routing Protocol Evaluation in Open IoT Testbeds
 
 Project Category: Network
 
