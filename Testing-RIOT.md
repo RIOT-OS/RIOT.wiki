@@ -19,7 +19,7 @@ make tests-core
 You then can run the tests by calling
 
 ```bash
-./bin/native/unittests.elf [<tap>]
+make term
 ```
 
 or flash them to your board as you would flash any RIOT application to the board (see [[board documentation|RIOT-Platforms]]).
