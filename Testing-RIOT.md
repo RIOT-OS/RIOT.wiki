@@ -34,7 +34,7 @@ Other output formats using *embUnit*'s ``textui`` library are available by setti
 #### Compile example
 ```bash
 OUTPUT="COMPILER" make tests-core
-./bin/native/unittests.elf
+make term
 ```
 
 (only outputs in case of test failures)
@@ -42,7 +42,7 @@ OUTPUT="COMPILER" make tests-core
 #### Text example
 ```bash
 OUTPUT="TEXT" make tests-core
-./bin/native/unittests.elf
+make term
 ```
 
 ```
@@ -60,7 +60,7 @@ OK (... tests)
 #### XML example
 ```bash
 OUTPUT="XML" make tests-core
-./bin/native/unittests.elf
+make term
 ```
 
 ```XML
