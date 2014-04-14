@@ -51,7 +51,7 @@ Any of these are optional but not all of them.
 
 ## Project: Python interpreter for RIOT 
 
-Project Category: System
+Project Category: Application
 
 Brief explanation: Python is used for simple object oriented programming. The goal of this project is two-fold (i) to allow easier application programming in RIOT and (ii) in a second optional phase, to provide a generic way to access sensor data through Python scripts.
 
@@ -63,7 +63,7 @@ Knowledge Prerequisite: C, Python, git, some notions of programming theory, and 
 
 ## Project: eLua port for RIOT 
 
-Project Category: System
+Project Category: Application
 
 Brief explanation: 
 eLua is a bare-metal embedded distribution of the Lua programming language. It sports a minimal MCU specific layer on top of which embedded devices can be programmed in Lua. This project aims to create a generic port of eLua to RIOT so that eLua's extensive Lua interpreter, libraries and applications can be run on any RIOT powered device with enough ressources.
@@ -92,8 +92,6 @@ Knowledge Prerequisite: C, Assembler, git
 
 
 
-
-
 ## Project: Atmel ATmega328 port for RIOT 
 
 Project Category: System
@@ -114,7 +112,7 @@ Knowledge Prerequisite: C, Assembler, git.
 Project Category: Application
 
 Brief explanation:
-Cloud platforms such as www.thingspeak.com provide not only a unified access to several IoT platforms but also ease the development of IoT applications. This project aims at implementing a thingspeak client for RIOT.
+Cloud platforms such as [Thingspeak](http://www.thingspeak.com) provide not only a unified access to several IoT platforms but also ease the development of IoT applications. This project aims at implementing a thingspeak client for RIOT.
 
 Expected results: 
 Library that runs on RIOT to communicate with the open application platform thingspeak. Example RIOT application integrated into thingspeak.
@@ -224,12 +222,47 @@ Expected results: Visualize different types of RIOT networks without changes to 
 Knowledge Prerequisite: C, git, radio sniffers, node.js, graph visualization
 
 
-## Project: 
+## Project: POSIX compliant shell
+
+Project Category: Application
+
+Brief explanation: POSIX compliant shell are very useful for a variety of tasks, including easy porting to RIOT of scripts that were developed for Linux.
+
+Expected results: port [dash](http://git.kernel.org/cgit/utils/dash/dash.git) (or [busybox](http://www.busybox.net/)), a lightweight POSIX compliant shell, to RIOT.
+
+Knowledge Prerequisite: C, git, POSIX
+
+
+## Project: CoAP server
+
+Project Category: Application
+
+Brief explanation: HTTP/TCP is considered too power and memory hungry for constrained IoT devices to provide . Recently, an alternative has been proposed with [CoAP](http://tools.ietf.org/html/draft-ietf-core-coap) (running over UDP), which provides a light-weight request-response protocol designed for IoT devices.
+
+Expected results: implementation of a CoAP server in RIOT and interoperation with CoAP client in Contiki
+
+Knowledge Prerequisite: C, git, basic computer network knowledge, 6LoWPAN, and Contiki would be a plus
+
+
+## Project: Go programming port for RIOT 
 
 Project Category: System
 
 Brief explanation: 
+Go is programming language that targets multicore and networked machines, based on a specific type system that enables flexible and modular program construction. 
 
-Expected results: 
+Expected results: you can link a simple Go application with RIOT.
 
-Knowledge Prerequisite: 
+Knowledge Prerequisite: C, Go, git
+
+
+
+## Project: Routing Protocol Evaluation in Spontaneous Wireless Network Testbeds
+
+Project Category: System
+
+Brief explanation: Spontaneous wireless network testbeds such as [IoT-Labs](https://www.iot-lab.info) have been designed to be open to the public and accessible through web interfaces. Such interfaces allow anyone to schedule, carry out and analyse experiments on various hardware, falshable remotely with configurable firmware based on RIOT for instance.
+
+Expected results: Compare the performance of several routing protocols including RPL, AODVv2, OLSRv2 in terms of control traffic overhead, packet delivery ratio etc. on topologies of hundreds of nodes on IoT-Labs and/or DES testbed.
+
+Knowledge Prerequisite: C, git, basic knowledge of wireless networks and ad hoc routing protocols
