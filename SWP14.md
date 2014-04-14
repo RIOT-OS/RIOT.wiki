@@ -14,7 +14,7 @@ enable loading and unloading of modules/functionalities at runtime, and (ii) imp
 
 Expected results: concept and prototype implementation of dynamic linker.
 
-Knowledge Prerequisite: C, Assembler, git, notions of how compiler and linker work.
+Knowledge Prerequisite: C, gcc, git, notions of how compiler and linker work.
 
 Any of these are optional but not all of them.
 
@@ -146,11 +146,49 @@ theory, and embedded programming.
 
 Project Category: System
 
-Brief explanation: Betty is a programmable remote control with RF hardware (CC1100) at a Sub-GHz frequency which very attractive because very cheap. The main challenge is the very limited memory.
+Brief explanation: [Betty](http://www.bettyhacks.com/wiki/index.php/Betty-Hardware) is a programmable smart remote control with advance RF hardware (CC1100) at a Sub-GHz frequency which very attractive because very cheap. The main challenge here is its very limited memory.
 
 Expected results: Port of RIOT for the Betty remote control and network compatibility to existing testbed network (based on MSB-A2 which uses the same radio chip).
 
 Knowledge Prerequisite: C, git, some hardware hacking skills might help
+
+
+## Project: port RIOT to Bluetooth Low Energy hardware
+
+Project Category: System
+
+Brief explanation: BLE (Bluetooth Low Energy) is a key element of the Internet of Things, on the wider consumer electronics side (devices like smartphone, Tablets etc.). Newer embedded hardware such as [Nordic nRF BLE](https://www.nordicsemi.com/eng/Products/Bluetooth-R-low-energy/nRF51822-Development-Kit) provides this network functionality via a cheap ARM M0 SoC. The main challenge here is its very limited memory, and the BLE spec implementation.
+
+Expected results: Port of RIOT for the Nordic nRF BLE. Two RIOT-based BLE boards exchanging messages over Bluetooth and the UDP/IP/6LoWPAN  stack already provided by RIOT.
+
+Knowledge Prerequisite: C, git, basic computer network knowledge (wireless link layer)
+
+
+## Project: Implementation of CBOR for RIOT
+
+Project Category: Application (Application Layer)
+
+Brief explanation: [CBOR](https://tools.ietf.org/html/rfc7049) stands for Concise Binary Object representation and is an alternative for JSON for constrained devices using a binary representation. The key challenge of this implementation is finding a representation of mixed objects in C while keeping a low memory footprint
+
+
+Expected results: A complete CBOR implementation for RIOT tested with at least one existing implementation
+
+
+Knowledge Prerequisite: C, git, knowlege of JSON is a plus
+
+
+
+## Project: Design and implementation of a driver model for RIOT
+
+Project Category: System
+
+Brief explanation: For portable devices drivers and application development a consistent hardware abstraction for MCU peripherals (ADC, SPI, ...) is needed. RIOT's current peripheral driver should be advanced and implemented for different platforms. The key challenge here is to have the same interface on (very) heterogeneous platforms.
+
+Expected results: Definition of a consistent interface and it's implementation on a minimum of two different platforms (e.g. MSP430, ARM7, ARM Cortex-M)
+
+
+Knowledge Prerequisite: C, git, microcontroller architecture
+
 
 
 ## Project: RIOT as an RPython module
@@ -162,3 +200,30 @@ Brief explanation:
 Expected results: 
 
 Knowledge Prerequisite: 
+
+
+
+## Project: Energy Profiler
+
+Project Category: System
+
+Brief explanation: Profiling tools can be used to analyze energy consumption at runtime, which is very useful to evaluate in detail the energy efficiency of the system. The key challenge here is sampling and process data at high rate without interfering with normal operation.
+
+Expected results: Analyze at runtime the amount of energy consumed by whom (which function?) at which time.
+
+Knowledge Prerequisite: C, git, software profiling, understanding of electrotechnical processes
+
+
+## Project: Time-slotted and Channel Hopping Link Layer
+
+Project Category: System
+
+Brief explanation: Scheduling strategies for IPv6 over Time-slotted and Channel Hopping [6Tisch](http://tools.ietf.org/wg/6tisch/) are an interesting approaches to provide delay guarantees while keeping energy consumption down. However, TDMA has high requirements to the time synchronization of the nodes.
+
+Expected results: Implementation of a 6TiSCH transmission scheduling algorithm in RIOT (distributed or centralized)
+
+Knowledge Prerequisite: C, git, 6LoWPAN and IEEE802.15.4(e), some elements of graph theory
+
+
+
+
