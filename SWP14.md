@@ -293,7 +293,7 @@ Knowledge Prerequisite: C, git, knowledge of networks and protocols
 ## Project: Border Gateway Router
 Project Category: Network, Application, System
 
-Brief explanation: In order for an IoT to connect to the Internet a Border Gateway Router is required. It translates between the IoT network protocol and the regular Internet protocol.
+Brief explanation: In order for an IoT to connect to the Internet a Border Gateway Router is required. It translates between the IoT network protocol and the regular Internet protocol. RIOT already has a [Border Gateway Router](https://github.com/RIOT-OS/RIOT/tree/master/dist/tools/linux-border_router), but it is in an unknown state. Make it shine!
 
 Expected Results: An application that bridges between the IoT network and the Border Gateway Router and the Border Gateway Router itself. The application should be demonstrated to run on at least one of physical RIOT platforms and the native platform. The border gateway router should run on at least Linux and one other POSIX platform with Valgrind without errors.
 
