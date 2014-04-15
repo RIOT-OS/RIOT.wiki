@@ -53,7 +53,7 @@ As a rule of thumb: native is developed primarily on Arch Linux, so this should 
 
 ## Not Working:
 - Windows - no plans for support exist
-- FreeBSD - currently has some bugs but is supported in principal
+- FreeBSD - currently has some bugs but is supported in principal. Compare https://github.com/RIOT-OS/RIOT/issues/505
 
 # Dependencies
 
