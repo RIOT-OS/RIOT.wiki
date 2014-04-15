@@ -278,6 +278,7 @@ Expected results: P2P-RPL in RIOT. Demonstrate the functionality of reactive, se
 
 Knowledge Prerequisite: C, git, basic knowledge of wireless networks and ad hoc routing protocols
 
+
 ## Project: Virtual Network Interface
 
 Project Category: Network
@@ -287,3 +288,13 @@ Brief explanation: Sometimes it is helpful to have a virtual network interface -
 Expected results: Virtual network driver and example application. The choice of a sensible application is up to you!
 
 Knowledge Prerequisite: C, git, knowledge of networks and protocols
+
+
+## Project: Border Gateway Router
+Project Category: Network
+
+Brief explanation: In order for an IoT to connect to the Internet a Border Gateway Router is required.
+
+Expected Results: An application that bridges between the IoT network and the Border Gateway Router and the Border Gateway Router itself. The application should be demonstrated to run on at least one of physical RIOT platforms and the native platform with Valgrind without errors. The border gateway router should run on at least Linux and one other POSIX platform with Valgrind without errors.
+
+Knowledge Prerequisite: C, git, knowledge of networks, protocols and POSIX system programming
