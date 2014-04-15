@@ -283,7 +283,7 @@ Knowledge Prerequisite: C, git, basic knowledge of wireless networks and ad hoc 
 
 Project Category: Network, System
 
-Brief explanation: Sometimes it is helpful to have a virtual network interface - even on a contrained platform. Transparent tunnels are an obvious example. Somewhat more "interesting" uses exist as well: OLSR for example uses a virtual network interface as a default route to trigger lookups in their Linux implementation.
+Brief explanation: Sometimes it is helpful to have a virtual network interface - even on a contrained platform. Transparent tunnels are an obvious example. Somewhat more "interesting" uses exist as well: OLSR for example uses a virtual network interface as a default route to trigger lookups in their Linux implementation ([Oleg](http://www.mi.fu-berlin.de/inf/groups/ag-tech/staff/hahm.html) might explain this in more detail).
 
 Expected results: Virtual network driver and example application. The choice of a sensible application is up to you!
 
@@ -305,6 +305,6 @@ Project Category: Network, System
 
 Brief explanation: To facilitate more natural communication between a RIOT node and regular computer, a driver for RIOT to provide the UART as a regular network interface would be nifty. This project will ideally be working in close collaboration with the Border Gateway Router project for mutual benefits.
 
-Expected Results: A network interface implementation that uses a USART interface as a network interface. The details are up to you, there is room for creativity with regard to getting most out of the USART. Additionally a simple gateway between the USART and nativenet using a tap interface should be implemented. Demonstrate a working mixed native / physical network.
+Expected Results: A network interface implementation that uses a USART interface as a network interface. The details are up to you, there is room for creativity with regard to getting most out of the USART ([Hauke](http://www.mi.fu-berlin.de/inf/groups/ag-tech/staff/petersen.html) might shed some light on this). Additionally a simple gateway between the USART and [nativenet](https://github.com/RIOT-OS/RIOT/wiki/Virtual-riot-network) using a tap interface should be implemented. Demonstrate a working mixed native / physical network.
 
 Knowledge Prerequisite: C, git, knowledge of networks, protocols and POSIX system programming
