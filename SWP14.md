@@ -293,8 +293,18 @@ Knowledge Prerequisite: C, git, knowledge of networks and protocols
 ## Project: Border Gateway Router
 Project Category: Network
 
-Brief explanation: In order for an IoT to connect to the Internet a Border Gateway Router is required.
+Brief explanation: In order for an IoT to connect to the Internet a Border Gateway Router is required. It translates between the IoT network protocol and the regular Internet protocol.
 
-Expected Results: An application that bridges between the IoT network and the Border Gateway Router and the Border Gateway Router itself. The application should be demonstrated to run on at least one of physical RIOT platforms and the native platform with Valgrind without errors. The border gateway router should run on at least Linux and one other POSIX platform with Valgrind without errors.
+Expected Results: An application that bridges between the IoT network and the Border Gateway Router and the Border Gateway Router itself. The application should be demonstrated to run on at least one of physical RIOT platforms and the native platform. The border gateway router should run on at least Linux and one other POSIX platform with Valgrind without errors.
+
+Knowledge Prerequisite: C, git, knowledge of networks, especially IPv6 and 6LoWPAN, and POSIX system programming
+
+
+## Project: USART Network Interface
+Project Category: Network
+
+Brief explanation: To facilitate more natural communication between a RIOT node and regular computer, a driver for RIOT to provide the UART as a regular network interface would be nifty. This will be ideally be working in close collaboration with the Border Gateway Router project.
+
+Expected Results: A network interface implementation that uses a USART interface as a network interface. The details are up to you, there is room for creativity with regard to getting most out of the USART. Additionally a simple gateway between the USART and nativenet using a tap interface should be implemented. Demonstrate a working mixed native / physical network.
 
 Knowledge Prerequisite: C, git, knowledge of networks, protocols and POSIX system programming
