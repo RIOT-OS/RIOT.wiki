@@ -277,3 +277,13 @@ Brief explanation: P2P-RPL ([RFC 6997](http://tools.ietf.org/html/rfc6997)) is a
 Expected results: P2P-RPL in RIOT. Demonstrate the functionality of reactive, sensor-to-sensor path discovery without support of the basic RPL tree. Demonstration should happen both on a virtual network (with nativenet) on appropriate toy topologies, and on an open testbed such as [IoT-Labs](https://www.iot-lab.info) or DES testbed.
 
 Knowledge Prerequisite: C, git, basic knowledge of wireless networks and ad hoc routing protocols
+
+## Project: Virtual Network Interface
+
+Project Category: Network
+
+Brief explanation: Sometimes it is helpful to have a virtual network interface - even on a contrained platform. Transparent tunnels are an obvious example. Somewhat more "interesting" uses exist as well: OLSR for example uses a virtual network interface as a default route to trigger lookups in their Linux implementation.
+
+Expected results: Virtual network driver and example application. The choice of a sensible application is up to you!
+
+Knowledge Prerequisite: C, git, knowledge of networks and protocols
