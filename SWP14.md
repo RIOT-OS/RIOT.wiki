@@ -281,7 +281,7 @@ Knowledge Prerequisite: C, git, basic knowledge of wireless networks and ad hoc 
 
 ## Project: Virtual Network Interface
 
-Project Category: Network
+Project Category: Network, System
 
 Brief explanation: Sometimes it is helpful to have a virtual network interface - even on a contrained platform. Transparent tunnels are an obvious example. Somewhat more "interesting" uses exist as well: OLSR for example uses a virtual network interface as a default route to trigger lookups in their Linux implementation.
 
@@ -291,7 +291,7 @@ Knowledge Prerequisite: C, git, knowledge of networks and protocols
 
 
 ## Project: Border Gateway Router
-Project Category: Network
+Project Category: Network, Application, System
 
 Brief explanation: In order for an IoT to connect to the Internet a Border Gateway Router is required. It translates between the IoT network protocol and the regular Internet protocol.
 
@@ -301,7 +301,7 @@ Knowledge Prerequisite: C, git, knowledge of networks, especially IPv6 and 6LoWP
 
 
 ## Project: USART Network Interface
-Project Category: Network
+Project Category: Network, System
 
 Brief explanation: To facilitate more natural communication between a RIOT node and regular computer, a driver for RIOT to provide the UART as a regular network interface would be nifty. This project will ideally be working in close collaboration with the Border Gateway Router project for mutual benefits.
 
