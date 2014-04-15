@@ -303,7 +303,7 @@ Knowledge Prerequisite: C, git, knowledge of networks, especially IPv6 and 6LoWP
 ## Project: USART Network Interface
 Project Category: Network
 
-Brief explanation: To facilitate more natural communication between a RIOT node and regular computer, a driver for RIOT to provide the UART as a regular network interface would be nifty. This will be ideally be working in close collaboration with the Border Gateway Router project.
+Brief explanation: To facilitate more natural communication between a RIOT node and regular computer, a driver for RIOT to provide the UART as a regular network interface would be nifty. This project will ideally be working in close collaboration with the Border Gateway Router project for mutual benefits.
 
 Expected Results: A network interface implementation that uses a USART interface as a network interface. The details are up to you, there is room for creativity with regard to getting most out of the USART. Additionally a simple gateway between the USART and nativenet using a tap interface should be implemented. Demonstrate a working mixed native / physical network.
 
