@@ -31,6 +31,8 @@ Options:
 The order of command line arguments matters.
 ```
 
+As with any platform, you can specify the sizes of your stacks, i.e. the amount of space your application can use. You may wish to use a more realistic stack size than natives `MINIMUM_STACK_SIZE` or `KERNEL_CONF_STACKSIZE_DEFAULT` to increase realism.
+
 # Known Issues
 Check the list of open issues labeled native in the [github issue tracker](https://github.com/RIOT-OS/RIOT/issues?direction=desc&labels=native&page=1&sort=created&state=open)
 
