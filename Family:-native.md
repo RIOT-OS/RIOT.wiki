@@ -121,6 +121,23 @@ and execute
 ## OS X
 In order to use the nativenet network device, you will need to install [TunTap](http://tuntaposx.sourceforge.net/).
 
+## FreeBSD 10 amd64
+
+This section is work in progess..
+
+Install dependencies:
+```
+# pkg install gmake
+# pkg isntall gcc
+```
+
+Set up your environment and build:
+```
+$ export LINK=gcc47
+$ export CC=gcc47
+$ gmake clean all
+```
+
 # Profiling
 
 ## Valgrind/cachegrind
