@@ -103,20 +103,15 @@ MSP430](http://sourceforge.net/projects/mspgcc/) according to the information
 provided on the website.
 
 ###For the native port
+see: [native](https://github.com/RIOT-OS/RIOT/wiki/Family:-native)
 
-In order to build RIOT for the native port, you just need the GNU Compiler
-Collection and a not-so-old c library. As a guideline for not-so-old consider
-the current Ubuntu LTS (12.04 at the time of writing) or Debian stable as a
-lower bound.
-
-There is a README that explains how to use natives network controller.
+###Create an application
 Once you have set up the toolchain, you can create your own project. Apart from
 the C file(s) containing your source code you need a Makefile. A template
 Makefile is available in the `dist` folder of the [RIOT
 repository](https://github.com/RIOT-OS/RIOT).
 
-
-Within your project's Makefile, you can define the target hardware as well as
+Within your application's Makefile, you can define the target hardware as well as
 the modules you want to use.
 
 Unless specified otherwise, make will create an elf-file as well as an Intel
