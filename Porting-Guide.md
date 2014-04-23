@@ -1,3 +1,5 @@
+[WORK IN PROGRESS]
+
 # Howto port RIOT to a new target
 
 This page will give you an overview on how to procede if you want port RIOT to a new platform. You will get an overview on the controller and board spedific interfaces that need to be implemented and also some of the common pitfalls and misconceptions will be pointed out.
