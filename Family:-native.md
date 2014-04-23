@@ -170,6 +170,7 @@ make eval-gprof
 
 The gprof file name (gmon.out.*) contains the process ID as a suffix, so you can create profiles for several instances at the same time.
 
+You can use the gprof profile to create a call graph with dot: http://code.google.com/p/jrfonseca/wiki/Gprof2Dot
 
 # Networking
 See here: [Virtual riot network](https://github.com/RIOT-OS/RIOT/wiki/Virtual-riot-network)
