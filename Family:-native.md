@@ -130,7 +130,7 @@ This section is work in progess..
 Install dependencies:
 ```
 # pkg install gmake
-# pkg isntall gcc
+# pkg install gcc
 ```
 
 Set up your environment and build:
