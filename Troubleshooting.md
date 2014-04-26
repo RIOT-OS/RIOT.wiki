@@ -37,3 +37,10 @@ Make sure that there is no trailing white space after your BOARD define in the M
 My MSB-A2 hangs in a reset loop and remains unflashable. How can I recover this node?
 ### Answer:
 Please visit [How to Recover a unflashable MSB-A2](How-to-recover-an-unflashable-MSB-A2)
+***
+### Question:
+The linker says something like `RIOT/cpu/lpc2387/linkerscript.x:221 cannot move location counter backwards (from 4000fb4c to 4000ec98)`. What's wrong?
+### Answer:
+<pre>
+Your application is too big and won't fit into RAM or the ROM of the target platform.
+<pre>
