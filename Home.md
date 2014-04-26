@@ -34,6 +34,7 @@ and optional:
 
 ## Further information
 
+* [[FAQ]]
 * [[Meetings]]
 * [[RIOT-Platforms]]
 * [[Future-Hardware-Platforms]]
