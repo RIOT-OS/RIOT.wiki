@@ -43,4 +43,4 @@ The linker says something like `RIOT/cpu/lpc2387/linkerscript.x:221 cannot move 
 ### Answer:
 <pre>
 Your application is too big and won't fit into RAM or the ROM of the target platform.
-<pre>
+</pre>
