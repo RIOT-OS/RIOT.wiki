@@ -38,4 +38,5 @@ and optional:
 * [[Meetings]]
 * [[RIOT-Platforms]]
 * [[Future-Hardware-Platforms]]
+* [Working with RIOT in the FIT IoT-Lab](https://github.com/iot-lab/iot-lab/wiki/Riot-support)
 * a short presentation of RIOT [[pdf](http://riot-os.org/files/RIOT.pdf)] [[pptx](http://riot-os.org/files/RIOT.pptx)]
