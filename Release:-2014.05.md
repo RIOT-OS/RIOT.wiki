@@ -24,7 +24,7 @@ Aimed release date: Apr. 27, 2014
 | X86 port | document port | Rene | in progress |
 | | port to Intel Galileo (*) | Rene | in progress |
 | Testing | introduce unit test framework | Martine | done |
-| | improve CI-server documentation | Martine | in progress |
+| | improve CI-server documentation | Martine | in progress (?) |
 | Dokumentation | get rid of all doxygen warnings for core | all | in progress |
 | | put Readme.md file in every example application | @LudwigOrtmann @mehlis @kijewski | in progress [#1067](https://github.com/RIOT-OS/RIOT/issues/1067) [#1068](https://github.com/RIOT-OS/RIOT/issues/1068) [#1070](https://github.com/RIOT-OS/RIOT/issues/1070) |
 
