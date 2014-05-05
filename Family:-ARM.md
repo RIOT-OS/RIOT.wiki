@@ -46,7 +46,8 @@ dist/tools/toolchains/build_gnuarm.sh
 
 # Linaro toolchain
 
-Linux/Windows: https://launchpad.net/linaro-toolchain-binaries
+Linux/Windows: https://launchpad.net/linaro-toolchain-binaries  
+For OS X there is a [Homebrew](http://brew.sh) formula in a [tap repository](https://github.com/thomaseichinger/homebrew-embedded).
 
 Please note that you will have to add the directory with executables
 (arm-none-eabi-gcc, arm-none-eabi-as etc.) to your PATH variable in both
