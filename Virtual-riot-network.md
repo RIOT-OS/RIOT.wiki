@@ -16,8 +16,6 @@ and start the network:
 ./vnet -n line2 -s
 ```
 
-This will start a new [tmux](http://tmux.sourceforge.net/) session with two windows, each containing one RIOT native process. You can interact with the RIOT processes by attaching the tmux session (tmux attach-session).
-
 # Limitations:
 ## Linux
 There is a hard limit of 1024 interfaces per bridge in Linux at the moment. If you need more instances in one network you will have to modify and recompile your kernel. Compare https://github.com/dotcloud/docker/issues/1320#issuecomment-22346764 .
