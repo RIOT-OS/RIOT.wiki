@@ -58,8 +58,7 @@ export PATH=${PATH}:/path/to/arm-none-eabi-gcc
 
 # gcc-arm-embedded toolchain
 
-Linux/Windows: https://launchpad.net/gcc-arm-embedded
-https://launchpad.net/gcc-arm-embedded
+Linux/Windows/OS X: [gcc-arm-embedded](https://launchpad.net/gcc-arm-embedded)
 
 Please note that you will have to add the directory with executables
 (arm-none-eabi-gcc, arm-none-eabi-as etc.) to your PATH variable in both
