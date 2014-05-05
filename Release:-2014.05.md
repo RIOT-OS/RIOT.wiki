@@ -13,7 +13,7 @@ Aimed release date: May 21, 2014
 | OpenWSN | separate patch files | Thomas | in review [PR #1056](https://github.com/RIOT-OS/RIOT/pull/1056) |
 | | write manual, wiki, howto | Thomas | in progress |
 | | sync with plug-test openwsn branch | Thomas | in review [PR #1056](https://github.com/RIOT-OS/RIOT/pull/1056) |
-| | sync with plug-test iot-lab_M3 branch | Thomas | in review PRs [#18](https://github.com/RIOT-OS/thirdparty_boards/pull/18) ~~[#24](https://github.com/RIOT-OS/thirdparty_boards/pull/24)~~ [#26](https://github.com/RIOT-OS/thirdparty_cpu/pull/26) [#30](https://github.com/RIOT-OS/thirdparty_cpu/pull/30) |
+| | sync with plug-test iot-lab_M3 branch | Thomas | in review PRs [#18](https://github.com/RIOT-OS/thirdparty_boards/pull/18) ~~[#24](https://github.com/RIOT-OS/thirdparty_boards/pull/24)~~ [#26](https://github.com/RIOT-OS/thirdparty_cpu/pull/26) ~~[#30](https://github.com/RIOT-OS/thirdparty_cpu/pull/30)~~ |
 | RPL | clean-up/restructuring | open | open |
 | | impl. non-storing mode | open | open |
 | Cortex-M | create cortexm_common | Hauke | in progress |
