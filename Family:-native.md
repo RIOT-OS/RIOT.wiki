@@ -40,7 +40,9 @@ Check the list of open issues labeled native in the [github issue tracker](https
 
 ## Working:
 - gnu libc 2.13
+- gnu libc 2.19
 - gcc 4.4.6
+- gcc 4.9.0
 - clang version 3.4
 
 # Host Systems
