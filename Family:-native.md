@@ -55,10 +55,10 @@ As a rule of thumb: native is developed primarily on Arch Linux, so this should 
 - Ubuntu 13.10 Saucy Salamander
 - OS X 10.8 Mountain Lion
 - OS X 10.9 Mavericks
+- FreeBSD 10
 
 ## Not Working:
 - Windows - no plans for support exist
-- FreeBSD - currently has some bugs but is supported in principal. Compare https://github.com/RIOT-OS/RIOT/issues/505
 
 # Dependencies
 
