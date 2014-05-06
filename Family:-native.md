@@ -41,6 +41,7 @@ Check the list of open issues labeled native in the [github issue tracker](https
 ## Working:
 - gnu libc 2.13
 - gcc 4.4.6
+- clang version 3.4
 
 # Host Systems
 As a rule of thumb: native is developed primarily on Arch Linux, so this should always be the most reliable platform.
