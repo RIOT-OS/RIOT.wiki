@@ -14,10 +14,6 @@ Clone your copy from Github:
 
 `git clone https://github.com/RIOT-OS/RIOT.git`
 
-and optional:
-
-`git clone  https://github.com/RIOT-OS/projects.git`
-
 ## Developer guide
 
 * [[Development Procedures]]
