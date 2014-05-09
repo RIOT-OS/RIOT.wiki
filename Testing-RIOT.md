@@ -1,5 +1,3 @@
-> This page refers to mechanics in the not yet merged PR [#381](https://github.com/RIOT-OS/RIOT/pull/381)
-
 ## Building and running tests
 Tests can be build by calling:
 
