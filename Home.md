@@ -19,6 +19,7 @@ Clone your copy from Github:
 * [[Development Procedures]]
 * [[Coding Conventions]]
 * [[Troubleshooting]]
+* [[Testing RIOT]]
 * [[Using CPP on RIOT]]
 * [[Using the Eclipse IDE for C and CPP|Using the Eclipse IDE for C and CPP Developers, Howto]]
 
