@@ -23,7 +23,7 @@ make term
 or flash them to your board as you would flash any RIOT application to the board (see [[board documentation|RIOT-Platforms]]).
 
 ### Other output formats
-Other output formats using *embUnit*'s ``textui`` library are available by setting the environment variable ``OUTPUT``:
+Other output formats using [*embUnit*](http://embunit.sourceforge.net/)'s ``textui`` library are available by setting the environment variable ``OUTPUT``:
 
 * Compiler: ``OUTPUT="COMPILER"``
 * Text: ``OUTPUT="TEXT"``
