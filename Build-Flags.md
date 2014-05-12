@@ -1,5 +1,9 @@
 There are a couple of flags you can use to statically modify RIOT's behavior or to enable/disable certain features.
 
+**Usage Example:**
+```
+make CFLAGS=DSCHEDSTATISTICS QUIET=1 clean all
+```
 
 # General
 * `CFLAGS=-DSCHEDSTATISTICS` - enable gathering and display of scheduler statistics
