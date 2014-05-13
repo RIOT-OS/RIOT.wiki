@@ -1,5 +1,9 @@
 ## Overview
 
+The Arduino Due is one of the newest members of the Arduino family. It is the first ARM Cortex-M based board supported by Arduino, using the same pin layout and being mostly compatible to the existing shields (be careful for the changed pin voltage - 3V3 instead of 5V).
+
+NOTE: In case you are wondering if flashing RIOT on your Arduino Due will overwrite the Arduino bootloader: you can be reassured. After flashing RIOT you can without any intermediate steps just go over to flashing Arduino sketches agian.
+
 ## Hardware
 
 ![Arduino Due](http://arduino.cc/en/uploads/Main/ArduinoDue_Front_450px.jpg)
@@ -22,3 +26,13 @@
 | Vcc		| 2.0V - 3.6V			|
 | Datasheet / Reference Manual	| [Datasheet and Reference Manual](http://www.atmel.com/Images/doc11057.pdf) |
 | Board Manual	| [Board Manual](http://arduino.cc/en/Main/arduinoBoardDue)|
+
+## Flashing RIOT
+
+Flashing RIOT on the Arduino Due is quite straight forward, just connect your Arduino Due using the programming port to your host computer and type:
+`make flash`
+This should take care of everything!
+
+RIOTs Makefile carries out a two step process for flashing the Arduino Due:
+1. the (serial) programming port is programmed to run at 1200bps. This will trigger the on-board ATMega to reset the SAM3X and boot it to the internal serial flash bootloader
+2. we use the open bossac tool to write the new code into the SAM3X's flash
