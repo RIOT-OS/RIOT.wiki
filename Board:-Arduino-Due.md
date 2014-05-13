@@ -21,7 +21,7 @@ NOTE: In case you are wondering if flashing RIOT on your Arduino Due will overwr
 | Timers	| 3 (3x 32bit)	|
 | ADCs		| 1x 15 channel 6 to 12-bit			|
 | UARTs		| 5 				|
-| SPIs		| 0 (4 USARTs configurable as SPI)	|
+| SPIs		| 1	|
 | I2Cs		| 2 (called TWI)	|
 | Vcc		| 2.0V - 3.6V			|
 | Datasheet / Reference Manual	| [Datasheet and Reference Manual](http://www.atmel.com/Images/doc11057.pdf) |
