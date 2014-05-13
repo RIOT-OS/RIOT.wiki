@@ -30,7 +30,9 @@ NOTE: In case you are wondering if flashing RIOT on your Arduino Due will overwr
 ## Flashing RIOT
 
 Flashing RIOT on the Arduino Due is quite straight forward, just connect your Arduino Due using the programming port to your host computer and type:
+
 `make flash`
+
 This should take care of everything!
 
 RIOTs Makefile carries out a two step process for flashing the Arduino Due:
