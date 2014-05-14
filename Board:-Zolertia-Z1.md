@@ -14,7 +14,7 @@
 
 # Flashing
 
-RIOT comes with a version of `goodfet.bsl` the flashing tool for MSP430 based platforms. 
+RIOT comes with a version of `goodfet.bsl`, a flashing tool for MSP430 based platforms. 
 Just link or copy it somewhere into your `$PATH` and you are good to go. 
 e.g.
 ```Bash
