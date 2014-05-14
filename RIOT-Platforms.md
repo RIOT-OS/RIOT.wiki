@@ -10,7 +10,7 @@ The following table lists the platforms currently supported by RIOT:
 | telosb | Memsic | MSP430x16x | cc2420 | MSP430 | TI | full support |
 | wsn430-v1_3b | INRIA | MSP430x16x | cc1100 | MSP430 | TI | full support |
 | wsn430-v1_4 | INRIA | MSP430x16x | cc2420 | MSP430 | TI | full support |
-| Z1 | Zolertia | MSP430x16x | CC2420 | MSP430 | TI | full support |
+| Z1 | Zolertia | MSP430x16x | cc2420 | MSP430 | TI | full support |
 ||
 | avsextrem | FU Berlin | LPC2387 | cc1100 | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | full support |
 | [msba2](https://github.com/RIOT-OS/RIOT/wiki/Board:-MSBA2) | FU Berlin | LPC2387 | cc1100 | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | full support |
