@@ -11,3 +11,12 @@
 # Layout
 
 ![layout](http://zolertia.sourceforge.net/wiki/images/4/4f/Z1-B-medium.png)
+
+# Flashing
+
+RIOT comes with a version of `goodfet.bsl` the flashing tool for MSP430 based platforms. 
+Just link or copy it somewhere into your `$PATH` and you are good to go. 
+e.g.
+```Bash
+$> cp /path/to/RIOT/dist/tools/goodfet/goodfet.bsl /usr/local/bin
+```
