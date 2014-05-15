@@ -7,4 +7,4 @@
 *missing*
 
 # Known Issues
-* Does not work with the mentor graphics toolchain
+* Does not compile with the mentor graphics toolchain
