@@ -62,6 +62,8 @@ As a rule of thumb: native is developed primarily on Arch Linux, so this should 
 
 # Dependencies
 
+Generally speaking, you only need your systems development packages (libc, compiler, make). Below is a list of specific instructions for certain distributions/systems.
+
 ## Arch Linux
 Build requirements: `pacman -S base-devel`
 
