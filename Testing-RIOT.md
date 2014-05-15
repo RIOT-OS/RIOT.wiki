@@ -89,11 +89,11 @@ make term
 ### File struture
 RIOT uses [*embUnit*](http://embunit.sourceforge.net/) for unit testing.
 All unit tests are organized in ``tests/unittests`` and can be build module-wise, if needed.
-For each module there exists a ``tests-<modulename>.h`` file and at least one ``tests-<modulename>*.c``.
-It is recommended to add a ``*.c`` file for every header file that defines functions (or macros) implemented in the module named ``tests-<modulename>-<headername>.c``.
-If there is only one such header file ``tests-<modulename>.c`` should suffice.
+For each module there exists a ``tests-<modulename>/tests-<modulename>.h`` file and at least one C file in ``tests-<modulename>/``.
+It is recommended to add a C file named ``tests-<modulename>/tests-<modulename>-<headername>.c`` for every header file that defines functions (or macros) implemented in the module.
+If there is only one such header file ``tests-<modulename>/tests-<modulename>.c`` should suffice.
 
-Each ``*.c`` file should implement a function defined in ``tests-<modulename>.h``, named like
+Each ``*.c`` file should implement a function defined in ``tests-<modulename>/tests-<modulename>.h``, named like
 
 ```C
 Test *tests_<modulename>_<headername>_tests(void);
@@ -103,52 +103,14 @@ Test *tests_<modulename>_<headername>_tests(void);
 Test *tests_<modulename>_tests(void);
 ```
 
-For each module there should be a target in ``tests/unittests/Makefile``:
-
-```Makefile
-tests-<modulename> : CFLAGS += -DTEST_NOT_ALL -DTESTS_<MODULENAME>_ENABLED
-tests-<modulename> : SRC := $(wildcard tests-<modulename>*.c) main.c
-tests-<modulename> : OBJ := $(SRC:%.c=${BINDIR}${PROJECT}/%.o)
-tests-<modulename> : all
-```
-
-This way there can be a build path for every module in ``main.c``
-
-```C
-int main(void)
-{
-    /* ... */
-
-    TESTS_START();
-
-#if !defined(TEST_NOT_ALL) || defined(TEST_<MODULE1>_ENABLED)
-    TESTS_RUN(tests_<module1>_<header1>_tests());
-    TESTS_RUN(tests_<module1>_<header2>_tests());
-    /* ... */
-#endif
-
-#if !defined(TEST_NOT_ALL) || defined(TEST_<MODULE2>_ENABLED)
-    TESTS_RUN(tests_<module2>_<header1>_tests());
-    TESTS_RUN(tests_<module2>_<header2>_tests());
-    /* ... */
-#endif
-
-    TESTS_END();
-
-    return 0;
-}
-```
-
 ### Testing a module
 To write new tests for a module you need to do four things:
 
-1. **[Define a test header](#define-a-test-header)**: add a file ``tests_<modulename>.h``
-2. **[Implement tests](#implement-tests)**: for each header file, that defines a function or macro implemented or related to the module, add a file ``tests_<modulename>_<headername>.c`` or ``tests_<modulename>.c`` if there is only one header.
-3. **[Update main.c](#update-mainc)**: add the build path for the module to the ``main()`` function.
-4. **[Update Makefile](#update-makefile)**: add a build target for the module.
+1. **[Define a test header](#define-a-test-header)**: add a file ``tests-<modulename>/tests-<modulename>.h``
+2. **[Implement tests](#implement-tests)**: for each header file, that defines a function or macro implemented or related to the module, add a file ``tests-<modulename>/tests-<modulename>-<headername>.c`` or ``tests-<modulename>/tests-<modulename>.c`` if there is only one header.
 
 #### Define a test header.
-The test header ``tests-<module>.h`` of a module you add to ``tests/unittests/`` should have the following structure
+The test header ``tests-<modulename>/tests-<module>.h`` of a module you add to ``tests/unittests/`` should have the following structure
 
 ```C
 /*
@@ -193,7 +155,7 @@ Test *tests_<module>_<header2>_tests(void);
 ```
 
 #### Implement tests
-Every ``tests-<module>*.c`` file you add to ``tests/unittests/`` should have the following structure:
+Every ``tests-<modulename>/tests-<module>*.c`` file you add to ``tests/unittests/`` should have the following structure:
 
 ```C
 /*
@@ -341,23 +303,3 @@ The following assertion macros are available via *embUnit*
     </tr>
   </tbody>
 </table>
-
-#### Update main.c
-Add the following lines somewhere between ``TESTS_START();`` and ``TESTS_END();`` in ``tests/unittests/main.c``:
-
-```C
-#if !defined(TEST_NOT_ALL) || defined(TEST_<MODULE>_ENABLED)
-    TESTS_RUN(tests_<module>_<header1>_tests());
-    TESTS_RUN(tests_<module>_<header2>_tests());
-#endif
-```
-
-#### Update Makefile
-Add the following lines somewhere in ``tests/unittests/Makefile``
-
-```Makefile
-tests-<module> : CFLAGS += -DTEST_NOT_ALL -DTESTS_<MODULE>_ENABLED
-tests-<module> : SRC := $(wildcard tests-<module>*.c) main.c
-tests-<module> : OBJ := $(SRC:%.c=${BINDIR}${PROJECT}/%.o)
-tests-<module> : all
-```
