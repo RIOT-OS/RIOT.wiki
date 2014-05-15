@@ -1,12 +1,21 @@
 # Components
 
-| MCU | [MSP430F2671](http://zolertia.sourceforge.net/wiki/index.php/Mainpage:z1#MSP430F2617_MCU_from_Texas_Instruments) |
+| MCU | [MSP430F2617](http://zolertia.sourceforge.net/wiki/index.php/Mainpage:z1#MSP430F2617_MCU_from_Texas_Instruments) |
 |-----|-----------------------------------|
 | Radio | [CC2420](http://zolertia.sourceforge.net/wiki/index.php/Mainpage:z1#CC2420_Transceiver_from_Texas_Instruments_.2F_Chipcon) |
 |  | [Embedded Ceramic Antenna](http://zolertia.sourceforge.net/wiki/index.php/Mainpage:z1#Antennae) | 
 | USB-to-Serial | [CP2102](http://zolertia.sourceforge.net/wiki/index.php/Mainpage:z1#CP2102_USB-to-UART_Bridge_Controller_from_SiLabs) |
 | Sensors | [ADXL345](http://zolertia.sourceforge.net/wiki/index.php/Z1_Sensors#ADXL345_Accelerometer) 3-axis digital accelerometer |
 |  | [TMP102](http://zolertia.sourceforge.net/wiki/index.php/Z1_Sensors#TMP102_Temperature) Thermometer from Texas Instruments |
+
+# Todo
+
+The two sensors listed above are not supported yet, this will be done as soon as possible
+
+# Options
+
+The Z1 starter platform -- an extended version with some supplementary basic actuators, phidgets and ziglets connectors, SMA-RP connector for a concrete antenna, battery (2xAA) enclosure, and MSP430 JTAG connector -- is [also available](http://zolertia.com/products/Z1_Starter_Platform).
+This RIOT OS port also supports this version, except that supplementary actuators (multi-color LED, wheel potentiometer, buzzer) are not directly defined. This will be done as soon as possible.
 
 # Layout
 
