@@ -58,7 +58,7 @@ As a rule of thumb: native is developed primarily on Arch Linux, so this should 
 - FreeBSD 10
 
 ## Not Working:
-- Windows - no plans for support exist
+- Windows - no plans for support exist (You can take a look at [Vagrant](http://en.wikipedia.org/wiki/Vagrant_%28software%29) and use a virtual Linux to run the virtual RIOT..)
 
 # Dependencies
 
