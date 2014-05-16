@@ -210,16 +210,6 @@ target thread is not in receive mode. A thread may set up a message queue using
 the [corresponding function](http://riot-os.org/api/group__kernel__msg.html),
 but has to provide the memory for this queue itself.
 
-####Auto-init
-
-Most modules require initialization before they can be used. In some cases the
-initialization function does not require a parameter. For these modules you
-might use the auto-init feature by adding a line like
-```
-USEMODULE += auto_init
-```
-to your Makefile. Auto-init calls all module initialization functions with a
-`void` parameter just before the main thread gets executed.
 
 ####The transceiver module
 
