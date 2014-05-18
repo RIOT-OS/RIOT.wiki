@@ -89,7 +89,7 @@ make term
 ### File struture
 RIOT uses [*embUnit*](http://embunit.sourceforge.net/) for unit testing.
 All unit tests are organized in ``tests/unittests`` and can be build module-wise, if needed.
-For each module there exists a ``tests-<modulename>/tests-<modulename>.h`` file and at least one C file in ``tests-<modulename>/``.
+For each module there exists a ``tests-<modulename>/tests-<modulename>.h`` file, at least one C file in ``tests-<modulename>/`` and a ``tests-<modulename>/Makefile``.
 It is recommended to add a C file named ``tests-<modulename>/tests-<modulename>-<headername>.c`` for every header file that defines functions (or macros) implemented in the module.
 If there is only one such header file ``tests-<modulename>/tests-<modulename>.c`` should suffice.
 
@@ -104,10 +104,20 @@ Test *tests_<modulename>_tests(void);
 ```
 
 ### Testing a module
-To write new tests for a module you need to do four things:
+To write new tests for a module you need to do three things:
 
-1. **[Define a test header](#define-a-test-header)**: add a file ``tests-<modulename>/tests-<modulename>.h``
-2. **[Implement tests](#implement-tests)**: for each header file, that defines a function or macro implemented or related to the module, add a file ``tests-<modulename>/tests-<modulename>-<headername>.c`` or ``tests-<modulename>/tests-<modulename>.c`` if there is only one header.
+1. **[Create a Makefile](#create-a-makefile)**: add a file ``tests-<modulename>/Makefile
+2. **[Define a test header](#define-a-test-header)**: add a file ``tests-<modulename>/tests-<modulename>.h``
+3. **[Implement tests](#implement-tests)**: for each header file, that defines a function or macro implemented or related to the module, add a file ``tests-<modulename>/tests-<modulename>-<headername>.c`` or ``tests-<modulename>/tests-<modulename>.c`` if there is only one header.
+
+#### Create a Makefile
+The Makefile should have the following content:
+
+```Makefile
+MODULE = tests-<modulename>
+
+include $(RIOTBASE)/Makefile.base
+```
 
 #### Define a test header.
 The test header ``tests-<modulename>/tests-<module>.h`` of a module you add to ``tests/unittests/`` should have the following structure
