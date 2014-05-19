@@ -24,7 +24,7 @@ Aimed release date: May 21, 2014
 | X86 port | document port | Rene | in progress |
 | Testing | introduce unit test framework | Martine | done |
 | | improve CI-server documentation | Martine | in progress (?) |
-| Dokumentation | get rid of all doxygen warnings for core | all | in progress [#962](https://github.com/RIOT-OS/RIOT/pull/962) [#977](https://github.com/RIOT-OS/RIOT/pull/977) ~~[#983](https://github.com/RIOT-OS/RIOT/pull/983)~~ [#958](https://github.com/RIOT-OS/RIOT/pull/958) [#1041](https://github.com/RIOT-OS/RIOT/pull/1041) |
+| Dokumentation | get rid of all doxygen warnings for core | all | in progress ~~[#962](https://github.com/RIOT-OS/RIOT/pull/962)~~ [#977](https://github.com/RIOT-OS/RIOT/pull/977) ~~[#983](https://github.com/RIOT-OS/RIOT/pull/983)~~ ~~[#958](https://github.com/RIOT-OS/RIOT/pull/958)~~ ~~[#1041](https://github.com/RIOT-OS/RIOT/pull/1041)~~ |
 | | put Readme.md file in every example application | @LudwigOrtmann @mehlis @kijewski | in progress [#1067](https://github.com/RIOT-OS/RIOT/issues/1067) ~~[#1068](https://github.com/RIOT-OS/RIOT/issues/1068)~~ ~~[#1070](https://github.com/RIOT-OS/RIOT/issues/1070)~~ |
 
 (*) star-marked items are optional for the release
