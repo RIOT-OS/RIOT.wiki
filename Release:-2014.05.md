@@ -20,7 +20,7 @@ Aimed release date: May 21, 2014
 | | port STM32Fx | Hauke | in progress |
 | | port SAM3X | Hauke | in progress |
 | MSP430 (*) | fix and test current impl. | open | open |
-| | add support for Zolertia Z1 | Kévin | in progress [#893](https://github.com/RIOT-OS/RIOT/pull/893) |
+| | add support for Zolertia Z1 | Kévin | done ~~[#893](https://github.com/RIOT-OS/RIOT/pull/893)~~ |
 | X86 port | document port | Rene | in progress |
 | Testing | introduce unit test framework | Martine | done |
 | | improve CI-server documentation | Martine | in progress (?) |
