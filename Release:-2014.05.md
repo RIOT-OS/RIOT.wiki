@@ -11,7 +11,7 @@ Aimed release date: May 21, 2014
 | Feature | Details | Assigned to | Status |
 |:------- |:------- |:----------- | ------ |
 | OpenWSN | separate patch files | Thomas |done |
-| | write manual, wiki, howto | Thomas | in progress |
+| | write manual, howto | Thomas | done |
 | | sync with plug-test openwsn branch | Thomas | done |
 | | sync with plug-test iot-lab_M3 branch | Thomas | in review PRs [#18](https://github.com/RIOT-OS/thirdparty_boards/pull/18) ~~[#24](https://github.com/RIOT-OS/thirdparty_boards/pull/24)~~ [#26](https://github.com/RIOT-OS/thirdparty_cpu/pull/26) ~~[#30](https://github.com/RIOT-OS/thirdparty_cpu/pull/30)~~ |
 | RPL | clean-up/restructuring | open | open |
@@ -24,7 +24,7 @@ Aimed release date: May 21, 2014
 | X86 port | document port | Rene | in progress |
 | Testing | introduce unit test framework | Martine | done |
 | | improve CI-server documentation | Martine | in progress (?) |
-| Dokumentation | get rid of all doxygen warnings for core | all | in progress ~~[#962](https://github.com/RIOT-OS/RIOT/pull/962)~~ [#977](https://github.com/RIOT-OS/RIOT/pull/977) ~~[#983](https://github.com/RIOT-OS/RIOT/pull/983)~~ ~~[#958](https://github.com/RIOT-OS/RIOT/pull/958)~~ ~~[#1041](https://github.com/RIOT-OS/RIOT/pull/1041)~~ |
+| Dokumentation | get rid of all doxygen warnings for core | all | done ~~[#962](https://github.com/RIOT-OS/RIOT/pull/962)~~ ~~[#977](https://github.com/RIOT-OS/RIOT/pull/977)~~ ~~[#983](https://github.com/RIOT-OS/RIOT/pull/983)~~ ~~[#958](https://github.com/RIOT-OS/RIOT/pull/958)~~ ~~[#1041](https://github.com/RIOT-OS/RIOT/pull/1041)~~ |
 | | put Readme.md file in every example application | @LudwigOrtmann @mehlis @kijewski | in progress [#1067](https://github.com/RIOT-OS/RIOT/issues/1067) ~~[#1068](https://github.com/RIOT-OS/RIOT/issues/1068)~~ ~~[#1070](https://github.com/RIOT-OS/RIOT/issues/1070)~~ |
 
 (*) star-marked items are optional for the release
