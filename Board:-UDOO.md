@@ -13,3 +13,37 @@ RIOT is so far supported to run on the arduino part of the board.
 ### MCU
 
 See description page for the [arduino-due](https://github.com/RIOT-OS/RIOT/wiki/Board:-Arduino-Due).
+
+## Flashing the device
+
+Plug your USB cable just like you would to program the Arduino part of the UDOO board. To flash the Hello World for instance, open a shell and go to the examples/hello-world/ directory. Then type in the following commands.
+
+Set the BOARD type to UDOO:
+```
+# export BOARD=udoo
+```
+Then set the PORT variable to the USB port connecting the UDOO board to your computer:
+```
+# export PORT=/dev/tty.YOUR-USB-PORT-NAME-HERE
+```
+Then compile with the following command:
+```
+# make clean all
+```
+Note that, on MacOS, it is recommended to use -B option for make:
+```
+# make -B clean all
+```
+To flash the obtained binary on your board, then type:
+```
+# make flash
+```
+RIOT is now loaded on the Arduino part of the UDOO board. You can now open a shell by typing:
+```
+# make term
+```
+All you need now is to reboot the UDOO board and it will say hello via your terminal!
+
+## Reverting to an Arduino sketch
+
+The bootloader is untouched, so you can simply open your Arduino IDE, compile your sketch and flash the device as you are used to.
