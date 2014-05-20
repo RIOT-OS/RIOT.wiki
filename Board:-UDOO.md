@@ -46,4 +46,4 @@ All you need now is to reboot the UDOO board and it will say hello via your term
 
 ## Reverting to an Arduino sketch
 
-The bootloader is untouched, so you can simply open your Arduino IDE, compile your sketch and flash the device as you are used to.
+The bootloader is untouched, so you can simply open your Arduino IDE, compile your sketch and flash the device as you are used to (just don't forget to first quit the term where RIOT was running before that).
