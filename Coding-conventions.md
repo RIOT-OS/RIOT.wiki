@@ -104,8 +104,9 @@ An examplary doxygen documentation in a header file can look like this.
     /*
      * Copyright (C) 2014 Peter Schmerzl <peter@schmerzl-os.org>
      *
-     * This file is subject to the terms and conditions of the LGPLv2 License. See
-     * the file LICENSE in the top level directory for more details.
+     * This file subject to the terms and conditions of the GNU Lesser General
+     * Public License. See the file LICENSE in the top level directory for more
+     * details.
      */
 
     /**
