@@ -45,6 +45,6 @@ This should take care of everything!
 
 The shell is using the UART interface of the TelosB at 115200 baud.
 
-# More information
+## More information
 
 [advanticsys](http://www.advanticsys.com/shop/mtmcm5000msp-p-14.html)
