@@ -39,11 +39,11 @@
         <td>??? days</td>
         <td>617</td>
         <td>1170 files changed, 87997 insertions(+), 53701 deletions(-)</td>
-        <td>   145	Ludwig Ortmann
-   117	René Kijewski
-    83	Oleg Hahm
-    69	Martin Lenders
-    65	Christian Mehlis
+        <td>   145	Ludwig Ortmann<br />
+   117	René Kijewski<br />
+    83	Oleg Hahm<br />
+    69	Martin Lenders<br />
+    65	Christian Mehlis<br />
 </td>
     </tr>
 </table>
