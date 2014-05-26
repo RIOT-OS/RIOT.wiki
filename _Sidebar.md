@@ -1,17 +1,24 @@
 ## Supported platforms
 
-* [[Board: Arduino Due]]
-* [[Board: Intel Galileo]]
-* [[Board: IoT LAB_M3]]
-* [[Board: mbed_lpc1768]]
-* [[Board: MSBA2]]
-* [[Board: native]]
-* [[Board: STM32F0discovery]]
-* [[Board: STM32F3discovery]]
-* [[Board: STM32F4discovery]]
-* [[Board: UDOO]]
-* [[Board: XMC2Go]]
-* [[Board: Zolertia Z1]]
+* [[Family: ARM]]
+ * [[Board: Arduino Due]]
+ * [[Board: IoT LAB_M3]]
+ * [[Board: mbed_lpc1768]]
+ * [[Board: MSBA2]]
+ * [[Board: STM32F0discovery]]
+ * [[Board: STM32F3discovery]]
+ * [[Board: STM32F4discovery]]
+ * [[Board: UDOO]]
+ * [[Board: XMC2Go]]
+* [[Family: native]]
+ * [[Board: native]]
+* [[Family: MSP430]]
+ * [[Board: eZ430-Chronos
+ * [[Board: MSB-430H]]
+ * [[Board: TelosB]]
+ * [[Board: Zolertia Z1]]
+* [[Family: x86]]
+ * [[Board: Intel Galileo]]
 
 ## Minutes from developer meetings
 
