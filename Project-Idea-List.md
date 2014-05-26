@@ -19,7 +19,7 @@ Any of these are optional but not all of them.
 
 Skill level: high.
 
-Contac: @kaspar030 or @haukepetersen 
+Contac: [Kaspar](@kaspar030) or [Hauke](@haukepetersen)
 
 
 ## Project: Supporting RIOT in ns3
@@ -36,7 +36,7 @@ Any of these are optional but not all of them.
 
 Skill level: high.
 
-Contact: @LudwigOrtmann or @emmanuelsearch 
+Contact: [Ludwig](@LudwigOrtmann) or [Emmanuel](@emmanuelsearch)
 
 
 ## Project: DTLS implementation
@@ -53,7 +53,7 @@ Any of these are optional but not all of them.
 
 Skill level: medium high.
 
-Mentor: @authmillenon or @waehlisch 
+Contact: [Martine](@authmillenon) or [Matthias](@waehlisch)
 
 
 ## Project: Python interpreter for RIOT 
@@ -68,7 +68,7 @@ Knowledge Prerequisite: C, Python, git, some notions of programming theory, and 
 
 Skill level: high.
 
-Mentor: @kaspar030 or @authmillenon 
+Contact: [Kaspar](@kaspar030) or [Martine](@authmillenon)
 
 ## Project: eLua port for RIOT 
 
@@ -86,7 +86,7 @@ Any of these are optional but not all of them.
 
 Skill level: high.
 
-Mentor: @kaspar030 or @OlegHahm
+Contact: [Kaspar](@kaspar030) or [Oleg](@OlegHahm)
 
 ## Project: ARM Cortex A8 port for RIOT 
 
@@ -102,7 +102,7 @@ Knowledge Prerequisite: C, Assembler, git
 
 Skill level: high.
 
-Mentor: @thomaseichinger or @haukepetersen 
+Contact: [Thomas](@thomaseichinger) or [Hauke](@haukepetersen)
 
 
 ## Project: Atmel ATmega328 port for RIOT 
@@ -119,7 +119,7 @@ Knowledge Prerequisite: C, Assembler, git.
 
 Skill level: high.
 
-Mentor: @haukepetersen or @kaspar030 
+Contact: [Hauke](@haukepetersen) or [Kaspar](@kaspar030)
 
 
 ## Project: Support for umbrella platform Thingspeak 
@@ -136,7 +136,7 @@ Knowledge Prerequisite: C, HTTP, git
 
 Skill level: medium high.
 
-Mentor: @waehlisch or @emmanuelsearch 
+Contact: [Matthias](@waehlisch) or [Emmanuel](@emmanuelsearch)
 
 ## Project: RIOT as an RPython module
 
@@ -157,4 +157,4 @@ theory, and embedded programming.
 
 Skill level: high.
 
-Mentor: @LudwigOrtmann or @kaspar030
+Contact: [Ludwig](@LudwigOrtmann) or [Kaspar](@kaspar030)
