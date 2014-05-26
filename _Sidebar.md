@@ -13,7 +13,7 @@
 * [[Family: native]]
  * [[Board: native]]
 * [[Family: MSP430]]
- * [[Board: eZ430-Chronos
+ * [[Board: eZ430-Chronos]]
  * [[Board: MSB-430H]]
  * [[Board: TelosB]]
  * [[Board: Zolertia Z1]]
