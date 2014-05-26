@@ -16,6 +16,7 @@
  * [[Board: eZ430-Chronos]]
  * [[Board: MSB-430H]]
  * [[Board: TelosB]]
+ * [[Board: WSN430]]
  * [[Board: Zolertia Z1]]
 * [[Family: x86]]
  * [[Board: Intel Galileo]]
