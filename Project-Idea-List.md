@@ -1,4 +1,4 @@
-Below is a list of projects that are relevant for the Google Summer of Code 2014.
+Below is a list of projects that we consider as interesting and useful for the community.
 There are 3 categories of projects: 
 * System
 * Network
@@ -19,7 +19,7 @@ Any of these are optional but not all of them.
 
 Skill level: high.
 
-Mentor: Kaspar Schleiser, Hauke Petersen
+Contac: @kaspar030 or @haukepetersen 
 
 
 ## Project: Supporting RIOT in ns3
@@ -36,7 +36,7 @@ Any of these are optional but not all of them.
 
 Skill level: high.
 
-Mentor: Ludwig Ortmann, Christian Mehlis
+Contact: @LudwigOrtmann or @emmanuelsearch 
 
 
 ## Project: DTLS implementation
@@ -53,7 +53,7 @@ Any of these are optional but not all of them.
 
 Skill level: medium high.
 
-Mentor: Martine Lenders, Matthias Wählisch
+Mentor: @authmillenon or @waehlisch 
 
 
 ## Project: Python interpreter for RIOT 
@@ -68,7 +68,7 @@ Knowledge Prerequisite: C, Python, git, some notions of programming theory, and 
 
 Skill level: high.
 
-Mentor: Kaspar Schleiser, Martine Lenders
+Mentor: @kaspar030 or @authmillenon 
 
 ## Project: eLua port for RIOT 
 
@@ -86,7 +86,7 @@ Any of these are optional but not all of them.
 
 Skill level: high.
 
-Mentor: Kaspar Schleiser, Hauke Petersen
+Mentor: @kaspar030 or @OlegHahm
 
 ## Project: ARM Cortex A8 port for RIOT 
 
@@ -102,24 +102,8 @@ Knowledge Prerequisite: C, Assembler, git
 
 Skill level: high.
 
-Mentor: Ludwig Ortmann, Hauke Petersen
+Mentor: @thomaseichinger or @haukepetersen 
 
-
-## Project: Arduino Due port for RIOT 
-
-Project Category: System
-
-Brief explanation: 
-The goal of this project is to port RIOT to the [Arduino Due](http://arduino.cc/en/Main/arduinoBoardDue). RIOT already support boards based on ARM Cortex M3 (e.g, STM Discovery Board).
-
-Expected results: 
-RIOT runs on Arduino Due, with a simple application controlling an external device to be determined with the mentors.
-
-Knowledge Prerequisite: C, Assembler, git
-
-Skill level: medium.
-
-Mentor: Hauke Petersen, Christian Mehlis
 
 ## Project: Atmel ATmega328 port for RIOT 
 
@@ -135,7 +119,7 @@ Knowledge Prerequisite: C, Assembler, git.
 
 Skill level: high.
 
-Mentor: Hauke Petersen, Kaspar Schleiser
+Mentor: @haukepetersen or @kaspar030 
 
 
 ## Project: Support for umbrella platform Thingspeak 
@@ -152,7 +136,7 @@ Knowledge Prerequisite: C, HTTP, git
 
 Skill level: medium high.
 
-Mentor: Matthias Wählisch, Emmanuel Baccelli
+Mentor: @waehlisch or @emmanuelsearch 
 
 ## Project: RIOT as an RPython module
 
@@ -173,4 +157,4 @@ theory, and embedded programming.
 
 Skill level: high.
 
-Mentor: Ludwig Ortmann, Kaspar Schleiser
+Mentor: @LudwigOrtmann or @kaspar030
