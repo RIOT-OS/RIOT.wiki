@@ -32,6 +32,20 @@
     52&nbsp;Oliver&nbsp;Hahm<br />
     32&nbsp;Kaspar&nbsp;Schleiser</td>
     </tr>
+    <tr>
+        <td>2014.05</td>
+        <td>1271</td>
+        <td>173578 (132041)</td>
+        <td>??? days</td>
+        <td>617</td>
+        <td>1170 files changed, 87997 insertions(+), 53701 deletions(-)</td>
+        <td>   145	Ludwig Ortmann
+   117	René Kijewski
+    83	Oleg Hahm
+    69	Martin Lenders
+    65	Christian Mehlis
+</td>
+    </tr>
 </table>
 
 1. `find . -type f -not -regex '\./\.git/.*' | wc -l`
