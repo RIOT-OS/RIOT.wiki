@@ -15,7 +15,11 @@
         <td>---</td>
         <td>---</td>
         <td>---</td>
-        <td>---</td>
+        <td>   222	Oliver Hahm<br />
+   140	Kaspar Schleiser<br />
+   104	Oleg Hahm<br />
+    85	mlenders<br />
+    46	Stephan Zeisberg</td>
     </tr>
     <tr>
         <td>2014.01</td>
