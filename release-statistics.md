@@ -39,7 +39,7 @@
     <tr>
         <td>2014.05</td>
         <td>1271</td>
-        <td>173578 (132041)</td>
+        <td>[[173578 (132041)|cloc results for 2014.05]]</td>
         <td>??? days</td>
         <td>617</td>
         <td>1170 files changed, 87997 insertions(+), 53701 deletions(-)</td>
