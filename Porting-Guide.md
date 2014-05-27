@@ -13,6 +13,7 @@ the 'newlib'. In case some other (or none at all) C standard library is used,
 the part describing the system calls is to be adapted accordingly.
 
 Things to do first:
+* know the name your board and CPU (e.g. arduino-due/sam3x8e or msba2/lpc2387)
 * **know your silicon** (get all documentation available)
 * check you have the right toolchain
 * get header files for CPU register definitions (you don't want do define them by hand)
@@ -96,6 +97,60 @@ Also, for each board there has to be a `Makefile.include` providing information
 on the development environment. This covers the toolchain and its flags, the tool
 used to flash the binary and defines the CPU used for this board. Examples can
 be found in [`RIOT/boards/`](https://github.com/RIOT-OS/RIOT/tree/master/boards)
+
+Recommended file structure:
+
+```
+BOARDNAME                               CPUNAME                              
+     |                                     |                                 
+     +->include                            +->include                        
+     |     +                               |     +                           
+     |     |                               |     |                           
+     |     +---->board.h                   |     +---->cpu.h                 
+     |     |                               |     |                           
+     |     +---->periph_conf.h             |     +---->cpu-conf.h            
+     |                                     |     |                           
+     +->board.c                            |     +---->hwtimer_cpu.h         
+     |                                     |     |                           
+     +->Makefile                           |     +---->[cpu-specific-headers]
+     |                                     |                                 
+     +->Makefile.include                   +->cpu.c                          
+                                           |                                 
+                                           +->atomic_arch.c                  
+                                           |                                 
+                                           +->hwtimer_arch.c                 
+                                           |                                 
+                                           +->io_arch.c                      
+                                           |                                 
+                                           +->irq_arch.c                     
+                                           |                                 
+                                           +->lpm_arch.c                     
+                                           |                                 
+                                           +->reboot_arch.c                  
+                                           |                                 
+                                           +->thread_arch.c                  
+                                           |                                 
+                                           +->[syscalls.c]                   
+                                           |                                 
+                                           +->[startup.c|S]                  
+                                           |                                 
+                                           +->[linkerscript.ld]              
+                                           |                                 
+                                           +->Makefile                       
+                                           |                                 
+                                           +->Makefile.include               
+                                           |                                 
+                                           +->periph                         
+                                                 +                           
+                                                 +-->gpio.c                  
+                                                 |                           
+                                                 +-->timer.c                 
+                                                 |                           
+                                                 +-->uart.c                  
+                                                 |                           
+                                                 +-->...                     
+```
+
 
 ### Low-level Peripheral Driver Interface
 
