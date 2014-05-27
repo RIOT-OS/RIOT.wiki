@@ -37,7 +37,7 @@ Containing board specific code, as pin definitions etc
 ### CPU interfaces that have to be implemented
 
 The interfaces that have to be implemented in the CPU specific code are defined
-in `$RIOTROOT/core/include/arch/`. These cover functions that are essential for
+in `RIOT/core/include/arch/`. These cover functions that are essential for
 the kernel to work like interrupt handling and thread management but also provides
 interfaces for timers and a generic IO function and power mode management.
 
@@ -59,7 +59,7 @@ Documentation can be found [here](http://riot-os.org/api/group__core.html)
 ## Interfaces to the board
 
 Board specific implementations and definition should lie in its own directory
-in `$RIOTROOT/boards/$BOARDNAME`. These should cover e.g. GPIO definitions, UART
+in `RIOT/boards/$BOARDNAME`. These should cover e.g. GPIO definitions, UART
 configurations and configurations providing CPU frequency and timer resolutions
 needed.  
 Mandatory however are:  
@@ -91,12 +91,12 @@ void board_init(void)
 Also, for each board there has to be a `Makefile.include` providing information
 on the development environment. This covers the toolchain and its flags, the tool
 used to flash the binary and defines the CPU used for this board. Examples can
-be found in [`$RIOTROO/boards/`](https://github.com/RIOT-OS/RIOT/tree/master/boards)
+be found in [`RIOT/boards/`](https://github.com/RIOT-OS/RIOT/tree/master/boards)
 
 ### Standard Peripheral Driver Interface
 
 Work is in progress to unify interfaces for drivers of peripheral hardware 
 modules. This will increase portability and provides consistent usage of drivers.
-To follow the progress watch [`$RIOTROOT/drivers/include/periph/`](https://github.com/RIOT-OS/RIOT/tree/master/drivers/include/periph)
+To follow the progress watch [`RIOT/drivers/include/periph/`](https://github.com/RIOT-OS/RIOT/tree/master/drivers/include/periph)
 
 
