@@ -2,10 +2,15 @@
 
 # Howto port RIOT to a new target
 
-This page will give you an overview on how to procede if you want port RIOT to a new platform. You will get an overview on the controller and board spedific interfaces that need to be implemented and also some of the common pitfalls and misconceptions will be pointed out.
+This page will give you an overview on how to proceed if you want port RIOT to 
+a new platform. You will get an overview on the controller and board specific 
+interfaces that need to be implemented and also some of the common pitfalls and 
+misconceptions will be pointed out.
 
 ## Assumptions
-This guide asumes that the port is done in a 'gcc' environment making use of the 'newlib'. In case some other (or none at all) C standard library is used, the part describing the system calls is to be adapted accordingly.
+This guide assumes that the port is done in a 'gcc' environment making use of 
+the 'newlib'. In case some other (or none at all) C standard library is used, 
+the part describing the system calls is to be adapted accordingly.
 
 ## The RIOT architecture
 
@@ -18,19 +23,49 @@ This guide asumes that the port is done in a 'gcc' environment making use of the
 + RIOT/cpu  
 Containing controller specific code
 + RIOT/boards
-Contraining board specific code, as pin definitions etc
+Containing board specific code, as pin definitions etc
 
 
 ## The core interfaces
 
-### Methods that need to be implemented by the cpu
+### CPU interfaces that have to be implemented
 
-RIOT:
+The interfaces that have to be implemented in the CPU specific code are defined
+in `$RIOTROOT/core/include/arch/`. These cover functions that are essential for
+the kernel to work like interrupt handling and thread management but also provides
+interfaces for timers and a generic IO function and power mode management.
 
-TODO: adapt to the new core-cpu-interface! (Implement everything that is defined in core/include/arch/*.h!)
-+ unsigned disableIRQ(void);	// cpu/include/irq.h
-+ unsigned enableIRQ(void);		// cpu/include/irq.h
-+ void restoreIRQ(void);		// cpu/include/irq.h
-+ int inISR(void);				// cpu/include/irq.h | cpu/include/kernel.h
+List of files:
+```bash
+atomic_arch.h
+hwtimer_arch.h
+io_arch.h
+irq_arch.h
+lpm_arch.h
+reboot_arch.h
+thread_arch.h
+```
+
+Implementing these interfaces is mandatory but not limited to these.
+
+Documentation can be found [here](http://riot-os.org/api/group__core.html)
 
 ## Interfaces to the board
+
+Board specific implementations and definition should lie in its own directory
+in `$RIOTROOT/boards/$BOARDNAME`. These should cover e.g. GPIO definitions, UART
+configurations and configurations providing CPU frequency and timer resolutions
+needed. Mandatory however are definitions of macros to control LEDs on the board.
+
+```
+LED_GREEN_ON        LED_RED_ON
+LED_GREEN_OFF       LED_RED_OFF
+LED_GREEN_TOGGLE    LED_RED_TOGGLE
+```
+
+### Standard Peripheral Driver Interface
+
+Work is in progress to unify interfaces for drivers of peripheral hardware 
+modules. This will increase portability and provides consistent usage of drivers.
+To follow the progress watch [`$RIOTROOT/drivers/include/periph/`](https://github.com/RIOT-OS/RIOT/tree/master/drivers/include/periph)
+
