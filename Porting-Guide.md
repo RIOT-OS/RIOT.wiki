@@ -97,7 +97,7 @@ on the development environment. This covers the toolchain and its flags, the too
 used to flash the binary and defines the CPU used for this board. Examples can
 be found in [`RIOT/boards/`](https://github.com/RIOT-OS/RIOT/tree/master/boards)
 
-### Standard Peripheral Driver Interface
+### Low-level Peripheral Driver Interface
 
 Work is in progress to unify interfaces for drivers of peripheral hardware 
 modules. This will increase portability and provides consistent usage of drivers.
