@@ -14,9 +14,13 @@ the part describing the system calls is to be adapted accordingly.
 
 Things to do first:
 * **know your silicon** (get all documentation available)
+* check you have the right toolchain
 * get header files for CPU register definitions (you don't want do define them by hand)
 * addresses of the memory you want to use
 * how to get your binary on the device
+* how to interact with the device (which `/dev/tty*` port)
+* test steps above by building - flashing - running - interacting with an example
+known to work
 
 ## The RIOT architecture
 
