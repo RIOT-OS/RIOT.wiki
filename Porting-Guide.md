@@ -12,6 +12,12 @@ This guide assumes that the port is done in a 'gcc' environment making use of
 the 'newlib'. In case some other (or none at all) C standard library is used, 
 the part describing the system calls is to be adapted accordingly.
 
+Things to do first:
+* **know your silicon** (get all documentation available)
+* get header files for CPU register definitions (you don't want do define them by hand)
+* addresses of the memory you want to use
+* how to get your binary on the device
+
 ## The RIOT architecture
 
 ### Platform independent
@@ -22,7 +28,7 @@ the part describing the system calls is to be adapted accordingly.
 ### Platform dependent
 + RIOT/cpu  
 Containing controller specific code
-+ RIOT/boards
++ RIOT/boards  
 Containing board specific code, as pin definitions etc
 
 
@@ -55,17 +61,42 @@ Documentation can be found [here](http://riot-os.org/api/group__core.html)
 Board specific implementations and definition should lie in its own directory
 in `$RIOTROOT/boards/$BOARDNAME`. These should cover e.g. GPIO definitions, UART
 configurations and configurations providing CPU frequency and timer resolutions
-needed. Mandatory however are definitions of macros to control LEDs on the board.
+needed.  
+Mandatory however are:  
 
+* Definitions of macros to control LEDs on the board:
+```C
+#define LED_GREEN_ON        ....
+#define LED_GREEN_OFF       ....
+#define LED_GREEN_TOGGLE    ....
+#define LED_RED_ON          ....
+#define LED_RED_OFF         ....
+#define LED_RED_TOGGLE      ....
 ```
-LED_GREEN_ON        LED_RED_ON
-LED_GREEN_OFF       LED_RED_OFF
-LED_GREEN_TOGGLE    LED_RED_TOGGLE
+
+* Definition of the CPU frequency:
+```C
+#define F_CPU   (24000000UL)
 ```
+
+* Implementation of `board_init` function which gets call immediately after
+startup code and before kernel initialization.
+```C
+void board_init(void)
+{
+    ....
+}
+```
+
+Also, for each board there has to be a `Makefile.include` providing information
+on the development environment. This covers the toolchain and its flags, the tool
+used to flash the binary and defines the CPU used for this board. Examples can
+be found in [`$RIOTROO/boards/`](https://github.com/RIOT-OS/RIOT/tree/master/boards)
 
 ### Standard Peripheral Driver Interface
 
 Work is in progress to unify interfaces for drivers of peripheral hardware 
 modules. This will increase portability and provides consistent usage of drivers.
 To follow the progress watch [`$RIOTROOT/drivers/include/periph/`](https://github.com/RIOT-OS/RIOT/tree/master/drivers/include/periph)
+
 
