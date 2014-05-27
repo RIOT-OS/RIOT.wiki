@@ -16,7 +16,7 @@ Things to do first:
 * **know your silicon** (get all documentation available)
 * check you have the right toolchain
 * get header files for CPU register definitions (you don't want do define them by hand)
-* addresses of the memory you want to use
+* get the memory mapping, start addresses and sizes of flash and RAM memory
 * how to get your binary on the device
 * how to interact with the device (which `/dev/tty*` port)
 * test steps above by building - flashing - running - interacting with an example
