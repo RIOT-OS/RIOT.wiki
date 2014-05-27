@@ -1,4 +1,3 @@
-[WORK IN PROGRESS]
 
 # Howto port RIOT to a new target
 
@@ -104,53 +103,31 @@ Recommended file structure:
 BOARDNAME                               CPUNAME                              
      |                                     |                                 
      +->include                            +->include                        
-     |     +                               |     +                           
      |     |                               |     |                           
      |     +---->board.h                   |     +---->cpu.h                 
-     |     |                               |     |                           
      |     +---->periph_conf.h             |     +---->cpu-conf.h            
-     |                                     |     |                           
      +->board.c                            |     +---->hwtimer_cpu.h         
-     |                                     |     |                           
      +->Makefile                           |     +---->[cpu-specific-headers]
-     |                                     |                                 
      +->Makefile.include                   +->cpu.c                          
-                                           |                                 
                                            +->atomic_arch.c                  
-                                           |                                 
                                            +->hwtimer_arch.c                 
-                                           |                                 
                                            +->io_arch.c                      
-                                           |                                 
                                            +->irq_arch.c                     
-                                           |                                 
                                            +->lpm_arch.c                     
-                                           |                                 
-                                           +->reboot_arch.c                  
-                                           |                                 
+                                           +->reboot_arch.c                  
                                            +->thread_arch.c                  
-                                           |                                 
                                            +->[syscalls.c]                   
-                                           |                                 
                                            +->[startup.c|S]                  
-                                           |                                 
                                            +->[linkerscript.ld]              
-                                           |                                 
                                            +->Makefile                       
-                                           |                                 
                                            +->Makefile.include               
-                                           |                                 
                                            +->periph                         
-                                                 +                           
+                                                 |                           
                                                  +-->gpio.c                  
-                                                 |                           
                                                  +-->timer.c                 
-                                                 |                           
                                                  +-->uart.c                  
-                                                 |                           
                                                  +-->...                     
 ```
-
 
 ### Low-level Peripheral Driver Interface
 
