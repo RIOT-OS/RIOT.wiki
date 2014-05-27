@@ -159,3 +159,14 @@ modules. This will increase portability and provides consistent usage of drivers
 To follow the progress watch [`RIOT/drivers/include/periph/`](https://github.com/RIOT-OS/RIOT/tree/master/drivers/include/periph)
 
 
+## Steps to take
+
+1. Create file and folder structure [TODO: prepare template to copy]
+2. write/find `linkerscript.ld` for your CPU
+3. write/find startup code for your CPU (`startup.c`)
+4. implement `LED_*` macros in `board.h`
+5. implement UART driver
+6. implement timer driver and map to hwtimer
+7. implement stack setup and context switching in `thread_arch.c`
+8. implement remaining CPU/core interfaces
+9. Congratulations, you have got a basic port
