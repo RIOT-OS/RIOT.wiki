@@ -3,10 +3,10 @@
         <td>RIOT-OS version</td>
         <td>number of files (1)</td>
         <td>lines of code (w/o docs) (2)</td>
-        <td>development time</td>
-        <td>commits (3)</td>
-        <td>diffstat (4)</td>
-        <td>top 5 commiters (5)</td>
+        <td>development time(3)</td>
+        <td>commits (4)</td>
+        <td>diffstat (5)</td>
+        <td>top 5 commiters (6)</td>
     </tr>
     <tr>
         <td>2013.08</td>
@@ -40,7 +40,7 @@
         <td>2014.05</td>
         <td>1271</td>
         <td>[[173578 (132041)|cloc results for 2014.05]]</td>
-        <td>??? days</td>
+        <td>126 days</td>
         <td>617</td>
         <td>1170 files changed, 87997 insertions(+), 53701 deletions(-)</td>
         <td>   145	Ludwig Ortmann<br />
@@ -54,6 +54,7 @@
 
 1. `find . -type f -not -regex '\./\.git/.*' | wc -l`
 2. `find . -type f -not -regex '\./\.git.*' | xargs cat | wc -l; echo "($(find . -name *.[hcS] -not -regex '\./\.git.*' | xargs cat | wc -l))"`
-3. `git log --no-merges --pretty=oneline A..B | wc -l`
-4. `git diff --shortstat A..B`
-5. `git shortlog --no-merges -n -s A..B |head -n 5`
+3. START=`git log --pretty="format:%at %d" | grep 'tag: A' | awk '{print $1}'`; END=`git log --pretty="format:%at %d" | grep 'tag: B' | awk '{print $1}'`; echo $(( (END - START) /(60*60*24) 
+4. `git log --no-merges --pretty=oneline A..B | wc -l`
+5. `git diff --shortstat A..B`
+6. `git shortlog --no-merges -n -s A..B |head -n 5`
