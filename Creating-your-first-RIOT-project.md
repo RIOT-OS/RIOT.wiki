@@ -4,6 +4,7 @@
 First, make sure you've installed the dependencies for building RIOT on your native platform:
 - RIOT only needs a c compiler that can handle gnu99, ``gcc`` and ``clang`` are proved to work!
 - for x86-64 (64 bit) operation systems, you'll need at least ``glibc-dev`` and ``libgcc`` in the 32 bit edition
+- the ``bridge-utils`` package
   
 Then, you'll need to clone the ``RIOT`` repository
 
@@ -22,7 +23,7 @@ Let's take a look at the contents of our new my_project directory:
 ##The Makefile
 We'll only go through the lines that could be relevant to you.
 
-	export PROJECT = default
+	export APPLICATION = default
 	
 Your project's name. In our case, you will have to change this line to ``export PROJECT = my_project``
 	
@@ -36,12 +37,10 @@ The board for which you want to compile my_project. ``native`` means that my_pro
 Your project will be compiled to run as a normal program in your Linux operating system. To enable this, your compiler needs to know where the code for the OS lives. If you've set up the correct file structure, you won't need to adjust this path.
 
 	USEMODULE += posix
-	USEMODULE += uart0
 	USEMODULE += shell
 	USEMODULE += shell_commands
 	USEMODULE += ps
 	USEMODULE += vtimer
-	USEMODULE += auto_init
 	...
 	ifneq (,$(findstring native,$(BOARD)))
 		USEMODULE += ltc4150
@@ -50,13 +49,6 @@ Your project will be compiled to run as a normal program in your Linux operating
 		USEMODULE += transceiver
 		USEMODULE += config
 	endif
-
-RIOT contains modules that enable you to add certain functionalities to your RIOT kernel. To keep your RIOT binary nice and small, you can selectively include only those that you need to be compiled into your executable. This is done by adding the name of every module you need to the ``USEMODULE`` string, as shown above.
-For your first project you should throw out at least the `transceiver` and `nativenet` modules. For a shell project you need ``posix`, `uart0` and `shell`.
-
-	export INCLUDES += -I${RIOTBASE}/core/include/ -I${RIOTBASE}/sys/include/ -I${RIOTBASE}/drivers/include/
-
-The ``INCLUDES`` tell the compiler where the header files of all included modules live.
 
 ## main.c
 
@@ -84,19 +76,33 @@ Instead of ``NULL``, we'll have to pass an array of ``shell_command_t``s, each c
     	shell_run(&shell);
 	}
 
-## running your first project
+## setting up the network
 
-If you want to do any networking, you'll need to create the virtual interfaces that your RIOT instances will use to communicate:
+//If you want to do any networking, you'll need to create the virtual interfaces that your RIOT instances will use to communicate:
+
+Your RIOT instances will be able to communicate with each other with the help of *tap devices*, one per RIOT. To enable this, a *tapbridge* connecting these tap devices has to be created using the tapsetup script.
 
 	../../cpu/native/tapsetup.sh create
 
-This will set up a bridge for *two* tap devices to communicate over. If you want to use more than two devices, append the number of devices you need to the command above.
+This will set up a bridge for *two* tap devices to communicate over. This is enough for now, but if you want to use more than two devices later on, remeber to append the number of devices you need to the command above.
+
+## running your first project
+
+Now we are finally ready to roll. Make sure that you are in the ``my_project`` directory and type
+
+	make
+
+Your compiler will read all the information it needs from the Makefile to build an executable file for you. When it is done compiling, you should see something like this:
+	
+	text	  data	    bss	    dec	    hex	filename
+	56879	  602	 109732	 167213	  28d2d	/home/lotte/bachelor/clean_slate/riot/RIOT/examples/default/bin/native/default.elf
 
 You can now run your project by executing
 	
-	./bin/my_project.elf tap0
-
-And then, in another terminal window,
+	./bin/native/my_project.elf tap0
+	
+This will start a RIOT instance running ``my_project`` as an application in a thread on your Linux machine. This RIOT instance is connected to the tap device ``tap0``.
+In another terminal window, you can start the next instance, connected to the next tap device:
 
 	./bin/my_project.elf tap1
 	
@@ -120,7 +126,6 @@ You should see the following output:
 	Welcome to RIOT!
 	>  
 
-
 	
-Type help for help. Play around a little. Press ctrl+c to exit. In case you need network functionality, try sending a message from one RIOT instance to the other with the ``txtsnd`` command (`0` is a broadcast address). If this works, you're good to go.  
+Type help for help. Play around a little. Press ctrl+c to exit. Try sending a message from one RIOT instance to the other with the ``txtsnd`` command (`0` is a broadcast address). If this works, you're good to go.  
 Happy Hacking!
