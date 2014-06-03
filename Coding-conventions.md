@@ -90,6 +90,17 @@
 
 * The include of system headers (in <>-brackets) always precede RIOT specific includes (in quotes).
  
+## Absolute values
+
+* Absolute values must be specified as macros or enums, not as literals, i.e. instead of
+```
+int timeout = 7 * 1000000;
+```
+write
+```
+int timeout = TIMEOUT_INTERVAL * USEC_PER_SEC;
+```
+
 ## Documentation
 
 * All documentation must be in English.
