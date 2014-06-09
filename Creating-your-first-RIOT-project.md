@@ -52,7 +52,7 @@ Your project will be compiled to run as a normal program in your Linux operating
 
 ## main.c
 
-    shell_init(&shell, NULL, UART0_BUFSIZE, uart0_readc, uart0_putc);
+    shell_init(&shell, NULL, UART0_BUFSIZE, shell_readc, shell_putchar);
     shell_run(&shell);
     
 This is the heart of your ``main.c`` file. If you run your compiled project later on, you'll notice that you will be greeted by an interactive shell. The two function calls above will start the shell. To extend the default commands with custom ones, you will have to pass a struct with name, description and pointers to your custom functions. ``my_project`` doesn't do this just yet, so let's add a little "Hello World".  
@@ -72,8 +72,8 @@ Instead of ``NULL``, we'll have to pass an array of ``shell_command_t``s, each c
 	{
 		…
 		
-		shell_init(&shell, shell_commands, uart0_readc, uart0_putc);
-    	shell_run(&shell);
+		shell_init(&shell, shell_commands, UART0_BUFSIZE, shell_readc, shell_putchar);
+		shell_run(&shell);
 	}
 
 ## setting up the network
@@ -104,7 +104,7 @@ You can now run your project by executing
 This will start a RIOT instance running ``my_project`` as an application in a thread on your Linux machine. This RIOT instance is connected to the tap device ``tap0``.
 In another terminal window, you can start the next instance, connected to the next tap device:
 
-	./bin/my_project.elf tap1
+	./bin/native/my_project.elf tap1
 	
 etc. etc.  
 You should see the following output:
