@@ -31,12 +31,12 @@ This is your project's name and also the name of the executable that will contai
 
 Next, you will find the line
 	
-	export BOARD = native
+	export BOARD ?= native
 
 This specifies the board for which you want to compile my_project. ``native`` means that my_project will be compiled to run on your desktop PC.
 
 	# this has to be the absolute path of the RIOT-base dir
-	export RIOTBASE =$(CURDIR)/../../RIOT
+	export RIOTBASE = $(CURDIR)/../../RIOT
 
 Your project will be compiled to run as a normal program in your Linux operating system. To enable this, your compiler needs to know where the code for the OS lives. If you've set up the correct file structure, you won't need to adjust this path.
 
@@ -63,7 +63,7 @@ This is the heart of your ``main.c`` file. If you run your compiled project late
 
 Instead of ``NULL``, we'll have to pass an array of ``shell_command_t``s, each containing the command name, command description and the function that the command should call, as well as an all-null line to terminate the list like so:
 
-	void hello_world(char *str){
+	void hello_world(char *str) {
     	printf("hello world!\n");
 	}
 
