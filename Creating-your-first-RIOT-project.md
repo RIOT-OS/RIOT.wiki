@@ -27,7 +27,7 @@ We'll only go through the lines that could be relevant to you.
 	
 This is your project's name and also the name of the executable that will contain your application. In our case, you will want to change this line to 
 
-        export APPLICATION = my_project
+	export APPLICATION = my_project
 
 Next, you will find the line
 	
