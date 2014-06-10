@@ -25,11 +25,15 @@ We'll only go through the lines that could be relevant to you.
 
 	export APPLICATION = default
 	
-Your project's name. In our case, you will have to change this line to ``export PROJECT = my_project``
+This is your project's name and also the name of the executable that will contain your application. In our case, you will want to change this line to 
+
+        export APPLICATION = my_project
+
+Next, you will find the line
 	
 	export BOARD = native
 
-The board for which you want to compile my_project. ``native`` means that my_project will be compiled to run on your desktop PC.
+This specifies the board for which you want to compile my_project. ``native`` means that my_project will be compiled to run on your desktop PC.
 
 	# this has to be the absolute path of the RIOT-base dir
 	export RIOTBASE =$(CURDIR)/../../RIOT
