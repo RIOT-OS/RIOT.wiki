@@ -1,6 +1,3 @@
-Getting started with STM32F0/3/4discovery boards
-==============================================
-
 This is a short guide which will lead you through the first steps with STM32F0/3/4discovery boards from the very beginning to degugging an example project.
 The document describes development on a Ubuntu-PC.
 
