@@ -9,10 +9,12 @@ Of course the first thing you need is RIOT. Check out the wiki if you don't know
 
 Next, you will need a toolchain for ARM processors to compile, link, debug etc. your projects for the respecting platform/device (in this case STM32F0/3/4discovery boards). Some possible toolchains are listed in the wiki entry: [Family: ARM](https://github.com/RIOT-OS/RIOT/wiki/Family%3A-ARM). However, in my case the *gcc-arm-embedded* toolchain worked without any problems. You have to add the directory with executables to your PATH variable. For the *gcc-arm-embedded* example this should look like this:
 
-`export PATH="/home/*path_to_file*/gcc-arm-none-eabi-4_8-2014q1/bin:  
-/home/*path_to_file*/gcc-arm-none-eabi-4_8-2014q1/arm-none-eabi/bin:${PATH}"`
+```sh
+export PATH=/home/*path_to_file*/gcc-arm-none-eabi-4_8-2014q1/bin:$PATH
+export PATH=/home/*path_to_file*/gcc-arm-none-eabi-4_8-2014q1/arm-none-eabi/bin:$PATH
+```
 
-It's safer to add the directory at the beginning of the PATH variable so the operationg system won't find another preinstalled version of gcc at first and uses this. You can check if that worked with:
+It's safer to add the directory at the beginning of the PATH variable so the operating system won't find another preinstalled version of GCC at first and uses this. You can check if that worked with:
 
 `echo $PATH`
 
@@ -64,22 +66,23 @@ Some might like to add the *pyterm* tool to the PATH for faster access, but that
 
 ## Debugging program
 
-To check some debugging, functions it could be helpful to generate your own example project (for example by copy-pasting the *hello-world* example) and write a little test script in the *main.c*. Compiling and flashing must be done again for the new project. Don't forget to change the `PROJECT` or `APPLICATION` variable in the makefile to your own project name if you created a new folder in the *examples* directory! So, for the debugging test I wrote:
+To check some debugging, functions it could be helpful to generate your own example project (for example by copy-pasting the *hello-world* example) and write a little test script in the *main.c*. Compiling and flashing must be done again for the new project. Don't forget to change the `APPLICATION` variable in the makefile to your own project name if you created a new folder in the *examples* directory! So, for the debugging test I wrote:
 
 ```C
 int i;
-while(1){
-	for(i=0; i < 100; i++) {
-		printf("%d\n", i);
-		if (i == 100)
-			i = 0;
-	}
+while (1) {
+    for (i = 0; i < 100; i++) {
+        printf("%d\n", i);
+        if (i == 100) {
+            i = 0;
+        }
+    }
 }
 ```
 
 Now that all above steps are done, you can start the *st-util* tool with:
 
-`sudo st-util`.
+`sudo st-util`
 
 This should automatically connect to your device and start a GDB-Server listening at port `:4242`. In another terminal you start the GDB with:
 
