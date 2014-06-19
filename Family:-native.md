@@ -84,7 +84,7 @@ Install required packages (you will probably have to answer some questions regar
 To install all required packages and make your user a sudoer (for tapsetup.sh) run (as root):
 ```
 apt-get install build-essential pkg-config valgrind sudo bridge-utils
-usermod -a -G sudo <your account>
+usermod -a -G sudo `whoami`
 ```
 
 ### amd64
