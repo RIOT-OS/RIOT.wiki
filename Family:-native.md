@@ -79,6 +79,24 @@ Include = /etc/pacman.d/mirrorlist
 Install required packages (you will probably have to answer some questions regarding conflict resolution):
 `pacman -S gcc-multilib valgrind-multilib`
 
+
+## Debian 7.5 Stable
+To install all required packages and make your user a sudoer (for tapsetup.sh) run (as root):
+```
+apt-get install build-essential pkg-config valgrind sudo bridge-utils
+usermod -a -G sudo <your account>
+```
+
+### amd64
+When you're running a 64 bit Debian, you will additionally need to add support for 32 bit:
+```
+dpkg --add-architecture i386
+apt-get update
+apt-get install libc6-dev-i386 libc6-dbg:i386
+```
+
+
+
 ## Ubuntu 13.10 Saucy Salamander
 ### Valgrind troubleshooting
 You may encounter the following error message, even though ``libc6-dbg`` is installed:
