@@ -21,22 +21,22 @@ The following table lists the platforms currently supported by RIOT:
 | [mbed_lpc1768](https://github.com/RIOT-OS/RIOT/wiki/Board:-mbed_lpc1768) | embed | LPC1768 | ethernet (on die) | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | partly supported |
 | HiKoB Fox | HiKoB | STM32F103RE | Atmel AT86RF231 | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | partly supported |
 | [IoT-LAB M3 node (FIT)](https://github.com/RIOT-OS/RIOT/wiki/Board:-IoT-LAB_M3) | HiKoB | STM32F103RE | Atmel AT86RF231 | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | partly supported |
+| [arduino-due](https://github.com/RIOT-OS/RIOT/wiki/Board:-Arduino-Due) | Arduino | SAM3X8E | n/a | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Atmel | basic support |
+| [UDOO](https://github.com/RIOT-OS/RIOT/wiki/Board:-UDOO) | UDOO | SAM3X8E | n/a | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Atmel | basic support |
 
 Addionaly there are a number of platforms for which support is planned or currently in progress:
 
 | Board | Supplier | MCU (cpu) | Radio | Family | Vendor | Status |
 |-------|----------|-----------|-------|--------|--------|--------|
-| [galileo](https://github.com/RIOT-OS/RIOT/wiki/Board:-Intel-Galileo) | intel | quark | IEEE 802.3 | x86 | Intel | in progress |
+| [galileo](https://github.com/RIOT-OS/RIOT/wiki/Board:-Intel-Galileo) | intel | quark | IEEE 802.3 | x86 | Intel | on ice |
 | betty | various suppliers | LPC2220 | cc1100 | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | planned |
 ||
-| [stm32f0discovery](https://github.com/RIOT-OS/RIOT/wiki/Board:-STM32F0discovery) | STM | STM32F051R8 | n/a | [ARM Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | in progress |
+| [stm32f0discovery](https://github.com/RIOT-OS/RIOT/wiki/Board:-STM32F0discovery) | STM | STM32F051R8 | n/a | [ARM Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | PR ready |
 ||
 | [stm32f3discovery](https://github.com/RIOT-OS/RIOT/wiki/Board:-STM32F3discovery) | STM | STM32F303VC | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | in progress |
-| [stm32f4discovery](https://github.com/RIOT-OS/RIOT/wiki/Board:-STM32F4discovery) | STM | STM32F407VG | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | in progress |
+| [stm32f4discovery](https://github.com/RIOT-OS/RIOT/wiki/Board:-STM32F4discovery) | STM | STM32F407VG | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | PR ready |
 | f4vil | FU Berlin | STM32F415RG | ? | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | in progress |
 ||
-| [arduino-due](https://github.com/RIOT-OS/RIOT/wiki/Board:-Arduino-Due) | Arduino | SAM3X8E | n/a | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Atmel | partly supported (see PRs) |
-| [UDOO](https://github.com/RIOT-OS/RIOT/wiki/Board:-UDOO) | UDOO | SAM3X8E | n/a | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Atmel | partly supported (see PRs) |
 | [XMC2Go](https://github.com/RIOT-OS/RIOT/wiki/Board:-XMC2Go) | Infineon | xmc1100-64 | n/a | [ARM Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Infineon | in progress |
 | [Teensy 3.1](http://www.pjrc.com/teensy/teensy31.html) | PJRC | MK20DX256VLH7 | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Freescale | in progress |
 
