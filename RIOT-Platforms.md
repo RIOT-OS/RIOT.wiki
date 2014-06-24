@@ -32,7 +32,6 @@ Addionaly there are a number of platforms for which support is planned or curren
 | betty | various suppliers | LPC2220 | cc1100 | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | planned |
 ||
 | [stm32f0discovery](https://github.com/RIOT-OS/RIOT/wiki/Board:-STM32F0discovery) | STM | STM32F051R8 | n/a | [ARM Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | PR ready |
-||
 | [stm32f3discovery](https://github.com/RIOT-OS/RIOT/wiki/Board:-STM32F3discovery) | STM | STM32F303VC | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | in progress |
 | [stm32f4discovery](https://github.com/RIOT-OS/RIOT/wiki/Board:-STM32F4discovery) | STM | STM32F407VG | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | PR ready |
 | f4vil | FU Berlin | STM32F415RG | ? | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | in progress |
