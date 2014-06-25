@@ -30,6 +30,10 @@ The board does however not provide any radio capabilities, radio devices have to
 | Programming Manual | [Programming Manual](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/programming_manual/DM00046982.pdf) |
 | Board Manual	| [Board Manual](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/DM00063382.pdf)|
 
+### RIOT static pin mapping
+
+please refer to [this](https://docs.google.com/spreadsheets/d/1gnxsux5WpFrn-33Ivb9nGgTBqooqgDYxRkhZms-cvsc/edit?usp=sharing) document for the pin mapping as implemenented in `boards/stm32f3discovery/include/periph_conf.h`
+
 ### User Interface
 
 2 Buttons:
