@@ -26,6 +26,10 @@
 | Programming Manual | [Programming Manual](http://www.st.com/web/en/resource/technical/document/programming_manual/DM00051352.pdf) |
 | Board Manual	| [Board Manual](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/DM00050135.pdf)|
 
+### Pin mapping in RIOT
+
+Please refer to [this document](https://docs.google.com/spreadsheets/d/1CtaWwjzOiev63Du2gwFeeD0_uFtVtL5Id-AD_w9p9jQ/edit?usp=sharing) for RIOTs static pin mapping chosen for this board. This mapping is completely arbitrary, it can be adjusted in `boards/stm32f0discovery/include/periph_conf.h`
+
 ### User Interface
 
 2 Buttons:
