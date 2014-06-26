@@ -128,6 +128,7 @@ The STM32F3discovery board includes an on-board ST-LINK V2 programmer. To progra
 3. Build the st-flash tool
 
 ``` 
+# ./autogen
 # ./configure 
 # make
 ```
