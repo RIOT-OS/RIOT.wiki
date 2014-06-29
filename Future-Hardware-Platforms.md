@@ -27,6 +27,20 @@ This page should be a starting point for a discussion on: "What's the next prima
 
 # candidates for RIOT
 
+## STM32L053
+   * ARM M0+ Core
+   * very low power platform (several power-states)
+   * brand new
+   * cheap
+   * no radio, but 2 SPI interface for connecting transceivers
+
+## Microchip MRF24J40MA 
+   * 802.15.4 module
+   * certified module - could be used worldwide
+   * easy to integrate into a hardware-design
+   * cheap, less than 15 Euro 
+   * SPI interface
+
 ## Zolertia Z1
    * [shop](http://webshop.zolertia.com/product_info.php/cPath/23/products_id/32)
    * "well-known" architecture, since it's some kind of "TelosB/SkyMote on steroids"
