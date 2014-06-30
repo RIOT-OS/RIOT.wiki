@@ -27,9 +27,10 @@ This page should be a starting point for a discussion on: "What's the next prima
 
 # candidates for RIOT
 
-## STM32L053
+## STM32L053 Nucleo
    * ARM M0+ Core
-   * very low power platform (several power-states)
+   * STM32L053R8T6 CPU from ST-Microelectronics
+   * lowest power platform (several more power-states)
    * brand new
    * cheap
    * no radio, but 2 SPI interface for connecting transceivers
