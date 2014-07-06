@@ -14,7 +14,7 @@ Things to do first:
 * know the name of your board and CPU (e.g. arduino-due/sam3x8e or msba2/lpc2387)
 * **know your silicon** (get all documentation available)
 * check you have the right toolchain
-* get header files for CPU register definitions (you don't want do define them by hand)
+* get header files for CPU register definitions (you don't want to define them by hand)
 * get the memory mapping, start addresses and sizes of flash and RAM memory
 * how to get your binary on the device
 * how to interact with the device (which `/dev/tty*` port)
