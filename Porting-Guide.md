@@ -1,4 +1,3 @@
-
 # Howto port RIOT to a new target
 
 This page will give you an overview on how to proceed if you want port RIOT to 
@@ -12,7 +11,7 @@ the 'newlib'. In case some other (or none at all) C standard library is used,
 the part describing the system calls is to be adapted accordingly.
 
 Things to do first:
-* know the name your board and CPU (e.g. arduino-due/sam3x8e or msba2/lpc2387)
+* know the name of your board and CPU (e.g. arduino-due/sam3x8e or msba2/lpc2387)
 * **know your silicon** (get all documentation available)
 * check you have the right toolchain
 * get header files for CPU register definitions (you don't want do define them by hand)
