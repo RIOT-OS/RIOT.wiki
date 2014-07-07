@@ -5,14 +5,14 @@ This is done in two steps:
 1. invert RTS pin (done by ft232r_prog (Linux) or mProg (Windows)
 2. erase first block of the ROM to prevent the MSBA2 from booting 
 
-## Linux: [ft232r_prog](http://rtr.ca/ft232r/)
+### Linux: [ft232r_prog](http://rtr.ca/ft232r/)
 1. Connect MSBA2 to your machine
 1. Check for pin state: `ft232r_prog --dump`
     1. if `rts_inverted = 1` you need to invert this pin (set to 0)
     1. run `ft232r_prog --invert_rts` to invert this pin
     1. check for pin state: `ft232r_prog --dump`
 
-## Windows: [mProg](http://www.ftdichip.com/Support/Utilities.htm)
+### Windows: [mProg](http://www.ftdichip.com/Support/Utilities.htm)
 First step to reprogram the FTDI232R:
  * Tools->Read and parse
  * File->Save As bla.ept 
