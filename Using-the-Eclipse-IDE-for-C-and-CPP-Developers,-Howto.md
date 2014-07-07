@@ -11,7 +11,7 @@ Before we start it is assumed that:
 
 ###### Please note: 
 We use the `default` project for this tutorial, which **requires** to have at least **one `tap` device / interface** available.
-(using linux, type `sh ./cpu/native/tapsetup.sh create 1` to create one tap device `tap0`)
+(using linux, type `sh ./RIOT/cpu/native/tapsetup.sh create 1` to create one tap device `tap0`)
 
 ### Setup the eclipse IDE for RIOT development
 1. Start the eclipse IDE and switch to the workbench
