@@ -1,6 +1,6 @@
 ## Overview
 
-See [[Getting started with STM32F[0|3|4]discovery boards]] for a quick getting started guide.
+See [[Getting-started-with-STM32F%5B0%7C3%7C4%5Ddiscovery-boards]] for a quick getting started guide.
 
 ## Hardware
 
