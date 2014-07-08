@@ -96,7 +96,7 @@ Then we open the **`terminal.sh`** file and add:
 #!/bin/bash
 TOOLPARAMETER="pseudoterm $1"
 TOOLDIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
-xterm -e "$TOOLDIR/$TOOLPARAMETER"
+xterm -e "sudo $TOOLDIR/$TOOLPARAMETER"
 ```
 Back to eclipse, we click on **Run→External Tools→External Tools Configurations...**
 ###### Flashing:
