@@ -125,7 +125,7 @@ Now we go to **Run→External Tools→Organize Favorites...**, select our create
 1. as device path, e.g. **`/dev/ttyUSB0`** 
 1. as the codeimage to flash, e.g. **`${workspace_loc:/RIOT}/examples/hello-world/bin/msba2/hello-world.hex`** 
 
-**Run→External Tools→terminal_msba2** will open an xterm connecting the **`msba2`** using ist **Arguments:**
+**Run→External Tools→terminal_msba2** will open an xterm connecting the **`msba2`** using its **Arguments:**
 
 1. as device path, e.g. **`/dev/ttyUSB0`** 
 
