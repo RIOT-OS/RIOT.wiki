@@ -1,6 +1,6 @@
 ## Overview
 
-See (this link)[https://github.com/RIOT-OS/RIOT/wiki/Getting-started-with-STM32F%5B0%7C3%7C4%5Ddiscovery-boards] for a quick getting started guide.
+See [this link](https://github.com/RIOT-OS/RIOT/wiki/Getting-started-with-STM32F%5B0%7C3%7C4%5Ddiscovery-boards) for a quick getting started guide.
 
 ## Hardware
 
