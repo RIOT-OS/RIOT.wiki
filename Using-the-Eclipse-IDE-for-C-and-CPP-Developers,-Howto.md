@@ -139,13 +139,13 @@ Now we can:
   * e.g. **`native`** 
 1. compile the desired project hitting **Project→Build All**
 1. for **`native`**:
-  * setup the **C/C++ application:** path (5.3)
+  * setup the **C/C++ application:** path (cf. [5.3](#5-setting-rundebug-parameters-for-our-specific-project-native))
   * **Run** the compiled code
   * **Debug** the compiled code
 1. for **`msba2`**:
   * setup the flashing and the communication **Arguments:**
-    * e.g. **`/dev/ttyUSB0`** for the connected device (Flashing: 6.3 and Communicating: 6.3)
-    * e.g. **`${workspace_loc:/RIOT}/examples/hello-world/bin/msba2/hello-world.hex`** (Flashing: 6.4)
+    * e.g. **`/dev/ttyUSB0`** for the connected device (cf. [Flashing: 6.3](#flashing) and [Communicating: 6.3](#communicating))
+    * e.g. **`${workspace_loc:/RIOT}/examples/hello-world/bin/msba2/hello-world.hex`** (cf. [Flashing: 6.4](#flashing))
   * flash the **`msba2`** using **Run→External Tools→flash_msba2**
   * communicate with the **`msba2`** using **Run→External Tools→terminal_msba2**
 
