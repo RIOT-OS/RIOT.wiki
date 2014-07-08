@@ -66,7 +66,7 @@ After setting the project properties we build the set project by clicking **Proj
 1. We click on **Run→Run Configurations...** which opens the **Run Configurations** window
 1. There we add a **new launch configuration** (if not already present)
 1. Now we adjust the **C/C++ application:** path to the just now built executable relative from the RIOT main folder, 
-  * i.e. **`examples/default/bin/native/hello-world.elf`**
+  * i.e. **`examples/hello-world/bin/native/hello-world.elf`**
 1. We hit the **Apply** button and if everything went right,
 1. hitting the **Run** button executes our built project 
 
