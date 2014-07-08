@@ -39,4 +39,8 @@ RIOTs Makefile carries out a two step process for flashing the Arduino Due:
 
 1. the (serial) programming port is programmed to run at 1200bps. This will trigger the on-board ATMega to reset the SAM3X and boot it to the internal serial flash bootloader
 
-2. we use the open bossac tool to write the new code into the SAM3X's flash
+2. we use the open `bossac` tool to write the new code into the SAM3X's flash
+
+NOTES:
+* if `bossac` fails to flash your Arduino Due and emits an error like 'Auto scan for device failed' or 'No device found on _[serial port designation]_ ', try to press the ERASE button of your Arduino Due before trying again to flash up RIOT.
+* once the flashing process of your Due is done, you have to press the RESET button to actually start RIOT.
