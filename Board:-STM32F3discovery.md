@@ -4,6 +4,7 @@ The STM32F3-discovery is cheap evaluation board designed by ST for pushing the S
 
 The board does however not provide any radio capabilities, radio devices have to be connected externally via I2C, SPI, UART or similar.
 
+See [this page](https://github.com/RIOT-OS/RIOT/wiki/Getting-started-with-STM32F%5B0%7C3%7C4%5Ddiscovery-boards) for a quick getting started guide.
 
 ## Hardware
 
