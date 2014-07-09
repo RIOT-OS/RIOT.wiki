@@ -165,7 +165,7 @@ Path askpass /usr/bin/ssh-askpass
 1. In the new window we create a new configuration using a speaking **Name:** (e.g. `Stop STM32`)
 1. We fill **Location:** with **`/usr/bin/sudo`**
 1. Then we can execute the next command as sudo user and so we fill **Arguments** with 
-   * **`-A pkill python`** 
+   * **`-A pkill python`** (Please note that this will also kill all process that use python)
 1. We can also disable the checkbox **`Build before launch`** in the **Build** tab
 1. We **Apply** the changes and **Close** the window 
 
