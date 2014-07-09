@@ -217,16 +217,15 @@ Now we can:
     * e.g. **`${workspace_loc:/RIOT}/examples/hello-world/bin/msba2/hello-world.hex`** (cf. [Flashing: 6.4](#flashing))
   * flash the codeimage on the **`msba2`** using **Run→External Tools→flash_msba2**
   * communicate with the **`msba2`** using **Run→External Tools→terminal_msba2**
-1. specific to **`stm32f4discovery`**:
-  **Run**
-  * flash the codeimage on the **`stm32f4discovery`** using **Run→External Tools→STM32-Flash**
-  * **Run** the compiled code
-  * stop running using **Run→External Tools→Stop STM32** (You can also click on the red square but note that it can generate conflicts)
-1. specific to **`stm32f4discovery`**:
-  **Debug**
-  * flash the codeimage on the **`stm32f4discovery`** using **Run→External Tools→STM32-Flash**
-  * to avoid some conflicts, we advise to stop the past initialization of some debuggers using **Run→External Tools→Clean STM32-Debug**
-  * initialize the debugger using **Run→External Tools→Init STM32-Debug**
-  * **Debug** the compiled code using **Run→Debug History→STM32-Debug** (sometimes we need to launch it a few  times to make it run)
+1. specific to **`stm32f4discovery`**:  
+  * **Run**
+    * flash the codeimage on the **`stm32f4discovery`** using **Run→External Tools→STM32-Flash**
+    * **Run** the compiled code
+    * stop running using **Run→External Tools→Stop STM32** (You can also click on the red square but note that it can generate conflicts)
+  * **Debug**
+    * flash the codeimage on the **`stm32f4discovery`** using **Run→External Tools→STM32-Flash**
+    * to avoid some conflicts, we advise to stop the past initialization of some debuggers using **Run→External Tools→Clean STM32-Debug**
+    * initialize the debugger using **Run→External Tools→Init STM32-Debug**
+    * **Debug** the compiled code using **Run→Debug History→STM32-Debug** (sometimes we need to launch it a few  times to make it run)
 
 ##### This howto ends here for now. I hope it was somehow helpful. So, Happy RIOT-ing!
