@@ -1,6 +1,6 @@
 This brief howto is meant as a quick guidance to start developing using RIOT-OS and eclipse.
 It should give at least a hint how to start developing with eclipse.
-Right now this howto is focused on the **`native`** and the **`msba2`** board.
+Right now this howto is focused on the **`native`**, the **`msba2`** board and the **`stm32f4discovery`** board.
 
 ## Prerequisites
 Before we start it is assumed that:
@@ -73,7 +73,7 @@ After setting the project properties we hit **Project→Build All** to build the
 
 _Repeat the setup for **Debug Configurations** if not applied automatically by Eclipse, to enable debugging._
 
-### 6. Setting flashing/communicating parameters for our specific project (msba2)
+### 6.1 Setting flashing/communicating parameters for our specific project (msba2)
 Flashing and connecting with the **`msba2`** requires to build the **`./RIOT/boards/msba2-common/tools`**.
 So we fire up a terminal, switch to the **`./tools`** folder and execute **`make`** compiling two executables in **`./tools/bin`**
 
@@ -110,7 +110,6 @@ Now back to eclipse, we click on **Run→External Tools→External Tools Configu
   * e.g. **`${workspace_loc:/RIOT}/examples/hello-world/bin/msba2/hello-world.hex`**
 1. We **Apply** the changes and **Close** the window
 
-
 ###### Communicating:
 1. we create a further configuration for communication using a speaking **Name:** (e.g. `terminal_msba2`)
 1. We click on **Browse File System...** for the **Location:** and select the **`terminal.sh`** script
@@ -129,7 +128,76 @@ Now we go to **Run→External Tools→Organize Favorites...**, select our create
 
 1. as device path, e.g. **`/dev/ttyUSB0`** 
 
+### 6.2. Setting Run/Debug tools for our specific project (stm32f4discovery)
+We create two external tools in order to flash and to initialize the debugger on the board. If they are launched too many times it can sometimes generate conflicts, so we create two tools to clean them. 
 
+#####Notes: 
+Some tools need you to be sudo user so Eclipse asks you for your password. To handle this, we need to create/update this file: **`/etc/sudo.conf`**
+```sh
+# Path to askpass helper program 
+Path askpass /usr/bin/ssh-askpass
+```
+( For all next commands details, please read firstly this page [Getting started with STM32F[0|3|4]discovery boards](https://github.com/RIOT-OS/RIOT/wiki/Getting-started-with-STM32F%5B0%7C3%7C4%5Ddiscovery-boards/) )
+
+#### 1) Run settings
+
+###### 1) Flashing:
+1. Now back to Eclipse, we click on **Run→External Tools→External Tools Configurations...**
+1. In the new window we create a new configuration for flashing using a speaking **Name:** (e.g. `STM32-Flash`)
+1. We fill **Location:** with **`/usr/bin/sudo`**
+1. Then we can execute the next command as sudo user and so we fill **Arguments** with 
+   * **`-A st-flash write ${workspace_loc:/RIOT}/examples/hello-world/bin/stm32f4discovery/hello-world.hex 0x8000000`** 
+1. We can also disable the checkbox **`Build before launch`** in the **Build** tab
+1. We **Apply** the changes and **Close** the window
+
+###### 2) Run configurations:
+1. We click on **`Run Configurations`** in the **Run** tab
+1. In the new window we create a new configuration, **Name:** (e.g. `STM32`)
+1. We can enable the checkbox **`Disable auto build`** to avoid compiling each time we run 
+1. We fill **C/C++ Application:** with **`/usr/bin/sudo`**
+1. Then we can execute the next command as sudo user and so in the **Arguments** tab, we fill **`Program arguments`** with 
+   * **`-A ${workspace_loc:/RIOT}/dist/tools/pyterm/pyterm.py /dev/ttyUSB1`** 
+   * Please note that the serial number of **`ttyUSB*`** depends on your configuration 
+1. We **Apply** the changes and **Close** the window
+
+###### 3) Stop running:
+1. We create another tool in **`External Tools Configurations`**
+1. In the new window we create a new configuration using a speaking **Name:** (e.g. `Stop STM32`)
+1. We fill **Location:** with **`/usr/bin/sudo`**
+1. Then we can execute the next command as sudo user and so we fill **Arguments** with 
+   * **`-A pkill python`** 
+1. We can also disable the checkbox **`Build before launch`** in the **Build** tab
+1. We **Apply** the changes and **Close** the window 
+
+#### 2) Debug settings
+
+###### 1) Debug initializing:
+1. We create another tool in **`External Tools Configurations`**
+1. In the new window we create a new configuration using a speaking **Name:** (e.g. `Init STM32-Debug `)
+1. We fill **Location:**  with **`/usr/bin/sudo`**
+1. Then we can execute the next command as sudo user and so we fill **Arguments** with 
+   * **`-A st-util`** 
+1. We can also disable the checkbox **`Build before launch`** in the **Build** tab
+1. We **Apply** the changes and **Close** the window 
+
+###### 2) Debug configurations:
+1. We click on **`Debug Configurations`** in the **Run** tab
+1. In the new window we create a new **`GDB Hardware Debugging`** configuration, **Name:** (e.g. `STM32-Debug`)
+1. We can enable the checkbox **`Disable auto build`** to avoid compiling each time we run 
+1. We fill **C/C++ Application:** with **`${workspace_loc:/RIOT}/examples/hello-wolrd/bin/stm32f4discovery/hello-world.elf`**
+1. We provide to Eclipse our debugger in the **Debugger** tab:
+  * We fill **`GDB Command`** with the path of the ARM GDB e.g. `/home/user/Development/toolchains/gcc-arm-none-eabi-4_8-2014q1/bin/arm-none-eabi-gdb`
+  * We specify in **`Port number`** `4242` because the "Init STM32-Debug" tool  we created just before uses the port 4242 
+1. We **Apply** the changes and **Close** the window
+
+###### 3) Clean Debug:
+1. We create another tool in **`External Tools Configurations`**
+1. In the new window we create a new configuration using a speaking **Name:** (e.g. `Clean STM32-Debug`)
+1. We fill **Location:** with **`/usr/bin/sudo`**
+1. Then we can execute the next command as sudo user and so we fill **Arguments** with 
+   * **`-A pkill st-util`** 
+1. We can also disable the checkbox **`Build before launch`** in the **Build** tab
+1. We **Apply** the changes and **Close** the window 
 
 #### 7. Final words
 Now we can:
@@ -149,5 +217,16 @@ Now we can:
     * e.g. **`${workspace_loc:/RIOT}/examples/hello-world/bin/msba2/hello-world.hex`** (cf. [Flashing: 6.4](#flashing))
   * flash the codeimage on the **`msba2`** using **Run→External Tools→flash_msba2**
   * communicate with the **`msba2`** using **Run→External Tools→terminal_msba2**
+1. specific to **`stm32f4discovery`**:
+  **Run**
+  * flash the codeimage on the **`stm32f4discovery`** using **Run→External Tools→STM32-Flash**
+  * **Run** the compiled code
+  * stop running using **Run→External Tools→Stop STM32** (You can also click on the red square but note that it can generate conflicts)
+1. specific to **`stm32f4discovery`**:
+  **Debug**
+  * flash the codeimage on the **`stm32f4discovery`** using **Run→External Tools→STM32-Flash**
+  * to avoid some conflicts, we advise to stop the past initialization of some debuggers using **Run→External Tools→Clean STM32-Debug**
+  * initialize the debugger using **Run→External Tools→Init STM32-Debug**
+  * **Debug** the compiled code using **Run→Debug History→STM32-Debug** (sometimes we need to launch it a few  times to make it run)
 
-##### This litte howto ends here for now. I hope it was somehow helpful. So, Happy RIOT-ing!
+##### This howto ends here for now. I hope it was somehow helpful. So, Happy RIOT-ing!
