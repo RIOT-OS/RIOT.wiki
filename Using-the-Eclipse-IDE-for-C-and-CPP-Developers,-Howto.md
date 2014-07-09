@@ -33,7 +33,7 @@ Before we start it is assumed that:
 ### 3. Preparing ARM cross compilation
 1. Installing [GNU ARM eclipse Plug-ins](http://gnuarmeclipse.livius.net/blog/)
   1. We click on **Help→Install New Software**, which opens an **Install** window
-  1. In the **Work with:** field we type **`http://gnuarmeclipse.sourceforge.net/updates`** and click **Add...**
+  1. In the **Work with:** field we type **`http://gnuarmeclipse.sourceforge.net/updates`** and press enter
   1. We select **`GNU ARM C/C++ Cross Development Tools`** and click **Next >** presenting us the **Install details**
   1. After checking them we click **Next >**, presenting us the **Review Licenses** view
   1. To install the plug-ins we accept the **`Eclipse Foundation Software User Agreement`**(s) and click **Finish**
