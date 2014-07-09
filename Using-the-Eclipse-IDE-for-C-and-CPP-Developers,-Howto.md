@@ -6,7 +6,7 @@ Right now this howto is focused on the **`native`**, the **`msba2`** board and t
 Before we start it is assumed that:
  
 * the OS used for development is equipped with a working and somehow current GCC toolchain (**`native`**)
-* the OS used for development is equipped with the recommended or somehow current gcc-arm-none-eabi cross toolchain (**`msba2`**)
+* the OS used for development is equipped with the recommended or somehow current gcc-arm-none-eabi cross toolchain (**`msba2`** or **`stm32f4discovery`**)
 * the RIOT GIT-repository have been cloned, (head over to the [getting started guide](http://riot-os.org/doc/getting_started.html) if you're uncertain how to obtain the RIOT source)
 * and the [Eclipse IDE](http://www.eclipse.org/downloads/) for C/C++ Developers is installed/available
 
@@ -20,14 +20,14 @@ Before we start it is assumed that:
 1. The **Toolchain and indexer Settings** window shows up asking for the directory containing the source and the Makefile
 1.  we select the main directory of RIOT and choose:
   * for **`native`** the **Linux GCC**
-  * for **`msba2`** **\<none\>**
+  * for **`msba2`** or **`stm32f4discovery`** **\<none\>**
 1. finally we click on **Finish**
 
 ### 2. Preparing variables
 1. We select the RIOT project in the **Project explorer** and click the **Project→Properties** menu
 1. There we select **Build Variables** and click on **Add...** opening the **Define a New Variable** window
 1. Using a speaking **Variable Name:**, e.g. **`RIOT_PROJECT`**, we set the **Value:** to **`examples/hello-world`** 
-1. We create another variable, **`RIOT_BOARD`**, with **`msba2`** **OR** **`native`** as value (i.e. the actual used board for development)
+1. We create another variable, **`RIOT_BOARD`**, with **`msba2`** **OR** **`stm32f4discovery`** **OR** **`native`** as value (i.e. the actual used board for development)
 1. We **Apply** the changes and click **OK**
 
 ### 3. Preparing ARM cross compilation
@@ -53,7 +53,7 @@ Before we start it is assumed that:
 1. In the presented **Properties for RIOT** window select **C/C++ Build** 
 1. we uncheck **Use default build command**,
 1. and add the previously specified **`RIOT_BOARD`** variable to our build 
-  * e.g. **`${cross_make}  BOARD=${RIOT_BOARD}`** (for **`msba2`** and further ARM boards)
+  * e.g. **`${cross_make}  BOARD=${RIOT_BOARD}`** (for **`msba2`** or **`stm32f4discovery`** and further ARM boards)
   * e.g. **`make  BOARD=${RIOT_BOARD}`** (for **`native`**)
 1. Then we add the project path to the **Build Location** using the **`RIOT_PROJECT`** variable 
   * e.g. **`${workspace_loc:/RIOT}/${RIOT_PROJECT}`**
