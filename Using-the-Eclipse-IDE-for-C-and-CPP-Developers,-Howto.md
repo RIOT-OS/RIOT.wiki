@@ -43,6 +43,7 @@ Before we start it is assumed that:
   1. In the new **Properties for RIOT** window we select **Tool Chain Editor**
   1. There we uncheck the **Display compatible toolchains only**
   1. and select the **Cross ARM GCC** from the **Current toolchain:** dropdown menu
+    * _Please restart eclipse, if **Cross ARM GCC** is not available_
   1. We click on **Settings** and set the **Global path** to the **`bin`** folder of the toolchain
     * e.g. `/home/user/Development/toolchains/gcc-arm-none-eabi-4_8-2014q1/bin`
   1. Then we **Apply** the changes and click **OK**
