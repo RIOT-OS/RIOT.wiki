@@ -55,14 +55,14 @@ xPSR: 0x01000000 pc: 0x08000234 msp: 0x20003000
 ```
 Now you can switch to the second terminal and call `arm-none-eabi-gdb` like this (again assuming that the working directory is your application directory):
 ```
-[user@host default]$ arm-none-eabi-gdb bin/iot-lab_M3/default.el
+[user@host default]$ arm-none-eabi-gdb bin/iot-lab_M3/default.elf
 GNU gdb (GDB) 7.7.1
 ...
 Type "apropos word" to search for commands related to "word"...
-bin/iot-lab_M3/default.el: No such file or directory.
+Reading symbols from bin/iot-lab_M3/default.elf...done.
 (gdb) target remote localhost:3333
 Remote debugging using localhost:3333
-0x08000234 in ?? ()
+...
 (gdb) monitor reset halt
 JTAG tap: stm32f1x.cpu tap/device found: 0x3ba00477 (mfg: 0x23b, part: 0xba00, ver: 0x3)
 JTAG tap: stm32f1x.bs tap/device found: 0x06414041 (mfg: 0x020, part: 0x6414, ver: 0x0)
@@ -70,8 +70,11 @@ target state: halted
 target halted due to debug-request, current mode: Thread 
 xPSR: 0x01000000 pc: 0x08000234 msp: 0x20003000
 (gdb) load
-No executable file specified.
-Use the "file" or "exec-file" command.
+Loading section .text, size 0xbb58 lma 0x8000000
+Loading section .ARM.exidx, size 0x8 lma 0x800bb58
+Loading section .relocate, size 0x914 lma 0x800bb60
+Start address 0x8000000, load size 50292
+Transfer rate: 19 KB/sec, 10058 bytes/write.
 (gdb) continue
 Continuing.
 ```
