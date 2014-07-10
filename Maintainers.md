@@ -3,63 +3,60 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 **Note:** A developer might maintain more than one module and an issue might affect more than one module.
 
 ## Hardware Modules
-
 ### MSP430
-Kévin Roussel (@rousselk)
-Oleg Hahm (@OlegHahm)
+* Kévin Roussel ([[https://github.com/rousselk]])
+* Oleg Hahm ([[https://github.com/OlegHahm]])
 
 ### ARM7
-Kaspar Schleiser (@kaspar030)
-Stefan Pfeiffer (@stefanpfeiffer)
+* Kaspar Schleiser ([[https://github.com/kaspar030]])
+* Stefan Pfeiffer ([[https://github.com/stefanpfeiffer]])
 
 ### ARM Cortex-M[034]
-Hauke Petersen (@haukepetersen)
-Thomas Eichinger (@thomaseichinger)
+* Hauke Petersen ([[https://github.com/haukepetersen]])
+* Thomas Eichinger ([[https://github.com/thomaseichinger]])
 
 ### Native
-Ludwig Ortmann (@LudwigOrtmann)
+* Ludwig Ortmann ([[https://github.com/LudwigOrtmann]])
 
 ### Radio Drivers
-Alaeddine Weslati (@alaeddineweslati)
-Thomas Eichinger (@thomaseichinger)
+* Thomas Eichinger ([[https://github.com/thomaseichinger]])
+* Alaeddine Weslati ([[https://github.com/alaeddineweslati]])
 
 ### Other Drivers
-Hauke Petersen (@haukepetersen)
-Stefan Pfeiffer (@stefanpfeiffer)
+* Hauke Petersen ([[https://github.com/haukepetersen]])
+* Stefan Pfeiffer ([[https://github.com/stefanpfeiffer]])
 
 ## Kernel and system libraries
-
 ### Kernel (core)
-Kaspar Schleiser (@kaspar030)
-René Kijewski (@kijewski)
+* Kaspar Schleiser ([[https://github.com/kaspar030]])
+* René Kijewski ([[https://github.com/kijewski]])
 
 ### Network Stack
-
 #### 6LoWPAN
-Martine Lenders (@authmillenon)
+* Martine Lenders ([[https://github.com/authmillenon]])
 
 #### CCNlite
-Christian Mehlis (@mehlis)
+* Christian Mehlis ([[https://github.com/mehlis]])
 
 #### OpenWSN
-Thomas Eichinger (@thomaseichinger)
+* Thomas Eichinger ([[https://github.com/thomaseichinger]])
 
 #### Transport Layer
-Oleg Hahm (@OlegHahm)
+* Oleg Hahm ([[https://github.com/OlegHahm]])
 
 #### RPL
-Emmanuel Baccelli (@emmanuelsearch)
+* Emmanuel Baccelli ([[https://github.com/emmanuelsearch]])
 
 #### CoAP
-Martine Lenders (@authmillenon)
+* Martine Lenders ([[https://github.com/authmillenon]])
 
 ### POSIX Layer
-René Kijewski (@kijewski)
-Martin Landsmann (@BytesGalore)
+* René Kijewski ([[https://github.com/kijewski]])
+* Martin Landsmann ([[https://github.com/BytesGalore]])
 
 ### Other Libraries
-Christian Mehlis (@mehlis)
+* Christian Mehlis ([[https://github.com/mehlis]])
 
 ### Build system
-Ludwig Ortmann (@ludwigortmann)
-René Kijewski (@kijewski)
+* Ludwig Ortmann ([[https://github.com/ludwigortmann]])
+* René Kijewski ([[https://github.com/kijewski]])
