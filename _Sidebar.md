@@ -1,3 +1,5 @@
+[[Home]]
+
 ## Supported platforms
 
 * [[Family: ARM]]
