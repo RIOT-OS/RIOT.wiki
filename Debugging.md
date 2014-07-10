@@ -1,6 +1,6 @@
 ## Using gdb
 
-Some boards provide a JTAG interface, which makes it feasible to perform live debugging via gdb. These platforms usually provide an additional target in the Makefile system called `debug`, so that simply calling `make debug` should start a debugging session. Sometime this starts only a remote target to be used with gdb.
+Some boards provide a JTAG interface, which makes it feasible to perform live debugging via gdb. These platforms usually provide an additional target in the Makefile system called `debug`, so that simply calling `make debug` should start a debugging session. Sometime this starts only a remote target to be used with gdb as explained, for example, here for the [IoT-LAB_M3](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-IoT-LAB_M3#debugging).
 
 ## Using printf
 
