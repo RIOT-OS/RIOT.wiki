@@ -22,6 +22,10 @@ See [ARM Family](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM)
 Working:
 * [gcc-arm-embedded](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM#gcc-arm-embedded-toolchain)
 * [gcc-linaro](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM#linaro-toolchain)
+
+### Programming and Debugging
+
+In order to program (flash) and debug the node you need [OpenOCD](http://openocd.sourceforge.net/) and an ARM version of gdb (`arm-none-eabi-gdb`), which provided by most toolchains. Most Linux distributions provide also a package for OpenOCD. The required configuration files are provided by RIOT.
  
 ## Details
 The M3 Open Node can reset, debug and program the STM32 on JTAG through the FTDI4232H connected to the USB. This component allows also a UART link to the STM32. The Open Node connector gives access to 3 STM32/GPIO and the STM32/I2C. Two power lines are accessible on this connector:
@@ -30,3 +34,46 @@ The M3 Open Node can reset, debug and program the STM32 on JTAG through the FTDI
 
 The M3 Open Node can be used standalone without a gateway connected to the M3 Open node connector. The powering of the board is then assumed by a battery or by the USB connector  The choice of the power input is done electronically (power management).
 ![IoT-LAB_M3 architecture](https://devgrenoble.senslab.info/wp-content/uploads/2013/10/archiopenm3.png)
+
+## Debugging
+
+For debugging you need to open two terminals. In the first you simply have to call `make debug` - assuming that the current directory is your application directory. For example, it should look like this
+```
+[user@host RIOT]$ cd examples/default/
+[user@host default]$ BOARD=iot-lab_M3 make
+Building application default for iot-lab_M3 w/ MCU stm32f1.
+...
+[user@hostdefault]$ BOARD=iot-lab_M3 make debug
+.../RIOT/boards/iot-lab_M3/dist/debug.sh .../RIOT/examples/default/bin/iot-lab_M3/default.elf
+Open On-Chip Debugger 0.7.0 (2013-11-25-15:57)
+...
+Info : JTAG tap: stm32f1x.cpu tap/device found: 0x3ba00477 (mfg: 0x23b, part: 0xba00, ver: 0x3)
+Info : JTAG tap: stm32f1x.bs tap/device found: 0x06414041 (mfg: 0x020, part: 0x6414, ver: 0x0)
+target state: halted
+target halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08000234 msp: 0x20003000
+```
+Now you can switch to the second terminal and call `arm-none-eabi-gdb` like this (again assuming that the working directory is your application directory):
+```
+[user@host default]$ arm-none-eabi-gdb bin/iot-lab_M3/default.el
+GNU gdb (GDB) 7.7.1
+...
+Type "apropos word" to search for commands related to "word"...
+bin/iot-lab_M3/default.el: No such file or directory.
+(gdb) target remote localhost:3333
+Remote debugging using localhost:3333
+0x08000234 in ?? ()
+(gdb) monitor reset halt
+JTAG tap: stm32f1x.cpu tap/device found: 0x3ba00477 (mfg: 0x23b, part: 0xba00, ver: 0x3)
+JTAG tap: stm32f1x.bs tap/device found: 0x06414041 (mfg: 0x020, part: 0x6414, ver: 0x0)
+target state: halted
+target halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08000234 msp: 0x20003000
+(gdb) load
+No executable file specified.
+Use the "file" or "exec-file" command.
+(gdb) continue
+Continuing.
+```
+
+The node will reboot and you can continue to use `gdb` like you're used to.
