@@ -246,7 +246,7 @@ cmake -G "Ninja" -DCMAKE_TOOLCHAIN_FILE=stm32.cmake -DSEED=ZERO -DQUIET=ON -DARC
   * We run it then  **`./build.sh`**
 1. We compile the library: 
   * **`ninja install`**
-1. We edit a file that defines the `_kill_r` funciton, which is already defined by Relic:
+1. We edit a file that defines the `_kill_r` function, which is already defined by Relic:
   * **`gedit ../../../cpu/stm32f4/syscalls.c`** 
   * go to the line number `114` and comment the function
 1. We compile the riot outside:
