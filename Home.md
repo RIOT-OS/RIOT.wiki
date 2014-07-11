@@ -31,6 +31,7 @@ Clone your copy from Github:
 * [Fork A Repo](https://help.github.com/articles/fork-a-repo)
 * [Make A Pull Request](https://help.github.com/articles/using-pull-requests)
 * [[Git cheatsheet]]
+* Learn about the [[Labels]] we use in the issue tracker
 
 ## Further information
 
