@@ -8,7 +8,6 @@ Before we start it is assumed that:
   * the OS used for development is equipped with a working and somehow current GCC toolchain (native)
   * the OS used for development is equipped with the recommended or somehow current gcc-arm-none-eabi cross toolchain (stm32f4discovery)
   * the RIOT GIT-repository has been cloned, (head over to the getting started guide if you're uncertain how to obtain the RIOT source)
-  * the Relic library has been cloned via **`svn checkout http://relic-toolkit.googlecode.com/svn/trunk/ relic`**
 
 ###### Please note, for this tutorial:
   * we use the hello-world example
