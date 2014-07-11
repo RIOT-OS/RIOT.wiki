@@ -6,7 +6,7 @@ We use the following tools to organize ourselves:
 
 - Mailing Lists: [riot-devel](http://lists.riot-os.org/mailman/listinfo/devel) and [riot-users](http://lists.riot-os.org/mailman/listinfo/users)
 - Code hosting: http://www.github.com
-- Bug tracking: GitHub's issue tracker
+- Bug tracking: GitHub's issue tracker (notice our [[label guidelines|Labels]]
 - Reviewing and integrating code: GitHub's pull request system
 - Live chat: IRC channel #RIOT-OS on freenode.net
 - F2f meetings: We meet every Monday at 11:30am for updates on current development, urgent issues, and maintenance topics. Additionally, we organize bigger meetings to discuss the general direction of RIOT development, goals for the next release, and organizational topics. Scheduling these meetings and invitations are always published on the mailing lists. The meetings usually take place at the [Computer Science department of the Freie Universität Berlin](http://www.mi.fu-berlin.de/fb/impressum/index.html). For remote participation we use Skype. **Newcomers are always very welcome to participate.**
@@ -35,7 +35,7 @@ Documentation that releates directly to the code at hand like the HOWTO files th
 If you're not sure about the correct way to submit your writing, please ask on the mailing list or open an issue saying which documentation is missing. The other RIOTers will help you find the right format.
 
 ### issues
-If RIOT behaves oddly, please do not hesitate to [open an issue](https://github.com/RIOT-OS/RIOT/issues?state=open). Other RIOT developers will be happy to help figure out what the problem is and fix possible bugs. 
+If RIOT behaves oddly, please do not hesitate to [open an issue](https://github.com/RIOT-OS/RIOT/issues?state=open). Other RIOT developers will be happy to help figure out what the problem is and fix possible bugs. Please notice that we use a bunch of tags to label the issues. Their meanings are explained [[here|Labels]])
 
 ### contribute code
 If you think your work should be integrated in the main RIOT repository, take the following steps: (short version, a more detailed version is available [here](https://github.com/RIOT-OS/RIOT/wiki/Development-procedures))
@@ -45,7 +45,7 @@ If you think your work should be integrated in the main RIOT repository, take th
   2. Make commits
   3. make sure your code is in compliance with RIOTs [coding conventions](https://github.com/RIOT-OS/RIOT/wiki/Coding-conventions)
   1. Push this branch to your fork on GitHub
-  1. Do a [pull request](https://help.github.com/articles/using-pull-requests)
+  1. Do a [pull request](https://help.github.com/articles/using-pull-requests) (Use the [[labels|Labels]]
   1. Other RIOT members will provide feedback
   1. Address this feedback
   1. Your code is merged in RIOT master branch
