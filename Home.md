@@ -41,3 +41,8 @@ Clone your copy from Github:
 * [[Future-Hardware-Platforms]]
 * [Working with RIOT in the FIT IoT-Lab](https://github.com/iot-lab/iot-lab/wiki/Riot-support)
 * a short presentation of RIOT [[pdf](http://riot-os.org/files/RIOT.pdf)] [[pptx](http://riot-os.org/files/RIOT.pptx)]
+
+## Hardware dependent information
+
+ * [[Getting started with STM32F*discovery boards|https://github.com/RIOT-OS/RIOT/wiki/Getting-started-with-STM32F%5B0%7C3%7C4%5Ddiscovery-boards]]
+ * [How to Recover a unflashable MSB-A2](How-to-recover-an-unflashable-MSB-A2)
