@@ -41,21 +41,3 @@
    in a reasonable manner before merging.
 
 10. Closing an issue or pull request must always be accompanied by a comment indicating why it gets closed.
-
-### RIOT maintainers
-Current RIOT maintainers are:
-* Heiko Will
-* Thomas Hillebrandt
-* Kaspar Schleiser (https://github.com/kaspar030)
-* Stefan Pfeiffer (https://github.com/StefanPfeiffer)
-* Stephan Adler
-* Oleg Hahm (https://github.com/OlegHahm)
-* Martine Lenders (https://github.com/authmillenon)
-* Ludwig Ortmann (https://github.com/LudwigOrtmann)
-* Thomas Eichinger (https://github.com/ThomasEichinger)
-* Christian Mehlis (https://github.com/mehlis)
-* Alaeddine Weslati (https://github.com/AlaeddineWeslati)
-* Kévin Roussel (https://github.com/rousselk)
-* Hauke Petersen (https://github.com/HaukePetersen)
-* Martin Landsmann (https://github.com/BytesGalore)
-* René Kijewski (https://github.com/Kijewski)
