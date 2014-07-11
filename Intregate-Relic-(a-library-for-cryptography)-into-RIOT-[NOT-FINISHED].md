@@ -398,4 +398,4 @@ To check if Relic is really enable on the stm32f4discovery board, let's test it.
 ###### We get the expected result `Hello World!`, our program does not complain about the use of the Relic function so that confirms Relic has been well implemented in our RIOT project.
 
 
-**This tutorial ends here for now. I hope it was somehow helpful. You should be able to use any Relic functions in RIOT now ! **
+**This tutorial ends here for now. I hope it was somehow helpful. You should be able to use any Relic functions in RIOT now !**
