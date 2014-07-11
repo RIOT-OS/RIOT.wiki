@@ -25,6 +25,8 @@ Clone your copy from Github:
 * [[Using the Eclipse IDE for C and CPP|Using the Eclipse IDE for C and CPP Developers, Howto]]
 * [[External Libraries]]
 * [[Debugging]]
+* [[Howto: Create a VirtualBox Image for RIOT development]]
+* [[Porting Guide]]
 
 ### Work with Github
 
@@ -40,6 +42,8 @@ Clone your copy from Github:
 * [[RIOT-Platforms]]
 * [[Future-Hardware-Platforms]]
 * [Working with RIOT in the FIT IoT-Lab](https://github.com/iot-lab/iot-lab/wiki/Riot-support)
+* [[Things you should know about the CI]]
+* [[RIOT Vision]]
 * a short presentation of RIOT [[pdf](http://riot-os.org/files/RIOT.pdf)] [[pptx](http://riot-os.org/files/RIOT.pptx)]
 
 ## Hardware dependent information
