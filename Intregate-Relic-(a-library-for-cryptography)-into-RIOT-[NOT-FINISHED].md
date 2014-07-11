@@ -53,7 +53,7 @@ COMP="-g -m32" LINK="-m32" cmake -DARCH=X86 -DSEED=ZERO -DWORD=32 -DWITH="DV;MD;
 To check if Relic is really enable on native, let's test it. 
 
 1. First open the **`main.c`** file in our project
-2. Then we copy some code from relic, we open **`./relic/test/test_bn.c`** for example : 
+2. Then we copy some code from relic, we open **`./relic/test/test_bn.c`** for example (because 'BN 'is one of the building option we selected): 
   * We go to the line number ``352``, we select and copy the whole code of the subtraction function:
   ```c
   static int subtraction(void) {
@@ -162,6 +162,7 @@ To check if Relic is really enable on native, let's test it.
 
 1. We include the headers in our **`main.c`**:
 ```c
+#include <assert.h>
 #include "relic/relic.h"
 ```
 1. We integrate the function we copied (`subtraction()`) in our **`void main(void)`** function, with the "init function" (`core_init()`) of Relic functions:
@@ -242,19 +243,158 @@ export COMP="-g3 -std=gnu99 -Os -Wall -Wstrict-prototypes -mcpu=cortex-m4 -mfloa
 export LINK="-Wl,--gc-sections"
 cmake -G -DCMAKE_TOOLCHAIN_FILE=stm32.cmake -DSEED=ZERO -DQUIET=ON -DARCH="NONE" -DCHECK=OFF -DSTRIP=ON -DTESTS=1 -DBENCH=0 -DWORD=32 -DWITH="FP;EP;EC;DV;CP;MD;BN" -DFP_METHD="BASIC;COMBA;COMBA;QUICK;LOWER;BASIC" -DCMAKE_INSTALL_PREFIX:PATH=/**Your_own_path**/RIOT/examples/relic_project/bin/stm32f4discovery/usr/local ../relic
   ```
-   Please complete the beginning of the ``DCMAKE_INSTALL_PREFIX`` path with your own one and in the other parts where it is necessary. And note that we use only the ``"DV;MD;BN;CP"`` options, please read the [Build Options](https://code.google.com/p/relic-toolkit/wiki/BuildOptions) if you need some more. 
+   Please complete the beginning of the ``DCMAKE_INSTALL_PREFIX`` path with your own one and in the other parts where it is necessary. And note that we use only the ``"FP;EP;EC;DV;CP;MD;BN"`` options, please read the [Build Options](https://code.google.com/p/relic-toolkit/wiki/BuildOptions) if you need some more. 
   * We make this script executable with **`chmod +x build.sh`**
   * We run it then  **`./build.sh`**
 1. We compile the library: 
-  * **`make`**
-  * **`make install`**
-1. We compile the riot project outside:
+  * **`ninja install`**
+1. We edit a file that defines the `_kill_r` funciton, which is already defined by Relic:
+  * **`gedit ../../../cpu/stm32f4/syscalls.c`** 
+  * go to the line number `114` and comment the function
+1. We compile the riot outside:
   * **`cd ..`**
   * Before compiling, we need to edit the Makefile, to link our project with the Relic library, we add this at the end of the Makefile:
   ```Makefile
-  CFLAGS += -I**Your_own_path**/RIOT/examples/relic_project/bin/native/usr/local/include
-  LINKFLAGS += -L**Your_own_path**/RIOT/examples/relic_project/bin/native/usr/local/lib -lrelic_s
+  CFLAGS += -I**Your_own_path**/RIOT/examples/relic_project/bin/stm32f4discovery/usr/local/include
+  LINKFLAGS += -L**Your_own_path**/RIOT/examples/relic_project/bin/stm32f4discovery/usr/local/lib -lrelic_s
   ```
   Please do not forget to set your own path in the CFLAGS and the LINKFLAGS
 
-  * We can now compile our relic_project project: **`make`**
+  * We can now compile our relic_project project: **`make BOARD=stm32f4discovery`**
+
+## 2) Testing with some Relic functions
+
+To check if Relic is really enable on the stm32f4discovery board, let's test it. 
+
+1. First open the **`main.c`** file in our project
+2. Then we copy some code from relic, we open **`./relic/test/test_bn.c`** for example (because 'BN 'is one of the building option we selected) : 
+  * We go to the line number ``352``, we select and copy the whole code of the subtraction function:
+  ```c
+  static int subtraction(void) {
+	int code = STS_ERR;
+	int s;
+	bn_t a, b, c, d;
+
+	bn_null(a);
+	bn_null(b);
+	bn_null(c);
+	bn_null(d);
+
+	TRY {
+		bn_new(a);
+		bn_new(b);
+		bn_new(c);
+		bn_new(d);
+
+		TEST_BEGIN("subtraction is anti-commutative") {
+			bn_rand(a, BN_POS, BN_BITS);
+			bn_rand(b, BN_POS, BN_BITS);
+			bn_sub(c, a, b);
+			bn_sub(d, b, a);
+			TEST_ASSERT(bn_cmp_abs(c, d) == CMP_EQ, end);
+			if (!bn_is_zero(c)) {
+				s = bn_sign(d);
+				TEST_ASSERT(bn_sign(c) != s, end);
+			}
+		}
+		TEST_END;
+
+		TEST_BEGIN("subtraction has identity") {
+			bn_rand(a, BN_POS, BN_BITS);
+			bn_zero(c);
+			bn_sub(d, a, c);
+			TEST_ASSERT(bn_cmp(d, a) == CMP_EQ, end);
+		}
+		TEST_END;
+
+		TEST_BEGIN("subtraction has inverse") {
+			bn_rand(a, BN_POS, BN_BITS);
+			bn_sub(c, a, a);
+			TEST_ASSERT(bn_is_zero(c), end);
+		}
+		TEST_END;
+	}
+	CATCH_ANY {
+		ERROR(end);
+	}
+	code = STS_OK;
+  end:
+	bn_free(a);
+	bn_free(b);
+	bn_free(c);
+	bn_free(d);
+	return code;
+}
+  ``` 
+  * We paste it in our **`main.c`** file, outside the **`void main(void)`** function
+  * We now have to modify a little this function, we need to remove everything that is written in capital letters and change ``TEST_ASSERT`` in ``assert`` and remove the third argument ("end") of this function. Finally this is the code we get:
+  ```c
+  static int subtraction(void) {
+ int code = STS_ERR;
+ int s;
+ bn_t a, b, c, d;
+
+ bn_null(a);
+ bn_null(b);
+ bn_null(c);
+ bn_null(d);
+
+
+ bn_new(a);
+ bn_new(b);
+ bn_new(c);
+ bn_new(d);
+
+ bn_rand(a, BN_POS, BN_BITS);
+ bn_rand(b, BN_POS, BN_BITS);
+ bn_sub(c, a, b);
+ bn_sub(d, b, a);
+ assert(bn_cmp_abs(c, d) == CMP_EQ);
+ if (!bn_is_zero(c)) {
+    s = bn_sign(d);
+    assert(bn_sign(c) != s);
+ }
+ bn_rand(a, BN_POS, BN_BITS);
+ bn_zero(c);
+ bn_sub(d, a, c);
+ assert(bn_cmp(d, a) == CMP_EQ);
+
+ bn_rand(a, BN_POS, BN_BITS);
+ bn_sub(c, a, a);
+ assert(bn_is_zero(c));
+
+ code = STS_OK;
+
+ bn_free(a);
+ bn_free(b);
+ bn_free(c);
+ bn_free(d);
+ return code;
+ }
+  ``` 
+  Please note that I provide here the result code, but if you want to copy some other function of Relic you will have to do the modifications by your-self. 
+
+1. We include the headers in our **`main.c`**:
+```c
+#include <assert.h>
+#include "relic/relic.h"
+```
+1. We integrate the function we copied (`subtraction()`) in our **`void main(void)`** function, with the "init function" (`core_init()`) of Relic functions:
+```c
+  int main(void)
+  {      
+      core_init();
+      subtraction();
+      puts("Hello World!");
+      return 0;
+  }
+```
+1. We can now compile our project again with some code implemented inside: 
+  * **`make BOARD=stm32f4discovery`**
+1. Finally we run our project:
+  * **`sudo st-flash write bin/stm32f4discovery/hello-world.hex 0x8000000`** to flash it on the stm32 board
+  * **`sudo ../../dist/tools/pyterm/pyterm.py /dev/ttyUSB0
+`**
+  * we press the black button on the board to launch our program
+
+###### We get the expected result `Hello World!`, our program does not complain about the use of the Relic function so that confirms Relic has been well implemented in our RIOT project. 
