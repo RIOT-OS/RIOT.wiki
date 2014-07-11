@@ -230,7 +230,7 @@ Please integrate on the native before, it eases to understand because it is a bi
   SET(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
   SET(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
   ```
-  Please do not forget to replace your path in the parts of this code that need to be changed.
+  Please do not forget to replace your path in the parts of this code that needs to be changed.
 
   * instead of the original **`cmake`** command, we need to add some [Build Options](https://code.google.com/p/relic-toolkit/wiki/BuildOptions). Not to make it repetitive, we write a small script named **`build.sh`** in the relic-build directory, copy and paste in this file the following commands:
    ```sh
