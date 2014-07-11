@@ -43,8 +43,8 @@ COMP="-g -m32" LINK="-m32" cmake -DARCH=X86 -DSEED=ZERO -DWORD=32 -DWITH="DV;MD;
   * **`cd ..`**
   * Before compiling, we need to edit the Makefile, to link our project with the Relic library, we add this at the end of the Makefile:
   ```Makefile
-  CFLAGS += -I/home/maxime-blanloeil/Documents/2A_TELECOM_ENSIMAG/Stage_2A_Hambourg/RIOT/examples/relic_project/bin/native/usr/local/include
-  LINKFLAGS += -L/home/maxime-blanloeil/Documents/2A_TELECOM_ENSIMAG/Stage_2A_Hambourg/RIOT/examples/relic_project/bin/native/usr/local/lib -lrelic_s
+  CFLAGS += -I/**Your_own_path**/RIOT/examples/relic_project/bin/native/usr/local/include
+  LINKFLAGS += -L/**Your_own_path**/RIOT/examples/relic_project/bin/native/usr/local/lib -lrelic_s
   ```
   * We can now compile our relic_project project: **`make`**
 
@@ -184,11 +184,11 @@ To check if Relic is really enable on native, let's test it.
 
 # B) Integration on the STM32F4DISCOVERY board
 ## 1) Configuring our project
-Please integrate on the native before, it eases to understand because it is quite complex on the STM32F4DISCOVERY board. We will now start again our relic_project but with this specific board.
+Please integrate on the native before, it eases to understand because it is a bit more complex on the STM32F4DISCOVERY board. We will now start again our relic_project but with this specific board. Do not forget to use gcc-arm-none-eabi cross toolchain. 
 
 1. We remove the **relic_project** directory, we go to **RIOT/examples** and : 
   * **`rm -R relic_project/`**
-1. We copy the **RIOT/examples/hello-world/** directory again, to start from scratch: 
+1. We copy the **RIOT/examples/hello-world/** directory again, to start from the beginning: 
   * **`cp -R hello-world/ relic_project/`**
 1. We work in **RIOT/examples/relic_project/** : **`cd relic_project/`**
 1. We clone the library with svn: **`svn checkout http://relic-toolkit.googlecode.com/svn/trunk/ relic`**
@@ -238,7 +238,6 @@ Please integrate on the native before, it eases to understand because it is quit
 #!/bin/bash
 rm CMakeCache.txt
 rm -r CMakeFiles
-ls |grep -v build.sh |xargs rm -r
 export COMP="-g3 -std=gnu99 -Os -Wall -Wstrict-prototypes -mcpu=cortex-m4 -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mlittle-endian -mthumb -mthumb-interwork -nostartfiles -DREENTRANT_SYSCALLS_PROVIDED -flto -ffunction-sections -fdata-sections -fno-builtin -B**Your_own_path**/gcc-arm-none-eabi-4_8-2014q2/lib/gcc/arm-none-eabi/4.8.4 -B**Your_own_path**/gcc-arm-none-eabi-4_8-2014q2/arm-none-eabi/lib -Wl,--unresolved-symbols=ignore-all"
 export LINK="-Wl,--gc-sections"
 cmake -G -DCMAKE_TOOLCHAIN_FILE=stm32.cmake -DSEED=ZERO -DQUIET=ON -DARCH="NONE" -DCHECK=OFF -DSTRIP=ON -DTESTS=1 -DBENCH=0 -DWORD=32 -DWITH="FP;EP;EC;DV;CP;MD;BN" -DFP_METHD="BASIC;COMBA;COMBA;QUICK;LOWER;BASIC" -DCMAKE_INSTALL_PREFIX:PATH=/**Your_own_path**/RIOT/examples/relic_project/bin/stm32f4discovery/usr/local ../relic
