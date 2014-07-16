@@ -17,15 +17,19 @@ There is support for networking through tap interfaces. Emulators for some typic
 
 Some aspects of a native RIOT instance can be configured at runtime. To get an overview invoke the program with the `-h` option. Example:
 ```
-./bin/native/default.elf tap0 -h
-usage: ./bin/native/default.elf <tap interface> [-t <port>|-u] [-d] [-e|-E] [-o]
+./bin/native/default.elf -h
+usage: ./bin/native/default.elf <tap interface> [-t <port>|-u [path]] [-i <id>] [-d] [-e|-E] [-o]
+ help: ./bin/native/default.elf -h
 
 Options:
+-h      help
+-i      specify instance id (set by config module)
 -d      daemonize
 -e      redirect stderr to file
 -E      do not redirect stderr (i.e. leave sterr unchanged despite socket/daemon io)
 -o      redirect stdout to file when not attached to socket
 -u      redirect stdio to UNIX socket
+        if no path is given /tmp/riot.tty.PID is used
 -t      redirect stdio to TCP socket
 
 The order of command line arguments matters.
