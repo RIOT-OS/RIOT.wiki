@@ -14,6 +14,7 @@ If you are unsure what a label is about or which labels you should apply to a PR
   - `network` any part of the network code
   - `tests` something with either the test applications or the unittests (i.e. anything in /tests)
   - `posix` concerns the POSIX support RIOT
+  - `pkg` is anything in the /pkg directory
 - `C++` concerning the c++ support in RIOT
 - `make` the build system is concerned
 - `osx` only concerns MAC OS X users (tends to be a complicated platform)
