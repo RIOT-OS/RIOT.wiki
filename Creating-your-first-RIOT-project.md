@@ -27,32 +27,18 @@ We'll only go through the lines that could be relevant to you.
 	
 This is your project's name and also the name of the executable that will contain your application. In our case, you will want to change this line to 
 
-	export APPLICATION = my_project
+	APPLICATION = my_project
 
 Next, you will find the line
 	
-	export BOARD ?= native
+	BOARD ?= native
 
 This specifies the board for which you want to compile my_project. ``native`` means that my_project will be compiled to run on your desktop PC.
 
-	# this has to be the absolute path of the RIOT-base dir
-	export RIOTBASE = $(CURDIR)/../../RIOT
+	# This has to be the absolute path to the RIOT base directory:
+	RIOTBASE ?= $(CURDIR)/../..
 
 Your project will be compiled to run as a normal program in your Linux operating system. To enable this, your compiler needs to know where the code for the OS lives. If you've set up the correct file structure, you won't need to adjust this path.
-
-	USEMODULE += posix
-	USEMODULE += shell
-	USEMODULE += shell_commands
-	USEMODULE += ps
-	USEMODULE += vtimer
-	...
-	ifneq (,$(findstring native,$(BOARD)))
-		USEMODULE += ltc4150
-		USEMODULE += rtc
-		USEMODULE += nativenet
-		USEMODULE += transceiver
-		USEMODULE += config
-	endif
 
 ## main.c
 
