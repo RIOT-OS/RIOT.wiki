@@ -156,7 +156,5 @@ You can alternatively flash your discovery board manually by using the `st-flash
 
 
 ## Supported Toolchains
-See: [ARM](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM)
 
-| Name 				| Version 		| Vendor 		| Status 			| Comments 			|
-|:----------------- |:------------- |:------------- |:----------------- |:----------------- |
+For using the STM32F3discovery board we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) Toolchain.
