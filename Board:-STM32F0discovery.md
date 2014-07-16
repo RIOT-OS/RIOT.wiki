@@ -49,4 +49,4 @@ Please refer to [this document](https://docs.google.com/spreadsheets/d/1CtaWwjzO
 
 ## Supported Toolchains
 
-For using the STM32F3discovery board we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) Toolchain.
+For using the STM32F3discovery board we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain.
