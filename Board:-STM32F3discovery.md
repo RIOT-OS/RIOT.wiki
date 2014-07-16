@@ -157,4 +157,4 @@ You can alternatively flash your discovery board manually by using the `st-flash
 
 ## Supported Toolchains
 
-For using the STM32F3discovery board we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) Toolchain.
+For using the STM32F3discovery board we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain.
