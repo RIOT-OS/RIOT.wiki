@@ -23,7 +23,7 @@ Let's take a look at the contents of our new my_project directory:
 ##The Makefile
 We'll only go through the lines that could be relevant to you.
 
-	export APPLICATION = default
+	APPLICATION = default
 	
 This is your project's name and also the name of the executable that will contain your application. In our case, you will want to change this line to 
 
