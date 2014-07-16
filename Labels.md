@@ -5,7 +5,7 @@ If you are unsure what a label is about or which labels you should apply to a PR
 
 ### Techonology Related
 - ports:
-  - `arm` - has to do with the ARM family of boards and processors
+  - `arm` has to do with the ARM family of boards and processors
   - `msp` has to do with the MSP family of boards and processors
   - `native` has to do with the "native" port
   - `x86` has to do with the X86 family of boards and processors
