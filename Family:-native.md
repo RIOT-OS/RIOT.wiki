@@ -81,10 +81,10 @@ Install required packages (you will probably have to answer some questions regar
 
 
 ## Debian 7.5 Stable
-To install all required packages and make your user a sudoer (for tapsetup.sh) run:
+To install all required packages and make your user a sudoer (for tapsetup.sh) run (as root):
 ```
-sudo apt-get install build-essential pkg-config valgrind sudo bridge-utils
-sudo usermod -a -G sudo $(whoami)
+apt-get install build-essential pkg-config valgrind sudo bridge-utils
+usermod -a -G sudo <your account>
 ```
 
 ### amd64
