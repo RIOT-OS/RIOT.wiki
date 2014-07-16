@@ -17,7 +17,7 @@ For a more in depth description check out the dedicated page on [development pro
 #### What should be my first steps to get started?
 
 So we attracted your attention? That's great!  
-There is an [introduction](https://github.com/RIOT-OS/RIOT/wiki/Introduction) to RIOT giving a short overview of its structure, some example toolchains for different platforms and a more in depth introduction to selected features of RIOT. There is a page on [creating your first RIOT application](https://github.com/RIOT-OS/RIOT/wiki/Creating-your-first-RIOT-project) to get you up and running quickly.
+The [Quick Start Guide](https://github.com/RIOT-OS/RIOT/wiki/Quick-Start-Guide) might be just what you are looking for.
 
 #### I want to contribute. How should I proceed?
 
