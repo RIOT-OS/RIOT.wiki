@@ -101,7 +101,7 @@ apt-get install libc6-dev-i386 libc6-dbg:i386
 
 
 
-## Ubuntu 13.10 Saucy Salamander
+## Ubuntu 
 ### Valgrind troubleshooting
 You may encounter the following error message, even though ``libc6-dbg`` is installed:
 
@@ -146,6 +146,13 @@ and execute
     sudo dpkg --add-architecture i386
     sudo apt-get update
     sudo apt-get install libc6-dbg:i386
+
+If the version of dpkg is older than 1.16.2 you have to add the i386 architecture manually. Check if the only file present in /etc/dpkg/dpkg.cfg.d/ is "multiarch" and execute
+
+    sudo sh -c "echo 'foreign-architecture i386' > /etc/dpkg/dpkg.cfg.d/multiarch"
+
+If there is no "multiarch" file replace the filename with the name of file present in that directory. 
+
 
 ## OS X
 In order to use the nativenet network device, you will need to install [TunTap](http://tuntaposx.sourceforge.net/).
