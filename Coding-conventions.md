@@ -89,7 +89,20 @@
 ## Includes
 
 * The include of system headers (in <>-brackets) always precede RIOT specific includes (in quotes).
- 
+
+## C++ compatible headers
+* C Header files should be always wrapped for C++ compatibility to prevent issues with name mangling, i.e. mark all the containing functions and definitions as `extern "C"`
+``` C
+#ifdef __cplusplus 
+extern "C" {
+#endif
+
+... all your function declarations, global variables and defines belong here
+
+#ifdef __cplusplus
+}
+#endif
+```
 ## Absolute values
 
 * Absolute values must be specified as macros or enums, not as literals, i.e. instead of
