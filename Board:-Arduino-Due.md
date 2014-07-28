@@ -27,6 +27,9 @@ NOTE: In case you are wondering if flashing RIOT on your Arduino Due will overwr
 | Datasheet / Reference Manual	| [Datasheet and Reference Manual](http://www.atmel.com/Images/doc11057.pdf) |
 | Board Manual	| [Board Manual](http://arduino.cc/en/Main/arduinoBoardDue)|
 
+### Pin mapping in RIOT
+
+Please refer to [this document](https://docs.google.com/spreadsheets/d/1g5xMpLbi6cMc9QdHQrpf3XH_hiRb4wrAu1wvvpelMUw/edit?usp=sharing) for RIOTs static pin mapping chosen for this board. This mapping is completely arbitrary, it can be adjusted in `boards/arduino-due/include/periph_conf.h`
 ## Flashing RIOT
 
 Flashing RIOT on the Arduino Due is quite straight forward, just connect your Arduino Due using the programming port to your host computer and type:
