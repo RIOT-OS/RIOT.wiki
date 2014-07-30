@@ -2,13 +2,14 @@ There are a couple of flags you can use to statically modify RIOT's behavior or 
 
 **Usage Example:**
 ```
-CFLAGS="-DSCHEDSTATISTICS -DDEVELHELP" make QUIET=1 clean all
+QUIET=1 CFLAGS="-DSCHEDSTATISTICS -DDEVELHELP" make clean all
 ```
 
 # General
 * `CFLAGS=-DSCHEDSTATISTICS` - enable gathering and display of scheduler statistics
 * `CFLAGS=-DDEVELHELP` - enable certain code sections useful for development
 * `CFLAGS=-DSCHED_TEST_STACK` - enable (simple) testing for stack overflows
+* `RIOT_VERSION=foo` - override the version string - useful for comparing build sizes
 
 # Make Specific
 * `QUIET=1` / `QUIET=0` - enable/disable hiding of compiler invocations
