@@ -2,7 +2,7 @@ There are a couple of flags you can use to statically modify RIOT's behavior or 
 
 **Usage Example:**
 ```
-make CFLAGS=DSCHEDSTATISTICS QUIET=1 clean all
+CFLAGS="-DSCHEDSTATISTICS -DDEVELHELP" make QUIET=1 clean all
 ```
 
 # General
