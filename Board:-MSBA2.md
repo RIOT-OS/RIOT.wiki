@@ -22,7 +22,8 @@
 See: [ARM](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM)
 
 Working:
- - CodeSourcery 2013
+ - CodeSourcery 2013.11
+ - CodeSourcery 2008q3
 
 Not Working:
  - Arm launchpad 2013-2
