@@ -34,6 +34,7 @@ Clone your copy from Github:
 * [Make A Pull Request](https://help.github.com/articles/using-pull-requests)
 * [[Git cheatsheet]]
 * Learn about the [[Labels]] we use in the issue tracker
+* Here you can find an overview of [[Maintainers]] and their responsible RIOT modules
 
 ## Further information
 
