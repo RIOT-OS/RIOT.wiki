@@ -143,5 +143,6 @@ The board is now flashed with your RIOT binary
 ## Using UART
 
 In https://github.com/RIOT-OS/RIOT/pull/1471 the UART driver is implemented. Until the PR is not in master, you need to cherry pick the commits from there.
+
 1. connect your usb tty to: RX=PA2 TX=PA1 and GND=GND
 2. done
