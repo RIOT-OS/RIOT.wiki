@@ -38,6 +38,32 @@ Next, switch to RIOT's *examples* directory and choose *hello-world*. Note that 
 
 ## Flashing files
 
+The STM32FXdiscovery board includes an on-board ST-LINK V2 programmer. To program the board you just need to connect a micro-USB cable to the USB port that is centered on the top of the board. You can then either write software into the mircrocontrollers flash memory using one of the supported IDE's (e.g. Atollic Studio) or by using the free commandline tool 'st-flash'.
+
+### Installing the 'stlink' tool under Linux/OSX
+
+1. First of all you have to download the st-flash tool from [texane's github repository](https://github.com/texane/stlink):
+
+``` # git clone https://github.com/texane/stlink.git stlink```
+
+2. Change into the new directory:
+
+``` # cd stlink ```
+
+3. Build the st-flash tool
+
+``` 
+# ./autogen
+# ./configure 
+# make
+```
+
+For this step you have to have a working build-environment installed, for debian/ubuntu you can do this by installing the `build-essential` package.
+
+4. Add the `st-flash` and `st-util` tools to your bin-path
+
+### Flashing a new firmware to the device
+
 Now you have to connect the device to your computer via USB-microUSB to write your program on it. Use the CN1 connector on the STM32F4discovery board for this. Normally, the device shoud be flashed automatically by typing:
 
 `make flash`
