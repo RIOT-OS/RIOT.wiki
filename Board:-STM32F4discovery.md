@@ -109,3 +109,38 @@ The board contains an digital analog converter (DAC) with integrated class D spe
 ## Supported Toolchains
 
 For using the STM32F3discovery board we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain.
+
+# Alternative way to flash
+
+## Using openocd to flash the RIOT binary to the board
+
+1. Compile your code to have a .hex file
+2. Connect the board with the mini usb cable, on the debugger side to your PC
+3. run openocd with `$ sudo /usr/local/bin/openocd -f interface/stlink-v2.cfg -f target/stm32f4x_stlink.cfg`
+4. in a new terminal connect: `telnet 127.0.0.1 4444`
+5. run: ```
+> flash banks
+#0 : stm32f4x.flash (stm32f2x) at 0x08000000, size 0x00100000, buswidth 0, chipwidth 0
+
+> halt
+target state: halted
+target halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x0800251a msp: 0x20000c4c
+
+> flash write_image erase unlock /home/c/git/RIOT-OS/RIOT/examples/ipc_pingpong/bin/stm32f4discovery/ipc_pingpong.hex 0x08000000
+auto erase enabled
+auto unlock enabled
+target state: halted
+target halted due to breakpoint, current mode: Thread 
+xPSR: 0x61000000 pc: 0x20000042 msp: 0x20000c4c
+wrote 16384 bytes from file /home/c/git/RIOT-OS/RIOT/examples/ipc_pingpong/bin/stm32f4discovery/ipc_pingpong.hex in 1.200528s (13.327 KiB/s)
+
+> reset
+```
+The board is now flashed with your RIOT binary
+
+## Using UART
+
+In https://github.com/RIOT-OS/RIOT/pull/1471 the UART driver is implemented. Until the PR is not in master, you need to cherry pick the commits from there.
+1. connect your usb tty to: RX=PA2 TX=PA1 and GND=GND
+2. done
