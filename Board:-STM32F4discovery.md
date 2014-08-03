@@ -118,7 +118,8 @@ For using the STM32F3discovery board we strongly recommend the usage of the [GNU
 2. Connect the board with the mini usb cable, on the debugger side to your PC
 3. run openocd with `$ sudo /usr/local/bin/openocd -f interface/stlink-v2.cfg -f target/stm32f4x_stlink.cfg`
 4. in a new terminal connect: `telnet 127.0.0.1 4444`
-5. run: ```
+5. run:
+```
 > flash banks
 #0 : stm32f4x.flash (stm32f2x) at 0x08000000, size 0x00100000, buswidth 0, chipwidth 0
 
