@@ -93,7 +93,7 @@ wrote 9960 bytes from file /home/c/Downloads/ble_app_proximity_s110.bin in 3.062
 ## Debugging
 
 You need to have openocd running.
-Enter the following:
+Enter the following in a new terminal:
 
 ```
 $ arm-none-eabi-gdb -tui "<your binary ELF>"
