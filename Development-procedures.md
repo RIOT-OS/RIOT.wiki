@@ -32,7 +32,8 @@
 
 9. When updating a pull request, push the changes as individual commits so the
    reviewers can tell how their comments have been addressed. (I.e. Refrain from
-   squashing/amending changes to the pull request immediately.)
+   squashing/amending changes to the pull request immediately. Add the label
+   "NEEDS SQUASHING" instead so this will not be forgotten.)
 
    E.g.: "address comment by @UserName - fix license header
           comment URL"
