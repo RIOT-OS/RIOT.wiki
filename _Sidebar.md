@@ -23,6 +23,8 @@
  * [[Board: Zolertia Z1]]
 * [[Family: x86]]
  * [[Board: Intel Galileo]]
+* [[Family: ATmega]]
+ * [[Board: Arduino Mega2560]]
 
 ## Minutes from developer meetings
 
