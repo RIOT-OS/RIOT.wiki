@@ -15,7 +15,7 @@ The hardware matches the [nrf51822 board](https://github.com/RIOT-OS/RIOT/wiki/B
 ### Software
 To flash the device one can use the programmer from the [STM32FX-discovery boards](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-STM32F4discovery).
 
-Side node: Use openocd from git / master because the support is pretty now.
+Side node: Use openocd from git / master because the support is pretty new.
 
 After build and installation, openocd has a bug for this target: solved in http://openocd.zylin.com/#/c/1664/.
 Alternatively comment out the code to match it to:
