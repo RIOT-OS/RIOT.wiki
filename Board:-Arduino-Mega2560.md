@@ -31,3 +31,12 @@ Flashing RIOT on the Arduino Mega2560 is quite straight forward, just connect yo
 This should take care of everything!
 
 We use the open `avrdude` tool to write the new code into the ATmega2560's flash
+
+## State
+While there is an open [pull request] (https://github.com/RIOT-OS/RIOT/pull/1420), there are still some parts missing:
+* Timer implementation needs love (ideally simulate a 32bit timer by adding an overflow counter to the implementation
+* UART implementation should be switched to an interrupt driven model (partially done)
+* LPM driver missing
+* GPIO driver missing
+* SPI/I2C/TWI driver missing
+* ADC driver missing
