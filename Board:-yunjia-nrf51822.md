@@ -1,6 +1,6 @@
 ## Overview
 
-This board is a cheap and simple nrf51822, buy able e.g. on ebay: http://www.ebay.com/sch/i.html?_odkw=nrf51882&_osacat=0&_from=R40&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.Xnrf51822&_nkw=nrf51822&_sacat=0
+This board is a cheap and simple nrf51822, buy able e.g. on [ebay](http://www.ebay.com/sch/i.html?_odkw=nrf51882&_osacat=0&_from=R40&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.Xnrf51822&_nkw=nrf51822&_sacat=0)
 
 ## Hardware
 
