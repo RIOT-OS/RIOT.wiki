@@ -1,11 +1,11 @@
-# Atmel AVR Toolchain
+## Atmel AVR Toolchain
 
 For platforms based on the AVR architecture from Atmel we recommend the current version (3.4.x) of the Atmel AVR Toolchain  from Atmel:
 
 * [for Windows](http://www.atmel.com/tools/ATMELAVRTOOLCHAINFORWINDOWS.aspx)
 * [for Linux] (http://www.atmel.com/tools/ATMELAVRTOOLCHAINFORLINUX.aspx)
 
-# Custom Toolchain via crossdev (Gentoo only)
+## Custom Toolchain via crossdev (Gentoo only)
 
 For people using Gentoo Linux or a Linux distribution derived from Gentoo it's easys to create a custom toolchain via [crossdev] (http://www.gentoo.org/proj/en/base/embedded/handbook/?part=1&chap=2). In this case a newly compiled toolchain can be created by running:
 
