@@ -1,3 +1,5 @@
+### NOTE: the code for this board is not merged into master yet!
+
 ## Overview
 
 The NRF51822 module by Yunjia Technology is a minimalistic but very low-priced module utilizing Nordics NRF51822QFAA SoC. The SoC features 16Kb of RAM, 256Kb of flash ROM and comes on top of the usual micro-controller peripherals with a 2.4GHz radio that supports both Nordics proprietary ShockBurst as well as Bluetooth Low Energy (BLE).
@@ -45,18 +47,16 @@ SWD clock:           SWD <-----------> SWCLK (CN3, pin2)
 SWD data I/O:      SWDIO <-----------> SWDIO (CN3, pin4)
 ```
 
-The following image shows the wiring for an STM32F0-discovery board:
+The following image shows the wiring for an STM32F0-discovery board (although not the most beautiful...):
 
 ![Connecting the Yunjia module to an STM32F0-discovery board](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/yunjia-wiring.jpg)
 
 
 ### Software
-To flash the device one can use the programmer from the [STM32FX-discovery boards](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-STM32F4discovery).
+Debugging and programming the Yunjia module works well with [OpenOCD](http://openocd.sourceforge.net/). Using OpenOCD has however some pitfalls, so some preparation is needed:
 
-Side node: Use openocd from git / master because the support is pretty new.
-
-After build and installation, openocd has a bug for this target: solved in http://openocd.zylin.com/#/c/1664/.
-Alternatively comment out the code to match it to:
+1. You have to use a fairly recent version of OpenOCD (the upstream version 0.9.0-dev works fine)
+2. You have to patch one of OpenOCDs script files due to a bug in OpenOCD: For this you have to comment out lines 21-24 from `/usr/local/share/openocd/scripts/target/swj-dp.tcl` or wherever you OpenOCD installation resides. The patched file should look like this:
 ```
 $ cat /usr/local/share/openocd/scripts/target/swj-dp.tcl
 # ARM Debug Interface V5 (ADI_V5) utility
@@ -90,9 +90,43 @@ proc swj_newdap {chip tag args} {
  if {[string equal [transport select] "cmsis-dap"]} { eval cmsis-dap newdap $chip $tag $args }
 }
 ```
-To use openocd you need this config file:
+
+This should be it, now you are all set to go!
+
+### Programming the Device
+To program the Yunjia NRF51822 module, just go to your RIOT application and type:
 ```
- $ cat nrf51822module.cfg
+make flash
+```
+and voila, the new firmware should be flashed onto your device.
+
+### Reset the Device
+As the Yunjia module does not provide a reset button, RIOT includes a target to reset the board. To do that, just type
+```
+make reset
+```
+and your board will reboot.
+
+### Debugging the Device
+The debugging setup comprises of two parts: a GDB server and a GDB client. To usual workflow is to start the GDB server first and then connect to it with some kind of front-end (e.g. command line, IDE, ...).
+
+To start the GDB server, just type
+```
+make debug-server
+```
+This will start a local GDB server on `port 3333`.
+
+If you are fine with working with the GDB command line client, you can start debugging your device by just typing 
+```
+make debug
+```
+in a second terminal window. This will automatically connect to your previously opened GDB server and will also load your corresponding .elf file.
+
+
+### Program the device manually
+For OpenOCD to work correctly, you need the following configuration file (which you can also find in `RIOTDIR/boards/yunjia-nrf51822/dist/openocd.cfg`:
+```
+ $ cat RIOTDIR/boards/yunjia-nrf51822/openocd.cfg
 # nRF51822 Target
 source [find interface/stlink-v2.cfg]
  
@@ -103,7 +137,8 @@ source [find target/nrf51_stlink.tcl]
 #reset_config srst_only srst_nogate
 ```
 
-1. Start openocd with: `sudo /usr/local/bin/openocd -d3 -f nrf51822module.cfg`
+You can now program your device by doing the following:
+1. start openocd with: `openocd -d3 -f RIOTDIR/boards/yunjia-nrf51822/dist/openocd.cfg`
 2. open a new terminal an connect with telnet: `telnet 127.0.0.1 4444`
 3. do the following steps to flash (only use bank #0 starting from address 0):
 
@@ -117,21 +152,17 @@ target state: halted
 target halted due to debug-request, current mode: Thread 
 xPSR: 0x61000000 pc: 0x00000e1a msp: 0x20001b2c
 
-> flash erase_address 0 0x00040000
-erased address 0x00000000 (length 262144) in 6.382628s (40.109 KiB/s)
-
-> flash write_image /home/c/Downloads/s110_nrf51822_7.0.0_softdevice.bin 0
-wrote 86692 bytes from file /home/c/Downloads/s110_nrf51822_7.0.0_softdevice.bin in 26.804939s (3.158 KiB/s)
-
-> flash write_image /home/c/Downloads/ble_app_proximity_s110.bin 0x00016000
-wrote 9960 bytes from file /home/c/Downloads/ble_app_proximity_s110.bin in 3.062963s (3.176 KiB/s)
+> flash write_image erase PATH-TO-YOUR-BINARY/YOUR-BINARY.bin 0
+wrote xxx bytes from file PATH-TO-YOUR-BINARY/YOUR-BINARY.bin in xx.yys (x.yyy KiB/s)
 
 > reset
 ```
-## Debugging
 
-You need to have openocd running.
-Enter the following in a new terminal:
+## Debugging manually
+
+First you have to start OpenOCD as described in the section above.
+
+Then enter the following in a new terminal:
 
 ```
 $ arm-none-eabi-gdb -tui "<your binary ELF>"
@@ -145,15 +176,15 @@ Loading section .text, size 0x2284 lma 0x16000
 Loading section .ARM.exidx, size 0x8 lma 0x18284
 Loading section .data, size 0x458 lma 0x1828c
 Loading section .jcr, size 0x4 lma 0x186e4
-Transfer rate: 2 KB/sec, 2490 bytes/write.
+Transfer rate: x KB/sec, xxxx bytes/write.
 
 (gdb) monitor reset halt
 target state: halted
 target halted due to debug-request, current mode: Thread 
 xPSR: 0xc1000000 pc: 0x000006d0 msp: 0x000007c0
 
-(gdb) break ble_stack_init
-Breakpoint 3 at 0x16892: file ../main.c, line 206.
+(gdb) break main
+Breakpoint 3 at 0x123123: file ../main.c, line xx.
 
 (gdb) continue
 Continuing.
