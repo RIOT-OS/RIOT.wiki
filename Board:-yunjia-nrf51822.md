@@ -47,7 +47,7 @@ SWD data I/O:      SWDIO <-----------> SWDIO (CN3, pin4)
 
 The following image shows the wiring for an STM32F0-discovery board:
 
-![Connecting the Yunjia module to an STM32F0-discovery board](todo)
+![Connecting the Yunjia module to an STM32F0-discovery board](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/yunjia-wiring.jpg)
 
 
 ### Software
