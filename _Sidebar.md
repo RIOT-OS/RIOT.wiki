@@ -13,6 +13,7 @@
  * [[Board: STM32F4discovery]]
  * [[Board: UDOO]]
  * [[Board: XMC2Go]]
+ * [[Board: MSB-IoT]]
 * [[Family: native]]
  * [[Board: native]]
 * [[Family: MSP430]]
