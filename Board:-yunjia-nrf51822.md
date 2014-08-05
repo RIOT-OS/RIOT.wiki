@@ -57,6 +57,7 @@ Debugging and programming the Yunjia module works well with [OpenOCD](http://ope
 
 1. You have to use a fairly recent version of OpenOCD (the upstream version 0.9.0-dev works fine)
 2. You have to patch one of OpenOCDs script files due to a bug in OpenOCD: For this you have to comment out lines 21-24 from `/usr/local/share/openocd/scripts/target/swj-dp.tcl` or wherever you OpenOCD installation resides. The patched file should look like this:
+
 ```
 $ cat /usr/local/share/openocd/scripts/target/swj-dp.tcl
 # ARM Debug Interface V5 (ADI_V5) utility
@@ -127,6 +128,7 @@ Alternatively you can configure your IDE (e.g. eclipse or similar) to connect di
 
 ### Program the device manually
 For OpenOCD to work correctly, you need the following configuration file (which you can also find in `RIOTDIR/boards/yunjia-nrf51822/dist/openocd.cfg`:
+
 ```
  $ cat RIOTDIR/boards/yunjia-nrf51822/openocd.cfg
 # nRF51822 Target
@@ -140,6 +142,7 @@ source [find target/nrf51_stlink.tcl]
 ```
 
 You can now program your device by doing the following:
+
 1. start openocd with: `openocd -d3 -f RIOTDIR/boards/yunjia-nrf51822/dist/openocd.cfg`
 2. open a new terminal an connect with telnet: `telnet 127.0.0.1 4444`
 3. do the following steps to flash (only use bank #0 starting from address 0):
