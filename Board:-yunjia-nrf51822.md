@@ -26,10 +26,28 @@ The board is available for example on [ebay](http://www.ebay.com/sch/i.html?_fro
 | Reference Manual | [Reference Manual](http://www.100y.com.tw/pdf_file/39-Nordic-NRF51822.pdf) |
 
 
-##  Flashing the Device
-The hardware matches the [nrf51822 board](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-nrf51822), but it has no programmer.
+##  Flashing and Debugging
+The Yunjia NRF51822 module comes without any on-board programming and flashing capabilities. It supports however to be programmed using of-the-shelf programmers as Segger's JLink or STM's STLink.
 
-### TODO description cabeling with pictures
+A very simple and affordable way to program and debug the Yunjia module is to the integrated ST-Link/V2 programmer of any STM32Fx-discovery board. The needed steps are described in the following sections. If you want to use a stand-alone ST-Link adapter, you just simply have to alter the wiring to fit for your programmer, the software part is identical.
+
+### Hardware
+First of all make sure the your ST-Link device is detected and can be accessed properly. In Linux you might have to adept your `udev` rules accordingly, have a look at the 'Setting up udev rules' section in this [README file](https://github.com/texane/stlink/blob/master/README) if you need help.
+
+Second you need to enable the stand-alone ST-Link mode of the discovery board by removing the two `CN2` jumpers, found somewhere in the upper right part of the board. This disconnects the ST-Link programmer from the micro-controller part of the port and enables direct access through the pin-header `CN3`, also labled `SWD`.
+
+The Yunjia NRF51822 module supports the Serial Wire Debug (SWD) interface. To access the device the following four lines need to be connected with the STM32x-discovery board:
+```
+                 Yunjia module    STM32Fx-discovery
+common ground:       GND <-----------> GND
+supply voltage:      VDD <-----------> 3V
+SWD clock:           SWD <-----------> SWCLK (CN3, pin2)
+SWD data I/O:      SWDIO <-----------> SWDIO (CN3, pin4)
+```
+
+The following image shows the wiring for an STM32F0-discovery board:
+![Connecting the Yunjia module to an STM32F0-discovery board]()
+
 
 ### Software
 To flash the device one can use the programmer from the [STM32FX-discovery boards](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-STM32F4discovery).
