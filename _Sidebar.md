@@ -1,6 +1,6 @@
 ## [[Home]]
 
-## Supported platforms
+## [[Supported platforms|RIOT-Platforms]]
 
 * [[Family: ARM]]
  * [[Board: Arduino Due]]
