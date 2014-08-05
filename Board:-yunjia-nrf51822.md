@@ -6,7 +6,7 @@ The board is available for example on [ebay](http://www.ebay.com/sch/i.html?_fro
 
 ## Hardware
 
-![yunjia-nrf51822](TODO FOTO)
+![yunjia-nrf51822](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/yunjia-nrf51822-full.jpg)
 
 The hardware matches the [nrf51822 board](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-nrf51822), but it has no programmer.
 
