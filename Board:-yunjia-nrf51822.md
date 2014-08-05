@@ -122,6 +122,8 @@ make debug
 ```
 in a second terminal window. This will automatically connect to your previously opened GDB server and will also load your corresponding .elf file.
 
+Alternatively you can configure your IDE (e.g. eclipse or similar) to connect directly to the GDB server. [See here for more information on how to configure Eclipse](https://github.com/RIOT-OS/RIOT/wiki/Using-the-Eclipse-IDE-for-C-and-CPP-Developers,-Howto)
+
 
 ### Program the device manually
 For OpenOCD to work correctly, you need the following configuration file (which you can also find in `RIOTDIR/boards/yunjia-nrf51822/dist/openocd.cfg`:
@@ -158,7 +160,7 @@ wrote xxx bytes from file PATH-TO-YOUR-BINARY/YOUR-BINARY.bin in xx.yys (x.yyy K
 > reset
 ```
 
-## Debugging manually
+### Debugging manually
 
 First you have to start OpenOCD as described in the section above.
 
