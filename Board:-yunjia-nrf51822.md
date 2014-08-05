@@ -100,7 +100,7 @@ make flash
 ```
 and voila, the new firmware should be flashed onto your device.
 
-### Reset the Device
+### Resetting the Device
 As the Yunjia module does not provide a reset button, RIOT includes a target to reset the board. To do that, just type
 ```
 make reset
