@@ -43,8 +43,8 @@ Please refer to [this document](https://docs.google.com/spreadsheets/d/1CtaWwjzO
 
 | NAME	| LD3	| LD4	|
 | -----	| -----	| -----	|
-| Color	| blue	| green	|
-| Pin	| PC8	| PC9	|
+| Color	| green	| blue	|
+| Pin	| PC9	| PC8	|
 
 
 ## Supported Toolchains
