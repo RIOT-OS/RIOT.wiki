@@ -194,3 +194,10 @@ Breakpoint 3 at 0x123123: file ../main.c, line xx.
 (gdb) continue
 Continuing.
 ```
+
+### Using UART
+
+The UART pins are configured in `boards/yunjia-nrf51822/include/periph_conf.h`.
+The default values are PIN 1 and 2.
+
+The default Baud rate is `115 200`.
