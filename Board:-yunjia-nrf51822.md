@@ -24,7 +24,7 @@ The board is available for example on [ebay](http://www.ebay.com/sch/i.html?_fro
 | SPIs		| 2					|
 | I2Cs		| 2 				|
 | Vcc		| 1.8V - 3.6V			|
-| Datasheet 	| [Datasheet](https://www.google.de/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=0CC0QFjAB&url=http%3A%2F%2Fwww.freqchina.com%2Fcn%2Fdown.asp%3FID%3D135&ei=ZY_gU6rKOdOS7AaukoCICA&usg=AFQjCNHXvWvUdJOfPa-gsHe1t_G3WeefHA&sig2=udzwEUQrOihcPEi1cb5uVA&bvm=bv.72197243,d.ZGU) |
+| Datasheet 	| [Datasheet](http://www.freqchina.com/cn/down.asp?ID=135) (pdf file) |
 | Reference Manual | [Reference Manual](http://www.100y.com.tw/pdf_file/39-Nordic-NRF51822.pdf) |
 
 
