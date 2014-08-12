@@ -68,3 +68,23 @@ e.g.
 ```
 export PATH=${PATH}:/path/to/arm-none-eabi-gcc
 ```
+Windows: 
+
+Additionally you need to add the make tools to be able to compile your Applications. We suggest to use MinGW.
+
+Download the [MinGW Webinstaller](http://http//sourceforge.net/projects/mingw/files/) from Sourceforge.
+
+Select from "Basic Setup": mingw32-base, mingw32-gcc-g++ and msys-base
+    and from "All Packages" msys-mintty (bin).
+
+Add MinGW to your PATH under System Properties->Advanced->Environment Variables, e.g.
+```
+"C:\MinGW\msys\1.0\bin";"C:\MinGW\bin"
+``` 
+Don't forget the ";" when adding it to an existing PATH variable. 
+
+Finally check if 
+```
+make -v
+```
+is working on your command line.
