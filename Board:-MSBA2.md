@@ -27,5 +27,6 @@ Working:
 
 Not Working:
  - Arm launchpad 2013-2
+ - [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) 4.8.4 2014q2 (release)
 
 ## Known Issues
