@@ -15,6 +15,7 @@
  * [[Board: STM32F3discovery]]
  * [[Board: STM32F4discovery]]
  * [[Board: UDOO]]
+ * [[Board: yunjia-nrf51822]]
  * [[Board: XMC2Go]]
 * [[Family: MSP430]]
  * [[Board: eZ430-Chronos]]
