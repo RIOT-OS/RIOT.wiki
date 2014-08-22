@@ -49,7 +49,7 @@ Now you can build your application for RIOT:
 * Finally see the output of the application by running `./bin/<boardname>/<projectname>.elf`
 
 ### Example
-* You can try out riot_and_cpp project in examples directory. It demonstrates how to use c and c++ with RIOT. 
+* You can try out [riot_and_cpp](https://github.com/RIOT-OS/RIOT/tree/master/examples/riot_and_cpp) project in examples directory. It demonstrates how to use c and c++ with RIOT. 
 
 ### Building bigger C++ project
 * As makefile of RIOT doesn't collect source files in sub-folders of user's project and it is up to user to build bigger project. To do that we should take care two more make variables: SRC and SRCXX containing c and c++ source files to be compiled respectively. SRC and SRCXX will not be overwritten by RIOT if they are not null. Similar, CPPMIX flag should be set explicitly in user's project makefile in case all c++ source files are in sub-folders (it will not be overwritten if not null).
