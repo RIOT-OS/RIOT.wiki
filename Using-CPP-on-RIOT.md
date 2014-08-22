@@ -1,4 +1,32 @@
-This wiki page is meant for those who has starting difficulties at developing C++ programs to run on RIOT OS. It is focused on the native port.
+This wiki page is meant for those who has starting difficulties at developing C++ programs to run on RIOT OS. It is focused on the native port for now. (C++ support for other platform will be implemented later ;-) ).
+
+### C++ build procedure overview
+- C source file such as RIOT source file and C file in user's project directory (only files in top-level of user's project directory) and C++ source file will be compiled separately by CC (gcc) and CXX (g++), respectively.
+- If there are any c++ files exists in user's project directory, CPPMIX flags will be set automatically (set means not null) or CPPMIX can be setted explicitly by user to switch the linker to CXX.
+- Compiling flags for c files are defined in CFLAGS like normal C projet. Compiling flags for c++ files is derived from CFLAGS by filtering out some unwanted flags and adding some additional ones.
+
+### Variables to control C++ build procedure
+- CXX: c++ compiler. (provided by RIOT in every boards (only native for now))
+- CPPMIX: not null to switch the linker from LINK to CXX. (can be set automatically or manually by user)
+- CXXUWFLAGS: unwanted flags to be removed from CFLAGS when compiling c++ files.
+- CXXEXFLAGS: extra compiling flags for c++.
+
+### Calling between c and c++ functions
+- Calling from c functions from c++ files: As RIOT source files doesn't have extern "C" in its headers right now, we need to wrap every included C header of RIOT with extern "C" when include in c++ files. For example:
+``` C++
+extern "C" {
+#include "thread.h" // RIOT's C header
+
+#include "c_functions.h" // user's C header
+}
+
+#include <cstdio>
+#include <vector>
+#include "cpp_class.h" // user's C++ header
+
+using namespace std;
+```
+- Calling from c++ functions from c files: we can't call c++ functions from c files directly. RIOT will never call user c++ function, of course, so it will be left for user to address such problem. ;-)
 
 ### Writing your first application in C++
 
@@ -6,42 +34,7 @@ This wiki page is meant for those who has starting difficulties at developing C+
 2. Create a `Makefile` in your project's directory. 
 Within your project's `Makefile` you can define the modules you want to use.
 A template `Makefile` is available in the `dist` folder of the `RIOT` repository. 
-3. Edit the file Makefile.include in the `./RIOT` directory: Set `g++` as compiler and modify make rules so that it is suitable for `.cpp` projects. E.g. replace
-
-       `# string array of all names of c files in dir`
-       `SRC = $(wildcard *.c)`
-
-    with
-       `# string array of all names of cpp files in dir`
-       `SRC = $(wildcard *.cpp)`
-
-   ,
-
-       `# string array of all names replaced .c with .o` 
-       `OBJ = $(SRC:%.c=${PROJBINDIR}/%.o)`
-
-    with
-       `# string array of all names replaced .cpp with .o` 
-       `OBJ = $(SRC:%.cpp=${PROJBINDIR}/%.o)`
-
-    and
-
-    `$(BINDIR)$(PROJECT)/%.o: %.c $(PROJDEPS) $(USEPKG:%=${BINDIR}%.a)`
-        `@mkdir -p ${BINDIR}`
-        `@echo; echo "Compiling.... $*.c"; echo`
-        `@test -d $(BINDIR)$(PROJECT) || mkdir -p $(BINDIR)$(PROJECT)`
-        `$(AD)$(CC) $(CFLAGS) $(INCLUDES) -c $*.c -o $(BINDIR)$(PROJECT)/$*.o`
-
-    with
-
-    `$(BINDIR)$(PROJECT)/%.o: %.cpp $(PROJDEPS) $(USEPKG:%=${BINDIR}%.a)`
-        `@mkdir -p ${BINDIR}`
-        `@echo; echo "Compiling.... $*.cpp"; echo`
-        `@test -d $(BINDIR)$(PROJECT) || mkdir -p $(BINDIR)$(PROJECT)`
-        `$(AD)$(CC) $(CFLAGS) $(INCLUDES) -c $*.cpp -o $(BINDIR)$(PROJECT)/$*.o`
-		
-   Finally you have to modify linker and compiler variable in  `../boards/native/Makefile.include` 	to use `g++`
-
+3. Defined flags in CXXUWFLAGS, CXXEXFLAGS if needed.
 4. Create a file `main.cpp` (required) and other files (if needed) containing your source code in your project's directory. 
 The file `main.cpp` is required because the RIOT compiler looks for a `main.c` or `main.cpp` file to start.
 The `main.cpp` file has to provide a main function according to this prototype: `int main(void);`
@@ -52,7 +45,7 @@ Now you can build your application for RIOT:
 * Edit the Makefile to set the variables `RIOTBASE` and `RIOTBOARD` according to where your copies of the RIOT repositories are located. 
 * Dependent on your target platform set the `BOARD` environment variable and call `make`, e.g. `BOARD=native make`.
 * Now you can compile your code by calling `make .`
-* Finally see the output of the application by running `./bin/projektname`
+* Finally see the output of the application by running `./bin/<boardname>/<projectname>`
 
 ### Further development & Troubleshooting
 
