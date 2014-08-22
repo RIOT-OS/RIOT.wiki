@@ -38,6 +38,7 @@ A template `Makefile` is available in the `dist` folder of the `RIOT` repository
 4. Create a file `main.cpp` (required) and other files (if needed) containing your source code in your project's directory. 
 The file `main.cpp` is required because the RIOT compiler looks for a `main.c` or `main.cpp` file to start.
 The `main.cpp` file has to provide a main function according to this prototype: `int main(void);`
+(cf. [./RIOT/examples/riot_and_cpp](https://github.com/RIOT-OS/RIOT/tree/master/examples/riot_and_cpp))
 
 Now you can build your application for RIOT:
 
