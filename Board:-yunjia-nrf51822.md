@@ -201,3 +201,8 @@ The UART pins are configured in `boards/yunjia-nrf51822/include/periph_conf.h`.
 The default values are PIN 1 and 2.
 
 The default Baud rate is `115 200`.
+
+### Troubleshooting
+#### Protected at factory (error writing to flash at address 0x000... )
+
+run "nrf51 mass_erase" to remove the protected flag on the boot-loader region. RIOT does not use the proprietary nordic "soft-device".
