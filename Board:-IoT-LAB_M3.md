@@ -15,6 +15,27 @@
 
 ![IoT-LAB_M3 Layout](https://devgrenoble.senslab.info/wp-content/uploads/2013/10/m3opennode.png)
 
+## Implementation Status
+
+| Device	| ID		| Supported	| Comments	|
+|:------------- |:------------- |:------------- |:------------- |
+| MCU		| STM23F103REY	| partly	| Energy saving modes not fully utilized |
+| Low-level driver | GPIO	| yes		||
+|		| PWM		| no		||
+|		| UART		| full		||
+|		| I2C		| no		||
+|		| SPI		| yes		| one SPI device for now	|
+|		| USB		| no		||
+|		| RTT		| no		| in progress |
+|		| RNG		| no		| no HW module |
+| 		| Timer		| full		||
+| Radio Chip	| AT86RF231	| partly		| will be remodelled soon |
+| Accelerometer	| L3G4200D	| no		| planned |
+| Magnetometer	| L3G4200D	| no		| planned |
+| Gyroscope	| LSM303DLHC	| no		| planned |
+| Pressure Sensor	| LPS331AP	| no		| planned |
+| Light Sensor	| ISL29020	| no		| planned |
+
 ## Toolchains
 
 See [ARM Family](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM)
