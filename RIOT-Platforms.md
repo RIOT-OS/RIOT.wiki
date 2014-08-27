@@ -29,8 +29,9 @@ The following table lists the platforms currently supported by RIOT:
 | [pca10000](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-nrf51822) | Nordic | NRF51822QFAA | BLE | [ARM-Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Nordic | radio support missing |
 | [pca10005](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-nrf51822) | Nordic | NRF51822QFAA | BLE | [ARM-Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Nordic | radio support missing |
 | [yunjia-nrf51822](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-yunjia-nrf51822) | Yunjia/ebay | NRF51822QFAA | BLE | [ARM-Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Nordic | radio support missing |
+| [Arduino Mega2560](https://github.com/RIOT-OS/RIOT/wiki/Board:-Arduino-Mega2560) |Arduino/others | ATmega2560 | n/a | AVR/[ATmega](https://github.com/RIOT-OS/RIOT/wiki/Family:-ATmega) | Atmel | GPIO/LPM/SPI missing |
 
-Addionaly there are a number of platforms for which support is planned or currently in progress:
+Additionally there are a number of platforms for which support is planned or currently in progress:
 
 | Board | Supplier | MCU (cpu) | Radio | Family | Vendor | Status |
 |-------|----------|-----------|-------|--------|--------|--------|
@@ -41,5 +42,4 @@ Addionaly there are a number of platforms for which support is planned or curren
 ||
 | [XMC2Go](https://github.com/RIOT-OS/RIOT/wiki/Board:-XMC2Go) | Infineon | xmc1100-64 | n/a | [ARM Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Infineon | progress stalled |
 | [Teensy 3.1](http://www.pjrc.com/teensy/teensy31.html) | PJRC | MK20DX256VLH7 | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Freescale | in progress |
-| [Arduino Mega2560](https://github.com/RIOT-OS/RIOT/wiki/Board:-Arduino-Mega2560) |Arduino/others | ATmega2560 | n/a | AVR/[ATmega](https://github.com/RIOT-OS/RIOT/wiki/Family:-ATmega) | Atmel | in progress |
 "Supplier" denotes a source for purchasing, "Vendor" is the MCU manufacturer (i.e. the source for data sheets).
