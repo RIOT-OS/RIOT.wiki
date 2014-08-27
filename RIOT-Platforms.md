@@ -26,9 +26,9 @@ The following table lists the platforms currently supported by RIOT:
 | [stm32f0discovery](https://github.com/RIOT-OS/RIOT/wiki/Board:-STM32F0discovery) | STM | STM32F051R8 | n/a | [ARM Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | good support |
 | [stm32f3discovery](https://github.com/RIOT-OS/RIOT/wiki/Board:-STM32F3discovery) | STM | STM32F303VC | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | good support |
 | [stm32f4discovery](https://github.com/RIOT-OS/RIOT/wiki/Board:-STM32F4discovery) | STM | STM32F407VG | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | good support |
-[ [pca10000]() | Nordic | NRF51822QFAA | BLE | [ARM-Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Nordic | radio support missing |
-[ [pca10005]() | Nordic | NRF51822QFAA | BLE | [ARM-Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Nordic | radio support missing |
-[ [yunjia-nrf51822]() | Yunjia | NRF51822QFAA | BLE | [ARM-Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Nordic | radio support missing |
+[ [pca10000](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-nrf51822) | Nordic | NRF51822QFAA | BLE | [ARM-Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Nordic | radio support missing |
+[ [pca10005](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-nrf51822) | Nordic | NRF51822QFAA | BLE | [ARM-Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Nordic | radio support missing |
+[ [yunjia-nrf51822](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-yunjia-nrf51822) | Yunjia/ebay | NRF51822QFAA | BLE | [ARM-Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Nordic | radio support missing |
 
 Addionaly there are a number of platforms for which support is planned or currently in progress:
 
