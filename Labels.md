@@ -23,6 +23,7 @@ If you are unsure what a label is about or which labels you should apply to a PR
 
 ### Universal Classification
 - `bug` this issue/PR is about an error
+- `cleanup` a refactoring, tidying up, dead code removal, ... issue/PR
 - `documentation` has to do with documentation - API, wiki or internal
 - `enhancement` this issue/PR is about the extension of existing functionality
 - `major` some "big" or "complicated" thing, possibly API changing
