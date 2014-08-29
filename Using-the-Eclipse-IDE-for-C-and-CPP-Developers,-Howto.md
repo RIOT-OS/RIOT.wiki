@@ -7,7 +7,7 @@ Before we start it is assumed that:
  
 * the OS used for development is equipped with a working and somehow current GCC toolchain (**`native`**)
 * the OS used for development is equipped with the recommended or somehow current gcc-arm-none-eabi cross toolchain (**`msba2`** or **`stm32f4discovery`**)
-* the RIOT GIT-repository have been cloned, (head over to the [getting started guide](http://riot-os.org/doc/getting_started.html) if you're uncertain how to obtain the RIOT source)
+* the RIOT GIT-repository have been cloned, (head over to the [quick started guide](https://github.com/RIOT-OS/RIOT/wiki/Quick-Start-Guide) if you're uncertain how to obtain the RIOT source)
 * and the [Eclipse IDE](http://www.eclipse.org/downloads/) for C/C++ Developers is installed/available
 
 ###### Please note, for this tutorial: 
