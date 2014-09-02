@@ -11,7 +11,6 @@
  * [[Board: STM32F3discovery]]
  * [[Board: STM32F4discovery]]
  * [[Board: UDOO]]
- * [[Board: XMC2Go]]
  * [[Board: mbed_lpc1768]]
  * [[Board: nrf51822]]
  * [[Board: yunjia-nrf51822]]
