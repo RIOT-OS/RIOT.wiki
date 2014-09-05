@@ -22,6 +22,7 @@ If you are unsure what a label is about or which labels you should apply to a PR
 - `windows` only concerns Windows users
 
 ### Universal Classification
+- 'api change' this *will* need user code changes
 - `bug` this issue/PR is about an error
 - `cleanup` a refactoring, tidying up, dead code removal, ... issue/PR
 - `documentation` has to do with documentation - API, wiki or internal
