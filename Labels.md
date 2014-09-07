@@ -38,6 +38,7 @@ If you are unsure what a label is about or which labels you should apply to a PR
 - `Newbie-Task-Candidate` a good task if you're new to RIOT - not too complicated, might give you an insight
 - `Request for Comments` a draft PR or brain storming issue - should encourage others to provide input
 - `WIP` unfinished PR - might be interesting to look into if you need the feature/issue it implements/fixes
+- `Waiting For Other PR` - depends on a different PR (should be mentioned in the PR description), can be merged only after the other PR has been merged
 - Labels applied to closed but possibly relevant issues (so you might want to look for those):
   - `memo` the issue/PR will not be fixed/finished now, might be useful for reference
   - `wontfix` the issue will most likely never be fixed
