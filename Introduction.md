@@ -25,7 +25,7 @@ download the source code ([Getting the source
 code](Introduction#getting-the-source-code)). This contains - besides the
 before mentioned features - also some example applications (located in the
 `examples` subdirectory) and a sample Makefile you may use for your own
-project. This Makefile template shows you how to compile and link your project
+application. This Makefile template shows you how to compile and link your application
 against RIOT ([Compiling RIOT](Introduction#compiling-riot)).
 
 If you want to use RIOT directly with your embedded platform, you need to
@@ -38,7 +38,7 @@ platforms](Introduction#platforms-based-on-ti-msp430)).
 As a special platform, you will find a CPU and board called `native` in the
 repository. This target allows you to run RIOT as a process on Linux on most
 supported hardware platforms. Just set BOARD to `native` in your
-project's Makefile, call `make`, and execute the resulting elf-file. Further
+application's Makefile, call `make`, and execute the resulting elf-file. Further
 documentation about the native port can be found in `cpu/native/README`.
 
 ###Structure
@@ -106,7 +106,7 @@ provided on the website.
 see: [native](https://github.com/RIOT-OS/RIOT/wiki/Family:-native)
 
 ###Create an application
-Once you have set up the toolchain, you can create your own project. Apart from
+Once you have set up the toolchain, you can create your own application. Apart from
 the C file(s) containing your source code you need a Makefile. A template
 Makefile is available in the `dist` folder of the [RIOT
 repository](https://github.com/RIOT-OS/RIOT).
@@ -115,22 +115,22 @@ Within your application's Makefile, you can define the target hardware as well a
 the modules you want to use.
 
 Unless specified otherwise, make will create an elf-file as well as an Intel
-hex file in the `bin` folder of your project directory.
+hex file in the `bin` folder of your application directory.
 
 ###Selected features
 
 ####The build system
 
-RIOT uses GNU make as build system. The simplest way to compile and link a
-project (application or library) with RIOT, is to set up a Makefile providing
-at least the following variables:
- * PROJECT
+RIOT uses GNU make as build system. The simplest way to compile and link an
+application with RIOT, is to set up a Makefile providing at least the
+following variables:
+ * APPLICATION
  * BOARD
  * RIOTBASE
 
 and an instruction to include the `Makefile.include`, located in RIOT's root
-folder. `PROJECT` should contain the (unique) name of your project, `BOARD`
-specifies the platform the project should be built for by default, and
+folder. `APPLICATION` should contain the (unique) name of your application, `BOARD`
+specifies the platform the application should be built for by default, and
 `RIOTBASE` specifies the path to your copy of the RIOT repository (note, that
 you may want to use `$(CURDIR)` here, to give a relative path). You can use Make's
 `?=` operator in order to allow overwriting variables from the command line. For
@@ -161,10 +161,10 @@ define dependencies.
 
 ####Including modules
 
-By default a RIOT project comprises only the projects' code itself, the kernel,
+By default a RIOT build comprises only the application code, the kernel,
 and platform specific code. In order to use additional modules, such as a
 particular device driver or a system library, you have to append the modules'
-names to the USEMODULE variable. For example, to build a project using the SHT11
+names to the USEMODULE variable. For example, to build an application using the SHT11
 temperature sensor and 6LoWPAN network stack, your Makefile needs to contain
 these lines:
 ```
@@ -183,7 +183,7 @@ other thread is ready to run. It will automatically use the lowest possible
 power mode for the device. The main thread - configured with a default priority
 that is right in the middle between the lowest and the highest available
 priority - is the first thread that runs and calls the main function. This
-function needs to be defined by the project.
+function needs to be defined by the application.
 
 ####Choosing the right stack size
 
