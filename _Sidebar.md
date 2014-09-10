@@ -35,6 +35,8 @@
 * [[@FU Berlin on November 12, 2013|Minutes from face-to-face meeting @ FU Berlin on November 12, 2013]]
 * [[@FU Berlin on February 04, 2014|Minutes from face-to-face meeting @ FU Berlin on February 04, 2014]]
 * [[@FU Berlin on June 03, 2014|Minutes from face-to-face meeting @ FU Berlin on June 03, 2014]]
+* [@Agora on July 09, 2014](http://riot.pad.spline.de/1)
+* [@Agora on July 14, 2014](http://riot.pad.spline.de/2)
 
 ## Further Information
 
