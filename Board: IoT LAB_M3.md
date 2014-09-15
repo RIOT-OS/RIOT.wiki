@@ -36,6 +36,12 @@
 | Pressure Sensor	| LPS331AP	| no		| planned |
 | Light Sensor	| ISL29020	| no		| planned |
 
+##### Note on at86rf231 radio driver
+
+The current implementation of the radio driver for the at86rf231 chip uses the basic operation modes. This gives
+you basic sending and receiving functionality but no hardware address filtering and no auto-ACKs etc. Also note that this radio device supports radio channels from 11 to 26. When trying to set a channel out of range the 
+driver defaults to channel 26.
+
 ## Toolchains
 
 See [ARM Family](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM)
