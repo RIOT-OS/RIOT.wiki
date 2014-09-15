@@ -15,6 +15,10 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Hauke Petersen ([[https://github.com/haukepetersen]])
 * Thomas Eichinger ([[https://github.com/thomaseichinger]])
 
+### Atmel AVR (ATmega)
+* Hinnerk van Bruinehsen ([[https://github.com/N8Fear]])
+* Ludwig Ortmann ([[https://github.com/LudwigOrtmann]])
+
 ### Native
 * Ludwig Ortmann ([[https://github.com/LudwigOrtmann]])
 
