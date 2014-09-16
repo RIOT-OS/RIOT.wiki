@@ -39,8 +39,7 @@
 ##### Note on at86rf231 radio driver
 
 The current implementation of the radio driver for the at86rf231 chip uses the basic operation modes. This gives
-you basic sending and receiving functionality but no hardware address filtering and no auto-ACKs etc. Also note that this radio device supports radio channels from 11 to 26. When trying to set a channel out of range the 
-driver defaults to channel 26.
+you basic sending and receiving functionality but no hardware address filtering and no auto-ACKs etc. Due to the fact this radio device is an IEEE 802.15.4 compliant device it supports radio channels from 11 to 26. When trying to set a channel out of range the driver returns an error and prints a message with `DEVELHELP` enabled.
 
 ## Toolchains
 
