@@ -58,6 +58,10 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * René Kijewski ([[https://github.com/kijewski]])
 * Martin Landsmann ([[https://github.com/BytesGalore]])
 
+### C++ support
+* Martin Landsmann ([[https://github.com/BytesGalore]])
+* DangNhat Pham-Huu ([[https://github.com/dangnhat]])
+
 ### Other Libraries
 * Christian Mehlis ([[https://github.com/mehlis]])
 
