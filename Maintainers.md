@@ -47,6 +47,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 #### Transport Layer
 * Oleg Hahm ([[https://github.com/OlegHahm]])
+* Cenk Gündogan ([[https://github.com/cgundogan]])
 
 #### RPL
 * Emmanuel Baccelli ([[https://github.com/emmanuelsearch]])
