@@ -92,13 +92,12 @@ Old PRs & Old Issues
 Where do we go from here?
 ===========
 More long-term goals were identified in:
-    - Better C++ support
-       * Two PRs from HAW and Vietnam exist to mix C and C++ coding in RIOT.
-       * Linker and make changes to assign compiler gcc or g++
-       * allows basic object-oriented programming (but no fancy stuff for now)
-       * longer term goal is support for standard C++ libraries.              
-       * (Martin from HAW takes the lead on this and will ACK merge existing
-         PRs etc.)
-   - Threadmanager **??**
-     * only started the discussion on this topic. Need more discussion.
-       Take to the list.
+- Better C++ support
+ * Two PRs from HAW and Vietnam exist to mix C and C++ coding in RIOT.
+ * Linker and make changes to assign compiler gcc or g++
+ * allows basic object-oriented programming (but no fancy stuff for now)
+ * longer term goal is support for standard C++ libraries.              
+ * (Martin from HAW takes the lead on this and will ACK merge existing PRs etc.)
+- Threadmanager **??**
+ * only started the discussion on this topic. Need more discussion.
+   Take to the list.
