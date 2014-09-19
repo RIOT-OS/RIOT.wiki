@@ -6,6 +6,8 @@ The Spark-Core module
 
 ![Spark-Core image](http://docs.spark.io/assets/images/core-stm32.jpg)
 
+Link to ![product website](http://docs.spark.io/hardware/).
+
 ### MCU
 | MCU 		| STM32F303VC 		|
 |:------------- |:--------------------- |
@@ -24,5 +26,5 @@ The Spark-Core module
 | Datasheet 	| [Datasheet](https://github.com/spark/core/blob/master/Datasheets/ST_STM32F103CB.pdf) |
 | Reference Manual | [Reference Manual](xxx) |
 | Programming Manual | [Programming Manual](xxx) |
-| Board Manual	| [Board Manual](xxx)|
+| Board Manual	| [Board Manual](http://docs.spark.io/hardware/)|
 
