@@ -13,7 +13,7 @@ Spark's hardware dev kit, the Spark Core, provides everything you need to build 
 Link to [product website](http://docs.spark.io/hardware/).
 
 ### MCU
-| MCU 		| STM32F303VC 		|
+| MCU 		| STM32F103CB 		|
 |:------------- |:--------------------- |
 | Family	| ARM Cortex-M3 	|
 | Vendor	| ST Microelectronics	|
