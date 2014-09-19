@@ -1,0 +1,28 @@
+## Overview
+
+The Spark-Core module
+
+## Hardware
+
+![Spark-Core image](http://docs.spark.io/assets/images/core-stm32.jpg)
+
+### MCU
+| MCU 		| STM32F303VC 		|
+|:------------- |:--------------------- |
+| Family	| ARM Cortex-M3 	|
+| Vendor	| ST Microelectronics	|
+| RAM		| 20Kb	|
+| Flash		| 128Kb				|
+| Frequency	| up to 72MHz (using the on-board 8MHz Oszillator of the ST-Link) |
+| FPU		| yes				|
+| Timers	| 10 (9x 16-bit, 1x 32-bit [TIM2])	|
+| ADCs		| 4x 12-bit			|
+| UARTs		| 5 				|
+| SPIs		| 3					|
+| I2Cs		| 2 				|
+| Vcc		| 2.0V - 3.6V			|
+| Datasheet 	| [Datasheet](https://github.com/spark/core/blob/master/Datasheets/ST_STM32F103CB.pdf) |
+| Reference Manual | [Reference Manual](xxx) |
+| Programming Manual | [Programming Manual](xxx) |
+| Board Manual	| [Board Manual](xxx)|
+
