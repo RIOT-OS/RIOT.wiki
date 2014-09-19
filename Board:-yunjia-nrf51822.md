@@ -60,46 +60,9 @@ The following image shows the wiring for an STM32F0-discovery board (although no
 
 
 ### Software
-Debugging and programming the Yunjia module works well with [OpenOCD](http://openocd.sourceforge.net/). Using OpenOCD has however some pitfalls, so some preparation is needed:
+Debugging and programming the Yunjia module works well with [OpenOCD](http://openocd.sourceforge.net/).
 
-1. You have to use a fairly recent version of OpenOCD (the upstream version 0.9.0-dev works fine)
-2. You have to patch one of OpenOCDs script files due to a bug in OpenOCD: For this you have to comment out lines 21-24 from `/usr/local/share/openocd/scripts/target/swj-dp.tcl` or wherever you OpenOCD installation resides. The patched file should look like this:
-
-```
-$ cat /usr/local/share/openocd/scripts/target/swj-dp.tcl
-# ARM Debug Interface V5 (ADI_V5) utility
-# ... Mostly for SWJ-DP (not SW-DP or JTAG-DP, since
-# SW-DP and JTAG-DP targets don't need to switch based
-# on which transport is active.
-#
-# declare a JTAG or SWD Debug Access Point (DAP)
-# based on the transport in use with this session.
-# You can't access JTAG ops when SWD is active, etc.
-
-# params are currently what "jtag newtap" uses
-# because OpenOCD internals are still strongly biased
-# to JTAG ....  but for SWD, "irlen" etc are ignored,
-# and the internals work differently
-
-# for now, ignore non-JTAG and non-SWD transports
-# (e.g. initial flash programming via SPI or UART)
-
-# split out "chip" and "tag" so we can someday handle
-# them more uniformly irlen too...)
-
-#if [catch {transport select}] {
-# echo "Info : session transport was not selected, defaulting to JTAG"
-# transport select jtag
-#}
-
-proc swj_newdap {chip tag args} {
- if {[using_jtag]} { eval jtag newtap $chip $tag $args }
- if {[using_swd]} { eval swd newdap $chip $tag $args }
- if {[string equal [transport select] "cmsis-dap"]} { eval cmsis-dap newdap $chip $tag $args }
-}
-```
-
-This should be it, now you are all set to go!
+We suggest to use a fairly recent version, best use the upstream version from their [git repository](http://sourceforge.net/p/openocd/code/ci/master/tree/). Version 0.9.0-dev-00148-g3a4ec66 is reported to work.
 
 ### Programming the Device
 To program the Yunjia NRF51822 module, just go to your RIOT application and type:
