@@ -1,6 +1,6 @@
 ## Overview
 
-The Spark-Core module
+Spark's hardware dev kit, the Spark Core, provides everything you need to build a connected product. We combine a powerful ARM Cortex M3 micro-controller with a Wi-Fi module to get you started quickly. The design is open source, so when you're ready to integrate the Core into your product, you can.
 
 ## Hardware
 
