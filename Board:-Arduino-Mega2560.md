@@ -34,7 +34,7 @@ This should take care of everything!
 We use the open `avrdude` tool to write the new code into the ATmega2560's flash
 
 ## State
-While there is an open [pull request] (https://github.com/RIOT-OS/RIOT/pull/1420), there are still some parts missing:
+While there is basic support in RIOT, there are still some parts missing:
 * Timer implementation needs love (ideally simulate a 32bit timer by adding an overflow counter to the implementation)
 * LPM driver missing
 * GPIO driver missing
