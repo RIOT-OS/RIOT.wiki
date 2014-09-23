@@ -105,5 +105,13 @@ avrdude arguments: `-U lfuse:w:0xff:m -U hfuse:w:0x18:m -U efuse:w:0xfd:m`
 A useful tool to calculate fuse settings yourself is this [fuse calculator](http://www.engbedded.com/fusecalc/), which also works with other AVR MCUs.
 
 ### Debugging RIOT on the Arduino Mega 2560
-WIP
+With PR [#1696](https://github.com/RIOT-OS/RIOT/pull/1696) merged the following commands should work for debugging:
 
+`make BOARD=arduino-mega2560 debug-server`: starts an [avarice](http://avarice.sourceforge.net/) (avarice needs to be installed) server that `avr-gdb` can connect to.
+
+`make BOARD=arduino-mega2560 debug`: starts an avarice server and connects `avr-gdb` to it.
+
+**Note:** To flash the board via the ISP while debugging the additional flag `FLASH_TOOL=dragon_isp` is required.
+For a full rebuild and debug cycle use the following command:
+
+`make BOARD=arduino-mega2560 FLASH_TOOL=dragon_isp clean all flash debug`
