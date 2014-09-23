@@ -40,3 +40,70 @@ While there is basic support in RIOT, there are still some parts missing:
 * GPIO driver missing
 * SPI/I2C/TWI driver missing
 * ADC driver missing
+
+## Debugging (WIP)
+The ATmega2560 MCU supports JTAG debugging. To use the JTAG debugging on the Arduino Mega 2560 an external JTAG debugger is required. There are several options for this MCU/board:
+ * [AVR JTAGICE mkII](http://www.atmel.com/tools/avrjtagicemkii.aspx)
+ * [JTAGICE3](http://www.atmel.com/tools/jtagice3.aspx)
+ * [AVR Dragon](http://www.atmel.com/tools/avrdragon.aspx)
+
+There may be other options as well, but I can't comment on how well they work. I tested debugging RIOT on the Arduino Mega 2560 using an AVR Dragon.
+
+**Important:** To use a JTAG Debugger in conjunction with the ATmega2560 it is required to change the fuses of the MCU. Additionally it seems to be required to overwrite the bootloader on the MCU. Because of that it is a necessity to use an ISP (in system programmer) to do the debugging. This isn't an issue because all of the afore mentioned devices have ISP capabilities, but it requires some additional steps to get back normal operation after debugging:
+ * flash a new arduino bootloader on the device, e.g. [this one](https://raw.githubusercontent.com/arduino/Arduino/master/hardware/arduino/bootloaders/stk500v2/stk500boot_v2_mega2560.hex)
+ * restore the fuses to the default state.
+
+
+ 
+### Wiring for the AVR Dragon
+![Wiring for dubugging](http://userpage.zedat.fu-berlin.de/~hvbruinehsen/IMG_20140923_100714.jpg)
+
+In contrast to normal use (USB only), for debugging there are two separate wiring changes to do:
+* connecting the ISP headers (picture: orange cables).
+* connecting the JTAG header to the respective pins on the Arduino (picture: blue cables)
+
+Connecting the ISP headers is straight forward: Pin1 on the Dragon connects to Pin1 on the Arduino Mega2560 and so on.
+Connecting the JTAG header needs the following pin mapping:
+
+|AVR Dragon | Arduino Mega 2560|Signal|
+|:----------|:-----------------|:-----|
+|JTAG1      |A4                |TCK   |
+|JTAG2 o. 10|GND               |GND   |
+|JTAG3      |A6                |TDO   |
+|JTAG4      |+5V               |+5V   |
+|JTAG5      |A5                |TMS   |
+|JTAG9      |A7                |TDI   |
+
+Ax refers to the analog in pins on the Arduino Mega 2560.
+JTAG2 and JTAG10 on the AVR Dragon are both GND, one connection suffices.
+All other JTAG Pins are not needed for debugging the Arduino Mega2560
+
+Additional information can be found [here](http://automation.binarysage.net/?p=1515) or [here](http://arduino.cc/en/Hacking/PinMapping2560).
+
+### Fuses
+**default:**
+
+| Fuse          | Setting |
+|:--------------|:--------|
+| Low Fuse      |	0xFF |
+| High Fuse     |	0xD8 |
+| Extended Fuse |	0xFD |
+avrdude arguments: `-U lfuse:w:0xff:m -U hfuse:w:0xD8:m -U efuse:w:0xfd:m`
+
+**debugging:**
+
+| Fuse          | Setting |
+|:--------------|:--------|
+| Low Fuse      |	0xFF |
+| High Fuse     |	0x18 |
+| Extended Fuse |	0xFD |
+
+(Both `OCDEN` and `JTAGEN` fuse bits are enabled)
+
+avrdude arguments: `-U lfuse:w:0xff:m -U hfuse:w:0x18:m -U efuse:w:0xfd:m`
+
+A useful tool to calculate fuse settings yourself is this [fuse calculator](http://www.engbedded.com/fusecalc/), which also works with other AVR MCUs.
+
+### Debugging RIOT on the Arduino Mega 2560
+WIP
+
