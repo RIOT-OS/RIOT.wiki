@@ -30,8 +30,9 @@ The samr21-xpro is available from various hardware vendors for ~40EUR (as of sep
 ### User Interface
 
 1 User button and 1 LED:
+
 | Device | PIN |
-|:------ |:... |
+|:------ |:--- |
 | LED0   | PA19 |
 | SW0 (button) | PA28 | 
 
