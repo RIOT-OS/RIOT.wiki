@@ -1,0 +1,72 @@
+## Overview
+
+The `SAMR21 Xplained Pro` is a compact evaluation board by Atmel featuring a ATSAMR21G18A SoC. The SoC includes a SAMD21 ARM Cortex-M0+ micro-controller bundled with Atmel's AT86RF233, a 2.4GHz IEEE802.15.4 compatible radio. For programming the MCU comes with 32Kb of RAM and 256Kb of flash memory.
+
+The samr21-xpro is available from various hardware vendors for ~40EUR (as of sep. 2014).
+
+## Hardware
+
+![samr21-xpro image](http://t3.gstatic.com/images?q=tbn:ANd9GcTdbgRUFLgLPWSYq6p26mR7wwikHnO4_vcEwRhwNZqmIHGUwVws3h2nfQ)
+
+
+### MCU
+| MCU 		| ATSAMR21G18A 		|
+|:------------- |:--------------------- |
+| Family	| ARM Cortex-M0+ 	|
+| Vendor	| Atmel	|
+| RAM		| 32Kb |
+| Flash		| 256Kb				|
+| Frequency	| up to 48MHz |
+| FPU		| no				|
+| Timers	| 6 (1x 16-bit, 2x 24-bit, 3x 32-bit)	|
+| ADCs		| 1x 12-bit (8 channels)			|
+| UARTs		| max 5 (shared with SPI and I2C) 				|
+| SPIs		| max 5 (see UART)					|
+| I2Cs		| max 5 (see UART) 				|
+| Vcc		| 1.8V - 3.6V			|
+| Datasheet 	| [Datasheet](http://www.atmel.com/Images/Atmel-42223-SAM-R21_Datasheet.pdf) |
+| Board Manual	| [Board Manual](http://www.atmel.com/Images/Atmel-42243-SAMR21-Xplained-Pro_User-Guide.pdf)|
+
+### User Interface
+
+1 User button and 1 LED:
+| Device | PIN |
+|:------ |:... |
+| LED0   | PA19 |
+| SW0 (button) | PA28 | 
+
+
+
+
+
+### Radio
+
+The SAMR21 SoC includes an on-chip AT86RF233 radio. It is internally connected via SPI and some GPIO pins and behaves in exact the same way as externally connected SPI devices.
+
+| Sensor	| AT86RF233		|
+|:------------- |:--------------------- |
+| Type		| 2.4GHz IEEE802.14.4 radio |
+| Vendor	| Atmel	|
+| Datasheet	| See CPU datasheet		|
+| Connected to	| SPI_0			|
+| Pin Config:	||
+| Device	| SERCOM4			|
+| MOSI		| PB30 (OUT, SPI mosi)	|
+| MISO		| PC19 (IN, SPI miso)	|
+| SCLK		| PC18 (OUT, SPI sclk)		|
+| CS		| PB31 (OUT, GPIO output)		|
+| IRQ		| PB00 (IN, GPIO external interrupt)		|
+| RSTN		| PB15 (OUT, GPIO output)		|
+| SLP_TR	| PA20 (OUT, GPIO output)		|
+
+
+
+## Flashing the device
+
+The standard method for flashing RIOT to the samr21-xpro is using OpenOCD. For this to work properly, you have to make sure to use a very recent version of OpenOCD. We 
+
+
+
+## Supported Toolchains
+
+For using the STM32F3discovery board we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain.
