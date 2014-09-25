@@ -74,4 +74,4 @@ Connect the device to your Micro-USB cable using the port labeled as *EDBG*.
 
 ## Supported Toolchains
 
-For using the STM32F3discovery board we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain.
+For using the samr21-xpro board we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain.
