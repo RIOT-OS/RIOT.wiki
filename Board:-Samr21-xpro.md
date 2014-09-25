@@ -61,6 +61,23 @@ The SAMR21 SoC includes an on-chip AT86RF233 radio. It is internally connected v
 | SLP_TR	| PA20 (OUT, GPIO output)		|
 
 
+## Implementation Status
+
+| Device	| ID		| Supported	| Comments	|
+|:------------- |:------------- |:------------- |:------------- |
+| MCU		| samd21	| partly	| Energy saving modes not fully utilized |
+| Low-level driver | GPIO	| yes		||
+|		| PWM		| no		||
+|		| UART		| partly	| only one UART by now|
+|		| I2C		| no		||
+|		| SPI		| no		| 	|
+|		| USB		| no		||
+|		| RTT		| no		| in progress |
+|		| RNG		| no		| no HW module |
+| 		| Timer		| partly	| currently driven in 16 bit mode at 125kHz|
+| Radio Chip	| AT86RF233	| no		| at86rf231 driver need to be adapted |
+
+
 
 ## Flashing the device
 
