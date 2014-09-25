@@ -64,8 +64,12 @@ The SAMR21 SoC includes an on-chip AT86RF233 radio. It is internally connected v
 
 ## Flashing the device
 
-The standard method for flashing RIOT to the samr21-xpro is using OpenOCD. For this to work properly, you have to make sure to use a very recent version of OpenOCD. We 
+The standard method for flashing RIOT to the samr21-xpro is using OpenOCD. For this to work properly, you have to make sure to use a very recent version of OpenOCD.
 
+Follow the instructions of this tutorial: http://karibe.co.ke/2013/08/setting-up-linux-opensource-build-and-debug-tools-for-freescale-freedom-board-frdm-kl25z/
+
+
+Connect the device to your Micro-USB cable using the port labeled as *EDBG*.
 
 
 ## Supported Toolchains
