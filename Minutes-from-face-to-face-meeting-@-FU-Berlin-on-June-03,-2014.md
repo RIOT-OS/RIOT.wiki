@@ -57,7 +57,7 @@ But it won't be possible to have full support for all these boards for
    * IoT-LAB (Ala (INRIA) and Thomas (FUB))
    * Arduino (SPI + power management) (Hauke (FUB))
 
-  Radio drivers:
+Radio drivers:
    * XBee shield driver (?) **++**
    * nRF24I01 driver (Peter (HAW))
 
