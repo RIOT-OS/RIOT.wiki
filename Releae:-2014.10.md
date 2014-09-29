@@ -49,4 +49,6 @@ Aimed release date: October 31, 2014
 | IPC improvement | | Kaspar | under review |
 | DEVELHELP assertions | | ? | skip for this release |
 
+Fix https://github.com/RIOT-OS/RIOT/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Release+NEXT+MAJOR%22
+
 (*) star-marked items are optional for the release
