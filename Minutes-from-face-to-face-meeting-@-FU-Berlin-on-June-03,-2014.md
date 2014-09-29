@@ -36,12 +36,12 @@ Network Stack
 - Application layer
    * HTTP: at least GET and POST, PUT, DELETE (for MQTT interoperability) **++**<br/>
      alternatives:
-     -> port minimalistic C implementation (libwww?)
-     -> implement from scratch
+    ** port minimalistic C implementation (libwww?)
+    ** implement from scratch
         (Hauke (FUB) and Christian (Airfy))
    * JSON:  (for MQTT interoperability) **++**
-     - port minimalistic C implementation
-     - implement from scratch
+   ** port minimalistic C implementation
+   ** implement from scratch
        (Hauke (FUB))
 
 Hardware Support
@@ -50,11 +50,13 @@ Hardware Support
    * Freescale
    * STM
    * Atmel
-   But it won't be possible to have full support for all these boards for
+   
+But it won't be possible to have full support for all these boards for
    next  release. The priority is on:
    * STM-F4 (SPI + power management missing) (Hauke and Thomas (FUB))
    * IoT-LAB (Ala (INRIA) and Thomas (FUB))
    * Arduino (SPI + power management) (Hauke (FUB))
+
   Radio drivers:
    * XBee shield driver (?) **++**
    * nRF24I01 driver (Peter (HAW))
