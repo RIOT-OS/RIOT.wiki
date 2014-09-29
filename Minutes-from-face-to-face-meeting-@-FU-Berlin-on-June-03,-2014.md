@@ -34,14 +34,14 @@ Network Stack
 - design a generic link layer interface for radio drivers (Kevin (INRIA),
   Martine and Thomas (FUB))
 - Application layer
-   * HTTP: at least GET and POST, PUT, DELETE (for MQTT interoperability) **++**<br/>
-     alternatives:
-    ** port minimalistic C implementation (libwww?)
-    ** implement from scratch
+ * HTTP: at least GET and POST, PUT, DELETE (for MQTT interoperability) **++**<br/>
+     alternatives:<br/>
+  -> port minimalistic C implementation (libwww?)<br/>
+  -> implement from scratch
         (Hauke (FUB) and Christian (Airfy))
-   * JSON:  (for MQTT interoperability) **++**
-   ** port minimalistic C implementation
-   ** implement from scratch
+ * JSON:  (for MQTT interoperability) **++**<br/>
+  -> port minimalistic C implementation<br/>
+  -> implement from scratch<br/>
        (Hauke (FUB))
 
 Hardware Support
