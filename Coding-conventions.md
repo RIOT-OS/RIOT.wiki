@@ -134,7 +134,7 @@ An examplary doxygen documentation in a header file can look like this.
      */
 
     /**
-     * @ingroup foobar
+     * @ingroup     foobar
      * @{
      *
      * @file
