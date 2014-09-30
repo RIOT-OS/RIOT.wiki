@@ -34,8 +34,9 @@ Aimed release date: October 31, 2014
 | | Freescale ARM | Thomas | skip for this release |
 | | STM | Hauke and Thomas | done |
 | | Atmel | Thomas, Hauke, Aarhus guy | initially done |
+| | Nordic | Hauke | done |
 | additional radio drivers | XBee | Kévin | under review |
-| | nRF24I01 | Peter | unknown |
+| | nRF24I01 | Peter | in progress |
 | power management | for STM32F4 and Arduino | Hauke | unknown |
 | **Testing** | | |
 | cppcheck in CI |  | Hinnerk and Ludwig | in progress |
