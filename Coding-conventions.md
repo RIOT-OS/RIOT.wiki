@@ -137,7 +137,7 @@ An examplary doxygen documentation in a header file can look like this.
      * @ingroup foobar
      * @{
      *
-     * @file        filename.h|c
+     * @file
      * @brief       Definitions for foo and bar functions.
      *
      * More detailed information about the file and the functionality implemented.
