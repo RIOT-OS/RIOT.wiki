@@ -111,7 +111,7 @@ With PR [#1696](https://github.com/RIOT-OS/RIOT/pull/1696) merged the following 
 
 `make BOARD=arduino-mega2560 debug`: starts an avarice server and connects `avr-gdb` to it.
 
-**Note:** To flash the board via the ISP while debugging the additional flag `FLASH_TOOL=dragon_isp` is required.
+**Note:** To flash the board via the ISP while debugging the additional flag `PROGRAMMER=dragon_isp` is required.
 For a full rebuild and debug cycle use the following command:
 
-`make BOARD=arduino-mega2560 FLASH_TOOL=dragon_isp clean all flash debug`
+`make BOARD=arduino-mega2560 PROGRAMMER=dragon_isp clean all flash debug`
