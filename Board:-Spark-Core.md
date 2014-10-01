@@ -78,3 +78,6 @@ Following is the procedure to update the bootloader-patch
 8)Congrats! your core is loaded with latest bootloader without the hassle of going through ST-Link JTAG programming
 ```
 
+# Flashing
+
+To flash the core you need to install `dfu-util` (tested with 0.7 and 0.8).
