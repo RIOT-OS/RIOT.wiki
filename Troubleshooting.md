@@ -44,3 +44,28 @@ The linker says something like `RIOT/cpu/lpc2387/linkerscript.x:221 cannot move 
 <pre>
 Your application is too big and won't fit into RAM or the ROM of the target platform.
 </pre>
+
+### Question:
+The flashtool says something like `You don't have permission to access /dev/ttyUSB0`. What's wrong?
+### Answer:
+You need to edit your udev rules.
+
+First create a group for your serial device (e.g. `serial`) and add the current user.:
+
+```bash
+addgroup serial
+usermod -a -G serial ${USER}
+```
+
+Then use `lsusb` to find out the Vendor and Product ID for your device.
+Afterwards, add the following line to the file `/etc/udev/44-serial.rules` (replace `<idVendor>` and `<idProduct>` with the previously determined IDs, respectively).
+
+```
+ATTR{idVendor}=="<idVendor>", ATTR{idProduct}=="<idProduct>", GROUP="plugdev", MODE="0664"
+```
+
+Reload udev rules:
+
+```bash
+udevadm control --reload-rules
+```
