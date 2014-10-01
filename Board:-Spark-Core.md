@@ -34,3 +34,26 @@ Link to [product website](http://docs.spark.io/hardware/).
 | Programming Manual | [Programming Manual](xxx) |
 | Board Manual	| [Board Manual](http://docs.spark.io/hardware/)|
 
+# Hardware connection
+
+First of all make sure the your spark core device is detected and can be accessed properly. In Linux you might have to adept your udev rules accordingly:
+
+```
+$ cat 50-openmoko.rules 
+#Bus 001 Device 022: ID 1d50:607f OpenMoko, Inc.
+
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="1d50", ATTRS{idProduct}=="607f", \
+    MODE:="0666", \
+    SYMLINK+="openmoko_%n"
+
+# If you share your linux system with other users, or just don't like the
+# idea of write permission for everybody, you can replace MODE:="0666" with
+# OWNER:="yourusername" to create the device owned by you, or with
+# GROUP:="somegroupname" and mange access using standard unix groups.
+
+sudo cp 50-openmoko.rules  /etc/udev/rules.d/
+sudo udevadm control --reload-rules
+sudo udevadm trigger
+```
+
+now replug the usb cable and flash.
