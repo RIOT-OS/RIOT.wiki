@@ -57,3 +57,24 @@ sudo udevadm trigger
 ```
 
 now replug the usb cable and flash.
+
+# Firmware upgrade
+
+To run RIOT it is required that you run the newest spark bootloader on your core:
+from https://community.spark.io/t/replace-core-firmware-with-riot-os/7007/7
+
+```
+Here is the core-firmware branch for this:
+https://github.com/spark/core-firmware/tree/bootloader-patch-update1
+However care should be taken not to disturb the patch update process by accidentally removing usb power or through reset.
+Following is the procedure to update the bootloader-patch
+1)cd core-firmware
+2)git pull
+3)git checkout bootloader-patch-update
+4)cd build [No need to run make]
+5)Enter usb dfu/bootloader mode => Yellow flashes
+6) dfu-util -d 1d50:607f -a 0 -s 0x08005000:leave -D core-firmware.bin
+7)Upon execution, the bootloader should be updated within a second or two and normal core-firmware should start executing.
+8)Congrats! your core is loaded with latest bootloader without the hassle of going through ST-Link JTAG programming
+```
+
