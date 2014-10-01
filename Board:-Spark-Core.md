@@ -58,6 +58,11 @@ sudo udevadm trigger
 
 now replug the usb cable and flash.
 
+# Flashing
+
+To flash RIOT to the spark core you need to install `dfu-util` (tested with 0.7 and 0.8).
+
+
 # Firmware upgrade
 
 To run RIOT it is required that you run the newest spark bootloader on your core:
@@ -77,7 +82,3 @@ Following is the procedure to update the bootloader-patch
 7)Upon execution, the bootloader should be updated within a second or two and normal core-firmware should start executing.
 8)Congrats! your core is loaded with latest bootloader without the hassle of going through ST-Link JTAG programming
 ```
-
-# Flashing
-
-To flash the core you need to install `dfu-util` (tested with 0.7 and 0.8).
