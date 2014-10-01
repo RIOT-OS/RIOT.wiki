@@ -8,7 +8,7 @@
 ##Overview
 
 RIOT is an operating system designed for the particular requirements of Internet
-of Things (IoT) scenarios. This requirements comprise a low memory footprint,
+of Things (IoT) scenarios. These requirements comprise a low memory footprint,
 high energy efficiency, real-time capabilities, a modular and configurable
 communication stack, and support for a wide range of low-power devices. RIOT
 provides a microkernel, utilities like cryptographic libraries, data structures
