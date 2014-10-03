@@ -6,7 +6,8 @@ NOTE: In case you are wondering if flashing RIOT on your Arduino Due will overwr
 
 ## Hardware
 
-![Arduino Due](http://arduino.cc/en/uploads/Main/ArduinoDue_Front_450px.jpg)
+[![Arduino Due with RIOT pin names](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/Arduino-due-pinout-500x361.jpg)](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/Arduino-due-pinout.jpg)
+
 
 ### MCU
 | MCU 		| SAM3X8E		|
