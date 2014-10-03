@@ -26,6 +26,7 @@ NOTE: In case you are wondering if flashing RIOT on your Arduino Due will overwr
 | Vcc		| 2.0V - 3.6V			|
 | Datasheet / Reference Manual	| [Datasheet and Reference Manual](http://www.atmel.com/Images/doc11057.pdf) |
 | Board Manual	| [Board Manual](http://arduino.cc/en/Main/arduinoBoardDue)|
+| Pins          | [PINs](http://arduino.cc/en/Hacking/PinMappingSAM3X)|
 
 ### Pin mapping in RIOT
 
