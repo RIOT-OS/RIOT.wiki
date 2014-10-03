@@ -11,6 +11,7 @@
  * [[Board: nrf51822]]
  * [[Board: UDOO]]
  * [[Board: Samr21 xpro]]
+ * [[Board: Spark Core]]
  * [[Board: STM32F0discovery]]
  * [[Board: STM32F3discovery]]
  * [[Board: STM32F4discovery]]
