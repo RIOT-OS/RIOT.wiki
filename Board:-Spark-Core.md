@@ -8,9 +8,7 @@ Spark's hardware dev kit, the Spark Core, provides everything you need to build 
 
 ## Hardware
 
-
-![Spark-Core back image](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/spark-core-back.jpg)
-![Spark-Core front image](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/spark-core-front.jpg)
+![Spark-Core image](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/spark-core.jpg)
 
 Link to [product website](http://docs.spark.io/hardware/).
 
