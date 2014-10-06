@@ -32,6 +32,8 @@ NOTE: In case you are wondering if flashing RIOT on your Arduino Due will overwr
 ### Pin mapping in RIOT
 
 Please refer to [this document](https://docs.google.com/spreadsheets/d/1g5xMpLbi6cMc9QdHQrpf3XH_hiRb4wrAu1wvvpelMUw/edit?usp=sharing) for RIOTs static pin mapping chosen for this board. This mapping is completely arbitrary, it can be adjusted in `boards/arduino-due/include/periph_conf.h`
+
+NOTE: If you install a GPIO interrupt on a pin, you can not use other pins on this GPIO-Bank and the board deadlocks if you try to.
 ## Flashing RIOT
 
 Flashing RIOT on the Arduino Due is quite straight forward, just connect your Arduino Due using the programming port to your host computer and type:
