@@ -80,3 +80,8 @@ Following is the procedure to update the bootloader-patch
 7)Upon execution, the bootloader should be updated within a second or two and normal core-firmware should start executing.
 8)Congrats! your core is loaded with latest bootloader without the hassle of going through ST-Link JTAG programming
 ```
+
+Pin mapping in RIOT
+===================
+
+Please refer to [this document}(TODO) for RIOTs static pin mapping chosen for this board. This mapping is completely arbitrary, it can be adjusted in `boards/stm32f0discovery/include/periph_conf.h`
