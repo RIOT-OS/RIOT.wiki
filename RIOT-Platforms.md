@@ -2,7 +2,7 @@ The following table lists the platforms currently supported by RIOT:
 
 | Board | Supplier | MCU (cpu) | Radio | Family | Vendor | Status |
 |-------|----------|-----------|-------|--------|--------|--------|
-| [native](https://github.com/RIOT-OS/RIOT/wiki/Board:-native) | n/a | Linux/OSX on x86 | tap | [native](https://github.com/RIOT-OS/RIOT/wiki/Family:-native) | n/a | full support |
+| [native](https://github.com/RIOT-OS/RIOT/wiki/Board:-native) | RIOT | Linux/OSX on x86 | tap | [native](https://github.com/RIOT-OS/RIOT/wiki/Family:-native) | n/a | full support |
 ||
 | msb-430 | FU Berlin | MSP430x16x | cc1020 | MSP430 | TI | partly supported |
 | msb-430h | FU Berlin | MSP430x16x | cc1100 | MSP430 | TI | full support |
