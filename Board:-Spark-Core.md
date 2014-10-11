@@ -84,4 +84,4 @@ Following is the procedure to update the bootloader-patch
 Pin mapping in RIOT
 ===================
 
-Please refer to [this document](TODO) for RIOTs static pin mapping chosen for this board. This mapping is completely arbitrary, it can be adjusted in `boards/stm32f0discovery/include/periph_conf.h`
+Please refer to [this document](http://docs.spark.io/assets/images/spark-pinout.png) for RIOTs static pin mapping chosen for this board. This mapping is completely arbitrary, it can be adjusted in `boards/stm32f0discovery/include/periph_conf.h`
