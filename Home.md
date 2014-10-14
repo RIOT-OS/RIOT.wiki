@@ -9,12 +9,6 @@
 
 Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if you encounter any type of problem with RIOT, including missing documentation!
 
-## Download the source code
-
-Clone your copy from Github:
-
-`git clone https://github.com/RIOT-OS/RIOT.git`
-
 ## Developer guide
 
 * [[Development Procedures]]
