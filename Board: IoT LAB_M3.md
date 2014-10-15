@@ -19,7 +19,7 @@
 
 | Device	| ID		| Supported	| Comments	|
 |:------------- |:------------- |:------------- |:------------- |
-| MCU		| STM23F103REY	| partly	| Energy saving modes not fully utilized |
+| MCU		| [STM23F103REY](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/reference_manual/CD00171190.pdf)	| partly	| Energy saving modes not fully utilized |
 | Low-level driver | GPIO	| yes		||
 |		| PWM		| no		||
 |		| UART		| full		||
