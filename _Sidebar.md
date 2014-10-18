@@ -8,7 +8,7 @@
  * [[Board: mbed_lpc1768]]
  * [[Board: MSB-IoT]]
  * [[Board: MSBA2]]
- * [[Board: nrf51822]]
+ * [[Board: PCA1000x (nRF51822 Development Kit)]]
  * [[Board: UDOO]]
  * [[Board: Samr21 xpro]]
  * [[Board: Spark Core]]
