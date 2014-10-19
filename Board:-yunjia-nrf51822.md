@@ -103,9 +103,11 @@ For OpenOCD to work correctly, you need the following configuration file (which 
  $ cat RIOTDIR/boards/yunjia-nrf51822/openocd.cfg
 # nRF51822 Target
 source [find interface/stlink-v2.cfg]
- 
+
+transport select hla_swd
+
 set WORKAREASIZE 0x4000
-source [find target/nrf51_stlink.tcl]
+source [find target/nrf51.cfg]
 
 # use hardware reset, connect under reset
 #reset_config srst_only srst_nogate
