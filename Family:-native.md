@@ -305,3 +305,14 @@ RIOT pid: 14924
 ```
 
 Now the process writes its output to `/tmp/riot.stdout.PID` where `PID` is the process ID. Note that the output is not written to the file while a socket is connected.
+
+# Data Type Sizes
+
+```
+sizeof(short): 2
+sizeof(int): 4
+sizeof(long): 4
+sizeof(long): 8
+sizeof(float): 4
+sizeof(double): 8
+```
