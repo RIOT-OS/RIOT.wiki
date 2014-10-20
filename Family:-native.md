@@ -312,7 +312,7 @@ Now the process writes its output to `/tmp/riot.stdout.PID` where `PID` is the p
 sizeof(short): 2
 sizeof(int): 4
 sizeof(long): 4
-sizeof(long): 8
+sizeof(long long): 8
 sizeof(float): 4
 sizeof(double): 8
 ```
