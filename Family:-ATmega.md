@@ -12,3 +12,14 @@ For people using Gentoo Linux or a Linux distribution derived from Gentoo it's e
     crossdev -S -t avr
 
 With the -S switch only stable versions will be installed - leave it out to get an unstable version.
+
+# Data Type Sizes
+
+```
+sizeof(short): 2
+sizeof(int): 2
+sizeof(long): 4
+sizeof(long): 8
+sizeof(float): 4
+sizeof(double): 4
+```
