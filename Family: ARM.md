@@ -92,3 +92,14 @@ Finally check if
 make -v
 ```
 is working on your command line.
+
+# Data Type Sizes
+
+```
+sizeof(short): 2
+sizeof(int): 4
+sizeof(long): 4
+sizeof(long): 8
+sizeof(float): 4
+sizeof(double): 8
+```
