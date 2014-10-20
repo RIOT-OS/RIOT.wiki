@@ -19,7 +19,7 @@ With the -S switch only stable versions will be installed - leave it out to get 
 sizeof(short): 2
 sizeof(int): 2
 sizeof(long): 4
-sizeof(long): 8
+sizeof(long long): 8
 sizeof(float): 4
 sizeof(double): 4
 ```
