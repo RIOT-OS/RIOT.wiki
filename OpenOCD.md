@@ -8,7 +8,7 @@ Many of the boards supported by RIOT use top-edge hardware that is only supporte
 
 ## How to build/install
 
-The following steps are for building and installing OpenOCD under Linux Mint 17. But this howto should work unchanged also for recent Ubuntu versions. For other Linux distributions the steps have to slightly altered, OSX and Windows are TODO.
+The following steps are for building and installing OpenOCD under Linux Mint 17. But this howto should work unchanged also for recent Ubuntu versions. For other Linux distributions the steps have to slightly altered, Windows is TODO.
 
 ### Linux Mint
 
