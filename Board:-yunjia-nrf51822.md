@@ -60,7 +60,7 @@ The following image shows the wiring for an STM32F0-discovery board (although no
 
 
 ### Software
-Debugging and programming the Yunjia module works well with [OpenOCD](http://openocd.sourceforge.net/).
+Debugging and programming the Yunjia module works well with [[OpenOCD]]. 
 
 We suggest to use a fairly recent version, best use the upstream version from their [git repository](http://sourceforge.net/p/openocd/code/ci/master/tree/). Version 0.9.0-dev-00148-g3a4ec66 is reported to work.
 
