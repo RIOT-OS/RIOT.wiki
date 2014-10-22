@@ -46,6 +46,14 @@ The following steps are for building and installing OpenOCD under Linux Mint 17.
 
 This should give you the version you have just build, probably something like `0.9.0-dev-xxxx`. Voila, thats it!
 
+### OS X
+
+Using [homebrew](http://brew.sh/) one can install the most recent version of openocd by
+
+`brew install openocd --HEAD`
+
+This also pulls in all needed dependencies if needed.
+
 ## Transports and board support
 
 To figure out if a board is supported by OpenOCD it's best to a look on the scripts that come with OpenOCD. On Ubuntu/Mint these are put into `/usr/local/share/openocd/scripts/`. 
