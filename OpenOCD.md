@@ -48,11 +48,11 @@ This should give you the version you have just build, probably something like `0
 
 ### OS X
 
-Using [homebrew](http://brew.sh/) one can install the most recent version of openocd by
+1. Using [homebrew](http://brew.sh/) one can install the most recent version of openocd by
 
 `brew install openocd --HEAD`
 
-Test if everything worked out properly
+2. Test if everything worked out properly
 
 `openocd --version`
 
