@@ -3,6 +3,7 @@
 ## [[Supported platforms|RIOT-Platforms]]
 
 * [[Family: ARM]]
+ * [[Board: Airfy Beacon]]
  * [[Board: Arduino Due]]
  * [[Board: IoT LAB_M3]]
  * [[Board: mbed_lpc1768]]
