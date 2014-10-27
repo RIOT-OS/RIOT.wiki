@@ -43,7 +43,7 @@ A differentiation of conceptual borders representing RIB/FIB are not present and
 When initiating the RP, it registers a callback function in `sys/net/network_layer/sixlowpan/ip.c::ipv6_iface_set_routing_provider()`.  
 This callback is used by the IPv6 process to request a next hop for a destination. The RP is responsible for all routing mechnisms including the memory management and FIB operation.
  
-The following diagram sketches a conceptual overview of (most of) the introduced problem areas sperated into interacing modules with conceptual competence borders. 
+The following diagram sketches a conceptual overview of (most of) the introduced problem areas sperated into interacting modules with conceptual competence borders. 
 
 ```
 +------------------------------------------------------------------------------------------------------------+
