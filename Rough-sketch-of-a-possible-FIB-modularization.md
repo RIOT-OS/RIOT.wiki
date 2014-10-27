@@ -2,8 +2,8 @@
 ##- things to handle -
 __Reactive Routing Protocols__  
 Unlike proactive routing protocols like OSPF,  _Reactive RPs_ (RRP) need to be signaled to start filling its routing tables and eventually the FIB on demand, whenever a route to a destination is required.   
-All nodes store the next hop information corresponding to each flow for data packet transmission.
-This results in a small size of the information on next hops required to be stored.
+All nodes store the individual next hop information corresponding to each flow for data packet transmission.
+
 
 A further reactive approach for routing in the wireless ad-hoc network category is the _Dynamic Source Routing_ (DSR).
 DSR does not require routing tables on all intermediate nodes for creating routes. It uses source routing to set a route to a given destination.   
