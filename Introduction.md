@@ -187,7 +187,7 @@ function needs to be defined by the application.
 
 ####Choosing the right stack size
 
-Choosing the right stack size for a new thread is not an easy, but a very crucial task. Since memory is usually a scarce resource in IoT scenarios, one most be careful not to assign too much stack to a single thread. However, if you allocate too little memory for a stack, your application will probably crash. The minimum stack size depends also on some RIOT internal structs and is hardware dependent. In order to help developers finding the right stack size, RIOT defines some typical stack sizes in `cpu-conf.` (which should be provided by the implementation for all supported MCUs). The constants for these stack sizes are
+Choosing the right stack size for a new thread is not an easy, but a very crucial task. Since memory is usually a scarce resource in IoT scenarios, one must be careful not to assign too much stack to a single thread. However, if you allocate too little memory for a stack, your application will probably crash. The minimum stack size depends also on some RIOT internal structs and is hardware dependent. In order to help developers finding the right stack size, RIOT defines some typical stack sizes in `cpu-conf.` (which should be provided by the implementation for all supported MCUs). The constants for these stack sizes are
 
  * `KERNEL_CONF_STACKSIZE_IDLE`
  * `KERNEL_CONF_STACKSIZE_DEFAULT`
