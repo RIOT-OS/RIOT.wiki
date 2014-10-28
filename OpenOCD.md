@@ -61,3 +61,17 @@ This should give you the version you have just build, probably something like `0
 ## Transports and board support
 
 To figure out if a board is supported by OpenOCD it's best to a look on the scripts that come with OpenOCD. On Ubuntu/Mint these are put into `/usr/local/share/openocd/scripts/`. 
+
+## udev rules
+
+When using OpenOCD on Linux and you encounter something similar to 
+```Bash
+Error: libusb_open() failed with LIBUSB_ERROR_ACCESS
+Error: no device found
+Error: unable to open ftdi device with vid 0403, pid 6010, description 'FITECO M3' and serial '*'
+in procedure 'init'
+```
+chances are you have to configure udev rules to work with the device.
+When built from source, OpenOCD provides examples in `contrib/99-openocd.rules`. Copy this
+file to your udev configuration directory make sure your `vid` and `pid` are covered and
+adjust the `GROUP` to some group you are part of.
