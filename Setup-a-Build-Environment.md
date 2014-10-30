@@ -11,4 +11,4 @@ The most straight-forward way to develop RIOT is to install the tool-chain. Have
 Option two is to install and configure an Ubuntu Linux to use as a virtual machine. Have a look [here](https://github.com/RIOT-OS/RIOT/wiki/Howto%3A-Create-a-VirtualBox-Image-for-RIOT-development) for more information on how to create and configure a VirtualBox VM.
 
 ## Using a docker file
-RIOT comes with a ready-to-use docker file to set up a docker container ready for RIOT development. Have a look [RIOT-Docker] for more information.
+RIOT comes with a ready-to-use docker file to set up a docker container ready for RIOT development. Have a look [here](RIOT-Docker) for more information.
