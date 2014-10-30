@@ -141,5 +141,5 @@ The board is now flashed with your RIOT binary
 
 ## Using UART
 
-1. connect your usb tty to: RX=PA2 TX=PA1 and GND=GND
+1. connect your usb tty to: RX=PA3 TX=PA2 and GND=GND
 2. done
