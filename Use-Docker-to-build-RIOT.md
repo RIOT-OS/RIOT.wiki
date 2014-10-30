@@ -11,9 +11,12 @@ Then, enter the ```dist```-directory and build the RIOT Docker container:
 
 ``` dist/ # docker build -t riotbuild .```
 
-
 This will take a while. If it finishes correctly, you can then use the toolchains contained in the Docker container:
 (from the riot root):
 
 ``` # docker run -i -t -u $UID -v $(pwd):/data/riotbuild riotbuild ./dist/tools/compile_test/compile_test.py```
 
+The Docker container has it's working directory set to (the container's virtual) ```/data/riotbuild```.
+If you want to build the default example for the chronos board, try something like this:
+
+```# docker run -i -t -u $UID -v /path/to/your/riot/rootdir:/data/riotbuild --env BOARD=chronos riotbuild make -C examples/default clean all```
