@@ -8,9 +8,12 @@ First, install Docker. Probably ```sudo apt-get install docker``` will be all yo
 Second, make sure your user can execute Docker containers. You probably have to add yourself to the docker group and relogin.
 
 Then, enter the ```dist```-directory and build the RIOT Docker container:
+
 ``` dist/ # docker build -t riotbuild .```
+
 
 This will take a while. If it finishes correctly, you can then use the toolchains contained in the Docker container:
 (from the riot root):
+
 ``` # docker run -i -t -u $UID -v $(pwd):/data/riotbuild riotbuild ./dist/tools/compile_test/compile_test.py```
 
