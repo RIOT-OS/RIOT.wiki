@@ -5,6 +5,7 @@
 * [[Family: ARM]]
  * [[Board: Airfy Beacon]]
  * [[Board: Arduino Due]]
+ * [[Board: CC2538DK]]
  * [[Board: IoT LAB_M3]]
  * [[Board: mbed_lpc1768]]
  * [[Board: MSB-IoT]]
