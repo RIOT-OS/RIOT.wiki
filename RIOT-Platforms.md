@@ -23,8 +23,8 @@ The following table lists the platforms currently supported by RIOT:
 | [IoT-LAB M3 node (FIT)](https://github.com/RIOT-OS/RIOT/wiki/Board:-IoT-LAB_M3) | HiKoB | STM32F103RE | Atmel AT86RF231 | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | partly supported |
 | [arduino-due](https://github.com/RIOT-OS/RIOT/wiki/Board:-Arduino-Due) | Arduino | SAM3X8E | n/a | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Atmel | basic support |
 | [UDOO](https://github.com/RIOT-OS/RIOT/wiki/Board:-UDOO) | UDOO | SAM3X8E | n/a | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Atmel | basic support |
-| [CC2538DK](https://github.com/RIOT-OS/RIOT/wiki/Board:-CC2538DK) | Texas Instruments | CC2538 | n/a | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Texas Instruments | basic support |
-| [OpenMote](https://github.com/RIOT-OS/RIOT/wiki/Board:-OpenMote) | OpenMote | CC2538 | n/a | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Texas Instruments | basic support |
+| [CC2538DK](https://github.com/RIOT-OS/RIOT/wiki/Board:-CC2538DK) | TI | CC2538 | n/a | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | TI | basic support |
+| [OpenMote](https://github.com/RIOT-OS/RIOT/wiki/Board:-OpenMote) | OpenMote | CC2538 | n/a | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | TI | basic support |
 | [stm32f0discovery](https://github.com/RIOT-OS/RIOT/wiki/Board:-STM32F0discovery) | STM | STM32F051R8 | n/a | [ARM Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | good support |
 | [stm32f3discovery](https://github.com/RIOT-OS/RIOT/wiki/Board:-STM32F3discovery) | STM | STM32F303VC | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | good support |
 | [stm32f4discovery](https://github.com/RIOT-OS/RIOT/wiki/Board:-STM32F4discovery) | STM | STM32F407VG | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | good support |
