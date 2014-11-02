@@ -78,9 +78,15 @@ The *.hex* file should be written to the devices program-storage with start addr
 
 After the *hello-world* program has been flashed, it should automatically run on your device. Somtimes it's necessary to reset the board with the *B2* push-button, so the program restarts. Now you want to see if it runs. Therefore a UART to USB converter would be nice. To connect such an adapter you need the preconfigured board pins:
 
+ST32F3:
 * PA2 = TX Data			
 * PA3 = RX Data			
 * GND = GND
+
+ST32F4:
+* PA9  = TX Data			
+* PA10 = RX Data			
+* GND  = GND
 
 Now you can open any terminal program. In RIOT's directory *RIOT/dist/tools/pyterm/* you can find *pyterm* which can be opened with the appropriate ttyUSB-port:
 
