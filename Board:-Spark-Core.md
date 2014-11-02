@@ -1,7 +1,3 @@
-# NOTE: this board is not merged in master and considered as not working jet. 
-
-Latest code is available [here](https://github.com/mehlis/RIOT/compare/add_board_spark_core ).
-
 ## Overview
 
 Spark's hardware dev kit, the Spark Core, provides everything you need to build a connected product. We combine a powerful ARM Cortex M3 micro-controller with a Wi-Fi module to get you started quickly. The design is open source, so when you're ready to integrate the Core into your product, you can.
