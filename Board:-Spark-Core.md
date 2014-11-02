@@ -78,7 +78,21 @@ Following is the procedure to update the bootloader-patch
 8)Congrats! your core is loaded with latest bootloader without the hassle of going through ST-Link JTAG programming
 ```
 
+Build and flash
+===============
+
+1. clone RIOT-OS
+2. cd to e.g. `examples/hello_world`
+3. enter `BOARD=spark-core make clean all flash`
+
+Use the UART
+============
+
+1. RIOT is using the UART PINs on the board, they are labeled as `RT` and `TX`.
+2. Connect your TTY to them and `BOARD=spark-core make term`.
+3. In a different terminal enter `BOARD=spark-core make reset`
+
 Pin mapping in RIOT
 ===================
 
-Please refer to [this document](http://docs.spark.io/assets/images/spark-pinout.png) for RIOTs static pin mapping chosen for this board. This mapping is completely arbitrary, it can be adjusted in `boards/stm32f0discovery/include/periph_conf.h`
+Please refer to [this document](http://docs.spark.io/assets/images/spark-pinout.png) for RIOTs static pin mapping chosen for this board. This mapping is completely arbitrary, it can be adjusted in `boards/spark-core/include/periph_conf.h`
