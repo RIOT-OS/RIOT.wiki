@@ -102,3 +102,86 @@ The following diagram sketches a conceptual overview of (most of) the introduced
 Legend:
 -----> signal or request operation
 o----> request operation from -> to reply back to o-
+```
+
+### FIB table - conceptual overview
+
+As sketched above FIB tables are operated through the FIB "Interface" separating the data access from direct interaction from other conceptual modules.
+The following diagram sketches a possible data representation of a FIB table providing generic address types.
+``` 
+
++-----------------------------------------------------------------------------+
+|                                                                   FIB Table |
+|      +------------------+                                                   |
+|      | FIB table header |                                                   |
+|      +------------------+                                                   |
+|      | Protocol ID      |                                                   |
+|      | Interface ID     |                                                   |
+|  +---+ entries*         |                                                   |
+|  |   +------------------+                                                   |
+|  |                                                                          |
+|  |                                                                          |
+|  |   +-------------------+                  +-------------------+           |
+|  +-->+ FIB table entry   |         +------->+ FIB table entry   |  +-> ...  |
+|      +-------------------+         |        +-------------------+  |        |
+|      | next entry*       +---------+        | next entry*       +--+        |
+|      | Lifetime          |                  | Lifetime          |           |
+|      | global address*   +------+           | global address*   |           |
+|  +---+ next hop address* |      |           | next hop address* |           |
+|  |   +-------------------+      |           +-------------------+           |
+|  |                              |                                           |
+|  |                              |                                           |
+|  |   +-------------------+      |      +-------------------+                |
+|  +-->+ FIB address entry |      +----->+ FIB address entry |                |
+|      +-------------------+             +-------------------+                |
+|      | Type/Flags        |             | Type/Flags        |                |
+|  +---+ generic address*  |      +------+ generic address*  |                |
+|  |   +-------------------+      |      +-------------------+                |
+|  |                              |                                           |
++-----------------------------------------------------------------------------+
+   |                              |
+   |   +---------------------+    |      +---------------------+
+   +-->+ Generic address     |    +----->+ Generic address     | <--- ...
+       +---------------------+           +---------------------+
+       | Use count           |           | Use count           |
+       | Address data length |           | Address data length |
+   +---+ address pointer*    |    +------+ address pointer*    |
+   |   +---------------------+    |      +---------------------+
+   |                              |
+   |                              |
+   |                              |
+   |                              |      +----------------+
+   |                              |      | Address blob   |
+   |                              |      +----------------+
+   |                              +----->+ address data 1 |
+   |                                     +----------------+
+   +------------------------------------>+ address data 2 |
+                                         |                |
+
+
+                                         |                |
+                                         |                |
+                                         | address data n |
+                                         +----------------+
+```
+
+The relationships are form top to bottom:
+* The FIB table contains a `FIB table header` providing information on the bound `Protocol ID` and the `Interface ID`.
+The both IDs identify the FIB uniquely on the node.
+* The header points to a `FIB table entry` representing the first element of a entry list.
+Each of the linked entries contain the `Lifetime` when this entry invalidates and pointer to structures containing the `global address` and the corresponding used `next hop address`.
+* Either of the both entries points to the `FIB address entry` structure containing the `Type/Flags` information how this address is being represented.
+For instance if it is a compressed representation and which kind of compression is applied to it.
+* The pointer `generic address` is used to link to a structure representing an uniform `Generic address` type.
+This structure is available for being used by multiple sources, e.g. FIB, RIB and PR.
+Each "registration" on this generic type is saved by the `Use count` to keep track if the entry can be deleted/freed or marked as reuseable data section.
+* Additionally, it provides the `Address data length` of the used memory for the address data, and an `address pointer` pointing to the real data.  
+The both IDs identify the FIB uniquely on the node.
+* The header points to a `FIB table entry` representing the first element of a entry list.
+Each of the linked entries contain the `Lifetime` when this entry invalidates and pointer to structures containing the `global address` and the corresponding used `next hop address`.
+* Either of the both entries points to the `FIB address entry` structure containing the `Type/Flags` information how this address is being represented.
+For instance if it is a compressed representation and which kind of compression is applied to it.
+* The pointer `generic address` is used to link to a structure representing an uniform `Generic address` type.
+This structure is available for being used by multiple sources, e.g. FIB, RIB and PR.
+Each "registration" on this generic type is saved by the `Use count` to keep track if the entry can be deleted/freed.
+* Additionally, it provides the `Address data length` of the used memory for the address data, and an `address pointer` pointing to the real data.
