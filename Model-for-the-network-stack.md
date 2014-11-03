@@ -51,7 +51,7 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
     3. if not: allocate new packet space ([pkt0001](#allocate-packet))
     4. if no new space is available: *packet buffer* signals to caller, that space is not available
 
-# Insert packet
+## Insert packet
 * **Use case ID**: pkt0003
 * **Application**: Packet buffer
 * **Use case description:** Allocate space for a packet in packet buffer and fill it with given data
@@ -66,7 +66,7 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
     1. *packet buffer* allocates packet ([pkt0001](#allocate-packet))
     2. if space available: *packet buffer* signals to caller, that space is not available
 
-# Copy packet
+## Copy packet
 * **Use case ID**: pkt0004
 * **Application**: Packet buffer
 * **Use case description:** Fill a given packet with given data
