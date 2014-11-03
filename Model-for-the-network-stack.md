@@ -6,7 +6,6 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
 (can be opened at with the web application [draw.io](https://www.draw.io/)
 
 # Use-cases
-# Use cases for the network stack
 
 (partly modeled as sequence diagrams at https://drive.google.com/file/d/0Bw4T8Mqih7-oa3VYeFpWMW9zeHM/view?usp=sharing)
 
