@@ -5,14 +5,118 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
 
 (can be opened at with the web application [draw.io](https://www.draw.io/)
 
-# Use-cases for the network stack
+# Use-cases for the packet buffer
+## Allocate packet
+* **Use case ID**: pkt0001
+* **Application**: Packet buffer
+* **Use case description:** Allocate space for a packet in packet buffer
+* **Primary actor:** *packet buffer*
+* **Precondition:** —
+* **Trigger:** allocate packet program of *packet buffer* is started
+* **Basic flow:**
+    1. *packet buffer* checks if space for packet is left
+    2. if so: *packet buffer* allocates packet space
+    3. *packet buffer* marks allocated packet space as processed ([pkt0005](#hold-packet))
+    4. *packet buffer* returns newly allocated packet
+* **Alternate flow:**
+    1. *packet buffer* checks if space for packet is left
+    2. if not: *packet buffer* signals to caller, that space is not available
+
+## Re-allocate packet
+* **Use case ID**: pkt0002
+* **Application**: Packet buffer
+* **Use case description:** Re-sizes allocated space for a packet in packet buffer
+* **Primary actor:** *packet buffer*
+* **Precondition:** —
+* **Trigger:** reallocate packet program of *packet buffer* is started
+* **Basic flow:**
+    1. *packet buffer* checks if given packet is in it
+    2. if so: *packet buffer* checks if re-sized packet would fit into the same space
+    3. if so: *packet buffer* re-sizes packet
+    4. *packet buffer* returns original pointer to packet
+* **Alternate flow:**
+  * given packet not in *packet buffer*
+    1. *packet buffer* checks if given packet is in it
+    2. if not: [pkt0001](#allocate-packet)
+  * re-sized packet does not fit into old space
+    1. *packet buffer* checks if given packet is in it
+    2. if so: *packet buffer* checks if re-sized packet would fit into the same space
+    3. if not: allocate new packet space ([pkt0001](#allocate-packet))
+    4. if new space is available: copy data and headers from old space to new ([pkt0004](#copy-packet))
+    5. remove allocation for old space ([pkt0006](#release-packet))
+    6. *packet buffer* returns pointer to new space
+  * re-sized packet does not fit into old space and no new space available
+    1. *packet buffer* checks if given packet is in it
+    2. if so: *packet buffer* checks if re-sized packet would fit into the same space
+    3. if not: allocate new packet space ([pkt0001](#allocate-packet))
+    4. if no new space is available: *packet buffer* signals to caller, that space is not available
+
+# Insert packet
+* **Use case ID**: pkt0003
+* **Application**: Packet buffer
+* **Use case description:** Allocate space for a packet in packet buffer and fill it with given data
+* **Primary actor:** *packet buffer*
+* **Precondition:** —
+* **Trigger:** insert packet program of *packet buffer* is started
+* **Basic flow:**
+    1. *packet buffer* allocates packet ([pkt0001](#allocate-packet))
+    2. if space available: *packet buffer* copies given data into allocated space ([pkt0004](#copy-packet))
+    3. *packet buffer* returns newly allocated packet
+* **Alternate flow:**
+    1. *packet buffer* allocates packet ([pkt0001](#allocate-packet))
+    2. if space available: *packet buffer* signals to caller, that space is not available
+
+# Copy packet
+* **Use case ID**: pkt0004
+* **Application**: Packet buffer
+* **Use case description:** Fill a given packet with given data
+* **Primary actor:** *packet buffer*
+* **Precondition:** —
+* **Trigger:** copy packet program of *packet buffer* is started
+* **Basic flow:**
+    1. *packet buffer* checks if given packet is in it
+    2. if so: *packet buffer* checks if given data would fit into packet
+    3. if so: *packet buffer* copies given data into allocated space
+    4. *packet buffer* signals success to caller
+* **Alternate flow:**
+  * given packet is not in *packet buffer*
+    1. *packet buffer* checks if given packet is in it
+    2. if not: [net0003](#insert-packet)
+    3. *packet buffer* signals success or failure of net0003 to caller
+  * given data is to long for given packet:
+    1. *packet buffer* checks if given packet is in it
+    2. if so: *packet buffer* checks if given data would fit into packet
+    3. if not: *packet buffer* signals to caller that packet space is too small
+
+## Hold packet
+* **Use case ID**: pkt0005
+* **Application**: Packet buffer
+* **Use case description:** Increment `processing` counter of packet
+* **Primary actor:** *packet buffer*
+* **Precondition:** packet is in *packet buffer*
+* **Trigger:** hold packet program of *packet buffer* is started
+* **Basic flow:**
+    1. increment `processing` counter of packet
+
+## Release packet
+* **Use case ID**: pkt0006
+* **Application**: Packet buffer
+* **Use case description:** Decrement `processing` counter of packet
+* **Primary actor:** *packet buffer*
+* **Precondition:** packet is in *packet buffer*
+* **Trigger:** release packet program of *packet buffer* is started
+* **Basic flow:**
+    1. decrement `processing` counter of packet
+    2. if `processing == 0` remove packet from *packet buffer*
+
+# Use-cases for general network devices
 
 (partly modeled as sequence diagrams at https://drive.google.com/file/d/0Bw4T8Mqih7-oa3VYeFpWMW9zeHM/view?usp=sharing)
 
 ## Initialize network device
 * **Use case ID**: net0001
 * **Application**: RIOT network stack
-* **Use case descripiton:** Initialize a network device
+* **Use case description:** Initialize a network device
 * **Primary actor:** *network device driver*
 * **Precondition:** network device and network device driver is known
 * **Trigger:** initialization program of *network device driver* is started
@@ -27,7 +131,7 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
 ## Register receive callback to network device driver
 * **Use case ID**: net0002
 * **Application**: RIOT network stack
-* **Use case descripiton:** Registers a receive callback to the network device
+* **Use case description:** Registers a receive callback to the network device
   driver to allow for further handling of received data
 * **Primary actor:** network device driver
 * **Precondition:**
@@ -69,7 +173,7 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
 ## Receive packet from hardware
 * **Use case ID**: net0004
 * **Application**: RIOT network stack
-* **Use case descripiton:** RIOT receives a packet from network device via
+* **Use case description:** RIOT receives a packet from network device via
   SPI or similar device
 * **Primary actor:** *network device driver*
 * **Precondition:**
@@ -89,7 +193,7 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
 ## Send packet to hardware
 * **Use case ID**: net0005
 * **Application**: RIOT network stack
-* **Use case descripiton:** RIOT sends a packet to network device
+* **Use case description:** RIOT sends a packet to network device
 * **Primary actor:** *network device driver*
 * **Precondition:**
     * *Packet buffer* is initialized
