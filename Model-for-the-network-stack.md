@@ -6,6 +6,9 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
 (can be opened at with the web application [draw.io](https://www.draw.io/)
 
 # Use-cases for the packet buffer
+
+![Class diagram for the packet buffer](pktbuf-uml-class.png)
+
 ## Allocate packet
 * **Use case ID**: pkt0001
 * **Application**: Packet buffer
