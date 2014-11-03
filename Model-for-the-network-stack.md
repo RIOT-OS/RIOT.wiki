@@ -32,7 +32,7 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
 * **Primary actor:** network device driver
 * **Precondition:**
     * receive callback is defined
-    * network device is initialized (net0001)
+    * network device is initialized ([net0001](#initialize-network-device))
 * **Trigger:** registration program of *network device driver* is started
 * **Basic flow:**
     1. *network device driver* receives receive callback
@@ -55,7 +55,7 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
 * **Primary actor:** network device driver
 * **Precondition:**
     * receive callback is defined
-    * network device is initialized (net0001)
+    * network device is initialized ([net0001](#initialize-network-device))
 * **Trigger:** unregistration program of *network device driver* is started
 * **Basic flow:**
     1. *network device driver* receives receive callback
@@ -73,7 +73,7 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
   SPI or similar device
 * **Primary actor:** *network device driver*
 * **Precondition:**
-    * at least one receive callback to network device driver (net0002)
+    * at least one receive callback to network device driver ([net0002](#register-receive-callback-to-network-device-driver))
     * *network device driver* knows ID of receive event from network device
     * *Packet buffer* is initialized
 * **Trigger:** Network device sends message of type `NETDEV_MSG_EVENT_TYPE` to
@@ -94,7 +94,7 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
 * **Precondition:**
     * *Packet buffer* is initialized
     * Packet is in packet buffer *Packet buffer*
-    * network device is initialized (net0001)
+    * network device is initialized ([net0001](#initialize-network-device))
 * **Trigger:** send program of *network device driver* is started
 * **Basic flow:**
     1. *Network device driver* checks destination address length and payload length
@@ -119,7 +119,7 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
 * **Use case description:** Get an option from the network device (e.g. radio channel)
 * **Primary actor:** *network device driver*
 * **Precondition:**
-    * network device is initialized (net0001)
+    * network device is initialized ([net0001](#initialize-network-device))
 * **Trigger:** get option program of *network device driver* is started
 * **Basic flow:**
     1. *Network device driver* checks if option type is supported
@@ -144,7 +144,7 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
 * **Use case description:** Set an option to the network device (e.g. radio channel)
 * **Primary actor:** *network device driver*
 * **Precondition:**
-    * network device is initialized (net0001)
+    * network device is initialized ([net0001](#initialize-network-device))
 * **Trigger:** set option program of *network device driver* is started
 * **Basic flow:**
     1. *Network device driver* checks if option type is supported
@@ -168,7 +168,7 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
 * **Use case description:** Get state from the network device (e.g. low-power mode)
 * **Primary actor:** *network device driver*
 * **Precondition:**
-    * network device is initialized (net0001)
+    * network device is initialized ([net0001](#initialize-network-device))
 * **Trigger:** get state program of *network device driver* is started
 * **Basic flow:**
     1. *network device driver* returns current state
@@ -180,7 +180,7 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
 * **Use case description:** Set state from the network device (e.g. low-power mode)
 * **Primary actor:** *network device driver*
 * **Precondition:**
-    * network device is initialized (net0001)
+    * network device is initialized ([net0001](#initialize-network-device))
 * **Trigger:** set state program of *network device driver* is started
 * **Basic flow:**
     1. *network device driver* checks if given state is supported
