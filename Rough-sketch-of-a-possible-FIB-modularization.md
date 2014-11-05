@@ -1,4 +1,4 @@
-# Possible future FIB moduolarization concept for RIOT 
+# Possible future FIB modularization concept for RIOT 
 ##- things to handle -
 __Reactive Routing Protocols__  
 Unlike proactive routing protocols like OSPF,  _Reactive RPs_ (RRP) need to be signaled to start filling its routing tables and eventually the FIB on demand, whenever a route to a destination is required.   
