@@ -114,20 +114,13 @@ The following diagram sketches a possible data representation of a FIB table pro
 ``` 
 
 +--------------------------------------------------------------------------------+
-|                                                                   FIB Table    |
-|    +------------------+                                                        |
-|    | FIB table header |                                                        |
-|    +------------------+                                                        |
-|    | Protocol ID      |                                                        |
-|    | Interface ID     |                                                        |
-| +--+ entries*         |                                                        |
-| |  +------------------+                                                        |
-| |                                                                              |
-| |  +-------------------------------          ----------------------------+     |
-| +->+ FIB table entries                                                   |     |
+|                                     FIB Table                                  |
++--------------------------------------------------------------------------------+
 |    +---------------------+---------          ------+---------------------+     |
 |    | FIB table entry 1   |                         | FIB table entry n   |     |
 |    +---------------------+                         +---------------------+     |
+|    | Protocol ID         |                         | Protocol ID         |     |
+|    | Interface ID        |                         | Interface ID        |     |
 |    | Lifetime            |                         | Lifetime            |     |
 |    | global Type/Flags   |           ...           | global Type/Flags   |     |
 | +--+ global address*     |                         | global address*     |     |
@@ -166,11 +159,10 @@ The following diagram sketches a possible data representation of a FIB table pro
 ```
 
 The relationships are form top to bottom:
-* The FIB table contains a `FIB table header` providing information on the bound `Protocol ID` and the `Interface ID`.
-The both IDs identify the FIB table uniquely on the node.
-* The header points to a `FIB table entry` array/list.
-Each of the linked entries contains: 
-  * the `Lifetime` when this entry invalidates,  
+* The FIB table entries contain: 
+  * the `Protocol ID` identifying the protocol which recorded this entry, 
+  * the `Interface ID` identifying to which interface this entry belongs, 
+  * the `Lifetime` telling when this entry invalidates,  
   * a `Type/Flags` field with information how the global address is being represented
   * the `global address` pointer to a structure containing the generic address data 
   * a `Type/Flags` field with information how the next hop address is being represented
