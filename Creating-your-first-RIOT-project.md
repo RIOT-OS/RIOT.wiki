@@ -79,7 +79,11 @@ Your RIOT instances will be able to communicate with each other with the help of
 
 	../../cpu/native/tapsetup.sh create
 
-This will set up a bridge for *two* tap devices to communicate over. This is enough for now, but if you want to use more than two devices later on, remeber to append the number of devices you need to the command above.
+This will set up a bridge for *two* tap devices to communicate over. This is enough for now, but if you want to use more than two devices later on, remember to append the number of devices you need to the command above.
+
+After you are done with experimenting you can use the following line to delete the tap interfaces:
+
+	../../cpu/native/tapsetup.sh delete
 
 ## running your first project
 
@@ -124,9 +128,3 @@ You should see the following output:
 	
 Type help for help. Play around a little. Press ctrl+c to exit. Try sending a message from one RIOT instance to the other with the ``txtsnd`` command (`0` is a broadcast address). If this works, you're good to go.  
 Happy Hacking!
-
-## Cleaning up the tap interfaces
-
-After you are done with the experiment you can use the following lines to delete your tap interfaces.
-
-	../../cpu/native/tapsetup.sh delete
