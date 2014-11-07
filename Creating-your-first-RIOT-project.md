@@ -124,3 +124,9 @@ You should see the following output:
 	
 Type help for help. Play around a little. Press ctrl+c to exit. Try sending a message from one RIOT instance to the other with the ``txtsnd`` command (`0` is a broadcast address). If this works, you're good to go.  
 Happy Hacking!
+
+## Cleaning up the tap interfaces
+
+After you are done with the experiment you can use the following lines to delete your tap interfaces.
+
+	../../cpu/native/tapsetup.sh delete
