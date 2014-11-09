@@ -1,4 +1,3 @@
-
 ## Howto setup a Linux image in VirtualBox for RIOT development
 
 This guide will take you through the installation and configuration of a minimal Linux image for developing RIOT. This is useful in the following scenarios:
@@ -56,7 +55,7 @@ For now you have a 'bare' working system. To make it usable, some basic and usef
 - valgrind
 
 
-### 6. Installing ARM cross toolchain
+### 6. Install ARM cross toolchain
 
 GCC ARM Embedded (Launchpad) toolchain for ARM Cortex-Mx: 
 - add repository: `sudo add-apt-repository ppa:terry.guo/gcc-arm-embedded`
