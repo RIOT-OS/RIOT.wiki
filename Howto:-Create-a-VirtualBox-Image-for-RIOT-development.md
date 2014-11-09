@@ -1,5 +1,4 @@
 
-
 ## Howto setup a Linux image in VirtualBox for RIOT development
 
 This guide will take you through the installation and configuration of a minimal Linux image for developing RIOT. This is useful in the following scenarios:
@@ -48,7 +47,7 @@ Username: riot
 password: riot
 
 
-### 5. Installing installing some needed Software
+### 5. Install basic development tools
 
 For now you have a 'bare' working system. To make it usable, some basic and useful software needs to be installed. For this, open a terminal and install the following packages:
 - vim (useful but cryptic text editor)
