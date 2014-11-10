@@ -34,10 +34,23 @@ A very simple and affordable way to program and debug this module is to the inte
 ### Hardware
 First of all make sure the your ST-Link device is detected and can be accessed properly. In Linux you might have to adept your `udev` rules accordingly:
 ```
-wget https://raw.githubusercontent.com/texane/stlink/master/49-stlinkv2.rules
-sudo cp 49-stlinkv2.rules /etc/udev/rules.d/
-sudo udevadm control --reload-rules
-sudo udevadm trigger
+> cat 49-stlinkv2.rules
+# stm32 discovery boards, with onboard st/linkv2
+# ie, STM32L, STM32F4.
+# STM32VL has st/linkv1, which is quite different
+
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="3748", \
+    MODE:="0666", \
+    SYMLINK+="stlinkv2_%n"
+
+# If you share your linux system with other users, or just don't like the
+# idea of write permission for everybody, you can replace MODE:="0666" with
+# OWNER:="yourusername" to create the device owned by you, or with
+# GROUP:="somegroupname" and mange access using standard unix groups.
+
+> sudo cp 49-stlinkv2.rules /etc/udev/rules.d/
+> sudo udevadm control --reload-rules
+> sudo udevadm trigger
 ```
 now replug the usb cable and flash.
 
