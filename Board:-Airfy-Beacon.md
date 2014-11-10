@@ -61,7 +61,8 @@ The following image shows the wiring for an SWD flasher board:
 ### Software
 Debugging and programming this module works well with [[OpenOCD]]. 
 
-We suggest to use a fairly recent version, best use the upstream version from their [git repository](http://sourceforge.net/p/openocd/code/ci/master/tree/). Version 0.9.0-dev-00148-g3a4ec66 is reported to work.
+We suggest to use a fairly recent version, best use the upstream version from their [git repository](http://sourceforge.net/p/openocd/code/ci/master/tree/).
+Version `Open On-Chip Debugger 0.9.0-dev-00184-g885f438 (2014-10-19-14:49)` is reported to work.
 
 ### Programming the Device
 To program the Airfy Beacon, just go to your RIOT application and type:
