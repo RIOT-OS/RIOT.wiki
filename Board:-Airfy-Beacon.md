@@ -50,11 +50,13 @@ This module supports the Serial Wire Debug (SWD) interface. To access the device
                  Airfy Beacon    STM32Fx-discovery
 common ground:       GND <-----------> GND
 supply voltage:      VDD <-----------> 3V
-SWD clock:           SWD <-----------> SWCLK (CN3, pin2)
+SWD clock:        SWDCLK <-----------> SWCLK (CN3, pin2)
 SWD data I/O:      SWDIO <-----------> SWDIO (CN3, pin4)
 ```
 
-The following image shows the wiring for an STM32F0-discovery board (although not the most beautiful...):
+The following image shows the wiring for an SWD flasher board:
+
+![airfy-beacon-flash-connect](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/airfy-beacon-flash-connect.jpg)
 
 ### Software
 Debugging and programming this module works well with [[OpenOCD]]. 
