@@ -90,7 +90,7 @@ STM32F0:
 
 Now you can open any terminal program. In RIOT's directory *RIOT/dist/tools/pyterm/* you can find *pyterm* which can be opened with the appropriate ttyUSB-port:
 
-`sudo ./pyterm.py /dev/ttyUSB0`
+`sudo ./pyterm.py -p /dev/ttyUSB0`
 
 In this case the adapter is connected to ttyUSB-port zero. If there is more than one ttyUSB device connected to your PC, you have to check which port your adapter uses. If you are successfully connected, you should now see "Hello world" on your screen. If not, try to reset the board. With each reset the program starts afresh. 
 
