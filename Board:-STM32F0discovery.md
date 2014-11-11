@@ -50,3 +50,9 @@ Please refer to [this document](https://docs.google.com/spreadsheets/d/1CtaWwjzO
 ## Supported Toolchains
 
 For using the STM32F3discovery board we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain.
+
+
+## Using UART
+
+1. connect your usb tty to: RX=PB7 TX=PB6 and GND=GND
+2. done
