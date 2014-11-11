@@ -78,9 +78,14 @@ which should run the *st-flash* tool. However, this did not work at my setup so 
 
 After the *hello-world* program has been flashed, it should automatically run on your device. Somtimes it's necessary to reset the board with the *B2* push-button, so the program restarts. Now you want to see if it runs. Therefore a UART to USB converter would be nice. To connect such an adapter you need the preconfigured board pins:
 
-ST32F3/F4:
+STM32F3/F4:
 * PA2 = TX Data			
 * PA3 = RX Data			
+* GND = GND
+
+STM32F0:
+* PB6 = TX Data			
+* PB7 = RX Data			
 * GND = GND
 
 Now you can open any terminal program. In RIOT's directory *RIOT/dist/tools/pyterm/* you can find *pyterm* which can be opened with the appropriate ttyUSB-port:
