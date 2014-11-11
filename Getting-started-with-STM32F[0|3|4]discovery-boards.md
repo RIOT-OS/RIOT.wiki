@@ -72,7 +72,7 @@ which should run the *st-flash* tool. However, this did not work at my setup so 
 
 `sudo st-flash write bin/stm32f4discovery/hello-world.hex 0x8000000`
 
-The *.hex* file should be written to the devices program-storage with start address `0x8000000`
+(For other boards you type the respective board name). The *.hex* file should be written to the devices program-storage with start address `0x8000000`
 
 ## Running program
 
