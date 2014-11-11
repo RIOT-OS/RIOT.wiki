@@ -175,7 +175,6 @@ xPSR: 0xc1000000 pc: 0x000006d0 msp: 0x000007c0
 
 (gdb) break main
 Breakpoint 3 at 0x123123: file ../main.c, line xx.
-
 (gdb) continue
 Continuing.
 ```
@@ -186,4 +185,20 @@ The UART pins are configured in `boards/airfy-beacon/include/periph_conf.h`.
 The default values are PIN 17 and 18.
 
 The default Baud rate is `115 200`.
+
+
+### Unlocking the flash memory
+
+If you holding a new device in your hands, there is a high change that your device's flash memory is locket and RIOT's `make flash` command will fail, saying something about erasing the flash was not possible.
+
+A solution for this is to reset the chips code memory and user information registers. Just follow these steps:
+
+1. Follow the steps described above for manually flashing the device: 
+
+   1. start openocd using the correct config file
+   2. connect to openocd using telnet
+
+2. type `halt` to stop the device
+3. type `nrf mass_erase` to reset the code memory
+4. all done, `make flash` should now work as expected.
 
