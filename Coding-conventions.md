@@ -62,7 +62,7 @@
     void CameCaseNamenFunction(int camelCaseNamedVar);
  
     /* write: */
-    void  camel_case_named_function(int camel_case_named_var);
+    void camel_case_named_function(int camel_case_named_var);
 ```
  
 ## Indentation and braces
