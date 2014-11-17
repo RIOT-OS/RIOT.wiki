@@ -2,9 +2,9 @@ This page is supposed to streamline the next RIOT release.
 
 ## Release Plan
 
-Milestone for having all PRs merged: October 24, 2014
+Milestone for having all PRs merged: December 1, 2014
 
-Aimed release date: October 31, 2014
+Aimed release date: Christmas 2014
 
 ## Planned Features
 
