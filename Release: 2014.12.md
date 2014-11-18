@@ -13,11 +13,11 @@ Aimed release date: Christmas 2014
 | **Network Stack** | | |
 | new link layer and driver interface |  | Kévin and Martine | under review |
 | fix ND |  | Martine | in progress |
-| decouple IPv6 and 6LoWPAN |  | Martine | in progress |
+| decouple IPv6 and 6LoWPAN |  | 
 | Border Router |  | Martine | not yet started |
 | RPL restructuring |  | Fabian | partly done |
 | RPL non-storing |  | Fabian | under review |
-| AODVv2 |  | Lotte | under review |
+| AODVv2 |  | Lotte | awaiting PR |
 | OLSRv2 |  | Ben | under review |
 | Transport Layer refactoring | splitting UDP/TCP | Cenk | done |
 | fix TCP |  | Cenk | done(?) |
@@ -31,19 +31,19 @@ Aimed release date: Christmas 2014
 | | address open issues | Thomas | done |
 | | advanced radio driver | Thomas | done |
 | | sensor support | Hauke, Thomas | done |
-| agilefox | full support | Thomas | doing #1635|
-| nucleo-l1 | MCU and peripherals support | Thomas | doing |
+| agilefox | full support | Thomas | done |
+| nucleo-l1 | MCU and peripherals support | Thomas | under review [#2026](https://github.com/RIOT-OS/RIOT/pull/2026) |
 | samr21-xpro | initial import | Thomas | done |
-| | SPI | @Troels51 | under review #1997|
-| | I2C | @bapclenet | under review #2016|
-| | transceiver | @Troels | under review #1997|
+| | SPI | @Troels51 | under review [#1997](https://github.com/RIOT-OS/RIOT/pull/1997)|
+| | I2C | @bapclenet | under review [#2016](https://github.com/RIOT-OS/RIOT/pull/2016)|
+| | transceiver | @Troels | under review [#1997](https://github.com/RIOT-OS/RIOT/pull/1997)|
 | more MCU support | complete support for boards from each main ARM vendor | | in progress |
 | | Freescale ARM | Thomas | skip for this release |
 | | Nordic | Hauke | done |
 | additional radio drivers | XBee | Kévin | under review |
 | | at86rf2xx | Thomas | todo | 
-| | nRF24I01 | Peter | under review: #1704, #1808 |
-| power management | for STM32F4 and Arduino | Hauke | skip for this release |
+| | nRF24I01 | Peter | in progress |
+| power management | for STM32F4 and Arduino | Hauke | unknown |
 | **Testing** | | |
 | cppcheck in CI |  | Hinnerk and Ludwig | in progress |
 | Unittests | core | Martine | done |
