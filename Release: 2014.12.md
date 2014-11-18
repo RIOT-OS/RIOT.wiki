@@ -17,7 +17,7 @@ Aimed release date: Christmas 2014
 | Border Router |  | Martine | not yet started |
 | RPL restructuring |  | Fabian | partly done |
 | RPL non-storing |  | Fabian | under review |
-| AODVv2 |  | Lotte | awaiting PR |
+| AODVv2 |  | Lotte | under review |
 | OLSRv2 |  | Ben | under review |
 | Transport Layer refactoring | splitting UDP/TCP | Cenk | done |
 | fix TCP |  | Cenk | done(?) |
