@@ -25,17 +25,23 @@ Aimed release date: Christmas 2014
 | | as CBOR | Kevin | done |
 | | plain JSON | - | skip for this release |
 | HTTP | at least GET and POST, PUT, DELETE (for MQTT interoperability) | Christian | skip for this release |
+| OpenWSN | update to new version | Thomas | doing |
 | **Hardware support** | | | |
-| IoT-Lab_M3 support | fix vtimer | Thomas | in progress |
-| | address open issues | Thomas | in progress |
-| | advanced radio driver | Thomas | not yet started |
-| | sensor support | Hauke | in progress |
+| IoT-Lab_M3 support | fix vtimer | Thomas | done |
+| | address open issues | Thomas | done |
+| | advanced radio driver | Thomas | done |
+| | sensor support | Hauke, Thomas | done |
+| agilefox | full support | Thomas | doing #1635|
+| nucleo-l1 | MCU and peripherals support | Thomas | doing |
+| samr21-xpro | initial import | Thomas | done |
+| | SPI | @Troels51 | under review #1997|
+| | I2C | @bapclenet | under review #2016|
+| | transceiver | @Troels | under review #1997|
 | more MCU support | complete support for boards from each main ARM vendor | | in progress |
 | | Freescale ARM | Thomas | skip for this release |
-| | STM | Hauke and Thomas | done |
-| | Atmel | Thomas, Hauke, Aarhus guy | initially done |
 | | Nordic | Hauke | done |
 | additional radio drivers | XBee | Kévin | under review |
+| | at86rf2xx | Thomas | todo | 
 | | nRF24I01 | Peter | in progress |
 | power management | for STM32F4 and Arduino | Hauke | unknown |
 | **Testing** | | |
