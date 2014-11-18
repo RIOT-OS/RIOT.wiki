@@ -13,7 +13,7 @@ Aimed release date: Christmas 2014
 | **Network Stack** | | |
 | new link layer and driver interface |  | Kévin and Martine | under review |
 | fix ND |  | Martine | in progress |
-| decouple IPv6 and 6LoWPAN |  | 
+| decouple IPv6 and 6LoWPAN |  | Martine | in progress |
 | Border Router |  | Martine | not yet started |
 | RPL restructuring |  | Fabian | partly done |
 | RPL non-storing |  | Fabian | under review |
