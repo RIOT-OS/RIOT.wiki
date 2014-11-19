@@ -7,5 +7,5 @@ For remote discussions with use the videoconferencing software [PlaceCam](http:/
   If you are not a Ubuntu/Debian user, you'll have to install the MIME type extension in your browser manually or just call `PlaceCam` from a shell with the given URI as a parameter.
 
 ## During the call
-* Please use a headset.
+* Please use a headset and avoid noisy places.
 * If you cannot use a headset, try to avoid acoustic echo.
