@@ -28,6 +28,18 @@ Joined at the very end:
 * For maximum visibility, a pointer to this information should be put into the README and on the wiki start page.
 * Peter volunteered to add this information and pointers - by a PR and/or mailing list.
 
+### Release branch
+
+* Oleg proposed to create a release branch, where we can already merge some pending PRs (particular the network refactoring ones) for early testing.
+* Hauke counter-proposed to have this branch not in the RIOT repository, but in Martine's fork.
+* Participants agreed on Hauke's solution - assuming that Martine will agree, too.
+
+### Dependencies of special make targets (like `make flash`)
+
+* Referring to #1724 and #2012 it was discussed if the `flash` target should depend on `all` or not.
+* Consensus was made that this would be most logical.
+* However, it would be nice to specify different file names for one application to make it possible to flash different versions of an application.
+
 ### Announcements/Comments/Questions
 
 * Peter pointed to #2021 and asked for comments.
