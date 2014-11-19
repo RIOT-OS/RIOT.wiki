@@ -5,6 +5,6 @@ For remote discussions with use the videoconferencing software [PlaceCam](http:/
 * **Windows/MacOS users**: If you didn't install PlaceCam so far, you will be directed automatically to the application. Just follow the installation instructions.
 * **Linux users**: Linux users have to install the software first _before_ they can accept the invitation link. Recent versions are available [here](http://www.daviko.com/videokonferenz/3-1-Download.html).
 
-## Participate
+## During the call
 * Please use a headset.
 * If you cannot use a headset, try to avoid acoustic echo.
