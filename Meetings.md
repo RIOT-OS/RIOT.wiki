@@ -1,3 +1,7 @@
+## Virtual meetings
+* [[Instructions for remote participation]]
+* [[Virtual Meeting on October 20, 2014]]
+
 ## Face-to-face developer meetings
 
 * [[Minutes from the RIOT meeting @ IETF 87]]
