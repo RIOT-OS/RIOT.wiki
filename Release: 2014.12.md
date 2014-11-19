@@ -13,7 +13,7 @@ Aimed release date: Christmas 2014
 | **Network Stack** | | |
 | new link layer and driver interface |  | Kévin and Martine | under review |
 | fix ND and Border Router |  | Martine | not yet started |
-| decouple IPv6 and 6LoWPAN |  | Martine | in progress |
+| decouple IPv6 and 6LoWPAN |  | Martine | in progress ([#1680](https://github.com/RIOT-OS/RIOT/pull/1680), [#2003](https://github.com/RIOT-OS/RIOT/pull/2003)) |
 | RPL restructuring |  | Fabian | partly done |
 | RPL non-storing |  | Fabian | under review |
 | AODVv2 |  | Lotte | awaiting PR |
