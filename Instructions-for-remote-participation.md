@@ -4,6 +4,7 @@ For remote discussions with use the videoconferencing software [PlaceCam](http:/
 * Before the meeting starts, we will send a URL via the corresponding mailing list. Open this URL in your web browser.
 * **Windows/MacOS users**: If you didn't install PlaceCam so far, you will be directed automatically to the application. Just follow the installation instructions.
 * **Linux users**: Linux users have to install the software first _before_ they can accept the invitation link. Recent versions are available [here](http://www.daviko.com/videokonferenz/3-1-Download.html).
+  If you are not a Ubuntu/Debian user, you'll have to install the MIME type extension in your browser manually or just call `PlaceCam` from a shell with the given URI as a parameter.
 
 ## During the call
 * Please use a headset.
