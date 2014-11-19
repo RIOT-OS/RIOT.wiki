@@ -199,6 +199,6 @@ A solution for this is to reset the chips code memory and user information regis
    2. connect to openocd using telnet
 
 2. type `halt` to stop the device
-3. type `nrf mass_erase` to reset the code memory
+3. type `nrf51 mass_erase` to reset the code memory
 4. all done, `make flash` should now work as expected.
 
