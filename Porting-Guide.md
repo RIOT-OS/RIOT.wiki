@@ -1,4 +1,4 @@
-# Howto port RIOT to a new target
+# How to port RIOT to a new target
 
 This page will give you an overview on how to proceed if you want port RIOT to 
 a new platform. You will get an overview on the controller and board specific 
