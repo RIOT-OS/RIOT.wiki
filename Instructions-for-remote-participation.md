@@ -1,0 +1,10 @@
+For remote discussions with use the videoconferencing software [PlaceCam](http://www.daviko.com/videokonferenz/22-1-PlaceCam-3.html). Thanks to [daviko](http://www.daviko.com) for sponsoring!  PlaceCam is available for Linux, Windows, MacOS, and iOS.
+
+## Join the call
+* Before the meeting starts, we will send a URL via the corresponding mailing list. Open this URL in your web browser.
+* **Windows/MacOS users**: If you didn't install PlaceCam so far, you will be directed automatically to the application. Just follow the installation instructions.
+* **Linux users**: Linux users have to install the software first _before_ they can accept the invitation link. Recent versions are available [here](http://www.daviko.com/videokonferenz/3-1-Download.html).
+
+## Participate
+* Please use a headset.
+* If you cannot use a headset, try to avoid acoustic echo.
