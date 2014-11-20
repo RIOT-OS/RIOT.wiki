@@ -63,6 +63,8 @@ The SAMR21 SoC includes an on-chip AT86RF233 radio. It is internally connected v
 
 ## Implementation Status
 
+Please refer to [this tracker](https://github.com/RIOT-OS/RIOT/issues/1646) to see which projects are already work in progress and who is the contact person for this.
+
 | Device	| ID		| Supported	| Comments	|
 |:------------- |:------------- |:------------- |:------------- |
 | MCU		| samd21	| partly	| Energy saving modes not fully utilized |
