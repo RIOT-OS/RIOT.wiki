@@ -45,6 +45,6 @@
 
 11. When porting for a new board, please create a wiki page at first if there isn't 
     already one. The wiki page should include a link to an issue in the tracker to 
-    coordinate porting tasks. To make shure everybody catches this information, please 
+    coordinate porting tasks. To make sure everybody catches this information, please 
     put it on the developers mailing list once. This should avoid overlaps between the 
     work of multiple developers.
