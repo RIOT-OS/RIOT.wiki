@@ -41,7 +41,7 @@ Aimed release date: Christmas 2014
 | | Nordic | Hauke | done |
 | additional radio drivers | XBee | Kévin | under review |
 | | at86rf2xx | Thomas | todo | 
-| | nRF24I01 | Peter | under review / in progress [ #1704](https://github.com/RIOT-OS/RIOT/pull/1704), [#1808](dev implementation for nrf24l01+ transceiver ) |
+| | nRF24I01 | Peter | under review / in progress [ #1704](https://github.com/RIOT-OS/RIOT/pull/1704), [#1808](https://github.com/RIOT-OS/RIOT/pull/1808) |
 | power management | for STM32F4 and Arduino | Hauke | unknown |
 | **Testing** | | |
 | cppcheck in CI |  | Hinnerk and Ludwig | in progress |
