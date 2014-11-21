@@ -1,3 +1,5 @@
+## Manufacturer
+Designed and produced by PHYTEC Messtechnik GmbH, D-55129 Mainz.
 ## Components
 
 | MCU [MKW22D512](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=KW2x) 	| CM4, 32-bit, 64kB RAM |
@@ -16,6 +18,8 @@
 ## Layout / Hardware
 
 ![Phytec PBA-D-01 PhyWave](https://github.com/jremmert-phytec-iot/Pictures_Phytec_IOT/blob/master/EvalBoard.png)
+### Details
+The PCB-pieces with the mounted sensors can be separated from the eval-board to capture sensor-values from specific spatial points.
 
 ## Implementation Status
 
