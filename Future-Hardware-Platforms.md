@@ -42,24 +42,7 @@ This page should be a starting point for a discussion on: "What's the next prima
    * cheap, less than 15 Euro 
    * SPI interface
 
-## Zolertia Z1
-   * [shop](http://webshop.zolertia.com/product_info.php/cPath/23/products_id/32)
-   * "well-known" architecture, since it's some kind of "TelosB/SkyMote on steroids"
-   * is a low-power platform
-   * has good old TI CC2420 as radio transceiver
-   * has interesting sensors built-in (accelerometer, temperature)
-   * has a built-in USB port, and an optional JTAG port compatible with TI's MSP430-UIF debugger (something TelosB cruelly lacks)
-   * platform used "in production" (industrially) with other OSes
-   * quite expensive (but is still reasonable for an industrial, production-oriented device)
-
-## Arduino due
-   * [shop](http://store.arduino.cc/eu/index.php?main_page=product_info&cPath=11_12&products_id=243)
-   * no radio, no sensors -> buy extra
-   * not so cheap
-   * no energy measurement support?
-   * fits to our requirements in the most points
-
-## Thinkerforge
+## Tinkerforge
    * [shop](https://www.tinkerforge.com/en/shop/master-extensions.html?dir=asc&order=name)
    * no radio, no sensors -> buy extra
    * no energy measurement support?
@@ -80,19 +63,6 @@ This page should be a starting point for a discussion on: "What's the next prima
    * Cortex-M3 (ARM 32 bits) + 802.15.4 radio chip (AT86RF231)
    * Base module is ~30 EUR, but power + serial + JTAG connectors need to be soldered/added
    * Many variations of the board and addons: including processor ARM7 / ATmega / ..., radio 800-900 Mhz / 2.4 Ghz, form factor (USB), extension boards, ... so the right(s) one(s) should be carefully selected, and the final price will be higher
-
-## Spark Core
-   * [Kickstarter](http://www.kickstarter.com/projects/sparkdevices/spark-core-wi-fi-for-everything-arduino-compatible)
-   * ARM Cortex-M3 (STM32) + 802.11b/g radio (CC3000)
-   * 128KB of Flash memory, 20KB of RAM
-   * 2MB of external flash memory
-   * Arduino compatible (through custom integration of Wiring libraries)
-   * 128-bit SSL encryption
-   * 3.3V DC supply voltage (with on board power regulator)
-   * Can be powered and programmed by USB Micro (cable included in box)
-   * 8 digital I/O pins and 8 analog I/O pins
-   * UART (Serial), SPI, and I2C peripherals
-   * no 802.15.4 radio, no existing community, no energy measurement
 
 ## DigiX
  * [Kickstarter](http://www.kickstarter.com/projects/digistump/digix-the-ultimate-arduino-compatible-board-with-w)
