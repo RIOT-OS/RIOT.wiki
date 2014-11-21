@@ -77,4 +77,4 @@ To rebase your specific branch, local and remote:
 * apply `git rebase master`
   * solve appearing conflicts if happen
 * and if everything is done apply `git push -f` to update your repository with the rebased branch  
- _note: if not using the -f (force) option git will complain your local branch diverges with your remote branch, and suggests you to first pull the changes_ (which usually would be **not** what you want)
+ _note: if not using the `-f` (force) option, git will complain your local branch diverges with your remote branch, and suggests you to first pull the changes_ (which usually would be **not** what you want)
