@@ -63,3 +63,18 @@ git config --global color.ui auto
 If you only want a colored output for your current git project, then omit the `--global` attribute.
 
 This also shows whitespace errors in red.
+
+## How to rebase your master on a current RIOT master
+To rebase your master, local and remote, on the current RIOT master:
+* switch to your master branch, i.e. `git checkout master`
+* apply `git pull --rebase https://github.com/RIOT-OS/RIOT.git`, to receive all changes from the RIOT master
+* and finally push your local rebased master to your repository, i.e. just `git push`
+
+## How to rebase a branch on the current RIOT master
+To rebase your specific branch, local and remote:
+* rebase your master, as described above
+* switch to the branch you want to perform a rebase, e.g. `git checkout my_cool_branch`
+* apply `git rebase master`
+  * solve appearing conflicts if happen
+* and if everything is done apply `git push -f` to update your repository with the rebased branch  
+ _note: if not using the -f (force) option git will complain your local branch diverges with your remote branch, and suggests you to first pull the changes_ (which usually would be **not** what you want)
