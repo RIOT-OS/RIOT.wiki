@@ -2,7 +2,7 @@ This page should be a starting point for a discussion on: "What's the next prima
 
 ## Constraints
 * RIOT is currently unable to run on a platform with more than one core
-* RIOT currently supports 8, 16 and 32 Bit based hardware
+* RIOT currently supports 8, 16 and 32 bit based hardware
 
 ## must have / must support
 * ARM based
