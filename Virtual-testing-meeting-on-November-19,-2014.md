@@ -49,7 +49,7 @@ buildbot configuration for RIOT.
 ## Code analyzer
 * Kasper proposed that we integrate [codespeed](https://github.com/tobami/codespeed/) into our test system
 * Philipp talked about the static code analyzer [scan-build](http://clang-analyzer.llvm.org/scan-build.html) which comes with clang. 
-* Hauke and Ludwig discussed whether we should non-free code analyzers for RIOT. The consensus on this
+* Hauke and Ludwig discussed whether we should use non-free code analyzers for RIOT. The consensus on this
 was that we should try to use only open-source software.
 
 ## Simulations and Virtualization as part of the testing system
