@@ -6,6 +6,10 @@ Milestone for having all PRs merged: December 1, 2014
 
 Aimed release date: Christmas 2014
 
+## Issue Tracker
+
+[Release 2014.12](https://github.com/RIOT-OS/RIOT/milestones/Release%202014.12)
+
 ## Planned Features
 
 | Feature | Details | Assigned to | Status |
