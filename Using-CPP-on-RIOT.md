@@ -38,6 +38,12 @@ You can try out [riot_and_cpp](https://github.com/RIOT-OS/RIOT/tree/master/examp
 ### A note when you're building a bigger C++ project
 Makefile of RIOT doesn't collect source files in sub-folders of user's project so it is up to user to build bigger project. In this circumstance, CPPMIX flag should be set explicitly in user's project makefile in case all c++ source files are in sub-folders.
 
+### Reduce C++ overheads for embedded platforms
+To reduce the overheads when compile C++, you may want to add ``` -fno-exceptions ``` and ``` -fno-rtti ``` to CXXEXFLAGS in your project's makefile.
+``` Makefile
+CXXEXFLAGS += -fno-exceptions -fno-rtti
+```
+
 ### Further development & Troubleshooting
 
 We have noticed that a certain trouble can be different toolchain and library versions for the target platforms.
