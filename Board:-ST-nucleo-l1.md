@@ -1,6 +1,6 @@
 ## Hardware
 
-![Stm32f0discovery with RIOT pin names](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/stm32f0discovery_pinout_R)
+![st-nucleo-l1](https://cloud.githubusercontent.com/assets/56618/5190201/f87455ae-74e3-11e4-9d24-21a334e01858.png)
 
 
 ### MCU
@@ -46,5 +46,6 @@ For using the st-nucleo-l1 board we strongly recommend the usage of the [GNU Too
 
 ## Using UART
 
-1. connect your usb tty to the st-link header as mared 
+1. connect your usb tty to the st-link header as marked 
+![st-link-header](https://cloud.githubusercontent.com/assets/56618/5190200/f36aafe0-74e3-11e4-96bd-f755dd2a8b01.png)
 2. done
