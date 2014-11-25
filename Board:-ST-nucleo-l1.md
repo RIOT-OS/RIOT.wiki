@@ -1,54 +1,50 @@
 ## Hardware
 
-![Stm32f0discovery with RIOT pin names](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/stm32f0discovery_pinout_RIOT.png)
+![Stm32f0discovery with RIOT pin names](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/stm32f0discovery_pinout_R)
 
 
 ### MCU
-| MCU 		| STM32F051R8T6 		|
+| MCU 		| STM32L152RE
 |:------------- |:--------------------- |
-| Family	| ARM Cortex-M0 	|
+| Family	| ARM Cortex-M3 	|
 | Vendor	| ST Microelectronics	|
-| RAM		| 8Kb	|
-| Flash		| 64Kb				|
-| Frequency	| 48MHz (using the on-board 8MHz Oszillator of the ST-Link) |
+| RAM		| 80Kb	|
+| Flash		| 512Kb				|
+| Frequency	| 32MHz (no external oscilator connected) |
 | FPU		| no				|
-| Timers	| 9 (8x 16-bit, 1x 32-bit [TIM2])	|
-| ADCs		| 1x 16-channel 12-bit			|
-| UARTs		| 2 				|
+| Timers	| 8 (8x 16-bit, 1x 32-bit [TIM5])	|
+| ADCs		| 1x 42-channel 12-bit			|
+| UARTs		| 3 				|
 | SPIs		| 2					|
 | I2Cs		| 2 				|
-| Vcc		| 2.0V - 3.6V			|
-| Datasheet 	| [Datasheet](http://www.st.com/web/en/resource/technical/document/datasheet/DM00039193.pdf) |
-| Reference Manual | [Reference Manual](http://www.st.com/web/en/resource/technical/document/reference_manual/DM00031936.pdf) |
-| Programming Manual | [Programming Manual](http://www.st.com/web/en/resource/technical/document/programming_manual/DM00051352.pdf) |
-| Board Manual	| [Board Manual](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/DM00050135.pdf)|
-
-### Pin mapping in RIOT
-
-Please refer to [this document](https://docs.google.com/spreadsheets/d/1CtaWwjzOiev63Du2gwFeeD0_uFtVtL5Id-AD_w9p9jQ/edit?usp=sharing) for RIOTs static pin mapping chosen for this board. This mapping is completely arbitrary, it can be adjusted in `boards/stm32f0discovery/include/periph_conf.h`
+| Vcc		| 1.65V - 3.6V			|
+| Datasheet 	| [Datasheet](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datasheet/DM00098321.pdf) |
+| Reference Manual | [Reference Manual](http://www.st.com/web/en/resource/technical/document/reference_manual/CD00240193.pdf) |
+| Programming Manual | [Programming Manual](http://www.st.com/web/en/resource/technical/document/programming_manual/CD00228163.pdf) |
+| Board Manual	| [Board Manual](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/DM00105823.pdf)|
 
 ### User Interface
 
-2 Buttons:
+2 Button:
 
 | NAME	| USER 	| RESET 	|
 |:----- |:----- |:--------- |
-| Pin 	| PA0 (IN) | NRST	|
+| Pin 	| PC13 (IN) | NRST	|
 
-2 LEDs:
+1 LEDs:
 
-| NAME	| LD3	| LD4	|
-| -----	| -----	| -----	|
-| Color	| green	| blue	|
-| Pin	| PC9	| PC8	|
+| NAME	| LD2	|
+| -----	| -----	|
+| Color	| green	|
+| Pin	| PA5	|
 
 
 ## Supported Toolchains
 
-For using the STM32F3discovery board we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain.
+For using the st-nucleo-l1 board we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain.
 
 
 ## Using UART
 
-1. connect your usb tty to: RX=PB7 TX=PB6 and GND=GND
+1. connect your usb tty to the st-link header as mared 
 2. done
