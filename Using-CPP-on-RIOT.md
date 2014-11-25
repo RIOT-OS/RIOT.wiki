@@ -2,7 +2,7 @@ This wiki page is meant for those who has starting difficulties at developing C+
 C++ supported platforms are marked in this [list](https://github.com/RIOT-OS/RIOT/issues/1323)
 
 ### Variables to control C++ build procedure
-* CXX: c++ compiler. (provided by RIOT in every boards (only native for now))
+* CXX: c++ compiler. (provided by RIOT in every boards)
 * CPPMIX: not null to switch the linker from LINK to CXX. (can be set automatically or manually by user)
 * CXXUWFLAGS: unwanted flags to be removed from CFLAGS when compiling c++ files.
 * CXXEXFLAGS: extra compiling flags for c++.
