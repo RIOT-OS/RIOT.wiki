@@ -7,7 +7,7 @@ The easiest way is to use the shell script ```RIOT/cpu/native/tapsetup.sh create
 
 Under Ubuntu or Debian, if the script fails because it does not find ```brctl``` install the bridge utils, for example using apt-get ```sudo apt-get install bridge-utils ```
 
-Once this is in place, run one RIOT instance using tap0 and another using tap1. For example, example/default/ open a terminal and run ```./bin/native/default.elf tap0 ```. Then open a second terminal and run ```./bin/native/default.elf tap1 ```. In each RIOT shell, set node address using the ```addr``` shell command. Then you can send messages between the two RIOT instances using the ```txtsnd``` shell command (and you can view available shell commands as usual, by typing ```help```).
+Once this is in place, run one RIOT instance using tap0 and another using tap1. For example, example/default/ open a terminal and run ```make term PORT=tap0 ```. Then open a second terminal and run ```make term PORT=tap1 ```. In each RIOT shell, set node address using the ```addr``` shell command. Then you can send messages between the two RIOT instances using the ```txtsnd``` shell command (and you can view available shell commands as usual, by typing ```help```).
 
 Once you are done with your tests, remove the bridge by using the script ```RIOT/cpu/native/tapsetup.sh delete ```
 
