@@ -6,7 +6,7 @@ to zoom in to read the text.
 ![Architectural overview of RIOT's testing system](https://github.com/phiros/RIOT-wiki/blob/master/testing-meeting-19-nov-2014/distributed%20hardware-based%20testing.png)
 (TODO: add unit tests in graphic)
 
-The fundamental idea behind this architecture is to make the test system distributed. RIOT's maintainers control the master CI-server which interfaces with github (or a similar systems). The server also controls the CI slaves.
+The fundamental idea behind this architecture is to make the test system distributed. RIOT's maintainers control the master CI-server which interfaces with github (or a similar systems) and all CI slaves.
 
 As soon as a test run is triggered by a developer through github the master CI server initiates a test run on all relevant CI slaves. During a test run a slave starts a test suite which consists of (potentially) many different types of tests (e.g.: unit tests, hardware based acceptance tests, build tests, code quality tests etc.).
 
