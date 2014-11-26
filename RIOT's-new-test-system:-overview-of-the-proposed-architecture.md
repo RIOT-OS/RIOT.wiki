@@ -10,13 +10,13 @@ The fundamental idea behind this architecture is to make the test system distrib
 
 As soon as a test run is triggered by a developer through github the master CI server initiates a test run on all relevant CI slaves. During a test run a slave starts a test suite which consists of (potentially) many different types of tests (e.g.: unit tests, hardware based acceptance tests, build tests, code quality tests etc.).
 
-# Master CI server
+## Master CI server
 Provides a web interface on which build logs are displayed, communicates with slaves and interacts with developers trough github. 
 
-### CI slaves
+## CI slaves
 The slaves run on systems (read: some linux system with or without boards attached to it) which are located at various locations / institutions. They should be as easy to setup as possible. It should be possible to easily configure what kind of tests this slave is able to execute.
 
-### Testsuite
+## Testsuite
 The testsuite running on a slave consists of various different types of tests (or sub test suites).
 It should be designed so that it can operate independently of the CI system. Also
 it should be possible for a developer to manually execute the test suite or a sub test suite.
