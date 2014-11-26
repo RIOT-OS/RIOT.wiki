@@ -1,5 +1,3 @@
-# WIP: RIOT's new test system
-
 This page acts as a hub for all wiki pages which are related to the new proposed test system for RIOT.
 
 
