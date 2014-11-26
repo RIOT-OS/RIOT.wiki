@@ -10,7 +10,7 @@ The shorthands used in the tables are defined as follows:
 | indirect | tested indirectly by other tests | other tests wouldn't run correctly if this module would fail |
 | <Shorthand>? | not sure whether this is true or not |  |
 
-# Core modules coverage matrix
+# Core modules test coverage matrix
 
 |  Component / Test type  | comments | unit tests | hardware based acceptence tests | build tests | code quality
 | :--- | :--- | :---: | :---: | :---: | :---: |
