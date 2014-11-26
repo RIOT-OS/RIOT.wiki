@@ -1,5 +1,6 @@
 This page acts as a hub for all wiki pages which are related to the new proposed test system for RIOT.
 
+* [[Requirements and challenges|RIOT's-new-test-system:-requirements-and-challenges]]
 
 ---
 **Important:** There are no plans to change the existing unit test system. 
