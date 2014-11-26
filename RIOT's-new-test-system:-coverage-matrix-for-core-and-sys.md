@@ -37,5 +37,5 @@ The shorthands used in the tables are defined as follows:
 |  core-tcb        |         only struct and defines |                           N/A |          indirect |                          indirect |      I |
 |  core-thread     |         manual tests available |                              M |            indirect |                          I |             I |
 
-# Sys modules coverage matrix
-                                                                                           
+# Sys modules test coverage matrix
+**TODO**                                                                                         
