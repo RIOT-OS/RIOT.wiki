@@ -7,7 +7,7 @@ This page acts as a hub for all wiki pages which are related to the new proposed
 **Important:** There are no plans to change the existing unit test system. 
 We highly encourage you to write unit tests according to this wiki [[page|Testing-RIOT]].
 
-*TODO list*:
+*TODO*:
 * Architecture -> describe the components of the architecture in more detail
 * Test coverage matrix 
 
