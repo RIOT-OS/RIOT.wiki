@@ -6,7 +6,7 @@ This page acts as a hub for all wiki pages which are related to the new proposed
 
 #FAQ
 ## Will there be any changes to the unit test system?
-**No.** We therefore highly encourage you to write unit tests according to [[this|Testing-RIOT]] howto. 
+**No.** Therefore, we highly encourage you to write unit tests according to [[this|Testing-RIOT]] howto. 
 
 ## What will change for me as a developer?
 * We will introduce means to test code which is currently only tested manually.
