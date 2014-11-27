@@ -1,7 +1,7 @@
 This page gives an overview of the test coverage of RIOT's core and sys modules.
-The shorthands used in the tables are defined as follows:
+The abbreviations used in the tables are defined as follows:
 
-| Shorthand | Meaning | Comment |
+| Abbreviations | Meaning | Comment |
 | --- | --- | --- |
 | I | <b>I</b>mplemented | tests fully implemented |
 | M | <b>M</b>issing | tests should be implemented but aren't |
