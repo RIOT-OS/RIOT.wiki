@@ -2,7 +2,7 @@ This page acts as a hub for all wiki pages which are related to the new proposed
 
 * [[Requirements and challenges|RIOT's-new-test-system:-requirements-and-challenges]]
 * [[Overview of the proposed architecture|RIOT's-new-test-system:-overview-of-the-proposed-architecture]]
-* [[Test coverage matrix for core and sys modules|RIOT's-new-test-system:-coverage-matrix-for-core-and-sys]]
+* [[Current test coverage matrix for core and sys modules|RIOT's-new-test-system:-coverage-matrix-for-core-and-sys]]
 
 ---
 **Important:** There are no plans to change the existing unit test system. 
