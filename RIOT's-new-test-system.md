@@ -10,8 +10,7 @@ This page acts as a hub for all wiki pages which are related to the new proposed
 
 ## What will change for me as a developer?
 * The new system will introduce means to test code which is currently only tested manually.
-* You will be able to test hardware dependent code in our distributed test system. For example: our current system doesn't check whether a code change to a transceiver driver which may make sense on one platform renders it unusable on another platform. The new distributed test system should be able
-to detect such defects.
+* You will be able to test hardware dependent code in our distributed test system. 
 * Hopefully, it will also be a system that performs faster by allowing developers/reviewers to selectively run tests which are most relevant for the code change (e.g.: a comment change doesn't require build tests and a change to an application doesn't require driver tests etc.) 
 
 #Meeting minutes
