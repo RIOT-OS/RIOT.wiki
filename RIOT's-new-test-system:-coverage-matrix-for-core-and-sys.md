@@ -22,7 +22,7 @@ The shorthands used in the tables are defined as follows:
 |  core-cib       |                        |                                     I |            N/A |                               I |             I |
 |  core-clist     |                        |                                     I |            N/A |                               I |             I |
 |  core-crash     |                       |                                      M? |           M |                                 indirect |      I |
-|  core-debug     |                      |                                       M? |           M |                                 indirect |      I? |
+|  core-debug     |                      |                                       M? |           M |                                 indirect |      I |
 |  core-flags     |          defines only |                                      N/A |          N/A |                               indirect |      I |
 |  core-hwtimer   |          manual tests available |                              M |            partial |                           I |             I |
 |  core-irq       |                              |                               M  |           indirect |                          I |             I |
