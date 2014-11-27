@@ -1,4 +1,4 @@
-This page gives an overview of the current test coverage of RIOT's core and sys modules (as of the 27th of November 2014).
+This page gives an overview of the current test coverage of RIOT's core and sys modules (as of the 26th of November 2014).
 The abbreviations used in the tables are defined as follows:
 
 | Abbreviations | Meaning | Comment |
