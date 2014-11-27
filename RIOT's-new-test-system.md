@@ -5,10 +5,10 @@ This page acts as a hub for all wiki pages which are related to the new proposed
 * [[Current test coverage matrix for core and sys modules|RIOT's-new-test-system:-coverage-matrix-for-core-and-sys]]
 
 #FAQ
-## Are any changes to the unit test system planed?
+## Will there be any changes to the unit test system?
 **No.** We therefore highly encourage you to write unit tests according to [[this|Testing-RIOT]] howto. 
 
-## What will change for me as a developer
+## What will change for me as a developer?
 * We will introduce means to test code which is currently only tested manually.
 * You will be able to test hardware dependent code in our distributed test system. For example: right now our test system doesn't check whether a code change to a transceiver drivers which may make sense on one platform renders it unusable on another platform. The new test distributed test system should be able
 to detect such defects.
