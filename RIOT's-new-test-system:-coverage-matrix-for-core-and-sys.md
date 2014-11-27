@@ -6,8 +6,8 @@ The shorthands used in the tables are defined as follows:
 | I | <b>I</b>mplemented | tests fully implemented |
 | M | <b>M</b>issing | tests should be implemented but aren't |
 | N/A | <b>N</b>ot <b>A</b>pplicable | this kind of test doesn't make sense for this module |
-| partial | only partially tested | only a subset of all API functions are tested using this method | 
-| indirect | tested indirectly by other tests | other tests wouldn't run correctly if this module would fail |
+| partial | only <b>partial</b>ly tested | only a subset of all API functions are tested using this method | 
+| indirect | tested <b>indirect</b>ly by other tests | other tests wouldn't run correctly if this module would fail |
 | <Shorthand>? | not sure whether this is true or not |  |
 
 # Core modules test coverage matrix
