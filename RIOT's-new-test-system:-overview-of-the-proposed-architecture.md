@@ -28,7 +28,7 @@ it should be possible for a developer to manually execute the test suite or a su
 * build tests: all applications and all tests should be able to build at all times for all boards if not explicitly stated otherwise (e.g.: a Makefile blacklist or something similar). This should be ensured by build only tests. Currently, we are using Travis for this.
 * code quality tests:
    * static code analyzers should check the code for defects that can be determined at compile-time.
-   * coding-standard enforcement tools can be used. However, since those tools often struggle with complex C / preprocessor constructs, those tools should only be allowed to return warnings but not errors.
+   * coding-standard enforcement tools can be used. However, since those tools often struggle with complex C / preprocessor constructs, they should only be allowed to return warnings but not errors.
 
 
 
