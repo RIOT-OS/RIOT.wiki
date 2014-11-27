@@ -1,4 +1,4 @@
-This page gives an overview of the test coverage of RIOT's core and sys modules.
+This page gives an overview of the current test coverage of RIOT's core and sys modules (as of the 27th of November 2014).
 The abbreviations used in the tables are defined as follows:
 
 | Abbreviations | Meaning | Comment |
@@ -10,9 +10,12 @@ The abbreviations used in the tables are defined as follows:
 | indirect | tested <b>indirect</b>ly by other tests | other tests wouldn't run correctly if this module would fail |
 | <Shorthand>? | not sure whether this is true or not |  |
 
-# Core modules test coverage matrix
+Please note that the column "hardware based acceptance tests" refers mostly to manual (the developer has
+to determine whether the output of the application is correct or not) tests. For some of those tests python scripts are available which can be executed by a developer to do some test verifications in an automatic way. 
 
-|  Component / Test type  | comments | unit tests | hardware based acceptence tests | build tests | code quality
+
+# Core modules test coverage matrix 
+|  Component / Test type  | comments | unit tests | hardware based acceptance tests | build tests | code quality
 | :--- | :--- | :---: | :---: | :---: | :---: |
 | *core* |  |   |   |   |   |                    
 |  core-atomic |                                                           | I |          |  N/A |                             | I |            I |
