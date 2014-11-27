@@ -14,6 +14,9 @@ This page acts as a hub for all wiki pages which are related to the new proposed
 to detect such defects.
 * Hopefully, it will also be a system that performs faster by allowing developers/reviewers to selectively run tests which are most relevant for the code change (e.g.: a comment change doesn't require build tests and a change to an application doesn't require driver tests etc.) 
 
+#Meeting minutes
+* [[Minutes from the dedicated testing meeting on November 19, 2014|on November 19, 2014]]
+
 #TODO list
 * Architecture -> in detail description of components missing
 * Test coverage matrix -> sys modules missing
