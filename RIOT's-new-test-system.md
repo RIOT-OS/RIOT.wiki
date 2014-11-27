@@ -4,11 +4,11 @@ This page acts as a hub for all wiki pages which are related to the new proposed
 * [[Overview of the proposed architecture|RIOT's-new-test-system:-overview-of-the-proposed-architecture]]
 * [[Current test coverage matrix for core and sys modules|RIOT's-new-test-system:-coverage-matrix-for-core-and-sys]]
 
----
+
 **Important:** There are no plans to change the existing unit test system. 
-We highly encourage you to write unit tests according to this wiki [[page|Testing-RIOT]].
+We highly encourage you to write unit tests according to [[this|Testing-RIOT]] wiki page.
 
 *TODO*:
-* Architecture -> describe the components of the architecture in more detail
-* Test coverage matrix -> check sys modules
+* Architecture -> in detail description of components missing
+* Test coverage matrix -> sys modules missing
 
