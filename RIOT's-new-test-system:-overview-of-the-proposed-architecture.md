@@ -4,7 +4,6 @@ This page describes a proposal for a new test architecture which should be able 
 The following image represents a rough sketch of the system. You might have to
 to zoom in to read the text.
 ![Architectural overview of RIOT's testing system](https://raw.githubusercontent.com/phiros/RIOT-wiki/master/testing-wiki/distributed%20hardware-based%20testing.png)
-(TODO: add unit tests in graphic)
 
 The fundamental idea behind this architecture is to make the test system distributed. RIOT's maintainers control the master CI-server which interfaces with github (or a similar systems) and all CI slaves.
 
