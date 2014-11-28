@@ -9,6 +9,7 @@ real or simulated hardware. This includes for example:
    * static code analyzers should be used to identify defects such as memory leaks or control flows which lead to a NULL pointer being dereferenced.
    * code style checker could be used to check for any obvious violation of RIOT's coding style.
    * model checker could be used to search for complex defects which are difficult to spot for static code analyzers. However, this might not be possible with open-source tools.
+       * [Divine](http://divine.fi.muni.cz/) might be a candidate for embedded model checking of certain modules
 
 # Challenges
 ## General:
