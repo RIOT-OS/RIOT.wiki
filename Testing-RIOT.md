@@ -1,5 +1,5 @@
 ## Building and running tests
-Tests can be build by calling:
+Tests can be built by calling:
 
 ```bash
 cd tests/unittests
