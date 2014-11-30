@@ -126,5 +126,5 @@ You should see the following output:
 	>  
 
 	
-Type help for help. Play around a little. Press ctrl+c to exit. Try sending a message from one RIOT instance to the other with the ``txtsnd`` command (`0` is a broadcast address). If this works, you're good to go.  
+Type help for help. Play around a little. Press ctrl+c to exit. Try sending a message from one RIOT instance to the other with the ``txtsnd`` command (`0` is a broadcast address). Check if the ``hello`` command you added earlier works as expected.    
 Happy Hacking!
