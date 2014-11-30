@@ -22,7 +22,7 @@ If you have any questions, please don't hesitate to ask them on the mailing list
 In case you're not really sure where to start, we've created a list of suggestions.
 
 ### Documentation
-As you will notice, RIOT is in dire need of better and more documentation. If you've found yourself struggling to understand a particular aspect, chances are you're not the first and won't be the last. Writing down what you've learned is a great way to recap your new knowledge and share it with others. You can also start to learn about RIOT by combing through existing documentation and fixing errors and typos. Any help with improving the documentation is greatly appreciated and makes a big difference to the RIOT project.   
+If you've found yourself struggling to understand a particular aspect, chances are you're not the first and won't be the last. Writing down what you've learned is a great way to recap your new knowledge and share it with others. You can also start to learn about RIOT by combing through existing documentation and fixing errors and typos. Any help with improving the documentation is greatly appreciated and makes a big difference to the RIOT project.   
 After you've finished writing, please publish your documentation in one of the following ways, depending on its type.
 
 #### General knowledge, HOWTOs
