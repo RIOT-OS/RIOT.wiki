@@ -6,7 +6,7 @@ We use the following tools to organize ourselves:
 
 - Mailing Lists: [riot-devel](http://lists.riot-os.org/mailman/listinfo/devel) and [riot-users](http://lists.riot-os.org/mailman/listinfo/users)
 - Code hosting: http://www.github.com
-- Bug tracking: GitHub's issue tracker (notice our [[label guidelines|Labels]]
+- Bug tracking: GitHub's issue tracker (notice our [[label guidelines|Labels]])
 - Reviewing and integrating code: GitHub's pull request system
 - Live chat: IRC channel #RIOT-OS on freenode.net
 - F2f meetings: We meet every Monday at 11:30am for updates on current development, urgent issues, and maintenance topics. Additionally, we organize bigger meetings to discuss the general direction of RIOT development, goals for the next release, and organizational topics. Scheduling these meetings and invitations are always published on the mailing lists. The meetings usually take place at the [Computer Science department of the Freie Universität Berlin](http://www.mi.fu-berlin.de/fb/impressum/index.html). For remote participation we use Skype. **Newcomers are always very welcome to participate.**
