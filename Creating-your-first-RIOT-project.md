@@ -73,7 +73,7 @@ Since you will most likely run the shell over the default [UART](http://en.wikip
 
 ## setting up the network
 
-//If you want to do any networking, you'll need to create the virtual interfaces that your RIOT instances will use to communicate:
+If you want to do any networking, you'll need to create the virtual interfaces that your RIOT instances will use to communicate:
 
 Your RIOT instances will be able to communicate with each other with the help of *tap devices*, one per RIOT. To enable this, a *tapbridge* connecting these tap devices has to be created using the tapsetup script.
 
@@ -94,7 +94,7 @@ Now we are finally ready to roll. Make sure that you are in the ``my_project`` d
 Your compiler will read all the information it needs from the Makefile to build an executable file for you. When it is done compiling, you should see something like this:
 	
 	text	  data	    bss	    dec	    hex	filename
-	56879	  602	 109732	 167213	  28d2d	/home/lotte/bachelor/clean_slate/riot/RIOT/examples/default/bin/native/default.elf
+	56879	  602	 109732	 167213	  28d2d	/home/RIOT/examples/default/bin/native/default.elf
 
 You can now run your project by executing
 	
