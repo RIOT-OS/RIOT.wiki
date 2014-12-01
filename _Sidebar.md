@@ -20,7 +20,7 @@
  * [[Board: STM32F4discovery]]
  * [[Board: UDOO]]
  * [[Board: yunjia-nrf51822]]
- * [[Board: Phytec PBA-D-01 PhyWave]]
+ * [[Board: Phytec phyWAVE-KW22]]
 * [[Family: ATmega]]
  * [[Board: Arduino Mega2560]]
 * [[Family: MSP430]]
