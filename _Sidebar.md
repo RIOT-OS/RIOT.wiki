@@ -12,6 +12,7 @@
  * [[Board: MSBA2]]
  * [[Board: OpenMote]]
  * [[Board: PCA1000x (nRF51822 Development Kit)]]
+ * [[Board: Phytec PBA D 01 PhyWave]]
  * [[Board: Samr21 xpro]]
  * [[Board: Spark Core]]
  * [[Board: STM32F0discovery]]
