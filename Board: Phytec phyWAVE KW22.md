@@ -16,6 +16,7 @@ Designed and produced by PHYTEC Messtechnik GmbH, D-55129 Mainz.
 | Integrated IEEE802.15.4(2006)-compliant radio at 2.4 GHz, 250kBit/s | Support for dual PAN ID mode |
 
 ## Layout / Hardware
+phyWAVE-A-Eval-Board with equipped phyWAVE-KW22 processor/radio-module
 
 ![Phytec PBA-D-01 PhyWave](https://github.com/jremmert-phytec-iot/Pictures_Phytec_IOT/blob/master/EvalBoard.png)
 ### Details
