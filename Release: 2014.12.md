@@ -24,8 +24,8 @@ Aimed release date: Christmas 2014
 | RPL restructuring | [#1080](https://github.com/RIOT-OS/RIOT/pull/1080), [#1167](https://github.com/RIOT-OS/RIOT/pull/1167) | Fabian B. | partly done |
 | RPL non-storing | [#1404](https://github.com/RIOT-OS/RIOT/pull/1404) | Fabian B. | **merged** |
 | AODVv2 | [#1767](https://github.com/RIOT-OS/RIOT/pull/1767)  | Lotte | **merged** |
-| OLSRv2 | [#765](https://github.com/RIOT-OS/RIOT/pull/765) | Ben | under review |
-| Transport Layer refactoring | splitting UDP/TCP | Cenk | merged [#1508](https://github.com/RIOT-OS/RIOT/pull/1508) |
+| OLSRv2 | [#765](https://github.com/RIOT-OS/RIOT/pull/765) | Ben | _under review_ |
+| Transport Layer refactoring | splitting UDP/TCP | Cenk | **merged** [#1508](https://github.com/RIOT-OS/RIOT/pull/1508) |
 | fix TCP | | Cenk | done(?) |
 | JSON | as UBJSON | René | _under review_ [#1659](https://github.com/RIOT-OS/RIOT/pull/1659) |
 | | as CBOR | Kevin | **merged** [#1415](https://github.com/RIOT-OS/RIOT/pull/1415) |
@@ -33,13 +33,13 @@ Aimed release date: Christmas 2014
 | HTTP | at least GET and POST, PUT, DELETE (for MQTT interoperability) | Christian | skip for this release |
 | OpenWSN | update to new version | Thomas | doing |
 | **Hardware support** | | | |
-| IoT-Lab_M3 support | fix vtimer | Thomas | done |
-| | address open issues | Thomas | done |
-| | advanced radio driver | Thomas | done |
-| | sensor support | Hauke, Thomas | done |
-| agilefox | full support | Thomas | done |
-| nucleo-l1 | MCU and peripherals support | Thomas | under review [#2026](https://github.com/RIOT-OS/RIOT/pull/2026) |
-| samr21-xpro | initial import | Thomas | done |
+| IoT-Lab_M3 support | fix vtimer | Thomas | **merged** [#1756](https://github.com/RIOT-OS/RIOT/pull/1756) |
+| | address open issues | Thomas | **done** |
+| | advanced radio driver | Thomas | **done** |
+| | sensor support | Hauke, Thomas | **done** |
+| agilefox | full support | Thomas | **done** |
+| nucleo-l1 | MCU and peripherals support | Thomas | _under review_ [#2026](https://github.com/RIOT-OS/RIOT/pull/2026) |
+| samr21-xpro | initial import | Thomas | merged [#1701](https://github.com/RIOT-OS/RIOT/pull/1701) |
 | | SPI | @Troels51 | under review [#1997](https://github.com/RIOT-OS/RIOT/pull/1997)|
 | | I2C | @bapclenet | under review [#2016](https://github.com/RIOT-OS/RIOT/pull/2016)|
 | | transceiver | @Troels | under review [#1997](https://github.com/RIOT-OS/RIOT/pull/1997)|
