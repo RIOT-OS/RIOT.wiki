@@ -19,7 +19,7 @@ Aimed release date: Christmas 2014
 |         | porting cc2420 to new interface | Kévin | _under review_ [#1733](https://github.com/RIOT-OS/RIOT/pull/1733) |
 |         | porting cc110x to new interface | Fabian Nack | **merged** [#1772](https://github.com/RIOT-OS/RIOT/pull/1772) |
 | | porting at86rf231 to new interface | Thomas E. | **merged** [1846](https://github.com/RIOT-OS/RIOT/pull/1846) |
-| fix ND and Border Router | POSTPONE? | Martine | not yet started |
+| fix ND and Border Router | POSTPONE? (somehow related: [#1454](https://github.com/RIOT-OS/RIOT/pull/1454) | Martine | not yet started |
 | decouple IPv6 and 6LoWPAN |  | Martine | _under review_ [#1680](https://github.com/RIOT-OS/RIOT/pull/1680) |
 | | | | in progress [#2003](https://github.com/RIOT-OS/RIOT/pull/2003) |
 | RPL restructuring | [#1080](https://github.com/RIOT-OS/RIOT/pull/1080), [#1167](https://github.com/RIOT-OS/RIOT/pull/1167) | Fabian B. | partly done |
@@ -56,6 +56,7 @@ Aimed release date: Christmas 2014
 | Unittests | core | Martine | **done** |
 | | CBOR | Kevin | **done** |
 | | rest of the system | ? | skip for this release |
+| | integrate some existing tests into unittests | Philipp | [#1131](https://github.com/RIOT-OS/RIOT/issues/1131) |
 | Network testing automation | RPL-UDP in desvirt | Oleg | in progress |
 | | IoT-Lab UDP one-hop example | Oleg | create into applications repo: https://github.com/RIOT-OS/applications/tree/master/sixlowapp |
 | | automate IoT-Lab testing | | next release |
