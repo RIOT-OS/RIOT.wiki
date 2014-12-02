@@ -16,8 +16,9 @@ Aimed release date: Christmas 2014
 |:------- |:------- |:----------- | ------ |
 | **Network Stack** |             |        |
 | new link layer and driver interface |  | Kévin and Martine | **merged** (https://github.com/RIOT-OS/RIOT/pull/1492) |
-|         |         |              | porting cc110x to new interface **merged** (https://github.com/RIOT-OS/RIOT/pull/1772) |
-|         |        |               | porting cc2420 to new interface _under review_ (https://github.com/RIOT-OS/RIOT/pull/1733) |
+|         | porting cc2420 to new interface |               | _under review_ (https://github.com/RIOT-OS/RIOT/pull/1733) |
+|         | porting cc110x to new interface |              | **merged** (https://github.com/RIOT-OS/RIOT/pull/1772) |
+| | porting at86rf231 to new interface | | **merged** (https://github.com/RIOT-OS/RIOT/pull/1846) |
 | fix ND and Border Router |  | Martine | not yet started |
 | decouple IPv6 and 6LoWPAN |  | Martine | in progress ([#1680](https://github.com/RIOT-OS/RIOT/pull/1680), [#2003](https://github.com/RIOT-OS/RIOT/pull/2003)) |
 | RPL restructuring |  | Fabian | partly done |
