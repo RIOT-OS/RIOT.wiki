@@ -33,6 +33,7 @@ Aimed release date: Christmas 2014
 | | plain JSON | - | skip for this release |
 | _HTTP_ | at least GET and POST, PUT, DELETE (for MQTT interoperability) | Christian | skip for this release |
 | OpenWSN | update to new version | Thomas | doing |
+| | | | |
 | **Hardware support** | | | |
 | **IoT-Lab_M3 support** | fix vtimer | Thomas | **merged** [#1756](https://github.com/RIOT-OS/RIOT/pull/1756) |
 | | address open issues | Thomas | **done** |
@@ -53,6 +54,7 @@ Aimed release date: Christmas 2014
 | | at86rf2xx | Thomas | todo | 
 | | nRF24I01 | Peter | _under review_ / in progress [#1704](https://github.com/RIOT-OS/RIOT/pull/1704), [#1808](https://github.com/RIOT-OS/RIOT/pull/1808) |
 | _power management_ | for STM32F4 and Arduino | Hauke | skip for this release |
+| | | | |
 | **Testing** | | |
 | cppcheck in CI |  | Hinnerk and Ludwig | in progress |
 | Unittests | core | Martine | **done** |
