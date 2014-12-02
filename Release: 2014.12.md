@@ -20,7 +20,8 @@ Aimed release date: Christmas 2014
 |         | porting cc110x to new interface | Fabian Nack | **merged** [#1772](https://github.com/RIOT-OS/RIOT/pull/1772) |
 | | porting at86rf231 to new interface | Thomas E. | **merged** [1846](https://github.com/RIOT-OS/RIOT/pull/1846) |
 | fix ND and Border Router | POSTPONE? | Martine | not yet started |
-| decouple IPv6 and 6LoWPAN |  | Martine | in progress ([#1680](https://github.com/RIOT-OS/RIOT/pull/1680), [#2003](https://github.com/RIOT-OS/RIOT/pull/2003)) |
+| decouple IPv6 and 6LoWPAN |  | Martine | _under review_ [#1680](https://github.com/RIOT-OS/RIOT/pull/1680) |
+| | | | in progress [#2003](https://github.com/RIOT-OS/RIOT/pull/2003) |
 | RPL restructuring | [#1080](https://github.com/RIOT-OS/RIOT/pull/1080), [#1167](https://github.com/RIOT-OS/RIOT/pull/1167) | Fabian B. | partly done |
 | RPL non-storing | [#1404](https://github.com/RIOT-OS/RIOT/pull/1404) | Fabian B. | **merged** |
 | AODVv2 | [#1767](https://github.com/RIOT-OS/RIOT/pull/1767)  | Lotte | **merged** |
@@ -40,26 +41,26 @@ Aimed release date: Christmas 2014
 | agilefox | full support | Thomas | **done** |
 | nucleo-l1 | MCU and peripherals support | Thomas | _under review_ [#2026](https://github.com/RIOT-OS/RIOT/pull/2026) |
 | samr21-xpro | initial import | Thomas | merged [#1701](https://github.com/RIOT-OS/RIOT/pull/1701) |
-| | SPI | @Troels51 | under review [#1997](https://github.com/RIOT-OS/RIOT/pull/1997)|
-| | I2C | @bapclenet | under review [#2016](https://github.com/RIOT-OS/RIOT/pull/2016)|
-| | transceiver | @Troels | under review [#1997](https://github.com/RIOT-OS/RIOT/pull/1997)|
+| | SPI | @Troels51 | _under review_ [#1997](https://github.com/RIOT-OS/RIOT/pull/1997)|
+| | I2C | @bapclenet | _under review_ [#2016](https://github.com/RIOT-OS/RIOT/pull/2016)|
+| | transceiver | @Troels | _under review_ [#1997](https://github.com/RIOT-OS/RIOT/pull/1997)|
 | more MCU support | complete support for boards from each main ARM vendor | | in progress |
 | | Freescale ARM | Thomas | skip for this release |
-| | Nordic | Hauke | done |
-| additional radio drivers | XBee | Kévin | under review |
+| | Nordic | Hauke | **done** |
+| additional radio drivers | XBee | Kévin | _under review_ [#1463](https://github.com/RIOT-OS/RIOT/pull/1463) |
 | | at86rf2xx | Thomas | todo | 
-| | nRF24I01 | Peter | under review / in progress [ #1704](https://github.com/RIOT-OS/RIOT/pull/1704), [#1808](https://github.com/RIOT-OS/RIOT/pull/1808) |
-| power management | for STM32F4 and Arduino | Hauke | unknown |
+| | nRF24I01 | Peter | _under review_ / in progress [#1704](https://github.com/RIOT-OS/RIOT/pull/1704), [#1808](https://github.com/RIOT-OS/RIOT/pull/1808) |
+| power management | for STM32F4 and Arduino | Hauke | skip for this release |
 | **Testing** | | |
 | cppcheck in CI |  | Hinnerk and Ludwig | in progress |
-| Unittests | core | Martine | done |
-| | CBOR | Kevin | done |
-| | rest of the system | ? | skip for this release? |
+| Unittests | core | Martine | **done** |
+| | CBOR | Kevin | **done** |
+| | rest of the system | ? | skip for this release |
 | Network testing automation | RPL-UDP in desvirt | Oleg | in progress |
-| | IoT-Lab UDP one-hop example | Oleg | in progress |
+| | IoT-Lab UDP one-hop example | Oleg | create into applications repo: https://github.com/RIOT-OS/applications/tree/master/sixlowapp |
 | | automate IoT-Lab testing | | next release |
 | **Other** | | |
-| IPC improvement | | Kaspar | under review |
+| IPC improvement | | Kaspar | withdrawn |
 | DEVELHELP assertions | | ? | skip for this release |
 
 Fix https://github.com/RIOT-OS/RIOT/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Release+NEXT+MAJOR%22
