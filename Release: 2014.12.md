@@ -19,8 +19,8 @@ Aimed release date: Christmas 2014
 |         | porting cc2420 to new interface | Kévin | _under review_ [#1733](https://github.com/RIOT-OS/RIOT/pull/1733) |
 |         | porting cc110x to new interface | Fabian Nack | **merged** [#1772](https://github.com/RIOT-OS/RIOT/pull/1772) |
 | | porting at86rf231 to new interface | Thomas E. | **merged** [1846](https://github.com/RIOT-OS/RIOT/pull/1846) |
-| _fix ND and Border Router_ | POSTPONE? (somehow related: [#1454](https://github.com/RIOT-OS/RIOT/pull/1454) | Martine | not yet started |
-| decouple IPv6 and 6LoWPAN |  | Martine | _under review_ [#1680](https://github.com/RIOT-OS/RIOT/pull/1680) |
+| _fix ND and Border Router_ | POSTPONE due to dependency on IPv6 refactor; related (for one-transceiver boards): [#1454](https://github.com/RIOT-OS/RIOT/pull/1454) | Martine | not yet started |
+| decouple IPv6 and 6LoWPAN | POSTPONE (Review getting done until Christmas not realistic) | Martine | _under review_ [#1680](https://github.com/RIOT-OS/RIOT/pull/1680) |
 | | | | in progress [#2003](https://github.com/RIOT-OS/RIOT/pull/2003) |
 | RPL restructuring | [#1080](https://github.com/RIOT-OS/RIOT/pull/1080), [#1167](https://github.com/RIOT-OS/RIOT/pull/1167) | Fabian B. | partly done |
 | **RPL non-storing** | [#1404](https://github.com/RIOT-OS/RIOT/pull/1404) | Fabian B. | **merged** |
