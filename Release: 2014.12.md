@@ -44,6 +44,7 @@ Aimed release date: Christmas 2014
 | | SPI | @Troels51 | _under review_ [#1997](https://github.com/RIOT-OS/RIOT/pull/1997)|
 | | I2C | @bapclenet | _under review_ [#2016](https://github.com/RIOT-OS/RIOT/pull/2016)|
 | | transceiver | @Troels | _under review_ [#1997](https://github.com/RIOT-OS/RIOT/pull/1997)|
+| Ellduino | POSTPONE? | ell-i | in progress/stalled [#1740](https://github.com/RIOT-OS/RIOT/pull/1740) |
 | more MCU support | complete support for boards from each main ARM vendor | | in progress |
 | | Freescale ARM | Thomas | skip for this release |
 | | Nordic | Hauke | **done** |
