@@ -54,7 +54,7 @@ Aimed release date: Christmas 2014
 | | _TI Tiva TM4C123GLX ARM Cortex-M4F_ | Benjamin | stalled [#1787](https://github.com/RIOT-OS/RIOT/pull/1787) |
 | additional radio drivers | _XBee_ | Kévin | _under review_ [#1463](https://github.com/RIOT-OS/RIOT/pull/1463) |
 | | at86rf2xx | Thomas | todo | 
-| | nRF24I01 | Peter | _under review_ / in progress [#1704](https://github.com/RIOT-OS/RIOT/pull/1704), [#1808](https://github.com/RIOT-OS/RIOT/pull/1808) |
+| | nRF24I01 | Peter | **merged** [#1704](https://github.com/RIOT-OS/RIOT/pull/1704), stalled [#1808](https://github.com/RIOT-OS/RIOT/pull/1808) |
 | _power management_ | for STM32F4 and Arduino | Hauke | skip for this release |
 | | | | |
 | **Testing** | | |
