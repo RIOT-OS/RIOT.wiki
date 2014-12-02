@@ -65,7 +65,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 ### C++ support
 * Martin Landsmann ([[https://github.com/BytesGalore]])
 * DangNhat Pham-Huu ([[https://github.com/dangnhat]])
-* Raphael Wiesgen ([[https://github.com/josephnoir]])
+* Raphael Hiesgen ([[https://github.com/josephnoir]])
 
 ### Other Libraries
 * Philipp Rosenkranz ([[https://github.com/phiros]])
