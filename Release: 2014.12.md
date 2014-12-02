@@ -21,14 +21,14 @@ Aimed release date: Christmas 2014
 | | porting at86rf231 to new interface | Thomas E. | **merged** [1846](https://github.com/RIOT-OS/RIOT/pull/1846) |
 | fix ND and Border Router | POSTPONE? | Martine | not yet started |
 | decouple IPv6 and 6LoWPAN |  | Martine | in progress ([#1680](https://github.com/RIOT-OS/RIOT/pull/1680), [#2003](https://github.com/RIOT-OS/RIOT/pull/2003)) |
-| RPL restructuring | [#1080](https://github.com/RIOT-OS/RIOT/pull/1080), [#1167](https://github.com/RIOT-OS/RIOT/pull/1167)) | Fabian B. | partly done |
+| RPL restructuring | [#1080](https://github.com/RIOT-OS/RIOT/pull/1080), [#1167](https://github.com/RIOT-OS/RIOT/pull/1167) | Fabian B. | partly done |
 | RPL non-storing | [#1404](https://github.com/RIOT-OS/RIOT/pull/1404) | Fabian B. | **merged** |
-| AODVv2 |  | Lotte | done |
-| OLSRv2 |  | Ben | under review |
-| Transport Layer refactoring | splitting UDP/TCP | Cenk | done |
-| fix TCP |  | Cenk | done(?) |
-| JSON | as UBJSON | René | under review |
-| | as CBOR | Kevin | done |
+| AODVv2 | [#1767](https://github.com/RIOT-OS/RIOT/pull/1767)  | Lotte | **merged** |
+| OLSRv2 | [#765](https://github.com/RIOT-OS/RIOT/pull/765) | Ben | under review |
+| Transport Layer refactoring | splitting UDP/TCP | Cenk | merged [#1508](https://github.com/RIOT-OS/RIOT/pull/1508) |
+| fix TCP | | Cenk | done(?) |
+| JSON | as UBJSON | René | _under review_ [#1659](https://github.com/RIOT-OS/RIOT/pull/1659) |
+| | as CBOR | Kevin | **merged** [#1415](https://github.com/RIOT-OS/RIOT/pull/1415) |
 | | plain JSON | - | skip for this release |
 | HTTP | at least GET and POST, PUT, DELETE (for MQTT interoperability) | Christian | skip for this release |
 | OpenWSN | update to new version | Thomas | doing |
