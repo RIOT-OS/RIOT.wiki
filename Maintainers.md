@@ -24,11 +24,12 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 ### Radio Drivers
 * Thomas Eichinger ([[https://github.com/thomaseichinger]])
-* Alaeddine Weslati ([[https://github.com/alaeddineweslati]])
+* Kévin Roussel ([[https://github.com/rousselk]])
 
 ### Other Drivers
 * Hauke Petersen ([[https://github.com/haukepetersen]])
 * Stefan Pfeiffer ([[https://github.com/stefanpfeiffer]])
+* Peter Kietzmann ([[https://github.com/PeterKietzmann]])
 
 ## Kernel and system libraries
 ### Kernel (core)
@@ -41,6 +42,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 #### CCNlite
 * Christian Mehlis ([[https://github.com/mehlis]])
+* Aljoscha Pinz ([[https://github.com/pinzaa]])
 
 #### OpenWSN
 * Thomas Eichinger ([[https://github.com/thomaseichinger]])
@@ -50,6 +52,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Cenk Gündogan ([[https://github.com/cgundogan]])
 
 #### RPL
+* Cenk Gündogan ([[https://github.com/cgundogan]])
 * Emmanuel Baccelli ([[https://github.com/emmanuelsearch]])
 
 #### CoAP
@@ -65,8 +68,13 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Raphael Wiesgen ([[https://github.com/josephnoir]])
 
 ### Other Libraries
+* Philipp Rosenkranz ([[https://github.com/phiros]])
 * Christian Mehlis ([[https://github.com/mehlis]])
 
 ### Build system
 * Ludwig Ortmann ([[https://github.com/ludwigortmann]])
 * René Kijewski ([[https://github.com/kijewski]])
+
+### Testing
+* Philipp Rosenkranz ([[https://github.com/phiros]])
+* Martine Lenders ([[https://github.com/authmillenon]])
