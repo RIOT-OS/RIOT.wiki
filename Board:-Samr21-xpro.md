@@ -46,7 +46,7 @@ The SAMR21 SoC includes an on-chip AT86RF233 radio. It is internally connected v
 
 | Sensor	| AT86RF233		|
 |:------------- |:--------------------- |
-| Type		| 2.4GHz IEEE802.14.4 radio |
+| Type		| 2.4GHz IEEE802.15.4 radio |
 | Vendor	| Atmel	|
 | Datasheet	| See CPU datasheet		|
 | Connected to	| SPI_0			|
