@@ -46,6 +46,7 @@ Aimed release date: Christmas 2014
 | | I2C | @bapclenet | _under review_ [#2016](https://github.com/RIOT-OS/RIOT/pull/2016)|
 | | transceiver | @Troels | _under review_ [#1997](https://github.com/RIOT-OS/RIOT/pull/1997)|
 | | hwtimer | @Troels | _under review_ [#1998](| | transceiver | @Troels | _under review_ [#1997](https://github.com/RIOT-OS/RIOT/pull/1998) |
+| | cpuid | @Troels | __under review [#2052](https://github.com/RIOT-OS/RIOT/pull/2052) |
 | _Ellduino_ | POSTPONE? | ell-i | in progress/stalled [#1740](https://github.com/RIOT-OS/RIOT/pull/1740) |
 | more MCU support | complete support for boards from each main ARM vendor | | in progress |
 | | _Freescale ARM_ | Thomas | skip for this release |
