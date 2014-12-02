@@ -64,6 +64,8 @@ Aimed release date: Christmas 2014
 | Network testing automation | RPL-UDP in desvirt | Oleg | in progress |
 | | IoT-Lab UDP one-hop example | Oleg | create into applications repo: https://github.com/RIOT-OS/applications/tree/master/sixlowapp |
 | | automate IoT-Lab testing | | next release |
+| Plugtests | for CoAP | Sebastian | __under review__ [#1801](https://github.com/RIOT-OS/RIOT/pull/1801) |
+| | | | |
 | **Other** | | |
 | _IPC improvement_ | | Kaspar | withdrawn |
 | _DEVELHELP assertions_ | | ? | skip for this release |
