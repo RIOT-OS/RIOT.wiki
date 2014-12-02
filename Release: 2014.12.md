@@ -48,6 +48,7 @@ Aimed release date: Christmas 2014
 | more MCU support | complete support for boards from each main ARM vendor | | in progress |
 | | Freescale ARM | Thomas | skip for this release |
 | | Nordic | Hauke | **done** |
+| | TI Tiva TM4C123GLX ARM Cortex-M4F | Benjamin | stalled [#1787](https://github.com/RIOT-OS/RIOT/pull/1787) |
 | additional radio drivers | XBee | Kévin | _under review_ [#1463](https://github.com/RIOT-OS/RIOT/pull/1463) |
 | | at86rf2xx | Thomas | todo | 
 | | nRF24I01 | Peter | _under review_ / in progress [#1704](https://github.com/RIOT-OS/RIOT/pull/1704), [#1808](https://github.com/RIOT-OS/RIOT/pull/1808) |
