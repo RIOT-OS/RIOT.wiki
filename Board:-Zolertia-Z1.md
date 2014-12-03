@@ -10,7 +10,7 @@
 
 # Todo
 
-The two sensors listed above are not supported yet, this will be done as soon as possible
+The two sensors listed above are not supported yet, this will be done as soon as possible. If someone starts working on this, please open an issue and share the link right here.
 
 # Options
 
