@@ -36,6 +36,7 @@
 * Peter contacts Kévin Roussel about an alternative SPI transceiver
 
 ###Requesting one phyWAVE-A-Eval-Board evaluation board for FU and one for HAW
+* Johann Fisher (phytec) [proposed](https://github.com/RIOT-OS/RIOT/pull/2119) to provide up to 2 phyWAVE-A-Eval-Board to RIOT developers
 * Peter contacts Johann Fischer to ask for an evaluation board
  - In best case one for FU and one for HAW
 
