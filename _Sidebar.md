@@ -45,7 +45,8 @@
 * [@Agora on July 14, 2014](http://riot.pad.spline.de/2)
 * [[Virtual Meeting on October 20, 2014|Virtual-Meeting-on-October-20,-2014]]
 * [[Virtual Meeting on November 19, 2014|Virtual-Meeting-on-November-19,-2014]]
-* [[Virtual testing meeting on November 19, 2004|Virtual-testing-meeting-on-November-19,-2014]]
+* [[Virtual testing meeting on November 19, 2014|Virtual-testing-meeting-on-November-19,-2014]]
+* [[Virtual testing meeting on December 03, 2014|Virtual-Meeting-on-December-03,-2014]]
 
 ## Further Information
 
