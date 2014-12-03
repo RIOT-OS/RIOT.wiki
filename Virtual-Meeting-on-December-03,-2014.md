@@ -8,7 +8,7 @@
 * Martin Landsmann (HAW Hamburg)
 
 ##Minutes
-* Peter proposed Agenda
+* Peter proposed the agenda
 * Agenda was approved as followed: 
  1. Collect feedback on last shared Hack'n'ACK/plan for next one
  2. Peter requested comments for DAC PR
