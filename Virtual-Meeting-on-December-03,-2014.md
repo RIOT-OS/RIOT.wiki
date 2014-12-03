@@ -33,7 +33,7 @@
  - Cheep solution for stm boards (~6€ for the transceiver and ~15€ for a board)
  - Availability to the public
 * Oleg was positive on the proposed transceiver
-* Peter contacts Kevin about alternative SPI transceivers
+* Peter contacts Kévin Roussel about an alternative SPI transceiver
 
 ###Requesting one phyWAVE-A-Eval-Board evaluation board for FU and one for HAW
 * Peter contacts Johann Fischer to ask for an evaluation board
@@ -43,12 +43,12 @@
 * Peter asked for pro and contra on adapting uncommon transmitters (e.g. BTLE) to 6LoWPAN
  - Oleg pointed that the implementation/usage may rise unnecessary overhead
  - Emmanuel pointed to contact Carsten Bormann/6LoWPAN mailing list due to the topic is more relevant to 6LoWPAN than RIOT
- - Peter will ping Hauke Petersen on his opinion
+ - Peter will ping Hauke Petersen on his opinion and also ask Carsten Bormann
 * nrf24l01+ and netdev or netapi
  - Peter asked how to proceed with nrf24l01+ and netdev interface [#1808](https://github.com/RIOT-OS/RIOT/pull/1808)
  - Peter pointed to issue [#2021](https://github.com/RIOT-OS/RIOT/issue/2021) as description for the problems with porting 
  - Oleg proposed to adopt nrf24l01+ to netapi in favour of netdev
-  - Peter will have a look at it
+   - Peter will have a look at it
 
 ###802.15.4 industrial long range module to HAW
 * INRIA ordered 8 devices and is willing to share some (2) with HAW
