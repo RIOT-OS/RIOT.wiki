@@ -20,7 +20,7 @@
 
 ###Collect feedback on last shared Hack'n'ACK/plan for next one
 * Overall positive response from FU and HAW 
- - FU schedule c-base preparations earlier for Hack'n'ACK
+ - FU schedule c-base preparations earlier for the next Hack'n'ACK
  - HAW camera position has been commented as "Nearly perfect"
 * Next Hack'n'ACK probably on 6th Jan. '15, skipping 30th Dec. '14 but keeping schedule for next year
 
