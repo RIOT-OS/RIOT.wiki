@@ -14,6 +14,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 ### ARM Cortex-M[034]
 * Hauke Petersen ([[https://github.com/haukepetersen]])
 * Thomas Eichinger ([[https://github.com/thomaseichinger]])
+* Joakim Gebart ([[https://github.com/gebart]])
 
 ### Atmel AVR (ATmega)
 * Hinnerk van Bruinehsen ([[https://github.com/N8Fear]])
