@@ -26,7 +26,7 @@ The PCB-pieces with the mounted sensors can be separated from the eval-board to 
 
 | Device	| ID		| Supported	| Comments	|
 |:------------- |:------------- |:------------- |:------------- |
-| MCU		| [MKW22D512](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=KW2x) 		| partly	|  |
+| MCU		| [MKW22D512](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=KW2x) 		| [partly](https://github.com/RIOT-OS/RIOT/pull/2070)	|  |
 | Low-level driver | GPIO	| yes		||
 |		| PWM		| not tested		||
 |		| UART		| full		||
@@ -37,14 +37,13 @@ The PCB-pieces with the mounted sensors can be separated from the eval-board to 
 |		| RNG		| no		| WIP |
 | 		| Timer		| partly		| WIP |
 | Radio Chip	| integrated	| partly		| WIP |
-| Humidity Sensor	| HDC1000	| yes		|  |
-| Pressure Sensor	| MPL3115A2	| yes		| under review |
-| Accelerometer	| MMA8652FC	| yes		| under review |
-| Magnetometer	| MAG3110FCR1	| yes		| under review |
+| Humidity Sensor	| HDC1000	| yes		| [merged](https://github.com/RIOT-OS/RIOT/pull/2070) |
+| Pressure Sensor	| MPL3115A2	| yes		| [under review](https://github.com/RIOT-OS/RIOT/pull/2123) |
+| Accelerometer	| MMA8652FC	| yes		| [under review](https://github.com/RIOT-OS/RIOT/pull/2119) |
+| Magnetometer	| MAG3110FCR1	| yes		| [under review](https://github.com/RIOT-OS/RIOT/pull/2121) |
 | Light Sensor	| CLS15-22C/L213x/TR8	| yes		| WIP |
 | IR-Termopile Sensor	| TMP006	| yes		| WIP |
 | Capacitive Button	| PCB	| no		| planned |
-
 
 ## Toolchains
 
