@@ -52,9 +52,17 @@ Working:
 ### Programming and Debugging
 
 In order to program (flash) and debug the node you need [OpenOCD](http://openocd.sourceforge.net/) and an ARM version of gdb (`arm-none-eabi-gdb`), which provided by most toolchains. Most Linux distributions provide also a package for OpenOCD. The required configuration files are provided by RIOT.
+When starting the debugger with `make debug BOARD=iot-lab_M3` GDB connects to openocd, loads the elf-file and puts the MCU into halt state. Befor setting breakpoints it is sometimes needed to use the following workflow
+```bash
+monitor reset run
+monitor reset halt
+b <breakpoint>
+c
+```
+For best debugging experience also change the `-Os` flag in `Makefile.inlcude`'s `CFLAGS` variable to `-O0`.
  
 ## Details
-The M3 Open Node can reset, debug and program the STM32 on JTAG through the FTDI4232H connected to the USB. This component allows also a UART link to the STM32. The Open Node connector gives access to 3 STM32/GPIO and the STM32/I2C. Two power lines are accessible on this connector:
+The M3 Open Node can reset, debug and program the STM32 on JTAG through the FTDI2322H connected to the USB. This component allows also a UART link to the STM32. The Open Node connector gives access to 3 STM32/GPIO and the STM32/I2C. Two power lines are accessible on this connector:
 * a + 5.0 volts for the board power supply
 * a 3.3 volts for the consumption monitoring of the STM32, the RF component and the sensors
 
