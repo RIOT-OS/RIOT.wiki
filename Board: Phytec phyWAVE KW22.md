@@ -42,7 +42,7 @@ The PCB-pieces with the mounted sensors can be separated from the eval-board to 
 | Accelerometer	| MMA8652FC	| yes		| [under review](https://github.com/RIOT-OS/RIOT/pull/2119) |
 | Magnetometer	| MAG3110FCR1	| yes		| [under review](https://github.com/RIOT-OS/RIOT/pull/2121) |
 | Light Sensor	| CLS15-22C/L213x/TR8	| yes		| WIP |
-| IR-Termopile Sensor	| TMP006	| yes		| WIP |
+| IR-Termopile Sensor	| TMP006	| yes		| [under review](https://github.com/RIOT-OS/RIOT/pull/2148) |
 | Capacitive Button	| PCB	| no		| planned |
 
 ## Toolchains
