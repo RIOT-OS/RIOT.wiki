@@ -22,7 +22,7 @@ multiple phases or steps should be the preferred way to write such a test.
 * The tests should be designed primarily as black-box tests as much as possible. However, this might not be possible for all protocols. This implies that we might need to find a generic way to expose certain internals of a protocol implementation to the test system.
 * The system must be capable of executing performance tests.   
 
-#Sketch of an large scale protocol test system
+#Sketch of a large scale protocol test system
 ##Architecture
 Architectural overview (you might have to zoom in):
 ![testbed based network protocol tests](https://github.com/phiros/RIOT-wiki/blob/master/testing-wiki/network-testing-stack.png)
