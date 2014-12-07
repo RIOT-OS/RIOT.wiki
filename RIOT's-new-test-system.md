@@ -2,6 +2,7 @@ This page acts as a hub for all wiki pages which are related to the new proposed
 
 * [[Requirements and challenges|RIOT's-new-test-system:-requirements-and-challenges]]
 * [[Overview of the proposed architecture|RIOT's-new-test-system:-overview-of-the-proposed-architecture]]
+* [[Large scale testbed based protocol tests|RIOT's-new-test-system:-large-scale-testbed-based-protocol-tests]]
 * [[Current test coverage matrix for core and sys modules|RIOT's-new-test-system:-coverage-matrix-for-core-and-sys]]
 
 #FAQ
@@ -17,6 +18,6 @@ This page acts as a hub for all wiki pages which are related to the new proposed
 * [Minutes from the dedicated testing meeting on November 19, 2014](https://github.com/RIOT-OS/RIOT/wiki/Virtual-testing-meeting-on-November-19%2C-2014)
 
 #TODO list
-* Architecture -> in detail description of components missing
+* Architecture -> in detail description of components missing; add testbed based protocol tests to overview
 * Test coverage matrix -> sys modules missing
 
