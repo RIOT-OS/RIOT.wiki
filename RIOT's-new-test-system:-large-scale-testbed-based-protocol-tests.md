@@ -8,7 +8,7 @@ This document describes an approach to large scale IoT testbed based network pro
 
 # Requirements
 ##Testbed abstraction layer
-* The system must abstract from differences between testbeds. This means it must offer an unified way  to do the following:
+* The system must abstract from differences between testbeds. This means it must offer a unified way  to do the following:
 	* data collection
 	* communications with motes
 	* flashing of motes
@@ -33,7 +33,7 @@ Tests are executed using the API provided by the abstraction layer. This way a t
 once and can be executed on different testbeds. The following sections will describe each layer in more detail.
 
 ## Testbeds
-IoT Testbeds come in a wide variety of shapes and sizes. It is not the goal of this project to support every single one of those. Instead we will try to concentrate on testbeds which are of interest for testing network protocols. A testbed may be of interest for this purpose due to:
+IoT Testbeds come in a wide variety of shapes and sizes. It is not the goal of this project to support every single one of those. Instead, we will try to concentrate on testbeds which are of interest for testing network protocols. A testbed may be of interest for this purpose due to:
 
 * Its size
 * Measurement capabilities (GPS time synchronization, Out-of-band measurements etc.)
@@ -69,7 +69,7 @@ The focus of this project is on the former test methods. Hence, tests should be 
 * What is the mean/worst case delay in the network for routing protocol y?
 * What is the mean/worst case frame loss in a MAC-layer protocol?
 
-It would then be possible to define threshold values for each of those protocol performance parameters which must or should be met. Thus a test specification might look like (in pseudo-code):
+It would then be possible to define threshold values for each of those protocols performance parameters which must or should be met. Thus, a test specification might look like (in pseudo-code):
 
 ```
 var mean_pkt_loss, worst_pkt_loss
