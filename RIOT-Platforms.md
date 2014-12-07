@@ -44,4 +44,5 @@ Additionally there are a number of platforms for which support is planned or cur
 ||
 | [XMC2Go](https://github.com/RIOT-OS/RIOT/wiki/Board:-XMC2Go) | Infineon | xmc1100-64 | n/a | [ARM Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Infineon | progress stalled |
 | [Teensy 3.1](http://www.pjrc.com/teensy/teensy31.html) | PJRC | MK20DX256VLH7 | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Freescale | in progress |
+| [Mulle](http://www.eistec.se/mulle) | Eistec | MK60DN512VLL10 | AT86RF212B | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Freescale | in progress |
 "Supplier" denotes a source for purchasing, "Vendor" is the MCU manufacturer (i.e. the source for data sheets).
