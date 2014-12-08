@@ -14,19 +14,19 @@ You have to run `make` from within your application directory, not directly from
 </pre>
 ***
 ### Question:
-When I try to build my newly created project I get:
+When I try to build my newly created application I get:
 `bin/msba2/swsoci/core.a(kernel_init.o): In function `kernel_init':
 kernel_init.c:(.text+0x9c): undefined reference to `main'
 collect2: ld returned 1 exit status`
 ### Answer:
 <pre>
 Make sure that you have
-1. correctly set the PROJECT environment variable and
-2. appended UseModule <your_project_name> to the project's Makefile
+1. correctly set the APPLICATION environment variable and
+2. appended UseModule <your_application_name> to the application's Makefile
 </pre>
 ***
 ### Question:
-I run `make` from a project folder but get something like: `"make: *** /home/oleg/git/SAFEST/demo_router/../../RIOT/boards/msba2: Is a directory.  Stop.` What goes wrong?
+I run `make` from a application folder but get something like: `"make: *** /home/oleg/git/SAFEST/demo_router/../../RIOT/boards/msba2: Is a directory.  Stop.` What goes wrong?
 ### Answer:
 <pre>
 Make sure that there is no trailing white space after your BOARD define in the Makefile.
