@@ -23,13 +23,17 @@ https://github.com/eistec/mulle/wiki/Datasheets contains a list of relevant docu
 
 ## Implementation Status
 
+This port is currently a work in progress, lots of components are not working yet. The `examples/default` basic functionality is working. The branch `mulle` on https://github.com/gebart/RIOT is the current progress. A PR will be opened after it has been cleaned up a bit more.
+
+The radio is currently untested in RIOT, but since the RF231 is somewhat supported it should be a minor porting effort to get the RF212B working.
+
 | Device	| ID		| Supported	| Comments	|
 |:------------- |:------------- |:------------- |:------------- |
 | MCU		| MK60DN512VLL10	| partly	| See below |
 | Low-level driver | GPIO	| yes		||
 |		| PWM		| no		| not started |
 |		| UART		| yes		| RX and TX works in `examples/default` using UART1, implemented but not tested other ports |
-|		| I2C		| no		| not started, first priority |
+|		| I2C		| no		| not started, first priority after radio |
 |		| SPI		| in progress	| implemented core functionality, needs refactoring for PCS and CTAR config |
 |		| USB		| no		| not started |
 |		| RTT		| in progress	| untested, ported from Contiki |
@@ -41,11 +45,6 @@ https://github.com/eistec/mulle/wiki/Datasheets contains a list of relevant docu
 | Accelerometer	| LIS3DH	| no		| will port from Contiki |
 | Flash	| M25P16	| no		| will port from Contiki |
 | FRAM	| FM25L04B	| no		| will port from Contiki |
-
-##### Note on at86rf231 radio driver
-
-The current implementation of the radio driver for the at86rf231 chip uses the basic operation modes. This gives
-you basic sending and receiving functionality but no hardware address filtering and no auto-ACKs etc. Due to the fact this radio device is an IEEE 802.15.4 compliant device it supports radio channels from 11 to 26. When trying to set a channel out of range the driver returns an error and prints a message with `DEVELHELP` enabled.
 
 ## Toolchains
 
