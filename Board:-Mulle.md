@@ -1,3 +1,5 @@
+![Mulle](http://eistec.github.io/images/mulle-small.jpg)
+
 The Mulle is a miniature wireless Embedded Internet System suitable for wireless sensors connected to the Internet of Things, and designed for rapid prototyping. It can be bought directly from [Eistec AB](http://www.eistec.se).
 
  - [Official homepage](http://www.eistec.se/mulle)
@@ -17,7 +19,7 @@ https://github.com/eistec/mulle/wiki/Datasheets contains a list of relevant docu
 
 ## Layout
 
-![IoT-LAB_M3 Layout](https://devgrenoble.senslab.info/wp-content/uploads/2013/10/m3opennode.png)
+
 
 ## Implementation Status
 
