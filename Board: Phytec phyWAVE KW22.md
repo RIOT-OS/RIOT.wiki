@@ -16,7 +16,7 @@ Designed and produced by PHYTEC Messtechnik GmbH, D-55129 Mainz.
 | Integrated IEEE802.15.4(2006)-compliant radio at 2.4 GHz, 250kBit/s | Support for dual PAN ID mode |
 
 ## Layout / Hardware
-phyWAVE-A-Eval-Board with equipped phyWAVE-KW22 processor/radio-module
+phyWAVE-A-Eval-Board with equipped phyWAVE-KW22 processor/radio-module.
 
 ![Phytec PBA-D-01 PhyWave](https://github.com/jremmert-phytec-iot/Pictures_Phytec_IOT/blob/master/EvalBoard.png)
 ### Details
@@ -58,31 +58,26 @@ In order to program (flash) and debug the node you need [OpenOCD](http://openocd
 ### Packets to install
 * gdb-arm-none-eabi
 * cgdb
-* openocd (0.9.0-dev-00209-gc3ec194)
+* openocd (tested with 0.9.0-dev-00209-gc3ec194)
 
 ### Important hints
 
 #### Missleading openocd terminal print
-While the target is getting flashed the openocd prints the following message: 
+When perform "BOARD=pba-d-01 make flash" and the target is getting flashed, openocd prints the following message: 
  <pre>
 flash configuration field erased, please reset the device
 </pre>
-Do not reset the device, the hint terminal print is missleading!!! <br>
-If one disconnect the target, or shutting down openocd during flash the target will be locked!!
+Do not reset the device, the terminal print is missleading!!! <br>
+If one is disconnecting the target, or shutting down openocd during flash the target will be locked!!
 
 #### Check for fitting .elf file
-To prevent the risk of device locking, precautionary validate if the *.elf-file was built with a fitting board-configuration <br>
-Therefore make sure you build for the fitting board!
-In the RIOT-application build-directory perform:
+
+To prevent the risk of device locking, there is a automatic test that validates if the .elf-file was built with a fitting board-configuration. This automatic test is executed when perform  "make debug" or "make flash". <br>
+The successful test is indicated before flash or debug with the following print:
  <pre>
- arm-none-eabi-objdump -t -j .fcfield -d bin/pba-d-01/hello-world.elf
+Flash configuration tested... [OK]
 </pre>
-The output must look following, if not there is the danger of bricking the target while flashing.
- <pre>
-Disassembly of section .fcfield:
-00000400 <flash_configuration_field>:
- 400:	ff ff ff ff ff ff ff ff ff ff ff ff fe ff ff ff     ................
-</pre>
+If the test fails, the flash or debug process will abort.
 
 ### Debug Steps
 The debugging setting consists of openocd and GDB. Additionally one can use CGDB frontend for GDB.<br> 
@@ -97,61 +92,25 @@ make
 sudo make install
 </pre>
 
- * Build RIOT for the pba-d-01 board <br>
-Navigate to the appopriate application inside the RIOT folder structure you want to build. Build with:
+ * Build RIOT for the phyWAVE (pba-d-01) board <br>
+Navigate to the appropriate application inside the RIOT folder structure you want to build. Build, debug or flash with:
 <pre>
-make BOARD=pba-d-01
+BOARD=pba-d-01 make
+BOARD=pba-d-01 make flash
+BOARD=pba-d-01 make debug
+BOARD=pba-d-01 make reset
 </pre>
-
- * Start openocd <br>
-One can find the config-file in RIOT/boards/pba-d-01/dist/mkw22d512.cfg. Nevertheless navigate to the RIOT-Application build-directory and start openocd there: e.g. RIOT/examples/hello-world/.
- <pre>
-openocd -f ../../boards/pba-d-01/dist/mkw22d512.cfg
-</pre>
-The successful start of openocd should be indicated with various info prints i.a.:
- <pre>
-Info : kw22d512.cpu: hardware has 6 breakpoints, 4 watchpoints
-</pre>
-
- * Start CGDB-Debugger and flash target <br>
-In the build-directory, mentioned above, should be a .gdbinit config-file.
-The content of this config file looks like:
- <pre>
-def mkwflash
-        monitor reset halt
-	monitor flash write_image erase bin/pba-d-01/hello-world.elf
-	load
-        monitor reset halt
-end
-file bin/pba-d-01/hello-world.elf
-dir .
-set prompt (cm4-gdb) 
-set print pretty
-target remote localhost:3333
-monitor reset halt
-set arm force-mode thumb
-</pre>
-Execute the following commands to start cgdb, set a breakpoint to main and run to the defined breakpoint:
- <pre>
-cgdb -d arm-none-eabi-gdb
-monitor reset halt
-mkwflash
-monitor reset halt
-break main
-continue
-</pre>
-
 
 ### Reflash the target in case of an empty or wrong image
 
 If the target-flash is empty or there is a wrong config loaded to the flash, openocd won't work in the described way above. One can fix this following:<br>
-push and hold reset and start openocd in the RIOT-application build-directory
+* push and hold reset and start openocd in the RIOT-application build-directory.
  <pre>
 openocd -f ../../boards/pba-d-01/dist/mkw22d512.cfg
 telnet localhost 4444
 reset halt
 </pre>
-release reset
+* release reset
  <pre>
 flash write_image erase examples/hello-world/bin/pba-d-01/hello-world.elf
 </pre>
