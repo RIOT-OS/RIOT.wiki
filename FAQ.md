@@ -2,7 +2,7 @@
   
 #### Under what licence is RIOT code released?
 
-The licence we chose lately is LGPLv2.
+The licence is currently LGPLv2.
   
 #### Why LGPL?
 
