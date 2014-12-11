@@ -7,6 +7,7 @@ The licence is currently LGPLv2.
 #### Why LGPL?
 
 We want to ensure that improvements to RIOT itself find their way back to the project, but we'd also allow proprietary projects to use RIOT without GPLing their code. LGPL allows linking proprietary code to RIOT code whithout tainting the proprietary code's license.
+Compare https://github.com/RIOT-OS/RIOT/issues/2128
 
 #### How is RIOT development organized?
 
