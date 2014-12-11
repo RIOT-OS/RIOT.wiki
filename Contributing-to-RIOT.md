@@ -9,7 +9,7 @@ We use the following tools to organize ourselves:
 - Bug tracking: GitHub's issue tracker (notice our [[label guidelines|Labels]])
 - Reviewing and integrating code: GitHub's pull request system
 - Live chat: IRC channel #RIOT-OS on freenode.net
-- Face to face meetings: We do biweekly [meetings](https://github.com/RIOT-OS/RIOT/wiki/Meetings) with remote participation to coordinate development efforts and discuss. **Newcomers are always very welcome to participate.**
+- Virtual meetings: We do biweekly virtual [meetings](https://github.com/RIOT-OS/RIOT/wiki/Meetings) with remote participation to coordinate development efforts and discuss. **Newcomers are always very welcome to participate.**
 
 ## Getting started
 The RIOT wiki provides you with a few documents to help you understand how RIOT works.  
