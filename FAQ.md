@@ -34,3 +34,12 @@ You're also welcome to ask in the IRC channel #riot-os at irc.freenode.net, but 
 
 Check out this page on supported [hardware](https://github.com/RIOT-OS/RIOT/wiki/RIOT-Platforms).
 If your hardware is not listed there, you're welcome to provide a port for your hardware!
+
+#### How much memory (ROM/RAM) will it need?
+
+This depends on the board and on the application. When you compile an application for a board, the last thing printed gives each sections memory footprint and looks like this:
+```
+text	   data	    bss	    dec	    hex	filename
+  77732	    296	  24272	 102300	  18f9c	applications/sixlowapp/bin/iot-lab_M3/sixlowapp.elf
+```
+The required RAM is `data + bss`, ROM is `text + bss`.
