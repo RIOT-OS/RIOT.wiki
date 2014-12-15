@@ -214,11 +214,11 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
   * Address length not supported:
     1. *Network device driver* checks destination address length and payload length
        and destination address length not supported
-    2. *Network device driver* inform caller that address length is not supported
+    2. *Network device driver* informs caller that address length is not supported
   * Data length not supported:
     1. *Network device driver* checks destination address length and payload length
        and data length not supported
-    2. *Network device driver* inform caller that data length is not supported
+    2. *Network device driver* informs caller that data length is not supported
 
 ## Get device option
 * **Use case ID**: netdev0007
@@ -261,8 +261,8 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
 * **Alternate flow:**
   * option type is not supported:
     1. *Network device driver* checks if option type is supported
-    2. if not: *network device driver* signals that option type is not supported
-       to caller
+    2. if not: *network device driver* signals to caller that option type is not
+       supported
   * length of given value buffer is too long
     1. *Network device driver* checks if option type is supported
     2. if so: *network device driver* checks length of given value buffer
@@ -294,4 +294,4 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
     2. if so: *network device driver* sets new state of device
 * **Alternate flow:**
     1. *network device driver* checks if given state is supported
-    2. if not: *network device driver* signals to caller
+    2. if not: *network device driver* signals to caller that state is not supported
