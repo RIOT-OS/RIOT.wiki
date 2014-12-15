@@ -316,3 +316,29 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
 * **Alternate flow:**
     1. *network device driver* checks if given state is supported
     2. if not: *network device driver* signals to caller that state is not supported
+
+# Use-cases for the network stack
+## Receive IPv4/IPv6 packet
+* **Use case ID**: net0001
+* **Application**: RIOT network stack
+* **Use case description:** Receive an IPv4/IPv6 packet and deliver it to right
+  transport layer protocol
+* **Primary actor:** *IPv6 layer*
+* **Precondition:**
+    * —
+* **Trigger:** IPv6 packet received from MAC layer through network interface
+* **Basic flow:**
+    1. *IPv6 layer* checks if receiving interface is the receiver.
+    2. if so: read next header field (NH) of IPv4/IPv6 header.
+    3. check if handler for NH is registered (for external NHs: identified
+       by `demux_ctx` field of `NETAPI_CMD_REG` command).
+    4. if so: hand over to NH handler.
+* **Alternate flow:**
+    * Node is not destination of packet
+        1. *IPv6 layer* checks if receiving interface is the receiver
+        2. if not: forward packet.
+    * No handler for next header registered
+        1. *IPv6 layer* checks if receiving interface is the receiver.
+        2. if so: read next header field (NH) of IPv4/IPv6 header.
+        3. check if handler for NH is registered.
+        4. if not: notify MAC layer about missing NH handler and drop packet.
