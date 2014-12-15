@@ -84,8 +84,8 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
 * **Alternate flow:**
   * given packet is not in *packet buffer*
     1. *packet buffer* checks if given packet is in it
-    2. if not: [net0003](#insert-packet)
-    3. *packet buffer* signals success or failure of net0003 to caller
+    2. if not: [pkt0003](#insert-packet)
+    3. *packet buffer* signals success or failure of pkt0003 to caller
   * given data is to long for given packet:
     1. *packet buffer* checks if given packet is in it
     2. if so: *packet buffer* checks if given data would fit into packet
@@ -117,7 +117,7 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
 (partly modeled as sequence diagrams at https://drive.google.com/file/d/0Bw4T8Mqih7-oa3VYeFpWMW9zeHM/view?usp=sharing)
 
 ## Initialize network device
-* **Use case ID**: net0001
+* **Use case ID**: netdev0001
 * **Application**: RIOT network stack
 * **Use case description:** Initialize a network device
 * **Primary actor:** *network device driver*
@@ -132,14 +132,14 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
 * **Alternate flow:** —
 
 ## Register receive callback to network device driver
-* **Use case ID**: net0002
+* **Use case ID**: netdev0002
 * **Application**: RIOT network stack
 * **Use case description:** Registers a receive callback to the network device
   driver to allow for further handling of received data
 * **Primary actor:** network device driver
 * **Precondition:**
     * receive callback is defined
-    * network device is initialized ([net0001](#initialize-network-device))
+    * network device is initialized ([netdev0001](#initialize-network-device))
 * **Trigger:** registration program of *network device driver* is started
 * **Basic flow:**
     1. *network device driver* receives receive callback
@@ -155,14 +155,14 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
        about unavailable space
 
 ## Unregister receive callback from network device driver
-* **Use case ID**: net0003
+* **Use case ID**: netdev0003
 * **Application**: RIOT network stack
 * **Use case description:** Unregister a receive callback to the network device
   driver to prevent further handling of received data as defined by the callback
 * **Primary actor:** network device driver
 * **Precondition:**
     * receive callback is defined
-    * network device is initialized ([net0001](#initialize-network-device))
+    * network device is initialized ([netdev0001](#initialize-network-device))
 * **Trigger:** unregistration program of *network device driver* is started
 * **Basic flow:**
     1. *network device driver* receives receive callback
@@ -174,13 +174,13 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
     3. if not *network device driver* disregards call silently
 
 ## Receive packet from hardware
-* **Use case ID**: net0004
+* **Use case ID**: netdev0005
 * **Application**: RIOT network stack
 * **Use case description:** RIOT receives a packet from network device via
   SPI or similar device
 * **Primary actor:** *network device driver*
 * **Precondition:**
-    * at least one receive callback to network device driver ([net0002](#register-receive-callback-to-network-device-driver))
+    * at least one receive callback to network device driver ([netdev0002](#register-receive-callback-to-network-device-driver))
     * *network device driver* knows ID of receive event from network device
     * *Packet buffer* is initialized
 * **Trigger:** Network device sends message of type `NETDEV_MSG_EVENT_TYPE` to
@@ -190,18 +190,18 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
     2. *Network device driver* identifies event as receive event
     3. *Network device driver* copies received data from network device buffer
        into packet buffer
-    4. *Network device driver* calls receive callbacks
+    6. *Network device driver* calls receive callbacks
 * **Alternate flow:** —
 
 ## Send packet to hardware
-* **Use case ID**: net0005
+* **Use case ID**: netdev0006
 * **Application**: RIOT network stack
 * **Use case description:** RIOT sends a packet to network device
 * **Primary actor:** *network device driver*
 * **Precondition:**
     * *Packet buffer* is initialized
     * Packet is in packet buffer *Packet buffer*
-    * network device is initialized ([net0001](#initialize-network-device))
+    * network device is initialized ([netdev0001](#initialize-network-device))
 * **Trigger:** send program of *network device driver* is started
 * **Basic flow:**
     1. *Network device driver* checks destination address length and payload length
@@ -221,12 +221,12 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
     2. *Network device driver* inform caller that data length is not supported
 
 ## Get device option
-* **Use case ID**: net0006
+* **Use case ID**: netdev0007
 * **Application**: RIOT network stack
 * **Use case description:** Get an option from the network device (e.g. radio channel)
 * **Primary actor:** *network device driver*
 * **Precondition:**
-    * network device is initialized ([net0001](#initialize-network-device))
+    * network device is initialized ([netdev0001](#initialize-network-device))
 * **Trigger:** get option program of *network device driver* is started
 * **Basic flow:**
     1. *Network device driver* checks if option type is supported
@@ -246,12 +246,12 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
        too short
 
 ## Set device option
-* **Use case ID**: net0007
+* **Use case ID**: netdev0008
 * **Application**: RIOT network stack
 * **Use case description:** Set an option to the network device (e.g. radio channel)
 * **Primary actor:** *network device driver*
 * **Precondition:**
-    * network device is initialized ([net0001](#initialize-network-device))
+    * network device is initialized ([netdev0001](#initialize-network-device))
 * **Trigger:** set option program of *network device driver* is started
 * **Basic flow:**
     1. *Network device driver* checks if option type is supported
@@ -270,24 +270,24 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
        value buffer would overflow
 
 ## Get device state
-* **Use case ID**: net0008
+* **Use case ID**: netdev0009
 * **Application**: RIOT network stack
 * **Use case description:** Get state from the network device (e.g. low-power mode)
 * **Primary actor:** *network device driver*
 * **Precondition:**
-    * network device is initialized ([net0001](#initialize-network-device))
+    * network device is initialized ([netdev0001](#initialize-network-device))
 * **Trigger:** get state program of *network device driver* is started
 * **Basic flow:**
     1. *network device driver* returns current state
 * **Alternate flow:** —
 
 ## Set device state
-* **Use case ID**: net0009
+* **Use case ID**: netdev0010
 * **Application**: RIOT network stack
 * **Use case description:** Set state from the network device (e.g. low-power mode)
 * **Primary actor:** *network device driver*
 * **Precondition:**
-    * network device is initialized ([net0001](#initialize-network-device))
+    * network device is initialized ([netdev0001](#initialize-network-device))
 * **Trigger:** set state program of *network device driver* is started
 * **Basic flow:**
     1. *network device driver* checks if given state is supported
