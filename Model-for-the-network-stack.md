@@ -121,14 +121,15 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
 * **Application**: RIOT network stack
 * **Use case description:** Initialize a network device
 * **Primary actor:** *network device driver*
-* **Precondition:** network device and network device driver is known
+* **Precondition:** network device driver is known and initialized set statically
+  for network device
 * **Trigger:** initialization program of *network device driver* is started
 * **Basic flow:**
-    1. *network device driver* receives network device
-    2. *network device driver* sets driver of network
-       device to *network device driver* appropriatly
-    3. *network device driver* sets initial state
-    4. *network device driver* sets initial option values
+    1. *network device driver* sets type of network device
+    2. *network device driver* sets event handler of network device to current
+       thread PID
+    2. *network device driver* sets initial state
+    3. *network device driver* sets initial option values
 * **Alternate flow:** —
 
 ## Register receive callback to network device driver
@@ -173,6 +174,26 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
     2. *network device driver* checks if receive callback is registered
     3. if not *network device driver* disregards call silently
 
+## Handle event from hardware
+* **Use case ID**: netdev0004
+* **Application**: RIOT network stack
+* **Use case description:** RIOT receives an event from the network device via
+  interrupt and handles it in the context of an event handling thread.
+* **Primary actor:** *network device driver*
+* **Precondition:**
+    * event handler PID is known (see [netdev0001](#initialize-network-device))
+* **Trigger:** interrupt to notify about event.
+* **Basic flow:**
+    1. *Network device driver* gets called in ISR by hardware about an event and
+       receives network device as argument.
+    2. *Network device driver* notifies event handler thread of network device
+       from ISR with value identifying the event type.
+    3. Event handler thread calls event handler subroutine with identifying value
+       of the *network device driver* in its own process context.
+    4. *Network device driver* reidentifies event type by given value.
+    5. *Network device driver* handles event in event handler thread's process
+       context.
+
 ## Receive packet from hardware
 * **Use case ID**: netdev0005
 * **Application**: RIOT network stack
@@ -183,12 +204,12 @@ https://drive.google.com/file/d/0Bw4T8Mqih7-oc2FpN01pMmVPQ0E/view
     * at least one receive callback to network device driver ([netdev0002](#register-receive-callback-to-network-device-driver))
     * *network device driver* knows ID of receive event from network device
     * *Packet buffer* is initialized
-* **Trigger:** Network device sends message of type `NETDEV_MSG_EVENT_TYPE` to
-  *MAC layer* to inform about received packet
+    * event handler PID is known (see [netdev0001](#initialize-network-device))
+* **Trigger:** interrupt to notify about RX event.
 * **Basic flow:**
-    1. *MAC layer* notifies event back to *network device driver*
-    2. *Network device driver* identifies event as receive event
-    3. *Network device driver* copies received data from network device buffer
+    2. *Network device driver* handles RX event ([netdev0004](#handle-event-from-hardware))
+       internally identified as `RX_EVENT`
+    5. *Network device driver* copies received data from network device buffer
        into packet buffer
     6. *Network device driver* calls receive callbacks
 * **Alternate flow:** —
