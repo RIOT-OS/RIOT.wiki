@@ -40,6 +40,7 @@ While there is basic support in RIOT, there are still some parts missing:
 * GPIO driver missing
 * SPI/I2C/TWI driver missing
 * ADC driver missing
+* PWM driver missing
 
 ## Debugging (WIP)
 The ATmega2560 MCU supports JTAG debugging. To use the JTAG debugging on the Arduino Mega 2560 an external JTAG debugger is required. There are several options for this MCU/board:
