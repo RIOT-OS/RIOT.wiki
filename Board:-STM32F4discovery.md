@@ -145,3 +145,8 @@ The board is now flashed with your RIOT binary
    - **PA3** is connected with **TX** on the UART converter 
    - **PA2** is connected with **RX** on the UART converter
 2. done
+
+## Known Issues / Problems
+
+### I2C
+When connecting an I2C device and a logic analyzer to an I2C port at the same time, the internal pull-up resistors are not sufficient for stable bus operation. You probably have to connect external pull-ups to both bus lines. 10K is a good value to start with.
