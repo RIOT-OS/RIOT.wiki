@@ -94,3 +94,9 @@ Connect the device to your Micro-USB cable using the port labeled as *EDBG*.
 ## Supported Toolchains
 
 For using the samr21-xpro board we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain.
+
+
+## Known Issues / Problems
+
+### I2C
+When connecting an I2C device and a logic analyzer to an I2C port at the same time, the internal pull-up resistors are not sufficient for stable bus operation. You probably have to connect external pull-ups to both bus lines. 10K is a good value to start with.
