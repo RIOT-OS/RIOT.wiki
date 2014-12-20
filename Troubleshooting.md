@@ -69,3 +69,8 @@ Reload udev rules:
 ```bash
 udevadm control --reload-rules
 ```
+
+### Question:
+Flashing of a device somehow does not work although it should / did before.
+### Answer:
+Try a different USB port/hub or a shorter cable.
