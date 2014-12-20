@@ -101,3 +101,7 @@ For using the samr21-xpro board we strongly recommend the usage of the [GNU Tool
 
 ### I2C
 When connecting an I2C device and a logic analyzer to an I2C port at the same time, the internal pull-up resistors are not sufficient for stable bus operation. You probably have to connect external pull-ups to both bus lines. 10K is a good value to start with.
+
+### Stack sizes
+The default stack sizes have not been tuned properly yet. If in doubt why your application crashes try increasing the default stack sizes and use `ps` to find out how much stack is being used.
+Traced in https://github.com/RIOT-OS/RIOT/issues/2228
