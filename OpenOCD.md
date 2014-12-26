@@ -48,6 +48,7 @@ This should give you the version you have just build, probably something like `0
 
 ### OS X
 
+## Installation
 1. Using [homebrew](http://brew.sh/) one can install the most recent version of openocd by
 
 `brew install openocd --HEAD`
@@ -57,6 +58,25 @@ This should give you the version you have just build, probably something like `0
 `openocd --version`
 
 This should give you the version you have just build, probably something like `0.9.0-dev-xxxx`. Voila, thats it!
+
+## Problems & Fixes
+
+When using OpenOCD on Mac OS X and you encounter an error similar to 
+```
+Error: libusb_claim_interface() failed with LIBUSB_ERROR_ACCESS
+Error: unable to open ftdi device with vid 0403, pid 6010, description '*' and serial '*'
+```
+make sure you are running ```make flash``` with ```sudo``` and that the system ftdi driver is unloaded:
+
+From OpenOCD documentation ( [source](https://github.com/ntfreak/openocd/blob/master/README.OSX#L41) ):
+```
+If you're using a USB adapter and have a driver kext matched to it,
+you will need to unload it prior to running OpenOCD. E.g. with Apple
+driver (OS X 10.9 or later) for FTDI run:
+  sudo kextunload -b com.apple.driver.AppleUSBFTDI
+for FTDI vendor driver use:
+  sudo kextunload FTDIUSBSerialDriver.kext
+```
 
 ## Transports and board support
 
