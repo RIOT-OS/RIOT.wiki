@@ -51,10 +51,6 @@ Build using the following set of commands:
 	BOARD=msba2 make flash
 	BOARD=msba2 make term
 	
-or, if you want to debug the application
-	
-	BOARD=msba2 make debug
-	
 	
 
 ## Known Issues
