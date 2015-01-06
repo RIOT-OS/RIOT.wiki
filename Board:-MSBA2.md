@@ -1,5 +1,7 @@
 ## Overview
+
 ![MSBA2 image](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/MSBA2_photo.jpg)
+
 
 ## Hardware
 
@@ -8,7 +10,9 @@
 | RAM: | 96kb |
 | Flash: | 512kb |
 
+
 ## More info
+
 [![Board schematics](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/MSBA2_layout_preview.png)](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/MSBA2_layout.png)
 
 [![Circuit Diagram](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/MSBA2_circuit_front_preview.png)](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/MSBA2_circuit_front.png)
@@ -19,14 +23,40 @@
 
 
 ## Toolchains
+
 See: [ARM](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM)
 
 Working:
  - CodeSourcery 2013.11
+ - CodeSourcery 2014.05 (only hello-world tested)
  - CodeSourcery 2008q3
 
 Not Working:
  - Arm launchpad 2013-2
  - [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) 4.8.4 2014q2 (release)
 
+
+## Programming and Debugging
+
+Currently the MSBA2 boards only work properly™ with a CodeSourcery toolchain.
+
+##### lpc2k_pgm
+
+In order to flash the MSBA2 board you also need the `lpc2k_pgm` tool. You can build it by navigating to the `boards/msba2-common/tools` directory and then running `make`. The tool will be created inside the `bin/` sub-directory and has to be copied to a directory inside the `$PATH`. 
+
+##### flashing/debugging
+
+Build using the following set of commands:
+
+	BOARD=msba2 make flash
+	BOARD=msba2 make term
+	
+or, if you want to debug the application
+	
+	BOARD=msba2 make debug
+	
+	
+
 ## Known Issues
+
+None 
