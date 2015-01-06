@@ -117,3 +117,8 @@ In the case the node crashes it can be reseted with the following sequence
 (gdb) monitor reset halt
 (gdb) monitor reset run
 ```
+
+## Troubleshooting
+
+For terminal output on OS X (```make term```) you need to install a driver: http://www.ftdichip.com/Drivers/VCP.htm
+http://www.ftdichip.com/Drivers/VCP.htm
