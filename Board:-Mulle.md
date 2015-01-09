@@ -25,6 +25,8 @@ https://github.com/eistec/mulle/wiki/Datasheets contains a list of relevant docu
 
 This port is currently a work in progress, lots of components are not working yet. The `examples/default` basic functionality is working. The branch `mulle` on https://github.com/gebart/RIOT is the current progress. A PR will be opened after it has been cleaned up a bit more.
 
+A tracker for Kinetis devices can be found at [Issue #2188](https://github.com/RIOT-OS/RIOT/issues/2188)
+
 The radio is currently untested in RIOT, but since the RF231 is somewhat supported it should be a minor porting effort to get the RF212B working.
 
 | Device	| ID		| Supported	| Comments	|
