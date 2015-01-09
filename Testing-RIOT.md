@@ -106,7 +106,7 @@ Test *tests_<modulename>_tests(void);
 ### Testing a module
 To write new tests for a module you need to do three things:
 
-1. **[Create a Makefile](#create-a-makefile)**: add a file ``tests-<modulename>/Makefile
+1. **[Create a Makefile](#create-a-makefile)**: add a file ``tests-<modulename>/Makefile``
 2. **[Define a test header](#define-a-test-header)**: add a file ``tests-<modulename>/tests-<modulename>.h``
 3. **[Implement tests](#implement-tests)**: for each header file, that defines a function or macro implemented or related to the module, add a file ``tests-<modulename>/tests-<modulename>-<headername>.c`` or ``tests-<modulename>/tests-<modulename>.c`` if there is only one header.
 
