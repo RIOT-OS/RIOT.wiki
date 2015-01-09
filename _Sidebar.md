@@ -20,6 +20,7 @@
  * [[Board: UDOO]]
  * [[Board: yunjia-nrf51822]]
  * [[Board: Phytec phyWAVE-KW22]]
+ * [[Board: Mulle]]
 * [[Family: ATmega]]
  * [[Board: Arduino Mega2560]]
 * [[Family: MSP430]]
