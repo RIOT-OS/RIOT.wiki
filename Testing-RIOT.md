@@ -144,6 +144,10 @@ The test header ``tests-<modulename>/tests-<module>.h`` of a module you add to `
 #define __TESTS_<MODULE>_H_
 #include "embUnit/embUnit.h"
 
+#ifdef __cplusplus
+extern "C" {
+#endif
+
 /**
  * @brief   Generates tests for <header1>.h
  *
@@ -159,6 +163,10 @@ Test *tests_<module>_<header1>_tests(void);
 Test *tests_<module>_<header2>_tests(void);
 
 /* ... */
+
+#ifdef __cplusplus
+}
+#endif
 
 #endif /* __TESTS_<MODULE>_H_ */
 /** @} */
