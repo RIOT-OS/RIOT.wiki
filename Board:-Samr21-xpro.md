@@ -84,7 +84,7 @@ Please refer to [this tracker](https://github.com/RIOT-OS/RIOT/issues/1646) to s
 
 ## Flashing the device
 
-The standard method for flashing RIOT to the samr21-xpro is using OpenOCD. For this to work properly, you have to make sure to use a very recent version of OpenOCD.
+The standard method for flashing RIOT to the samr21-xpro is using OpenOCD. For this to work properly, **you have to make sure to use a very recent version of OpenOCD**. The v0.8.0 release will _not_ work. If this is still the current release you'll have to build OpenOCD from source.
 
 Follow the instructions of this tutorial: http://karibe.co.ke/2013/08/setting-up-linux-opensource-build-and-debug-tools-for-freescale-freedom-board-frdm-kl25z/
 
