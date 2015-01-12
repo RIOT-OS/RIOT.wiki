@@ -46,6 +46,10 @@ For using the st-nucleo-l1 board we strongly recommend the usage of the [GNU Too
 
 ## Using UART
 
+Using the UART isn't too stable right now. For some using the USB interface just works, others have to connect the USB interface to a active USB hub and others again can only transmit over the USB interface and receive using an external UART adapter.
+
+#### Connecting an external UART adapter
+
 1. connect your usb tty to the st-link header as marked 
 ![st-link-header](https://cloud.githubusercontent.com/assets/56618/5190200/f36aafe0-74e3-11e4-96bd-f755dd2a8b01.png)
 2. done
