@@ -98,7 +98,7 @@ Some might like to add the *pyterm* tool to the PATH for faster access, but that
 
 ## Debugging program
 
-To check some debugging, functions it could be helpful to generate your own example project (for example by copy-pasting the *hello-world* example) and write a little test script in the *main.c*. Compiling and flashing must be done again for the new project. Don't forget to change the `APPLICATION` variable in the makefile to your own project name if you created a new folder in the *examples* directory! So, for the debugging test I wrote:
+To check some debugging functions it could be helpful to generate your own example project (for example by copy-pasting the *hello-world* example) and write a little test script in the *main.c*. Compiling and flashing must be done again for the new project. Don't forget to change the `APPLICATION` variable in the makefile to your own project name if you created a new folder in the *examples* directory! So, for the debugging test I wrote:
 
 ```C
     while(1){
