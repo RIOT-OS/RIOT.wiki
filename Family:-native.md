@@ -102,6 +102,14 @@ apt-get install libc6-dev-i386 libc6-dbg:i386
 
 
 ## Ubuntu 
+
+### 32-bit support
+If you are running a 64-bit machine, you have to install the `gcc-multilib` package
+```
+sudo apt-get install gcc-multilib
+```
+to successfully compile RIOT.
+
 ### Valgrind troubleshooting
 You may encounter the following error message, even though ``libc6-dbg`` is installed:
 
