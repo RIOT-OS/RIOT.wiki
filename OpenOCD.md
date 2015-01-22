@@ -12,49 +12,30 @@ The following steps are for building and installing OpenOCD under Linux Mint 17.
 
 ### Linux Mint
 
-1. Install prerequisites
-
+1. Install prerequisites  
 `apt-get install build-essential autoconf automake libtool libusb-dev libusb-1.0-0-dev libhidapi-dev`
-
-2. Clone the OpenOCD git repository
-
+2. Clone the OpenOCD git repository  
 `git clone git://git.code.sf.net/p/openocd/code openocd`
-
-3. Switch into the directory
-
+3. Switch into the directory  
 `cd openocd`
-
-4. Bootstrap the build envoronment
-
+4. Bootstrap the build envoronment  
 `./bootstrap`
-
-5. Call configure. Make sure all devices are put to `yes` in the configuration summary
-
+5. Call configure. Make sure all devices are put to `yes` in the configuration summary  
 `./configure`
-
-6. Build the thing
-
+6. Build the thing  
 `make`
-
-7. Install it
-
+7. Install it  
 `sudo make install`
-
-8. Test if everything worked out properly
-
+8. Test if everything worked out properly  
 `openocd --version`
 
 This should give you the version you have just build, probably something like `0.9.0-dev-xxxx`. Voila, thats it!
 
 ### OS X
 
-## Installation
-1. Using [homebrew](http://brew.sh/) one can install the most recent version of openocd by
-
+1. Using [homebrew](http://brew.sh/) one can install the most recent version of openocd by  
 `brew install openocd --HEAD`
-
-2. Test if everything worked out properly
-
+2. Test if everything worked out properly  
 `openocd --version`
 
 This should give you the version you have just build, probably something like `0.9.0-dev-xxxx`. Voila, thats it!
