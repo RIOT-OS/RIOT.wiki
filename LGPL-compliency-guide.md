@@ -19,12 +19,12 @@ This guide assumes that all your proprietary code is in a folder containing your
 
 Now, whenever you distribute the resulting .elf, make sure to also distribute the .a file (containing your compiled proprietary code), the used RIOT revision and the exact tool versions used to create the build.
 
-In order to verify your .a has been build with that specific RIOT version, someone will do the following:
+In order to verify your .a has been build with that specific RIOT version, someone will do the following (meaning, you should do so just to be sure anyone can):
 
 1. get a toolchain using the exact versions you specified,
 2. get your Makefile or create one using your CFLAGS/LINK_FLAGS/USEMODULE/* and application name,
 3. ```# make BOARD=<whatever> clean```
-4. copy your previously saved .a into bin/<your-board>
-5. ```# make BOARD=<whatever> RIOT_VERSION=<your-riot-version> all
+4. copy your previously saved .a into ```bin/<your-board>```
+5. ```# make BOARD=<whatever> RIOT_VERSION=<your-riot-version> all```
 
 The resulting ```bin/<your-board>/<your-application>.elf should be identical to the one saved before.
