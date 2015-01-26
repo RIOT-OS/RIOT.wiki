@@ -8,10 +8,10 @@ This guide assumes that all your proprietary code is in a folder containing your
 ```# make clean all BOARD=<whatever> RIOT_VERSION=43ef437e```
 
 2. save your resulting binary
-```# cp bin/<whatever>/<your-application>.elf <someplace>
+```# cp bin/<whatever>/<your-application>.elf <someplace>```
 
 3. save your code's object archive someplace
-```# cp bin/<whatever>/<your-application>.a``` <somewhere-else>
+```# cp bin/<whatever>/<your-application>.a <somewhere-else>```
 
 4. write down the used CFLAGS/LINK_FLAGS/USEMODULE/* used in your build. Probably just saving the Makefile is best.
 
