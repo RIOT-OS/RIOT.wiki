@@ -24,7 +24,7 @@ In order to verify your .a has been build with that specific RIOT version, someo
 1. get a toolchain using the exact versions you specified,
 2. get your Makefile or create one using your CFLAGS/LINK_FLAGS/USEMODULE/* and application name,
 3. ```# make BOARD=<whatever> clean```
-4. copy your .a into bin/<your-board>
+4. copy your previously saved .a into bin/<your-board>
 5. ```# make BOARD=<whatever> RIOT_VERSION=<your-riot-version> all
 
 The resulting ```bin/<your-board>/<your-application>.elf should be identical to the one saved before.
