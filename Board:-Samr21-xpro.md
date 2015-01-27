@@ -71,8 +71,8 @@ Please refer to [this tracker](https://github.com/RIOT-OS/RIOT/issues/1646) to s
 | Low-level driver | GPIO	| yes		||
 |		| PWM		| no		||
 |		| UART		| partly	| only one UART by now|
-|		| I2C		| [under review](https://github.com/RIOT-OS/RIOT/pull/1997)		||
-|		| SPI		| [under review](https://github.com/RIOT-OS/RIOT/pull/2016)		| 	|
+|		| I2C		| yes		||
+|		| SPI		| yes		||
 |		| USB		| no		||
 |		| RTT		| no		| in progress |
 |		| RTC		| no		| [under review](https://github.com/RIOT-OS/RIOT/pull/2197) |
