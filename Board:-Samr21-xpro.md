@@ -75,9 +75,9 @@ Please refer to [this tracker](https://github.com/RIOT-OS/RIOT/issues/1646) to s
 |		| SPI		| yes		||
 |		| USB		| no		||
 |		| RTT		| no		| in progress |
-|		| RTC		| no		| [under review](https://github.com/RIOT-OS/RIOT/pull/2197) |
+|		| RTC		| yes		|  |
 |		| RNG		| no		| no HW module |
-| 		| Timer		| partly	| currently driven in 16 bit mode at 125kHz (improvement [under review](https://github.com/RIOT-OS/RIOT/pull/1998))|
+| 		| Timer		| yes	        ||
 | Radio Chip	| AT86RF233	| yes		| using at86rf231 driver (this will be renamed to at86rf2xx) |
 
 
