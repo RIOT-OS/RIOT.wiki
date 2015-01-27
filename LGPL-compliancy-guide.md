@@ -27,4 +27,4 @@ In order to verify your .a has been build with that specific RIOT version, someo
 4. copy your previously saved .a into ```bin/<your-board>```
 5. ```# make BOARD=<whatever> RIOT_VERSION=<your-riot-version> all```
 
-The resulting ```bin/<your-board>/<your-application>.elf``` should be identical to the one saved before.
+The resulting ```bin/<your-board>/<your-application>.elf``` should be identical (e.g., have the same md5 hash) to the one saved before.
