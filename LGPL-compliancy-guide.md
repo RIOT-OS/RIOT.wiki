@@ -17,6 +17,9 @@ This guide assumes that all your proprietary code is in a folder containing your
 
 5. write down the *exact* tool versions (gcc, ld, binutils, ...) of the used toolchain.
 
+6. take md5 hash of your compiled binary:
+```# md5sum bin/<whatever>/<your-application>.elf```
+
 Now, whenever you distribute the resulting .elf, make sure to also distribute the .a file (containing your compiled proprietary code), the used RIOT revision and the exact tool versions used to create the build.
 
 In order to verify your .a has been build with that specific RIOT version, someone will do the following (meaning, you should do so just to be sure anyone can):
@@ -26,5 +29,7 @@ In order to verify your .a has been build with that specific RIOT version, someo
 3. ```# make BOARD=<whatever> clean```
 4. copy your previously saved .a into ```bin/<your-board>```
 5. ```# make BOARD=<whatever> RIOT_VERSION=<your-riot-version> all```
+6. take md5 hash of your compiled binary:
+```# md5sum bin/<whatever>/<your-application>.elf```
 
-The resulting ```bin/<your-board>/<your-application>.elf``` should be identical (e.g., have the same md5 hash) to the one saved before.
+The resulting ```bin/<your-board>/<your-application>.elf``` should be identical to the one saved before. (e.g., the resulting md5 hashes in both step 6. should match)
