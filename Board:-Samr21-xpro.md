@@ -111,3 +111,6 @@ When connecting an I2C device and a logic analyzer to an I2C port at the same ti
 ### Stack sizes
 The default stack sizes have not been tuned properly yet. If in doubt why your application crashes try increasing the default stack sizes and use `ps` to find out how much stack is being used.
 Tracked in https://github.com/RIOT-OS/RIOT/issues/2228
+
+### User Button
+When using the SW0 user button as interrupt source it appers that this is triggered when just tipping on the button and not really pressing it.
