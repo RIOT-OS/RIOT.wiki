@@ -43,6 +43,9 @@
 
 For using the st-nucleo-l1 board we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain.
 
+### OpenOCD
+
+Please use an OpenOCD version checked out after Jan. 26th 2015. Building instructions can be found [here](https://github.com/RIOT-OS/RIOT/wiki/OpenOCD).
 
 ## Using UART
 
