@@ -50,6 +50,7 @@
 * [[Virtual testing meeting on November 19, 2014|Virtual-testing-meeting-on-November-19,-2014]]
 * [[Virtual Meeting on December 03, 2014|Virtual-Meeting-on-December-03,-2014]]
 * [Virtual Meeting on January 14, 2015](http://riot.pad.spline.de/6)
+* [Virtual Meeting on January 28, 2015](http://riot.pad.spline.de/7)
 
 ## Further Information
 
