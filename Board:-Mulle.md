@@ -5,6 +5,8 @@ The Mulle is a miniature wireless Embedded Internet System suitable for wireless
  - [Official homepage](http://www.eistec.se/mulle)
  - [Eistec wiki](https://github.com/eistec/mulle/wiki)
 
+Use `BOARD=mulle` for building RIOT for this platform.
+
 ## Components
 
 https://github.com/eistec/mulle/wiki/Datasheets contains a list of relevant documentation for the components.
