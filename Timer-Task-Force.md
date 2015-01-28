@@ -2,6 +2,13 @@
 
 This page is used to collect requirements and suggestions concerning a hwtimer/vtimer/RTC redesign.
 
+## requirements
+* *very* efficient timers for use in time-critical drivers
+
 ## API
 * Wait for a time period
 * Await a point in time
+* Wait for a (past) time + x
+
+## design questions
+* what granularity to use? msec,usec,nsec, timer ticks, a combination?
