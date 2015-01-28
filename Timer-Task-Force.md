@@ -12,3 +12,11 @@ This page is used to collect requirements and suggestions concerning a hwtimer/v
 
 ## design questions
 * what granularity to use? msec,usec,nsec, timer ticks, a combination?
+
+## current state:
+* timer.h: timer hardware abstraction, using ticks
+* hwtimer: low-level timer multiplexing, one timer.h timer using the same ticks
+* vtimer: higher-level timer multiplexing, using one hwtimer, usecs
+
+* first two look OK, are stable
+* vtimer sucks
