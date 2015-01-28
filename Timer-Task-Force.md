@@ -4,6 +4,7 @@ This page is used to collect requirements and suggestions concerning a hwtimer/v
 
 ## requirements
 * *very* efficient timers for use in time-critical drivers
+* easy-to-use interface
 
 ## API
 * Wait for a time period
