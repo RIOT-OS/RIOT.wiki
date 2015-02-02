@@ -129,13 +129,6 @@ as UART pins you have to change `boards/rfduino/include/periph_conf.h`:
 ```
 
 ### Troubleshooting
-#### Compilation error (cpu/nrf51822/startup.c: LED_RED_TOGGLE undeclared)
-For a quick fix just comment out the LED_RED_TOGGLE call at line 103 and recompile.
-
-```
-// LED_RED_TOGGLE;
-```
-
 #### Unlocking the flash memory (error erasing or writing to flash at address...)
 
 If you holding a new device in your hands, there is a high change that your device's flash memory is locket and RIOT's make flash command will fail, saying something about erasing the flash was not possible.
