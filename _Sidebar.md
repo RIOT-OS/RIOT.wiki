@@ -14,6 +14,7 @@
  * [[Board: OpenMote]]
  * [[Board: PCA1000x (nRF51822 Development Kit)]]
  * [[Board: Phytec phyWAVE-KW22]]
+ * [[Board: RFduino]]
  * [[Board: Samr21 xpro]]
  * [[Board: Spark Core]]
  * [[Board: STM32F0discovery]]
