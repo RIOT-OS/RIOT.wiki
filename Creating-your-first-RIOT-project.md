@@ -68,7 +68,7 @@ Instead of ``NULL``, we'll have to pass an array of ``shell_command_t``s, each c
 
 Since you will most likely run the shell over the default [UART](http://en.wikipedia.org/wiki/UART) of your board, RIOT provides two helpful functions to initialize the shell over this UART without having to implement the `shell_readc` and `shell_putc` yourself. You can use them by putting a `USEMODULE += uart0` in your application Makefile and calling `shell_init` as follows:
 
-    shell_init(&shell, NULL, UART0_BUFSIZE, uart0_readc, uart0_putchar);
+    shell_init(&shell, NULL, UART0_BUFSIZE, uart0_readc, uart0_putc);
 
 
 ## setting up the network
