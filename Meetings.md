@@ -14,4 +14,4 @@ The biweekly virtual meeting happens every odd week on Wednesday at 10:00 AM CET
 
 ## Network Stack Task Force
 
-*[[Minutes from face-to-face meeting @ FU Berlin on February 5-6, 2015]]
+* [[Minutes from face-to-face meeting @ FU Berlin on February 5-6, 2015]]
