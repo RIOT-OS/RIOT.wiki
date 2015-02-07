@@ -20,7 +20,7 @@
  - hooks for various routing protocols
  - ???
 
-## Summary February 5th
+## Discussion summary February 5th
  - routing and neighbor discovery:
    - general steps for forwarding:
      - look into FIB, get PID for link layer + next hop address
@@ -31,7 +31,7 @@
        PID to routing event loop + next hop address == NULL if no address was found</br>
        ⇒ network layer does not lookup NIB, but sends immediately to routing event loop which is now responsible for packet
 
-## Summary February 6th
+## Discussion summary February 6th
  - demultiplexing of options/subtypes on example IPv6:
    - packet received: not for me:
      - check for extension headers to find possible source routing extension
@@ -49,4 +49,5 @@
        - if ndp: give to ndp …… and so on
        - if rpl: give to rpl thread
  - setting header + options: just implement functions for this.
+ - packets are set network + transport header on socket/application layer
  
