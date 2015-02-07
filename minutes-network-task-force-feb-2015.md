@@ -19,3 +19,34 @@
  - possible join for neighbor and forwarding table
  - hooks for various routing protocols
  - ???
+
+## Summary February 5th
+ - routing and neighbor discovery:
+   - general steps for forwarding:
+     - look into FIB, get PID for link layer + next hop address
+     - translate next hop address to link layer address via NIB
+     - send to link layer with given FIB
+   - for proactive routing fine, but reactive does not work
+     - solution: FIB knows that protocol is reactive, returns
+       PID to routing event loop + next hop address == NULL if no address was found</br>
+       ⇒ network layer does not lookup NIB, but sends immediately to routing event loop which is now responsible for packet
+
+## Summary February 6th
+ - demultiplexing of options/subtypes on example IPv6:
+   - packet received: not for me:
+     - check for extension headers to find possible source routing extension
+     - if found: send to next hop and remove it from source routing extension
+     - look into FIB (see February 5th)
+   - packet received: for me:
+     - look into next header field:
+       - give to next protocol if corresponding demux context is registered
+     - if extension header: Do the thing
+     - if ICMPv6: give to ICMPv6 module
+     - ICMPv6 demultiplexes packet:
+       - give to next protocol if corresponding demux context is registered
+       - if error: handle it
+       - if echo: handle it
+       - if ndp: give to ndp …… and so on
+       - if rpl: give to rpl thread
+ - setting header + options: just implement functions for this.
+ 
