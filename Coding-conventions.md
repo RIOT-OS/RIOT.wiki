@@ -105,7 +105,7 @@ extern "C" {
 #endif
 ```
 
-* use `__restrict` instead of `restrict` (compare https://github.com/RIOT-OS/RIOT/pull/2042)
+* use `__restrict` instead of `restrict` in headers (compare https://github.com/RIOT-OS/RIOT/pull/2042)
 
 ## Absolute values
 
