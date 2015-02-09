@@ -20,7 +20,7 @@
 | IRC scriber | TODO |
 
 ## Please note
-These minutes can be understood as a short summarization of the Network Stack Task Force (NSTF) meeting on February 5(-6), 2015. You can also look up contents in  __-follows soon-__. The slides are neither complete nor are they meant to function stand-alone as network stack documentation - they are WIP! 
+These minutes can be understood as a short summarization of the Network Stack Task Force (NSTF) meeting on February 5(-6), 2015. You can also look up contents in [the slide set used](http://download.riot-os.org/nstf/meeting1/net_concept.pdf). The slides are neither complete nor are they meant to function stand-alone as network stack documentation - they are WIP! 
 
 In addition, the presentation about the new concept and the discussions from the 5th of February had been recorded and can be played here:  
 
