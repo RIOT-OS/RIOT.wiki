@@ -2,17 +2,21 @@
 
 |  | Names |
 | -------------------|------|
-| Local participants | * Hauke Petersen |
-|  | *Martine Lenders |
-|  | * Ludwig Ortmann |
-|  | * Thomas Eichinger |
-|  | * Jonas Remmert |
-|  | * Lotte Steenbrink |
-|  | * Peter Kietzmann |
-
-
-| Remote participants | TODO |
-| Minute taker | TODO |
+| Local participants | Hauke Petersen (FU Berlin)|
+|  | Martine Lenders (FU Berlin)|
+|  | Ludwig Ortmann (FU Berlin)|
+|  | Thomas Eichinger (FU Berlin)|
+|  | Cenk Gündoğan (FU Berlin)|
+|  | Jonas Remmert (PHYTEC)|Emmanuel Baccelli (INRIA)
+|  | Emmanuel Baccelli (INRIA)*, partly*|
+|  | Lotte Steenbrink (HAW Hamburg)|
+|  | Peter Kietzmann (HAW Hamburg)|
+| Remote participants | Oleg Hahm (INRIA)  |
+|  | Emmanuel Baccelli (INRIA)*, partly*|
+|  | Martin Landsmann (HAW Hamburg)*, partly*|
+|  | Arvid Picciani (Airfy)*, partly*|
+|  | Jan Wagner*, partly*|
+| Minute taker | Peter Kietzmann *(05.02.15 only)* |
 | IRC scriber | TODO |
 
 ## Agenda 
