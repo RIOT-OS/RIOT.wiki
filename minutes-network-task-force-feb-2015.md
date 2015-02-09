@@ -2,7 +2,15 @@
 
 |  | Names |
 | -------------------|------|
-| Local participants | TODO |
+| Local participants | * Hauke Petersen |
+|  | *Martine Lenders |
+|  | * Ludwig Ortmann |
+|  | * Thomas Eichinger |
+|  | * Jonas Remmert |
+|  | * Lotte Steenbrink |
+|  | * Peter Kietzmann |
+
+
 | Remote participants | TODO |
 | Minute taker | TODO |
 | IRC scriber | TODO |
