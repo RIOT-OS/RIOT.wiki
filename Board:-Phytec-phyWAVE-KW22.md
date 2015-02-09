@@ -26,23 +26,23 @@ The PCB-pieces with the mounted sensors can be separated from the eval-board to 
 
 | Device	| ID		| Supported	| Comments	|
 |:------------- |:------------- |:------------- |:------------- |
-| MCU		| [MKW22D512](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=KW2x) 		| [partly](https://github.com/RIOT-OS/RIOT/pull/2070)	|  |
-| Low-level driver | GPIO	| yes		||
-|		| PWM		| not tested		||
-|		| UART		| full		||
-|		| I2C		| yes		| master only |
-|		| SPI		| yes		| master only |
+| MCU		| [MKW22D512](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=KW2x) 		| yes | [mainline](https://github.com/RIOT-OS/RIOT/pull/2265) |
+| Low-level driver | GPIO	| yes		| [PR](https://github.com/RIOT-OS/RIOT/pull/2328)|
+|		| PWM		| yes		| [PR](https://github.com/RIOT-OS/RIOT/pull/2328)|
+|		| UART		| yes		| [PR](https://github.com/RIOT-OS/RIOT/pull/2328)|
+|		| I2C		| yes		| [PR](https://github.com/RIOT-OS/RIOT/pull/2328)|
+|		| SPI		| yes		| [PR](https://github.com/RIOT-OS/RIOT/pull/2328) |
 |		| USB		| no		||
-|		| RTT		| no		| WIP |
-|		| RNG		| no		| WIP |
-| 		| Timer		| partly		| WIP |
-| Radio Chip	| integrated	| partly		| WIP |
-| Humidity Sensor	| HDC1000	| yes		| [merged](https://github.com/RIOT-OS/RIOT/pull/2070) |
-| Pressure Sensor	| MPL3115A2	| yes		| [under review](https://github.com/RIOT-OS/RIOT/pull/2123) |
-| Accelerometer	| MMA8652FC	| yes		| [under review](https://github.com/RIOT-OS/RIOT/pull/2119) |
-| Magnetometer	| MAG3110FCR1	| yes		| [under review](https://github.com/RIOT-OS/RIOT/pull/2121) |
+|		| RTT		| yes		| [PR](https://github.com/RIOT-OS/RIOT/pull/2328) |
+|		| RNG		| yes		| [PR](https://github.com/RIOT-OS/RIOT/pull/2328) |
+| 		| Timer		| yes		| [PR](https://github.com/RIOT-OS/RIOT/pull/2328) |
+| Radio Chip	| integrated	| partly, waiting for ng_netdev		| [PR](https://github.com/RIOT-OS/RIOT/pull/2329) |
+| Humidity Sensor	| HDC1000	| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2070) |
+| Pressure Sensor	| MPL3115A2	| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2123) |
+| Accelerometer	| MMA8652FC	| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2119) |
+| Magnetometer	| MAG3110FCR1	| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2121) |
 | Light Sensor	| CLS15-22C/L213x/TR8	| yes		| WIP |
-| IR-Termopile Sensor	| TMP006	| yes		| [under review](https://github.com/RIOT-OS/RIOT/pull/2148) |
+| IR-Termopile Sensor	| TMP006	| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2148) |
 | Capacitive Button	| PCB	| no		| planned |
 
 ## Toolchains
