@@ -55,10 +55,37 @@ Working:
 ## Debugging
 In order to program (flash) and debug the node you need [OpenOCD](http://openocd.sourceforge.net/) and an ARM version of gdb (`arm-none-eabi-gdb`), which provided by most toolchains. Most Linux distributions provide also a package for OpenOCD. The required configuration files are provided by RIOT. Since version 0.9 of OpenOCD the target microcontroller MKW22D512 is supported. The following section describes how to install OpenOCD and set up a gdb-debugging session.
 
-### Packets to install
-* gdb-arm-none-eabi
-* cgdb
-* openocd (tested with 0.9.0-dev-00209-gc3ec194)
+### Setup the Environment
+The debugging setting consists of openocd and GDB. Additionally one can use CGDB frontend for GDB.<br> 
+* Various libraries: (command for installing them in Ubuntu 14.04)<br>
+`sudo apt-get install libudev-dev libusb-1.0-0-dev libfox-1.6-dev autotools-dev autoconf  automake libtool gdb-arm-none-eabi gcc-arm-none-eabi cgdb libhidapi-hidraw0 libusb-dev libhidapi-dev libhidapi-hidraw0-dbg`
+
+Install openocd with the following steps:
+<pre>
+clone git://git.code.sf.net/p/openocd/code
+./bootstrap
+./configure --enable-cmsis-dap
+make
+sudo make install
+</pre>
+
+Add hidraw permissions:
+* Open /etc/udev/rules.d/99-hidraw-permissions.rules and append:
+<pre>
+`KERNEL=="hidraw*", SUBSYSTEM=="hidraw", MODE="0664", GROUP="plugdev"
+ls -l /dev/hidraw*`
+</pre>
+
+### Debug Steps
+
+ * Build RIOT for the phyWAVE (pba-d-01) board <br>
+Navigate to the appropriate application inside the RIOT folder structure you want to build. Build, debug or flash with:
+<pre>
+BOARD=pba-d-01 make
+BOARD=pba-d-01 make flash
+BOARD=pba-d-01 make debug
+BOARD=pba-d-01 make reset
+</pre>
 
 ### Important hints
 
@@ -78,28 +105,6 @@ The successful test is indicated before flash or debug with the following print:
 Flash configuration tested... [OK]
 </pre>
 If the test fails, the flash or debug process will abort.
-
-### Debug Steps
-The debugging setting consists of openocd and GDB. Additionally one can use CGDB frontend for GDB.<br> 
- * Installing openocd <br>
-<pre>
-git clone https://github.com/ntfreak/openocd.git
-git checkout c3ec194 (this version is tested, newer version may fit as well)
-cd openocd
-./bootstrap
-./configure
-make
-sudo make install
-</pre>
-
- * Build RIOT for the phyWAVE (pba-d-01) board <br>
-Navigate to the appropriate application inside the RIOT folder structure you want to build. Build, debug or flash with:
-<pre>
-BOARD=pba-d-01 make
-BOARD=pba-d-01 make flash
-BOARD=pba-d-01 make debug
-BOARD=pba-d-01 make reset
-</pre>
 
 ### Reflash the target in case of an empty or wrong image
 
