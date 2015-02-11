@@ -50,6 +50,7 @@ Check the list of open issues labeled native in the [github issue tracker](https
 - clang version 3.4
 
 ## Not Working:
+- gnu libc 2.15
 - gcc 4.6.3
 
 # Host Systems
