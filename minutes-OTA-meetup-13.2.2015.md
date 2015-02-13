@@ -3,7 +3,7 @@
 * Jeff Katz (kiwi.ki)
 * Trevor Jordan (kiwi.ki)
 * Christian Mehlis (airfy / FU Berlin)
-* Christian Mehlis (airfy / FU Berlin)
+* Ludwig Ortmann (airfy / FU Berlin)
 * Arvid Picciani (airfy)
 
 #goal of the meeting
