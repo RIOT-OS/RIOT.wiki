@@ -3,7 +3,6 @@
 The CY8CKIT-050 PSoC® 5LP Development Kit enables you to evaluate, develop and prototype high precision analog, low-power and low-voltage applications powered by Cypress’s CY8C58LP high precision analog device family.
 
 **MCUs CAN’T. PSoC CAN.**
-
 PSoC devices employ a highly configurable system-on-chip architecture for embedded control design, offering a flash-based equivalent of a field-programmable ASIC without lead-time or NRE penalties. PSoC devices integrate configurable analog and digital circuits, controlled by an on-chip microcontroller, providing both enhanced design revision capability and component count savings. A single PSoC device can integrate as many as 100 peripheral functions saving customers design time, board space and power consumption while improving system quality and reducing system cost.
 
 See [this page](http://www.cypress.com/?rID=51577) for CY8CKIT-050 Development Kit details.
@@ -41,4 +40,4 @@ PSoC 5LP has an ARM Cortex M3 core but addition to processor core PSoCs contains
 
 As default, PSoC 5LP does not contains some HW blocks which required by RIOT. For example; 32 bit timer and UART. For RIOT, a 32-bit timer and a UART HW Block is added to HW design in PSoC. Please see initial HW design for RIOT;
 
-![RIOT HW Design](https://drive.google.com/file/d/0B-Cf-jidQYvNTGF3dXlZb3V6bXc/view?usp=sharing)
+![RIOT HW Design](http://i58.tinypic.com/nb68fm.jpg)
