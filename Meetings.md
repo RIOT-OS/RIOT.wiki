@@ -15,3 +15,6 @@ The biweekly virtual meeting happens every odd week on Wednesday at 10:00 AM CET
 ## Network Stack Task Force
 
 * [[Minutes from face-to-face meeting @ FU Berlin on February 5-6, 2015 | minutes-network-task-force-feb-2015]]
+
+## Over the Air (OTA) Update Task Force
+* [[Minutes from face-to-face meeting @ KIWI.KI Berlin February 13, 2015 | minutes-OTA-meetup-13.2.2015]]
