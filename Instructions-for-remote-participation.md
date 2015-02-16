@@ -5,7 +5,7 @@ For remote discussions with use the videoconferencing software [PlaceCam](http:/
 * **Windows/MacOS users**: If you didn't install PlaceCam so far, you will be directed automatically to the application. Just follow the installation instructions.
 * **Linux users**: Linux users have to install the software first _before_ they can accept the invitation link. Recent versions are available [here](http://www.daviko.com/videokonferenz/3-1-Download.html).
   If you are not a Ubuntu/Debian user, you'll have to install the MIME type extension in your browser manually or just call `PlaceCam` from a shell with the given URI as a parameter.<br>
-**Important:** When using pulse-audio, please start the application with echo-cancellation like this: `PULSE_PROP="filter.want=echo-cancel" ./PlaceCam/opt/PlaceCam/PlaceCam`
+**Important:** When using PulseAudio, please start the application with echo-cancellation like this: `PULSE_PROP="filter.want=echo-cancel" ./PlaceCam/opt/PlaceCam/PlaceCam`
 * **Android users**: Install the [PlaceCam app](https://play.google.com/store/apps/details?id=com.daviko.placecam) from Google's play store. Once this is done, you can click on a participation link (for example in your mail client) to join the conference call.
 
 ## During the call
