@@ -11,4 +11,4 @@ For remote discussions with use the videoconferencing software [PlaceCam](http:/
 ## During the call
 * Avoid noisy places.
 * Please use a headset.
-* If you cannot use a headset, try to avoid acoustic echo.
+* If you cannot use a headset, try to avoid acoustic echo (and/or enable echo cancellation).
