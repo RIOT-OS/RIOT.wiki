@@ -1,11 +1,10 @@
 ## Describe your organization.
-RIOT is an open source operating system for Internet of Things devices. RIOT enables any programmer to develop applications on typical IoT devices with zero learning curve and shortened development life-cycle, using standard languages (C or C++), full multithreading and well-known tools such as gdb, Valgrind etc. RIOT implements a micro-kernel architecture that provides built-in robustness, real-time capabilities and energy efficiency with low memory footprint (needs only a minimum of 1.5 kB of RAM). On top of it sit cutting-edge network stacks (6LoWPAN, IPv6, CCN), and POSIX APIs. RIOT thus offers a modular solution that can adapt to most IoT scenarios, and take full advantage of a large range IoT hardware, from 16bit architectures (e.g. MSP430) to 32bit architectures (e.g. ARM Cortex).
+RIOT is a real-time operating system for embedded systems designed to power the Things in the Internet of Things (IoT). The long term goal of the project is to simplify the programming of constrained IoT devices by introducing a standard development environment for these devices - similar to Linux on PCs and Android/iOS on mobile devices. RIOT enables any programmer with some knowledge of C and Linux system programming to develop applications on IoT devices with zero learning curve. For this it can be programmed in ANSI C or C++, it support true multi-threading, is real-time capable and energy efficient, while still keeping a low memory footprint.
+
+RIOT is a community driven open source project with more than 40 contributors from all over the world. We put great emphasis on transparent processes and open development. The development is build around github and the RIOT mailing lists, where we actively encourage everyone to get involved!
 
 ## Why is your organization applying to participate in Google Summer of Code 2014? What do you hope to gain by participating?
-The RIOT community applies to GSOC 2014 in order to get in touch with the best students from different countries interested in distributed, embedded systems and IoT scenarios. 
-Our approach is inclusive in the sense that we want such students to become real members of the community, with ongoing contributions on GitHub etc.
-There are a number of projects for which we need additional help, and we think that some talented students could help us achieve significant goals.
-Most of the projects we propose are in fact the first phases of longer terms projects that the students may choose to contribute to after GSOC is over.
+As RIOT is still a young project, we want our community to grow - because only then are our long term goals archievable. We believe that the GSOC 2015 is a perfect way to attract some of the best students from all over the world. By offering them to get involved with state-of-the-art IoT technology we hope to not only provide them with a lively experience while the project lasts, but to draw their long-term interest in the project.
 
 ## Has your organization participated in past Google Summer of Codes?
 No.
@@ -26,25 +25,14 @@ http://lists.riot-os.org/mailman/listinfo/devel
 \#riot-os at irc.freenode.net: [irc://irc.freenode.net/#riot-os](irc://irc.freenode.net/#riot-os)
 
 ## Who will be your backup organization administrator?
-Oliver Hahm
+Hauke Petersen <hauke.petersen@fu-berlin.de>
 
 ## How many potential mentors do you have for this year's program? What criteria did you use to select them?*
 
-We selected our potential mentors from the core developers and contributors to RIOT. Mentors were selected based on (i) how well they know the code area they're volunteering to mentor, and (ii) how they interact with others in the community, and (iii) how much time available they have to adequately mentor their student(s).
+All of our potential mentors are chosen among the most active developers in the RIOT community. All candidates have several years of experience working in various software projects with open source, academic, and industry backgrounds. Additionally do all them have experience with mentoring students.
 
-The potential mentors :
-* Kaspar Schleiser, who developed the micro-kernel on which is based RIOT, and is part of the RIOT steering committee.
-* Ludwig Ortmann, who developed most of the the virtualization of RIOT on Linux, the native port, and is part of the RIOT steering committee.
-* Hauke Petersen, who developed the driver model for RIOT, and is part of the RIOT steering committee.
-* Martine Lenders, who developed most of the 6LoWPAN network stack and POSIX APIs in RIOT, and is part of the RIOT steering committee.
-* Emmanuel Baccelli, who is an expert in IPv6 protocols stack, an author of several RFCs, and is part of the RIOT steering committee.
-* Matthias Wählisch, who is an expert in network communication, an author of several RFCs, and is part of the RIOT steering committee.
-* Christian Mehlis, who is one of the main maintainers of the RIOT code base leads CCN network stack developments in RIOT, and is part of the RIOT steering committee.
+Depending on the projects that are chosen, we will chose the final mentors based on their technical expertise to ensure the best possible support to the participating students. We believe that this way we can speed up the introductionary phase for participating students ant that we can make them fastly 'feel at home' in the community - leading to great overall experience.
 
-All the potential mentors work together in different projects since several years. They have academic as well as industry background, and have extensive experience dealing with students as they all mentored (or are still mentoring) a number of students in various software projects in the recent years. It is worth noting explicitly that the selected mentors are used to educate students, which not only reduces the risk of disappearing students but also improves the learning curve of potential GSOC students.
-All potential mentors listed above have extensive experience in embedded design programming and/or network stack design and programming.
-
-We believe that our selection strategy of the mentors tackles the two crucial challenges for the success of the project: disappearing students and disappearing mentors.
 
 ## What is your plan for dealing with disappearing students?*
 We learned from previous experiences that one cannot entirely avoid disappearing students. However, we can take steps to minimize the number of students lagging behind in terms of technical and social skills - a very important factor to maintain student involvement and decrease failure rate.
