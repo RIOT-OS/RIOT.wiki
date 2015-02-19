@@ -37,17 +37,20 @@ Depending on the projects that are chosen, we will chose the final mentors based
 
 
 ## What is your plan for dealing with disappearing students?*
-We learned from previous experiences that one cannot entirely avoid disappearing students. However, we can take steps to minimize the number of students lagging behind in terms of technical and social skills - a very important factor to maintain student involvement and decrease failure rate.
+From experience, we see two main reasons for students disappearing: (i) students under-estimate the workload and drop out of the program due to insufficient time or (ii) students feel that they are not up to the task, that they are left alone, or that they lack technical knowledge, all leading to a lack of motivation.
 
-All the potential mentors have extensive experience dealing with students. They educated, trained, and supervised students, or still doing this, in several software projects such as programming labs and software competitions. 
+The first reason for dropping our we plan to counter by forcing students to state an explicit commitment of hours he/she is planning to spend for the project. This way we can make sure that students do not start with wrong expectations into the project that subsequently lead to frustration.
 
-The goal of the project is to be as inclusive as possible from day one: we want our students to become real members of the community, with ongoing, visible contributions on GitHub etc. In our experience, such an inclusive approach encourages students. In order to further decrease the risk of student drop out, we will put in place a rhythm where bi-weekly update/meetings are expected between mentors and students to continuously discuss progress and next steps. We'll also ask our students to provide means for us to get in touch beyond email, where possible - Skype, IM, phone, etc. - in case we need to get in touch urgently.
+Our approach to mitigate the effects of the second reason integrates multiple aspects. First we do not only encourage students to interact with the RIOT community - but we see the continuous interaction as mandatory. For this we ask students to discus their project ideas with the RIOT community prior prior to the programs start as part of their application. During the program we ask of students to share their implementations in small parts as pull requests on github.
 
-We believe it is very important to leverage the spirit of joint work, so that people do not feel "alone", in particular when tasks are getting very challenging. We will encourage students to interact not only with their mentor but also among each other using common social media and communication platforms (we mainly use GitHub, and IRC). All students will get introduced to each other before they start coding.
+To prevent frustration fused by missing technical knowledge, we make sure that the assigned mentors have a deep understanding of the technical foundations of the mentored projects. We believe that experience for participating students can be even more increased by giving them the oppurtunity to gain a deep understanding of their projects backgrounds.
+
+Regarding the feeling that students are 'left alone' we mandate weekly status calls between students and mentors. This way organizational and technical problems can be addressed before they get in the way of having fun coding and enjoying the program.
 
 
 ## What is your plan for dealing with disappearing mentors?*
-We provide a "backup mentor" for each project that briefly monitors the mentoring process and can jump in quickly if needed. The admin (Oliver Hahm, who is part of the RIOT steering committee as well) will also ensure that the mentors are indeed keeping track of what their students are up to. 
+Our strategy for disappearing mentors is two-fold: we (i) will provide a "backup mentor" for each project and by (ii) involving the community to explicitly support the projects. In case of a (temporarily) disappearing mentor the backup mentor can take over any time. By explicitly involving the community, students are further supported by community members.
+
 
 
 ## What steps will you take to encourage students to interact with your project's community before and during the program?*
