@@ -49,16 +49,16 @@ Finally, to make sure students do not feel 'left alone', we mandate weekly statu
 
 
 ## What is your plan for dealing with disappearing mentors?*
-Our strategy for disappearing mentors is two-fold: we (i) will provide a "backup mentor" for each project and by (ii) involving the community to explicitly support the projects. In case of a (temporarily) disappearing mentor the backup mentor can take over any time. By explicitly involving the community, students are further supported by community members.
+Our strategy for disappearing mentors is two-fold: (i) we will provide a "backup mentor" for each project and (ii) RIOT development process explicitly involves the community, primarily via interaction through our dedicated open forums (IRC, GitHub and mailing list discussions). In case of a (temporarily) disappearing mentor the backup mentor can take over any time. By explicitly involving the community, students are further supported by community members.
 
 
 
 ## What steps will you take to encourage students to interact with your project's community before and during the program?*
-We use GitHub, and one advantage of this platform is that the current activity of the RIOT community (a relatively 'young' community) on this platform is clearly visible and may thus be attractive for students. This attraction should lead students to start interacting with the community even before the GSOC program, and certainly during the program. We also use IRC, which should also help the inclusive process and the sense of real-time interaction that can be quite motivating. 
+We use GitHub, and one advantage of this platform is that the current flurry of activity in the RIOT community (a relatively 'young' community) on this platform is clearly visible and may thus be attractive for students. 
 
-In order to bootstrap the process, we have also designed an application template that asks for a sketch of approach, work plan, for the project that is applied for (see https://github.com/RIOT-OS/RIOT/wiki/GSOC-2014-Application-for-a-RIOT-Project ). This requirement should also encourage applicants to involve with the community before the program.
+We make it mandatory, within the application process, for students to engage the RIOT community before the program starts, to discuss their project ideas and make themselves known to the community members. We also make it mandatory to have a continuous interaction with the community during the program duration, through our dedicated open forums (IRC, GitHub and mailing list discussions). In our experience, this type of interaction with the RIOT community is inclusive and the sense of real-time interaction is often quite motivating. Newcomers feel that they can make a difference, that they are an important part of our community, which is open for creative contributions.
 
-We hope we can make students feel that they're an important part of our community; be open for creative contributions and make them realize that their contributions are really making a difference towards the goals of RIOT. We will make sure they understand how important community building is for the ongoing health of this type of open source project, and they are welcome to continue to contribute to the RIOT community even after the GSOC 2014 is over. 
+
 
 
 ## Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
@@ -66,4 +66,4 @@ The veteran organization ns3 (http://www.nsnam.org) vouches for RIOT.
 
 
 ## What will you do to encourage your accepted students to stick with the project after Google Summer of Code concludes?*
-Many of the projects we propose are explicitly the first phases of longer terms projects that the students may choose to contribute to after GSOC is over. This in itself should be a motivation for students to continue to contribute outside of the context of GSOC 2014. We will encourage them to consider this not just as a mere "summer job", but as first steps in an actual developer community that is ready to welcome them. We will highlight that doing something that is not only interesting for them personally but also useful for others. Moreover, the procedure to [contribute to RIOT](https://github.com/RIOT-OS/RIOT/wiki/Contributing-to-RIOT) is designed to be as transparent and inclusive as possible.
+Many of the projects we propose are explicitly the first phases of longer terms projects that the students may choose to contribute to after GSOC is over. This in itself will be a motivation for students to continue to contribute outside of the context of GSOC 2015. We will encourage students to consider their project not just as a mere "summer job", but as first steps in an exciting developer community that is ready to welcome them. We will highlight that they doing something that is not only interesting for them personally but also useful for others. Moreover, the procedure to [contribute to RIOT](https://github.com/RIOT-OS/RIOT/wiki/Contributing-to-RIOT) is designed to be as transparent and inclusive as possible. Our process naturally involves students with the community before and during the project, and therefore, the chances that students stick with the community after the projects are increased.
