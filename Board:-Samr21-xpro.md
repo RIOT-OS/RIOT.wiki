@@ -90,6 +90,11 @@ The standard method for flashing RIOT to the samr21-xpro is using OpenOCD. For t
 
 Refer to https://github.com/RIOT-OS/RIOT/wiki/OpenOCD for building OpenOCD and make sure "cmsis-dap" and "hidapi-libusb" are enabled.
 
+On Linux you will have to add a **udev** rule for hidraw, like
+```
+KERNEL=="hidraw*", SUBSYSTEM=="hidraw", MODE="0664", GROUP="plugdev"
+```
+
 ### Arch Linux
 With yaourt:
 ```
