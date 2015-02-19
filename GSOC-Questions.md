@@ -25,7 +25,7 @@ http://lists.riot-os.org/mailman/listinfo/devel
 \#riot-os at irc.freenode.net: [irc://irc.freenode.net/#riot-os](irc://irc.freenode.net/#riot-os)
 
 ## Who will be your backup organization administrator?
-Hauke Petersen <hauke.petersen@fu-berlin.de>
+Hauke Petersen <hauke.petersen AT fu-berlin.de>
 
 ## How many potential mentors do you have for this year's program? What criteria did you use to select them?*
 
