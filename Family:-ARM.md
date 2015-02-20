@@ -1,6 +1,40 @@
+# gcc-arm-embedded toolchain
+
+For platforms based on ARM Cortex-M microcontrollers we recommend the gcc-arm-embedded toolchain.
+
+Linux/Windows/OS X: [gcc-arm-embedded](https://launchpad.net/gcc-arm-embedded)
+
+Please note that you will have to add the directory with executables
+(arm-none-eabi-gcc, arm-none-eabi-as etc.) to your PATH variable in both
+cases. On a typical shell like bash or zsh this can be done using export,
+e.g.
+```
+export PATH=${PATH}:/path/to/arm-none-eabi-gcc
+```
+Windows: 
+
+Additionally you need to add the make tools to be able to compile your Applications. We suggest to use MinGW.
+
+Download the [MinGW Webinstaller](http://http//sourceforge.net/projects/mingw/files/) from Sourceforge.
+
+Select from "Basic Setup": mingw32-base, mingw32-gcc-g++ and msys-base
+    and from "All Packages" msys-mintty (bin).
+
+Add MinGW to your PATH under System Properties->Advanced->Environment Variables, e.g.
+```
+"C:\MinGW\msys\1.0\bin";"C:\MinGW\bin"
+``` 
+Don't forget the ";" when adding it to an existing PATH variable. 
+
+Finally check if 
+```
+make -v
+```
+is working on your command line.
+
 # CodeBench toolchain
 
-For platforms based on ARM microcontrollers we recommend the current version (2014.05) of Sourcery CodeBench (formerly CodeSourcery) from [Mentor Graphics](http://www.mentor.com/).
+For platforms based on ARM7 microcontrollers we recommend the current version (2014.05) of Sourcery CodeBench (formerly CodeSourcery) from [Mentor Graphics](http://www.mentor.com/).
 
 ## CodeBench For Linux
 
@@ -60,38 +94,6 @@ e.g.
 ```
 export PATH=${PATH}:/path/to/arm-none-eabi-gcc
 ```
-
-# gcc-arm-embedded toolchain
-
-Linux/Windows/OS X: [gcc-arm-embedded](https://launchpad.net/gcc-arm-embedded)
-
-Please note that you will have to add the directory with executables
-(arm-none-eabi-gcc, arm-none-eabi-as etc.) to your PATH variable in both
-cases. On a typical shell like bash or zsh this can be done using export,
-e.g.
-```
-export PATH=${PATH}:/path/to/arm-none-eabi-gcc
-```
-Windows: 
-
-Additionally you need to add the make tools to be able to compile your Applications. We suggest to use MinGW.
-
-Download the [MinGW Webinstaller](http://http//sourceforge.net/projects/mingw/files/) from Sourceforge.
-
-Select from "Basic Setup": mingw32-base, mingw32-gcc-g++ and msys-base
-    and from "All Packages" msys-mintty (bin).
-
-Add MinGW to your PATH under System Properties->Advanced->Environment Variables, e.g.
-```
-"C:\MinGW\msys\1.0\bin";"C:\MinGW\bin"
-``` 
-Don't forget the ";" when adding it to an existing PATH variable. 
-
-Finally check if 
-```
-make -v
-```
-is working on your command line.
 
 # Data Type Sizes
 
