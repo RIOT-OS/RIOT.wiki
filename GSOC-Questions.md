@@ -31,7 +31,7 @@ Hauke Petersen <hauke.petersen AT fu-berlin.de>
 
 ## How many potential mentors do you have for this year's program? What criteria did you use to select them?*
 
-Mentors are chosen among the most active developers in the RIOT community. Among several tens of contributors, a dozen have expressed their willingness as potential mentors. They have experience working in various software projects with open source in both academic, and industry contexts, as well as experience with mentoring students.
+Mentors are chosen among the most active developers in the RIOT community. Among several tens of contributors, a dozen have expressed their willingness as potential mentors. They have experience working in various (open source) software projects in both academic, and industry contexts, as well as experience with mentoring students.
 
 The mentor for a specific project is chosen based on the technical focus of that project, to ensure the best support to the participating students. We believe that this way we can speed up the introductory phase for participating students and that we can make them quickly 'feel at home' in the community - leading to better overall experience.
 
