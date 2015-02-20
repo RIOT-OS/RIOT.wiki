@@ -33,7 +33,7 @@ Hauke Petersen <hauke.petersen AT fu-berlin.de>
 
 Mentors are chosen among the most active developers in the RIOT community. Among several tens of contributors, a dozen have expressed their willingness as potential mentors. They have experience working in various software projects with open source in both academic, and industry contexts, as well as experience with mentoring students.
 
-The mentor for a specific project is chosen based on the technical focus of that project, to ensure the best support to the participating students. We believe that this way we can speed up the introductionary phase for participating students and that we can make them quickly 'feel at home' in the community - leading to better overall experience.
+The mentor for a specific project is chosen based on the technical focus of that project, to ensure the best support to the participating students. We believe that this way we can speed up the introductory phase for participating students and that we can make them quickly 'feel at home' in the community - leading to better overall experience.
 
 
 ## What is your plan for dealing with disappearing students?*
@@ -43,7 +43,7 @@ To counter (i) we make it mandatory for students to state an explicit commitment
 
 To counter (ii) we make it mandatory for students to continuously interact with the community via GitHub, IRC or mailing list discussions. In particular, we make it mandatory for students to discuss their project ideas with the RIOT community, prior to the programs start, as a necessary part of their application process. Moreover, for the program duration, we ask of students to share their implementations in small parts as pull requests on GitHub, that are commented on and discussed by community members.
 
-Furthermore, to counter frustration caused by missing technical knowledge, we make sure that the assigned mentors have a deep understanding of the technical foundations of the mentored projects. We believe that experience for participating students can be even more increased by giving them the oppurtunity to gain a deep understanding of their projects backgrounds.
+Furthermore, to counter frustration caused by missing technical knowledge, we make sure that the assigned mentors have a deep understanding of the technical foundations of the mentored projects. We believe that experience for participating students can be even more increased by giving them the opportunity to gain a deep understanding of their projects backgrounds.
 
 Finally, to make sure students do not feel 'left alone', we mandate weekly status calls between students and mentors. This way organizational and technical problems can be addressed before they get in the way of having fun coding and enjoying the program.
 
