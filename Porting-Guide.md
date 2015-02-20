@@ -48,7 +48,6 @@ List of files:
 ```bash
 atomic_arch.h
 hwtimer_arch.h
-io_arch.h
 irq_arch.h
 lpm_arch.h
 reboot_arch.h
