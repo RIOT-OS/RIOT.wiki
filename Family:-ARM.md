@@ -2,7 +2,9 @@
 
 For platforms based on ARM Cortex-M microcontrollers we recommend the gcc-arm-embedded toolchain.
 
-Linux/Windows/OS X: [gcc-arm-embedded](https://launchpad.net/gcc-arm-embedded)
+##Linux/Windows/OS X:
+
+*Download* [gcc-arm-embedded](https://launchpad.net/gcc-arm-embedded)
 
 Please note that you will have to add the directory with executables
 (arm-none-eabi-gcc, arm-none-eabi-as etc.) to your PATH variable in both
@@ -11,7 +13,8 @@ e.g.
 ```
 export PATH=${PATH}:/path/to/arm-none-eabi-gcc
 ```
-Windows: 
+
+## Windows: 
 
 Additionally you need to add the make tools to be able to compile your Applications. We suggest to use MinGW.
 
