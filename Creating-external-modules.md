@@ -12,10 +12,13 @@ You will have to add the following lines to the Makefile of each application usi
 
 
 ## In the Makefile of your external module
-As with all modules, your makefile should contain at least
+If the directory your module resides in is called as your Makefile, as with all modules, should contain at least should contain at least
 	
 	include $(RIOTBASE)/Makefile.base
 
-There are no changes necessary.
+There are no changes necessary. If the directory for whatever reason needs to bee called differently than the module you can always (and have to) define the module's name by setting the `MODULE` macro *before* including the `Makefile.base`:
 
-*Please note that this feature exists for convenient development only. It is discouraged to open pul requests containing Makefiles using external modules.*
+	MODULE = my_module
+        include $(RIOTBASE)/Makefile.base
+
+*Please note that this feature exists for convenient development only. It is discouraged to open pull requests containing Makefiles using external modules.*
