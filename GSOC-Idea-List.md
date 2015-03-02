@@ -1,5 +1,5 @@
 Below is a list of project ideas proposed for GSOC 2015 (don't hesitate to come forward with your own idea, if you have one that motivates you most).
-There are 3 categories of project ideas: 
+There are three categories of project ideas: 
 * [System](#system)
 * [Network](#network)
 * [Application](#application)
