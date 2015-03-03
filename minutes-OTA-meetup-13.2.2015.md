@@ -1,10 +1,11 @@
 #Attendees
-* Hans Christian (FU Berlin)
+
 * Jeff Katz (kiwi.ki)
 * Trevor Jordan (kiwi.ki)
-* Christian Mehlis (airfy / FU Berlin)
-* Ludwig Ortmann (airfy / FU Berlin)
 * Arvid Picciani (airfy)
+* Christian Mehlis (airfy)
+* Ludwig Ortmann (airfy / FU Berlin)
+* Hans Christian (FU Berlin)
 
 #goal of the meeting
 
@@ -43,6 +44,5 @@ as per the pdf sent to the ML (OTA Taskforce)
 # Other
 
 * common interest in implementing a v4 stack, should probably discuss that in the network task force
-
 
 
