@@ -1,26 +1,14 @@
 Below is a list of project ideas proposed for GSOC 2015 (don't hesitate to come forward with your own idea, if you have one that motivates you most).
-There are three categories of project ideas: 
+There are three categories of project ideas:
 * [System](#system)
 * [Network](#network)
 * [Application](#application)
 
 
+
 ## System
-###  Project S1: Dynamic linking support for RIOT
 
-Project Category: System
-
-Brief explanation: The goal of dynamic linking support in RIOT is two-fold, (i)
-enable loading and unloading of modules/functionalities at runtime, and (ii) implement the first phase of an approach towards enabling (automatic) software updates.
-
-Expected results: concept and prototype implementation of dynamic linker.
-
-Knowledge Prerequisite: C, gcc, git, notions of how compiler and linker work.
-
-Any of these are optional but not all of them.
-
-
-### Project S2: Supporting RIOT in ns3
+### Project S1: Supporting RIOT in ns3
 
 Project Category: System
 
@@ -32,7 +20,8 @@ Knowledge Prerequisite: C, C++, Python, git, ns3.
 
 Any of these are optional but not all of them.
 
-### Project S3: RIOT as an RPython module
+
+### Project S2: RIOT as an RPython module
 
 Project Category: System
 
@@ -49,70 +38,35 @@ Integration of PyPy for embedded devices.
 Knowledge Prerequisite: C, Python, git, some notions of programming
 theory, and embedded programming.
 
-### Project S4: port RIOT to Bluetooth Low Energy hardware
-
-Project Category: System
-
-Brief explanation: BLE (Bluetooth Low Energy) is a key element of the Internet of Things, on the wider consumer electronics side (devices like smartphone, Tablets etc.). Newer embedded hardware such as [Nordic nRF BLE](https://www.nordicsemi.com/eng/Products/Bluetooth-R-low-energy/nRF51822-Development-Kit) provides this network functionality via a cheap ARM M0 SoC. The main challenge here is its very limited memory, and the BLE spec implementation.
-
-Expected results: Port of RIOT for the Nordic nRF BLE. Two RIOT-based BLE boards exchanging messages over Bluetooth and the UDP/IP/6LoWPAN  stack already provided by RIOT.
-
-Knowledge Prerequisite: C, git, basic computer network knowledge (wireless link layer)
-
-### Project S5: Go programming port for RIOT 
-
-Project Category: System
-
-Brief explanation: 
-[Go](http://golang.org/) is programming language that targets multicore and networked machines, based on a specific type system that enables flexible and modular program construction. 
-
-Expected results: you can link a simple Go application with RIOT.
-
-Knowledge Prerequisite: C, Go, git
 
 
 ## Network
-### Project N1: DTLS implementation
+
+### Project N1: Support for Bluetooth Low Energy aka Bluetooth Smart
 
 Project Category: Network
 
-Brief explanation: Security is essential to protect the communication between IoT devices. Datagram Transport Layer Security (DTLS) [RFC 6347](http://tools.ietf.org/html/rfc6347) is the mandatory standard to provide security in this context. There are several implementation [challenges of DTLS on embedded systems](http://tools.ietf.org/html/draft-keoh-dice-dtls-profile-iot) that one needs to keep in mind.
+Brief explanation: BLE (Bluetooth Low Energy) is a key element of the Internet of Things, as capable devices are already widely deployed. As RIOT comes already with base support for boards supporting BLE (e.g. the Nordic NRF51822), RIOT does not yet support a BLE stack. The goal for this project is to implement BLE support for RIOT.
 
-Expected results: Transport Layer Security can be used over the available UDP implementation in RIOT.
+Expected results: A running BLE stack that is able to connect to a smartphone.
 
-Knowledge Prerequisite: C, git, COAP, some notions of cryptography
+Knowledge Prerequisite: C, git, prior knowledge about Bluetooth Low Energy is a plus but not required
 
-Any of these are optional but not all of them.
+
+### Project N2: Implementation of LWM2M
+
+Project Category: Network
+
+Brief explanation: LWM2M is one of the leading application layer protocols used for M2M communication between constrained devices in the IoT. The goal of this project is to add support for this protocol to RIOT. It is up to the student to start from scratch or to port an existing implementation to RIOT, including a long term continuous integration plan.
+
+Expected results: Support for LWM2M in RIOT, validated by cross-testing against at least one existing LWM2M implementation.
+
+Knowledge Prerequisite: C, git, prior knowledge about L2M2M is a plus but not required
 
 
 ## Application
-### Project A1: Python interpreter for RIOT 
 
-Project Category: Application
-
-Brief explanation: Python is used for simple object oriented programming. The goal of this project is two-fold (i) to allow easier application programming in RIOT and (ii) in a second optional phase, to provide a generic way to access sensor data through Python scripts.
-
-Expected results: implement the C API (and an interpreter) of Python to allow the standard libraries of Python and Python scripts to run on RIOT.
-
-Knowledge Prerequisite: C, Python, git, some notions of programming theory, and embedded programming.
-
-
-
-### Project A2: eLua port for RIOT 
-
-Project Category: Application
-
-Brief explanation: 
-[eLua](http://www.eluaproject.net/) is a bare-metal embedded distribution of the Lua programming language. It sports a minimal MCU specific layer on top of which embedded devices can be programmed in Lua. This project aims to create a generic port of eLua to RIOT so that eLua's extensive Lua interpreter, libraries and applications can be run on any RIOT powered device with enough ressources.
-
-Expected results: 
-eLua runs as an application on top of RIOT.
-
-Knowledge Prerequisite: C, Lua, git
-
-Any of these are optional but not all of them.
-
-### Project A3: Advanced Network Visualization and Configuration Tool 
+### Project A1: Advanced Network Visualization and Configuration Tool
 
 Project Category: Application
 
@@ -121,15 +75,3 @@ Brief explanation: [RIOT TV](https://github.com/RIOT-OS/Riot-TV) is a visualizat
 Expected results: Visualize different types of RIOT networks without changes to the operating system in flexible way
 
 Knowledge Prerequisite: C, git, radio sniffers, node.js, graph visualization
-
-
-### Project A4: POSIX compliant shell
-
-Project Category: Application
-
-Brief explanation: POSIX compliant shell are very useful for a variety of tasks, including easy porting to RIOT of scripts that were developed for Linux.
-
-Expected results: port [dash](http://git.kernel.org/cgit/utils/dash/dash.git) (or [busybox](http://www.busybox.net/)), a lightweight POSIX compliant shell, to RIOT.
-
-Knowledge Prerequisite: C, git, POSIX
-
