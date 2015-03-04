@@ -18,7 +18,7 @@
 If any, indicate a contact faculty staff who supervises you locally
 
 # Patch Requirement 
-Pick an issue in the RIOT [issue tracker](https://github.com/RIOT-OS/RIOT/issues) (we suggest to look first at issues tagged "newbie") and provide a Pull Request (PR) proposing a fix for that issue. Indicate your PR number here. 
+Pick an issue in the RIOT [issue tracker](https://github.com/RIOT-OS/RIOT/issues) (we suggest to look first at issues tagged "Newbie-Task-Candidate") and provide a Pull Request (PR) proposing a fix for that issue. Indicate your PR number here. 
 
 # Background & Education
 
