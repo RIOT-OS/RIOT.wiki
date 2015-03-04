@@ -53,15 +53,15 @@ Expected results: A running BLE stack that is able to connect to a smartphone.
 Knowledge Prerequisite: C, git, prior knowledge about Bluetooth Low Energy is a plus but not required
 
 
-### Project N2: Implementation of LWM2M
+### Project N2: Implementation of LwM2M
 
 Project Category: Network
 
-Brief explanation: LWM2M is one of the leading application layer protocols used for M2M communication between constrained devices in the IoT. The goal of this project is to add support for this protocol to RIOT. It is up to the student to start from scratch or to port an existing implementation to RIOT, including a long term continuous integration plan.
+Brief explanation: LwM2M is one of the leading application layer protocols used for M2M communication between constrained devices in the IoT. The goal of this project is to add support for this protocol to RIOT. It is up to the student to start from scratch or to port an existing implementation to RIOT, including a long term continuous integration plan.
 
-Expected results: Support for LWM2M in RIOT, validated by cross-testing against at least one existing LWM2M implementation.
+Expected results: Support for LwM2M in RIOT, validated by cross-testing against at least one existing LwM2M implementation.
 
-Knowledge Prerequisite: C, git, prior knowledge about L2M2M is a plus but not required
+Knowledge Prerequisite: C, git, prior knowledge about LwM2M is a plus but not required
 
 
 ## Application
