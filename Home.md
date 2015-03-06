@@ -3,6 +3,7 @@
 * [[Quick Start Guide]]
 * [Introduction to RIOT](https://github.com/RIOT-OS/RIOT/wiki/Introduction)
 * [[Contributing to RIOT]]
+* [Google Summer of Code 2015](https://github.com/RIOT-OS/RIOT/wiki/GSOC-2015)
 * [[Virtual RIOT network]]
 * [[Creating your first RIOT project]]
 * [Tutorial: Using and Developing with RIOT](http://www.codeproject.com/Articles/840499/RIOT-Tutorial)
