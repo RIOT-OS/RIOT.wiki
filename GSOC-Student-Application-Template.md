@@ -38,6 +38,8 @@ Highlight the reasons why you think your profile fits this project particularly 
 
 # About The Project   
   
+Come up with your own project idea, or get inspired by one of the ideas [we suggest](https://github.com/RIOT-OS/RIOT/wiki/GSOC-Idea-List).
+
 ### Project Title and Abstract 
 
 ### Approach 
