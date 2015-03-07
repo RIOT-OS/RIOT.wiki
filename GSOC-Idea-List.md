@@ -75,3 +75,14 @@ Brief explanation: [RIOT TV](https://github.com/RIOT-OS/Riot-TV) is a visualizat
 Expected results: Visualize different types of RIOT networks without changes to the operating system in flexible way
 
 Knowledge Prerequisite: C, git, radio sniffers, node.js, graph visualization
+
+
+### Project A2: Intelligently Interacting Light Switches
+
+Project Category: Application
+
+Brief explanation: Use Actor programming on RIOT with the [C++ Actor Framework CAF](http://www.actor-framework.org/) to build a distributed intelligent lightening system. With a simple hardware setup of lights (LEDs) and motion detectors across multiple rooms, create lightening along the path of a moving person. Intelligent lights communicate with neighboring lights using  predictive intelligence and CAF message passing. Furthermore, when using colored LEDs, a desktop app can be written with CAF that changes the color either manually or depending on mood or desktop contents.
+
+Expected results: A distributed light control system that mutually interacts and follows users. 
+
+Knowledge Prerequisite: C++, hardware control, predictive algorithms
