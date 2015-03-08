@@ -103,7 +103,8 @@ yaourt -S openocd-git
 # edit PKGBUILD, add "cmsis-dap hidapi-libusb" to "_features"
 ```
 
-For Ubuntu see also http://watr.li/samr21-dev-setup-ubuntu.html
+### Ubuntu
+See http://watr.li/samr21-dev-setup-ubuntu.html
 
 ## Supported Toolchains
 
