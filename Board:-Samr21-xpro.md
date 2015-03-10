@@ -122,3 +122,6 @@ Tracked in https://github.com/RIOT-OS/RIOT/issues/2228
 
 ### User Button
 When using the SW0 user button as interrupt source it appers that this is triggered when just tipping on the button and not really pressing it.
+
+### RTC
+There is a diff of one and a half minutes every hour. Tracked in https://github.com/RIOT-OS/RIOT/issues/2261
