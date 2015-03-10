@@ -78,19 +78,14 @@ The following sections describe how to implement a `ng_netdev` enabled device.
    destination address `l2_dest` (of length `l2dst_len`) to `ng_pktbuf`
 
    ``` {.c}
-   ng_pktsnip_t *hdr_snip = ng_pktbuf_add(NULL, NULL, 
-                                           sizeof(ng_netif_hdr_t) + l2src_len + 
-                                           l2dst_len, NG_NETTYPE_UNDEF);
+   ng_pktsnip_t *hdr = ng_netif_hdr_build(l2src, l2src_len,
+                                          l2dst, l2dst_len);
 
-   if (hdr_snip == NULL) {
+   if (hdr == NULL) {
         DEBUG("Packet buffer full.\n");
         return;
    }
 
-   ng_netif_hdr_t *hdr = hdr_snip->data;
-   ng_netif_hdr_init(hdr, l2src_len, l2dst_len);
-   ng_netif_hdr_set_src_addr(hdr, l2src, l2src_len);
-   ng_netif_hdr_set_src_addr(hdr, l2dst, l2dst_len);
    hdr->if_pid = thread_getpid();
    hdr->rssi = l2rssi;
    hdr->lqi = l2lqi;
@@ -116,7 +111,8 @@ The following sections describe how to implement a `ng_netdev` enabled device.
             break;
    }
 
-   pkt = ng_pktbuf_add(pkt, data + L2_HDR_LEN, data_len, demux_type);
+   pkt = ng_pktbuf_add(NULL, data + L2_HDR_LEN, data_len, demux_type);
+   pkt->next = hdr;
 
    if (pkt == NULL) {
         DEBUG("Packet buffer full.\n");
