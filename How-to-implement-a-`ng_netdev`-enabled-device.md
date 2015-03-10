@@ -5,17 +5,17 @@ The following sections describe how to implement a `ng_netdev` enabled device.
  * the implementation is pretty much always the same:
 
    ``` {.c}
-if ((dev == NULL) || (dev->driver != &ng_tapnet_driver)) {
+   if ((dev == NULL) || (dev->driver != &ng_tapnet_driver)) {
         return -ENODEV;
-}
+   }
 
-if (dev->event_cb != NULL) {
+   if (dev->event_cb != NULL) {
         return -ENOBUFS;
-}
+   }
 
-dev->event_cb = cb;
+   dev->event_cb = cb;
 
-return 0;
+   return 0;
    ```
 
 # remove event callback
@@ -23,17 +23,17 @@ return 0;
  * the implementation is pretty much always the same:
 
    ``` {.c}
-if ((dev == NULL) || (dev->driver != &ng_tapnet_driver)) {
-    return -ENODEV;
-}
+   if ((dev == NULL) || (dev->driver != &ng_tapnet_driver)) {
+        return -ENODEV;
+   }
 
-if (dev->event_cb != NULL) {
-    return -ENOBUFS;
-}
+   if (dev->event_cb != NULL) {
+        return -ENOBUFS;
+   }
 
-dev->event_cb = cb;
+   dev->event_cb = cb;
 
-return 0;
+   return 0;
    ```
 
 # events
@@ -45,22 +45,22 @@ return 0;
    - send message `msg` to `dev->mac_pid` (event handler thread) with
 
      ``` {.c}
-msg.type == NG_NETDEV_MSG_TYPE_EVENT
-msg.content.value = event_type
-msg_send(&msg, dev->mac_pid);
+     msg.type == NG_NETDEV_MSG_TYPE_EVENT
+     msg.content.value = event_type
+     msg_send(&msg, dev->mac_pid);
      ```
 
  * in thread `dev->mac_pid` (`dev` is known by event handler thread):
 
    ``` {.c}
-msg_receive(&msg);
+   msg_receive(&msg);
 
-switch (msg.type) {
-   case NG_NETDEV_MSG_TYPE_EVENT:
-       dev->driver->isr_event(dev, msg.content.value);
-       break;
-   /* ... */
-}
+   switch (msg.type) {
+        case NG_NETDEV_MSG_TYPE_EVENT:
+            dev->driver->isr_event(dev, msg.content.value);
+            break;
+        /* ... */
+   }
    ```
 
  * in `driver.isr_event(dev, event_type)`:
@@ -78,22 +78,22 @@ switch (msg.type) {
    destination address `l2_dest` (of length `l2dst_len`) to `ng_pktbuf`
 
    ``` {.c}
-ng_pktsnip_t *hdr_snip = ng_pktbuf_add(NULL, NULL, 
-                                       sizeof(ng_netif_hdr_t) + l2src_len + 
-                                       l2dst_len, NG_NETTYPE_UNDEF);
+   ng_pktsnip_t *hdr_snip = ng_pktbuf_add(NULL, NULL, 
+                                           sizeof(ng_netif_hdr_t) + l2src_len + 
+                                           l2dst_len, NG_NETTYPE_UNDEF);
 
-if (hdr_snip == NULL) {
-    DEBUG("Packet buffer full.\n");
-    return;
-}
+   if (hdr_snip == NULL) {
+        DEBUG("Packet buffer full.\n");
+        return;
+   }
 
-ng_netif_hdr_t *hdr = hdr_snip->data;
-ng_netif_hdr_init(hdr, l2src_len, l2dst_len);
-ng_netif_hdr_set_src_addr(hdr, l2src, l2src_len);
-ng_netif_hdr_set_src_addr(hdr, l2dst, l2dst_len);
-hdr->if_pid = thread_getpid();
-hdr->rssi = l2rssi;
-hdr->lqi = l2lqi;
+   ng_netif_hdr_t *hdr = hdr_snip->data;
+   ng_netif_hdr_init(hdr, l2src_len, l2dst_len);
+   ng_netif_hdr_set_src_addr(hdr, l2src, l2src_len);
+   ng_netif_hdr_set_src_addr(hdr, l2dst, l2dst_len);
+   hdr->if_pid = thread_getpid();
+   hdr->rssi = l2rssi;
+   hdr->lqi = l2lqi;
    ```
 
  * determine demultiplexing type `demux_type` (e.g. via Ethertype with Ethernet
@@ -103,37 +103,37 @@ hdr->lqi = l2lqi;
  * copy payload of received packet into packet buffer
 
    ``` {.c}
-ng_nettype_t demux_type = NG_NETTYPE_UNDEF;
+   ng_nettype_t demux_type = NG_NETTYPE_UNDEF;
 
-switch (ether_type) {
-#ifdef MODULE_NG_IPV6
-    case ETHER_TYPE_IPV6:
-        demux_type = NG_NETTYPE_IPV6;
-        break;
-#endif
+   switch (ether_type) {
+   #ifdef MODULE_NG_IPV6
+        case ETHER_TYPE_IPV6:
+            demux_type = NG_NETTYPE_IPV6;
+            break;
+   #endif
 
-    default:
-        break;
-}
+        default:
+            break;
+   }
 
-pkt = ng_pktbuf_add(pkt, data + L2_HDR_LEN, data_len, demux_type);
+   pkt = ng_pktbuf_add(pkt, data + L2_HDR_LEN, data_len, demux_type);
 
-if (pkt == NULL) {
-    DEBUG("Packet buffer full.\n");
-    ng_pktbuf_release(hdr_snip);
-    return;
-}
+   if (pkt == NULL) {
+        DEBUG("Packet buffer full.\n");
+        ng_pktbuf_release(hdr_snip);
+        return;
+   }
    ```
 
   * call callback event handler with `pkt` as argument if available:
 
     ``` {.c}
-if (dev->event_cb) {
-    dev->event_cb(NETDEV_EVENT_RX_COMPLETE, pkt);
-}
-else {
-    ng_pktbuf_release(pkt);
-}
+    if (dev->event_cb) {
+        dev->event_cb(NETDEV_EVENT_RX_COMPLETE, pkt);
+    }
+    else {
+        ng_pktbuf_release(pkt);
+    }
     ```
 
   * release packet also in other error case, no one else will clean-up your mess :wink:
@@ -156,21 +156,21 @@ else {
  * put rest of `pkt` out buffer `out_buf` (may also be SPI buffer or similar)
 
    ```C
-ng_pktsnip_t *ptr = pkt->next;
-int nwrite = L2_HDR_LEN;
+   ng_pktsnip_t *ptr = pkt->next;
+   int nwrite = L2_HDR_LEN;
 
-while (ptr) {
-    memcpy(out_buf + nwrite, ptr->data, ptr->size);
+   while (ptr) {
+        memcpy(out_buf + nwrite, ptr->data, ptr->size);
 
-    if (nwrite > OUT_BUF_SIZE) {
-        ng_pktbuf_release(pkt);
-        return -ENOBUFS;
-    }
+        if (nwrite > OUT_BUF_SIZE) {
+            ng_pktbuf_release(pkt);
+            return -ENOBUFS;
+        }
 
-    ptr = ptr->next;
-}
+        ptr = ptr->next;
+   }
 
-ng_pktbuf_release(pkt);
+   ng_pktbuf_release(pkt);
    ```
 
  * send content of out buffer
