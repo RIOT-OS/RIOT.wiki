@@ -6,11 +6,11 @@ The following sections describe how to implement a `ng_netdev` enabled device.
 
    ``` {.c}
 if ((dev == NULL) || (dev->driver != &ng_tapnet_driver)) {
-    return -ENODEV;
+        return -ENODEV;
 }
 
 if (dev->event_cb != NULL) {
-    return -ENOBUFS;
+        return -ENOBUFS;
 }
 
 dev->event_cb = cb;
