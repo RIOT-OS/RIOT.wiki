@@ -136,6 +136,7 @@ else {
 }
     ```
 
+  * release packet also in other error case, no one else will clean-up your mess :wink:
   * **FAQ**:
     - *TODO*
 
@@ -173,7 +174,9 @@ ng_pktbuf_release(pkt);
    ```
 
  * send content of out buffer
- * release packet also in other error case, no one else will clean-up your mess ;-)
+ * release packet also in other error case, no one else will clean-up your mess :wink:
+ * **FAQ**:
+   - *TODO*
 
 # get
  * *(implementation of `driver.get`)*
@@ -186,6 +189,8 @@ ng_pktbuf_release(pkt);
  * set `*value_len` to `sizeof(option_type)`
  * copy `option_value` into `value`
  * return length of parameter on success
+ * **FAQ**:
+   - *TODO*
 
 # set
  * *(implementation of `driver.get`)*
@@ -198,3 +203,5 @@ ng_pktbuf_release(pkt);
  * set `*value_len` to `sizeof(option_type)`
  * copy `option_value` into `value`
  * return length of parameter on success
+ * **FAQ**:
+   - *TODO*
