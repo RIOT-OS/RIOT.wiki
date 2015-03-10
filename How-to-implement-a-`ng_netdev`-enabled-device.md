@@ -79,7 +79,7 @@ The following sections describe how to implement a `ng_netdev` enabled device.
 
    ``` {.c}
    ng_pktsnip_t *hdr = ng_netif_hdr_build(l2src, l2src_len,
-                                          l2dst, l2dst_len);
+                                           l2dst, l2dst_len);
 
    if (hdr == NULL) {
         DEBUG("Packet buffer full.\n");
