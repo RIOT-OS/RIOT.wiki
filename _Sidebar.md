@@ -52,6 +52,7 @@
 * [[Virtual Meeting on December 03, 2014|Virtual-Meeting-on-December-03,-2014]]
 * [Virtual Meeting on January 14, 2015](http://riot.pad.spline.de/6)
 * [Virtual Meeting on January 28, 2015](http://riot.pad.spline.de/7)
+* [Virtual Meeting on March 11, 2015](http://riot.pad.spline.de/8)
 
 ## Further Information
 
