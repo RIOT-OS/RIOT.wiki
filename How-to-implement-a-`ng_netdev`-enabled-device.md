@@ -17,6 +17,8 @@ The following sections describe how to implement a `ng_netdev` enabled device.
    as an out parameter
  * set driver to the `ng_netdev_driver_t` instance of your device
  * set your configuration options to there initial default value
+   * if you have to initialize the hardware address, take it from a node-unique source like `periph/cpuid`.
+   * remember to set the u/l-bit for EUI-48 and EUI-64 to local!
  * do any initialization routine your device needs
 
 # add event callback
