@@ -4,7 +4,7 @@ The Nucleo-F091 is a board from ST's Nucleo family supporting a ARM Cortex-M0 ST
 
 ## Hardware
 
-![STM32F3discovery image](http://www.st.com/st-web-ui/static/active/en/fragment/product_related/rpn_information/board_photo/stm32f3discovery.jpg)
+![STM32F3discovery image](http://media.digikey.com/Photos/STMicro%20Photos/MFG_NUCLEO.jpg)
 
 
 ### MCU
