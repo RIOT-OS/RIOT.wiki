@@ -39,11 +39,10 @@ This page documents a brief description about building RIOT on Windows OS. There
 
     ![MINGW Tools](http://i61.tinypic.com/dnewdw.jpg)
 
-   - Add following paths to Environment Variables : C:\MinGW\bin, C:\MinGW\msys\1.0\bin
+   - Add following paths to Environment Variables : "**C:\MinGW\bin**", "**C:\MinGW\msys\1.0\bin**"
 
     ![Environment Variables](http://i62.tinypic.com/34xiyie.jpg)
 
-**3- Build environment is ready now. Build your RIOT application. **
+**3- Build environment is ready now. Build your RIOT application.**
     ![Build RIOT](http://i59.tinypic.com/256h9mr.jpg)
-
 
