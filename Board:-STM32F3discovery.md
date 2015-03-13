@@ -115,7 +115,7 @@ An 3-axis gyroscope is soldered on the board.
 ## Flashing the device
 
 
-The STM32F3discovery board includes an on-board ST-LINK V2 programmer. The easiest way to program the board is to use OpenOCD. Once you have installed OpenOCD (look [here] for installation instructions), you can flash the board simply by typing
+The STM32F3discovery board includes an on-board ST-LINK V2 programmer. The easiest way to program the board is to use OpenOCD. Once you have installed OpenOCD (look [here](https://github.com/RIOT-OS/RIOT/wiki/OpenOCD) for installation instructions), you can flash the board simply by typing
 
 ```
 make flash
