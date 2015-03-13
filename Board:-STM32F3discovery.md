@@ -114,45 +114,16 @@ An 3-axis gyroscope is soldered on the board.
 
 ## Flashing the device
 
-The STM32F3discovery board includes an on-board ST-LINK V2 programmer. To program the board you just need to connect a micro-USB cable to the USB port that is centered on the top of the board. You can then either write software into the mircrocontrollers flash memory using one of the supported IDE's (e.g. Atollic Studio) or by using the free commandline tool 'st-flash'.
 
-### Installing the 'stlink' tool under Linux/OSX
+The STM32F3discovery board includes an on-board ST-LINK V2 programmer. The easiest way to program the board is to use OpenOCD. Once you have installed OpenOCD (look [here] for installation instructions), you can flash the board simply by typing
 
-1. First of all you have to download the st-flash tool from [texane's github repository](https://github.com/texane/stlink):
-
-``` # git clone https://github.com/texane/stlink.git stlink```
-
-2. Change into the new directory:
-
-``` # cd stlink ```
-
-3. Build the st-flash tool
-
-``` 
-# ./autogen
-# ./configure 
-# make
 ```
-
-For this step you have to have a working build-environment installed, for debian/ubuntu you can do this by installing the `build-essential` package.
-
-4. Add the `st-flash` and `st-util` tools to your bin-path
-
-### Flashing a new firmware to the device
-
-1. Connect your discovery board to your pc
-
-2. After you have successfully compiled RIOT and your application, just type
-
-``` # make flash```
-
-This will run the `st-flash` utility and upload your compiled project to your discovery board.
-
-### Flashing the board manually
-
-You can alternatively flash your discovery board manually by using the `st-flash` utility directly:
-
-``` $ st-flash [PRJDIR]/bin/stm32f3discovery/[PRJNAME].hex 0x08000000```
+make flash
+```
+and debug via GDB by simply typing
+```
+make debug
+```
 
 
 ## Supported Toolchains
