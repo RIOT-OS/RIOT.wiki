@@ -19,6 +19,7 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 * [Comparing build sizes](https://github.com/RIOT-OS/RIOT/pull/1033)
 * [[Testing RIOT]]
 * [[Using CPP on RIOT]]
+* [[Build RIOT on Windows OS]]
 * [[Using the Eclipse IDE for C and CPP|Using the Eclipse IDE for C and CPP Developers, Howto]]
 * [[External Libraries]]
 * [[Debugging]]
