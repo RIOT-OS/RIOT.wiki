@@ -34,3 +34,19 @@ which should run the *st-flash* tool. However, this did not work at my setup so 
 `sudo st-flash write bin/stm32f4discovery/hello-world.hex 0x8000000`
 
 (For other boards you type the respective board name). The *.hex* file should be written to the devices program-storage with start address `0x8000000`
+
+
+## Debugging a program
+After you have compiled a program, you can start the *st-util* tool from the projects repository with:
+
+`sudo st-util`
+
+This should automatically connect to your device and start a GDB-Server listening at port `:4242`. In another terminal you start the GDB with:
+
+`arm-none-eabi-gdb -tui *your_project*/bin/stm32f4discovery/hello-wolrd.elf`
+
+The declaration of the *.elf* file is important because otherwise there wouldn't be meta-information like code line numbers. The option *-tui (Text User Interface)* runs a terminal interface which shows the source file, assembly output, program registers etc. and makes it more comfortable to debug. The last step to debug your program is to connect the GDB to the GDB-server (which runs in the other terminal and waits for connection). After the GDB started just type:
+
+`target extended-remote :4242`
+
+Congratulations! You should now be able to debug your program using the [GDB-commands](http://www.yolinux.com/TUTORIALS/GDB-Commands.html).
