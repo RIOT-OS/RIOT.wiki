@@ -20,7 +20,7 @@ It's safer to add the directory at the beginning of the PATH variable so the ope
 
 Note that each time you open a new terminal-window you have to adapt the PATH variable again. If you do not want to do this, you can put this command in a file called ``.bashrc`` located in your home directory. Note that you will have to edit this entry when you want to use a different compiler (for example for another board).
 
-Furthermore you need the *stlink*-tool to use the onboard programmer via USB connection from your computer. Check this [wiki-entry](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-STM32F3discovery) for installation details. Don't forget to add the *st-flash* and the *st-util* tools to your bin path. This is simply done by copying these files from the directoy where you downloaded *stlink* to your *bin* path in the root directory.
+The STM32Fxdiscovery boards include an on-board ST-LINK V2 programmer. The easiest way to program the board is to use OpenOCD. Please refere to [this](https://github.com/RIOT-OS/RIOT/wiki/OpenOCD) page for installation instructions.
 
 To monitor if your example program works, it is comfortable to use a UART to USB Converter so you can control output on a terminal window.
 
