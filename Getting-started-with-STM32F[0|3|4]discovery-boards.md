@@ -38,29 +38,7 @@ Next, switch to RIOT's *examples* directory and choose *hello-world*. Note that 
 
 ## Flashing files
 
-The STM32FXdiscovery board includes an on-board ST-LINK V2 programmer. To program the board you just need to connect a micro-USB cable to the USB port that is centered on the top of the board. You can then either write software into the mircrocontrollers flash memory using one of the supported IDE's (e.g. Atollic Studio) or by using the free commandline tool 'st-flash'.
-
-### Installing the 'stlink' tool under Linux/OSX
-
-1. First of all you have to download the st-flash tool from [texane's github repository](https://github.com/texane/stlink):
-
-``` # git clone https://github.com/texane/stlink.git stlink```
-
-2. Change into the new directory:
-
-``` # cd stlink ```
-
-3. Build the st-flash tool
-
-``` 
-# ./autogen
-# ./configure 
-# make
-```
-
-For this step you have to have a working build-environment installed, for debian/ubuntu you can do this by installing the `build-essential` package.
-
-4. Add the `st-flash` and `st-util` tools to your bin-path
+In general there are different ways to write software into the mircrocontrollers flash memory, for example by using the OpenOCD or ST-LINK tool. We recommend to use OpenOCD! If you need to use the ST-LINK tool for some reasons, go to [this](https://github.com/RIOT-OS/RIOT/wiki/ST-LINK-tool) guide to learn how to install and use it.
 
 ### Flashing a new firmware to the device
 
@@ -68,11 +46,7 @@ Now you have to connect the device to your computer via USB-microUSB to write yo
 
 `make flash`
 
-which should run the *st-flash* tool. However, this did not work at my setup so I flashed the board manually using the *st-flash* tool:
-
-`sudo st-flash write bin/stm32f4discovery/hello-world.hex 0x8000000`
-
-(For other boards you type the respective board name). The *.hex* file should be written to the devices program-storage with start address `0x8000000`
+This will automatically load the cpu-specific OpenOCD configuration file.
 
 ## Running program
 
