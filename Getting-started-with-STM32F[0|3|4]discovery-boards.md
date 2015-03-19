@@ -32,7 +32,7 @@ When the preparation is done, you should be able to use the right toolchain for 
 
 Next, switch to RIOT's *examples* directory and choose *hello-world*. Note that you have to change the `PROJECT` or in newer versions the `APPLICATION` variable in the *Makefile* to your own project name if you copy-paste the *hello-world* example to generate your own example project. The project can be compiled for the board by typing:
 
-`make BOARD=stm32f4discovery`
+`BOARD=stm32f4discovery make`
 
 (For other boards you type the respective board name). Now the files should have been successfully compiled in the *bin* folder. A new subfolder carrying the name of your board should have been created there.
 
@@ -44,9 +44,9 @@ In general there are different ways to write software into the mircrocontrollers
 
 Now you have to connect the device to your computer via USB-microUSB to write your program on it. Use the CN1 connector on the STM32F4discovery board for this. Normally, the device shoud be flashed automatically by typing:
 
-`make flash`
+`BOARD=stm32f4discovery make flash`
 
-This will automatically load the cpu-specific OpenOCD configuration file.
+(For other boards you type the respective board name). This will automatically load the cpu-specific OpenOCD configuration file.
 
 ## Running program
 
@@ -83,16 +83,10 @@ To check some debugging functions it could be helpful to generate your own examp
 	}
 ```
 
-Now that all above steps are done, you can start the *st-util* tool with:
+Now that all above steps are done, you can start start debugging your program with:
 
-`sudo st-util`
+`BOARD=stm32f4discovery make debug`
 
-This should automatically connect to your device and start a GDB-Server listening at port `:4242`. In another terminal you start the GDB with:
-
-`arm-none-eabi-gdb -tui *your_project*/bin/stm32f4discovery/hello-wolrd.elf`
-
-The declaration of the *.elf* file is important because otherwise there wouldn't be meta-information like code line numbers. The option *-tui (Text User Interface)* runs a terminal interface which shows the source file, assembly output, program registers etc. and makes it more comfortable to debug. The last step to debug your program is to connect the GDB to the GDB-server (which runs in the other terminal and waits for connection). After the GDB started just type:
-
-`target extended-remote :4242`
+(For other boards you type the respective board name). 
 
 Congratulations! You should now be able to debug your program using the [GDB-commands](http://www.yolinux.com/TUTORIALS/GDB-Commands.html).
