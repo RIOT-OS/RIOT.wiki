@@ -89,7 +89,7 @@ Now that all above steps are done, you can start start debugging your program wi
 
 (For other boards you type the respective board name). If you like to enable the "Text User interface" option provided by gdb just type:
 
-`TUI=1 BOARD=stm32f4discovery make debug`his shows 
+`TUI=1 BOARD=stm32f4discovery make debug`
 
 This runs a terminal interface which shows the source file, assembly output, program registers etc. and makes it more comfortable to debug.
 
