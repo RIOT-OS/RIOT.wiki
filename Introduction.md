@@ -207,7 +207,7 @@ several ways, such as synchronous or asynchronous, blocking or non-blocking,
 with or without a message queue. In the default case, a thread does not have a
 message queue. Hence, messages sent in a non-blocking manner are lost, when the
 target thread is not in receive mode. A thread may set up a message queue using
-the [corresponding function](http://riot-os.org/api/group__kernel__msg.html),
+the [corresponding function](http://riot-os.org/api/group__core__msg.html),
 but has to provide the memory for this queue itself.
 
 
