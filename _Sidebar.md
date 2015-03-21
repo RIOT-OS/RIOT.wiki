@@ -23,7 +23,6 @@
  * [[Board: STM32F0discovery]]
  * [[Board: STM32F3discovery]]
  * [[Board: STM32F4discovery]]
- * [[Board: ST nucleo l1]]
  * [[Board: UDOO]]
  * [[Board: yunjia-nrf51822]]
 * [[Family: ATmega]]
