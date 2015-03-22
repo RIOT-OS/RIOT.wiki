@@ -1,9 +1,9 @@
 ## Overview
 
-The Airfy Beacon is module utilizing Nordics NRF51822QFAA SoC.
+The Airfy Beacon is utilizing a Nordics NRF51822QFAA SoC.
 The SoC features 16Kb of RAM, 256Kb of flash ROM and comes on top of the usual micro-controller peripherals with a 2.4GHz radio that supports both Nordics proprietary ShockBurst as well as Bluetooth Low Energy (BLE).
 
-The board is available via [Indigogo](https://www.indiegogo.com/projects/airfy-beacon-make-your-smart-home-even-smarter).
+The board was available via [Indiegogo](https://www.indiegogo.com/projects/airfy-beacon-make-your-smart-home-even-smarter).
 
 ## Hardware
 
@@ -27,9 +27,9 @@ The board is available via [Indigogo](https://www.indiegogo.com/projects/airfy-b
 
 
 ##  Flashing and Debugging
-The Airfy Beacon comes without any on-board programming and flashing capabilities. It supports however to be programmed using of-the-shelf programmers as Segger's JLink or STM's STLink.
+The Airfy Beacon comes without any on-board programming and flashing capabilities. It supports however to be programmed using off-the-shelf programmers such as Segger's JLink or STM's STLink.
 
-A very simple and affordable way to program and debug this module is to the integrated ST-Link/V2 programmer of any STM32Fx-discovery board. The needed steps are described in the following sections. If you want to use a stand-alone ST-Link adapter, you just simply have to alter the wiring to fit for your programmer, the software part is identical.
+A very simple and affordable way to program and debug this module is to use the integrated ST-Link/V2 programmer of any STM32Fx-discovery board. The needed steps are described in the following sections. If you want to use a standalone ST-Link adapter, you just simply have to alter the wiring to fit for your programmer, the software part is identical.
 
 ### Hardware
 First of all make sure the your ST-Link device is detected and can be accessed properly. In Linux you might have to adept your `udev` rules accordingly:
@@ -56,7 +56,7 @@ now replug the usb cable and flash.
 
 Have a look at the 'Setting up udev rules' section in this [README file](https://github.com/texane/stlink/blob/master/README) if you need help.
 
-Second you need to enable the stand-alone ST-Link mode of the discovery board by removing the two `CN2` jumpers, found somewhere in the upper left part of the board. This disconnects the ST-Link programmer from the micro-controller part of the port and enables direct access through the pin-header `CN3`, also labled `SWD`.
+Second you need to enable the standalone ST-Link mode of the discovery board by removing the two `CN2` jumpers, found somewhere in the upper left part of the board. This disconnects the ST-Link programmer from the micro-controller part of the port and enables direct access through the pin-header `CN3`, also labled `SWD`.
 
 This module supports the Serial Wire Debug (SWD) interface. To access the device the following four lines need to be connected with the STM32x-discovery board:
 ```
@@ -189,7 +189,7 @@ The default Baud rate is `115 200`.
 
 ### Unlocking the flash memory
 
-If you holding a new device in your hands, there is a high change that your device's flash memory is locket and RIOT's `make flash` command will fail, saying something about erasing the flash was not possible.
+If you're holding a new device in your hands, there is a high change that your device's flash memory is locked and RIOT's `make flash` command will fail, saying something like erasing the flash was not possible.
 
 A solution for this is to reset the chips code memory and user information registers. Just follow these steps:
 
