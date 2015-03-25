@@ -30,11 +30,11 @@
 |		| RNG		| no		| no HW module |
 | 		| Timer		| full		||
 | Radio Chip	| AT86RF231	| partly		| will be remodelled soon |
-| Accelerometer	| L3G4200D	| no		| planned |
-| Magnetometer	| L3G4200D	| no		| planned |
-| Gyroscope	| LSM303DLHC	| no		| planned |
-| Pressure Sensor	| LPS331AP	| no		| planned |
-| Light Sensor	| ISL29020	| no		| planned |
+| Accelerometer	| L3G4200D	| yes		| planned |
+| Magnetometer	| L3G4200D	| yes		| planned |
+| Gyroscope	| LSM303DLHC	| yes		| planned |
+| Pressure Sensor	| LPS331AP	| yes		| planned |
+| Light Sensor	| ISL29020	| yes		| planned |
 
 ##### Note on at86rf231 radio driver
 
