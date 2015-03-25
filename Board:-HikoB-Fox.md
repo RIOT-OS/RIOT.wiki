@@ -4,10 +4,6 @@
 |-------|-----------------------------------|
 | | a IEEE802.15.4-compliant radio at 2.4 GHz |
 
-## Layout
-
-![IoT-LAB_M3 Layout](https://devgrenoble.senslab.info/wp-content/uploads/2013/10/m3opennode.png)
-
 ## Implementation Status
 
 | Device	| ID		| Supported	| Comments	|
