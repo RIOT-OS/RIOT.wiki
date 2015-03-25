@@ -12,10 +12,10 @@
 | Low-level driver | GPIO	| yes		||
 |		| PWM		| no		||
 |		| UART		| full		||
-|		| I2C		| no		||
+|		| I2C		| yes		||
 |		| SPI		| yes		| one SPI device for now	|
 |		| USB		| no		||
-|		| RTT		| no		| in progress |
+|		| RTT		| yes		| in progress |
 |		| RNG		| no		| no HW module |
 | 		| Timer		| full		||
 | Radio Chip	| AT86RF231	| partly		| will be remodelled soon |
