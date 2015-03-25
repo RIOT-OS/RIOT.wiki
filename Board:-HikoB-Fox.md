@@ -2,6 +2,7 @@
 
 | MCU	| [ST2M32F103REY](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1031/LN1565/PF164485) – 32-bits, 64kB RAM |
 |-------|-----------------------------------|
+| radio chipset	 | [AT86RF231](http://www.atmel.com/images/doc8111.pdf) |
 | | a IEEE802.15.4-compliant radio at 2.4 GHz |
 
 ## Implementation Status
