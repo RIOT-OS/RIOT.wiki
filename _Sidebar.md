@@ -54,6 +54,7 @@
 * [[Virtual Meeting on December 03, 2014|Virtual-Meeting-on-December-03,-2014]]
 * [Virtual Meeting on January 14, 2015](http://riot.pad.spline.de/6)
 * [Virtual Meeting on January 28, 2015](http://riot.pad.spline.de/7)
+* [Network Stack Task Force Meeting on February 5-6, 2015](https://github.com/RIOT-OS/RIOT/wiki/minutes-network-task-force-feb-2015)
 * [Virtual Meeting on March 11, 2015](http://riot.pad.spline.de/8)
 
 ## Further Information
