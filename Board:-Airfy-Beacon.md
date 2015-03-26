@@ -26,6 +26,22 @@ The board was available via [Indiegogo](https://www.indiegogo.com/projects/airfy
 | Reference Manual | [Reference Manual](http://www.100y.com.tw/pdf_file/39-Nordic-NRF51822.pdf) |
 
 
+## Unlocking the flash memory
+
+If you're holding a new device in your hands, there is a high change that your device's flash memory is locked and RIOT's `make flash` command will fail, saying something like erasing the flash was not possible.
+
+A solution for this is to reset the chips code memory and user information registers. Just follow these steps:
+
+1. Follow the steps described above for manually flashing the device: 
+
+   1. start openocd using the correct config file
+   2. connect to openocd using telnet
+
+2. type `halt` to stop the device
+3. type `nrf51 mass_erase` to reset the code memory
+4. all done, `make flash` should now work as expected.
+
+
 ##  Flashing and Debugging
 The Airfy Beacon comes without any on-board programming and flashing capabilities. It supports however to be programmed using off-the-shelf programmers such as Segger's JLink or STM's STLink.
 
@@ -185,20 +201,3 @@ The UART pins are configured in `boards/airfy-beacon/include/periph_conf.h`.
 The default values are PIN 17 and 18.
 
 The default Baud rate is `115 200`.
-
-
-### Unlocking the flash memory
-
-If you're holding a new device in your hands, there is a high change that your device's flash memory is locked and RIOT's `make flash` command will fail, saying something like erasing the flash was not possible.
-
-A solution for this is to reset the chips code memory and user information registers. Just follow these steps:
-
-1. Follow the steps described above for manually flashing the device: 
-
-   1. start openocd using the correct config file
-   2. connect to openocd using telnet
-
-2. type `halt` to stop the device
-3. type `nrf51 mass_erase` to reset the code memory
-4. all done, `make flash` should now work as expected.
-
