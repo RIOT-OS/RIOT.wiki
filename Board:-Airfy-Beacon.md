@@ -34,8 +34,8 @@ A solution for this is to reset the chips code memory and user information regis
 
 1. Follow the steps described above for manually flashing the device: 
 
-   1. start openocd using the correct config file
-   2. connect to openocd using telnet
+   1. start openocd using the correct config file `openocd -f boards/airfy-beacon/dist/openocd.cfg`
+   2. connect to openocd using telnet `telnet localhost 4444`
 
 2. type `halt` to stop the device
 3. type `nrf51 mass_erase` to reset the code memory
