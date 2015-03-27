@@ -27,6 +27,8 @@ The following sections describe how to implement a `ng_netdev` enabled device.
  * the implementation is pretty much always the same:
 
    ``` {.c}
+static int _add_cb(ng_netdev_t *dev, ng_netdev_event_cb_t cb)
+{
    if ((dev == NULL) || (dev->driver != &ng_tapnet_driver)) {
         return -ENODEV;
    }
@@ -38,6 +40,7 @@ The following sections describe how to implement a `ng_netdev` enabled device.
    dev->event_cb = cb;
 
    return 0;
+}
    ```
 
 # remove event callback
@@ -45,6 +48,8 @@ The following sections describe how to implement a `ng_netdev` enabled device.
  * the implementation is pretty much always the same:
 
    ``` {.c}
+static int _add_cb(ng_netdev_t *dev, ng_netdev_event_cb_t cb)
+{
    if ((dev == NULL) || (dev->driver != &ng_tapnet_driver)) {
         return -ENODEV;
    }
@@ -56,6 +61,7 @@ The following sections describe how to implement a `ng_netdev` enabled device.
    dev->event_cb = cb;
 
    return 0;
+}
    ```
 
 # events
