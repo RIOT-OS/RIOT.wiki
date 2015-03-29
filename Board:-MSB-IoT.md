@@ -29,24 +29,36 @@ Please refer to [this document](https://docs.google.com/spreadsheets/d/1RLn1j5h7
 
 ### User Interface
 
-3 Buttons:
+**3 Buttons:**
 
 | NAME	| User Button T1 	| User Button T2 	| T RESET|
 |:----- |:----- |:--------- |:------|
 | Pin 	| PB13 | PA0	| NRST|
+The user buttons are mapped to GPIO_0 (Button T2) and GPIO_8 (Button T1) in the board's default configuration file for RIOT. To configure and use the buttons, you can use the provided interface functions from RIOT's [GPIO](https://github.com/RIOT-OS/RIOT/blob/master/drivers/include/periph/gpio.h) low-level driver interface.
 
-3 user controllable LEDs:
+Pushing the reset button will always reset the board and restart your application.
+
+**3 user controllable LEDs:**
 
 | NAME	| LED_RED	| LED_YELLOW	| LED_GREEN	| 
 | -----	| -----	| -----	| -----	| -----	| -----	| -----	| -----	| -----	|
 | Color	| red	| yellow | green |
 | Pin	| PB8	| PB14	| PB15	|
+The LEDs can be controlled inside your RIOT application by using the LED macros provided [here](https://github.com/RIOT-OS/RIOT/blob/master/boards/msbiot/include/board.h).
 
 There is also a yellow charge LED on the board indicating the charging process of the battery.
 
-### Sub-1GHz RF Transceiver 
+**1 Beeper:**
 
-The board has a Sub-1GHz RF Transceiver.
+| NAME | Beeper |
+|:----- |:----- |
+| Pin 	| PB09 |
+The board's beeper allows for acoustic feedback. It needs a PWM signal between 1-5 kHz and is mapped to GPIO_5 and PWM_0 in RIOT. To configure and use the beeper inside your application, you can use the provided interface functions from RIOT's [GPIO](https://github.com/RIOT-OS/RIOT/blob/master/drivers/include/periph/gpio.h) and [PWM](https://github.com/RIOT-OS/RIOT/blob/master/drivers/include/periph/pwm.h) low-level driver interfaces.
+
+
+### CC1101 Sub-1GHz RF Transceiver 
+
+The board has an integrated CC1101 Sub-1GHz RF Transceiver which is connected to the MCU using the SPI. The transceiver allows for energy-efficient local communication in the frequency band below 1 GHz. The CC1101 is configured as the `defaulttransceiver` for the MSB-IoT in RIOT (see [here](https://github.com/RIOT-OS/RIOT/blob/master/boards/msbiot/Makefile.include)) and the necessary driver files are automatically included for applications that use the `defaulttransceiver` module.
 
 | Product	| CC1101		|
 |:------------- |:--------------------- |
@@ -55,20 +67,65 @@ The board has a Sub-1GHz RF Transceiver.
 | Datasheet	| [Datasheet](http://www.ti.com/lit/ds/symlink/cc1101.pdf)		|
 | Errata Sheet  | [Errata Sheet](http://www.ti.com/lit/er/swrz020d/swrz020d.pdf) |
 | Other Technical Documents | [TI Webpage](http://www.ti.com/product/CC1101/technicaldocuments) |
-| RIOT Device	| SPI_0			|
-| MCU Device	| SPI1   		|
+| Driver | [Implementation](https://github.com/RIOT-OS/RIOT/tree/master/drivers/cc110x) and [Interface](https://github.com/RIOT-OS/RIOT/tree/master/drivers/include/cc110x) |
+| SPI Device	| SPI1 (Mapped to SPI_0 in RIOT)|
 | SCL		| PA5	|
 | MISO		| PA6	|
 | MOSI		| PA7		|
-| CS		| PB12		|
-| GDO0		| PC4		|
-| GDO2		| PC5		|
+| CS		| PB12 (Mapped to GPIO_7 in RIOT)|
+| GDO0		| PC4 (Mapped to GPIO_11 in RIOT)|
+| GDO2		| PC5 (Mapped to GPIO_12 in RIOT)|
+
+
+### CC3000 802.11b/g Wi-Fi Module
+In addition to the CC1101, the MSB-IoT also features a CC3000 Wi-Fi Module. The CC3000 is a self-contained wireless network module with a full embedded IPv4 TCP/IP stack that for example allows to use the MSB-IoT as a gateway node to the internet. Please note that the CC3000 only supports operation in infrastructure mode and therefore always needs to be connected to an access point to be used for communication.
+
+The CC3000's driver implementation for RIOT includes the full driver provided by Texas Instruments. The API documentation from TI can be found [here](http://software-dl.ti.com/ecs/simplelink/cc3000/public/doxygen_API/v1.14/html/index.html). To use the CC3000 in RIOT, just add `USEMODULE += cc3000` to your application's Makefile.
+
+The driver for the CC3000 is not yet merged into RIOT's master branch. Please see pull request [#2603](https://github.com/RIOT-OS/RIOT/pull/2603) for progress on the inclusion.
+
+| Product	| CC3000		|
+|:------------- |:--------------------- |
+| Type		| 802.11b/g Wi-Fi Module |
+| Vendor	| Texas Instruments	|
+| Datasheet	| [Datasheet](http://www.ti.com/lit/ds/symlink/cc3000.pdf)		|
+| Errata Sheet  | [Errata Sheet](http://www.ti.com/lit/er/swrz044b/swrz044b.pdf) |
+| Other Technical Documents | [TI Webpage](http://www.ti.com/product/CC3000/technicaldocuments) |
+| TI Wiki | [Wiki](http://processors.wiki.ti.com/index.php/CC3000) |
+| Driver | [Pull Request](https://github.com/RIOT-OS/RIOT/pull/2603) |
+| SPI Device	| SPI2 (Mapped to SPI_1 in RIOT)|
+| SCL		| PB10	|
+| MISO		| PC2	|
+| MOSI		| PC3	|
+| CS		| PC1 (Mapped to GPIO_10 in RIOT)|
+| WLAN_ENABLE	| PC13 (Mapped to GPIO_14 in RIOT)|
+| IRQ Line	| PA10 (Mapped to GPIO_3 in RIOT)|
+
+### MPU-9150 Nine-Axis MotionTracking Device
+| Product	| MPU-9150		|
+|:------------- |:--------------------- |
+| Type		| Nine-Axis MotionTracking Device (Gyro, Accel and Compass) |
+| Vendor	| Invensense	|
+| Product Specification | [Product Specification](http://www.invensense.com/mems/gyro/documents/PS-MPU-9150A-00v4_3.pdf) |
+| Register Map | [Register Map](http://www.invensense.com/mems/gyro/documents/RM-MPU-9150A-00v4_2.pdf) |
+| Driver | [Implementation](https://github.com/RIOT-OS/RIOT/tree/master/drivers/mpu9150) and [Interface](https://github.com/RIOT-OS/RIOT/blob/master/drivers/include/mpu9150.h) |
+| I²C Device	| I2C1 (Mapped to I2C_0 in RIOT)|
+| SCL		| PA5	|
+| SDA		| PA6	|
+| IRQ Line | PB11 (Mapped to GPIO_6 in RIOT) |
+
+### Other components
+For the following components of the MSB-IoT, there is currently no support in RIOT:
+* [TCA6416 16-Bit I/O Expander](http://www.ti.com/product/tca6416)
+* Micro-SD-Card Interface
 
 ## Supported Toolchains
 
-For using the MSB-IoT we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain.
+We strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain for the MSB-IoT. Support for other toolchains was not tested!
 
-## Using UART
-Step 1: Connect your usb tty to RX<=>PA02, TX<=>PA03 and GND<=>GND
+## Using the UART for STDIO
+The MCU's USART2 is set as the default input/output for the MSB-IoT inside RIOT (mapped to UART_0). It is initialized and configured automatically for every RIOT application and can be used for communication with your computer. The easiest way is to use an USB to TTL adapter:
+
+Step 1: Connect your adapter and the boards pin strip with RX<=>PA02, TX<=>PA03 and GND<=>GND 
 
 Step 2: Done. The MCUs USART2 is used as STDIO.
