@@ -85,11 +85,11 @@ ls -l /dev/hidraw*`
  * Build RIOT for the phyWAVE (pba-d-01) board <br>
 Navigate to the appropriate application inside the RIOT folder structure you want to build. Build, debug or flash with:
 <pre>
-BOARD=pba-d-01 make
-BOARD=pba-d-01 make flash
-BOARD=pba-d-01 make debug
-BOARD=pba-d-01 make reset
-BOARD=pba-d-01 make term (to start the terminal connection to the board)
+BOARD=pba-d-01-kw2x make
+BOARD=pba-d-01-kw2x make flash
+BOARD=pba-d-01-kw2x make debug
+BOARD=pba-d-01-kw2x make reset
+BOARD=pba-d-01-kw2x make term (to start the terminal connection to the board)
 </pre>
 
 ### Important hints
