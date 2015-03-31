@@ -57,13 +57,13 @@ In order to program (flash) and debug the node you need [OpenOCD](http://openocd
 
 ### Setup the Environment
 The debugging setting consists of openocd and GDB. Additionally one can use CGDB frontend for GDB.<br> 
-* Various libraries:
+* Various libraries:<br>
 Command for installing them in Ubuntu 14.04:<br>
-`sudo apt-get install libudev-dev libusb-1.0-0-dev libfox-1.6-dev autotools-dev autoconf  automake libtool gdb-arm-none-eabi gcc-arm-none-eabi cgdb libhidapi-hidraw0 libusb-dev libhidapi-dev libhidapi-hidraw0-dbg`
+`sudo apt-get install libudev-dev libusb-1.0-0-dev libfox-1.6-dev autotools-dev autoconf  automake libtool gdb-arm-none-eabi gcc-arm-none-eabi cgdb libhidapi-hidraw0 libusb-dev libhidapi-dev libhidapi-hidraw0-dbg`<br>
 Command for installing them in Fedora 21 /CentOS 7:<br>
-`sudo yum install libudev-devel libusb-devel fox autoconf automake libtool cgdb hidapi-devel libftdi-devel systemd-devel arm-none-eabi-gdb arm-none-eabi-gcc`
+`sudo yum install libudev-devel libusb-devel fox autoconf automake libtool cgdb hidapi-devel libftdi-devel systemd-devel arm-none-eabi-gdb arm-none-eabi-gcc`<br>
 For building openOCD it is possible that you need also (Fedora 21 / CentOS 7):<br>
-`sudo yum install mpfr-devel flex gmp-devel libmpc-devel texinfo bison ncurses-libs ncurses-devel expat expat-devel make gcc gcc-c++ `
+`sudo yum install mpfr-devel flex gmp-devel libmpc-devel texinfo bison ncurses-libs ncurses-devel expat expat-devel make gcc gcc-c++ `<br>
 Install openocd with the following steps (it is possible that you must use 'sudo', it depends on your rights for the installed Development-Tools):
 <pre>
 clone git://git.code.sf.net/p/openocd/code
