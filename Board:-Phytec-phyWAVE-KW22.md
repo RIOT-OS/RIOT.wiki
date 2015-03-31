@@ -63,7 +63,7 @@ Command for installing them in Ubuntu 14.04:<br>
 Command for installing them in Fedora 21 /CentOS 7:<br>
 `sudo yum install libudev-devel libusb-devel fox autoconf automake libtool cgdb hidapi-devel libftdi-devel systemd-devel arm-none-eabi-gdb arm-none-eabi-gcc`<br>
 For building openOCD it is possible that you need also (Fedora 21 / CentOS 7):<br>
-`sudo yum install mpfr-devel flex gmp-devel libmpc-devel texinfo bison ncurses-libs ncurses-devel expat expat-devel make gcc gcc-c++ `</br>
+`sudo yum install mpfr-devel flex gmp-devel libmpc-devel texinfo bison ncurses-libs ncurses-devel expat expat-devel make gcc gcc-c++ `<br>
 Install openocd with the following steps (it is possible that you must use 'sudo', it depends on your rights for the installed Development-Tools):
 <pre>
 clone git://git.code.sf.net/p/openocd/code
