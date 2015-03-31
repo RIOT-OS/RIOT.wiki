@@ -56,7 +56,7 @@ Working:
 In order to program (flash) and debug the node you need [OpenOCD](http://openocd.sourceforge.net/) and an ARM version of gdb (`arm-none-eabi-gdb`), which provided by most toolchains. Most Linux distributions provide also a package for OpenOCD. The required configuration files are provided by RIOT. Since version 0.9 of OpenOCD the target microcontroller MKW22D512 is supported. The following section describes how to install OpenOCD and set up a gdb-debugging session.
 
 ### Setup the Environment
-The debugging setting consists of openocd and GDB. Additionally one can use CGDB frontend for GDB.<br> 
+The debugging setting consists of openocd and GDB. Additionally one can use CGDB frontend for GDB or you can use Nemiver for a more fancy looking.<br> 
 * Various libraries:<br>
 Command for installing them in Ubuntu 14.04:<br>
 `sudo apt-get install libudev-dev libusb-1.0-0-dev libfox-1.6-dev autotools-dev autoconf  automake libtool gdb-arm-none-eabi gcc-arm-none-eabi cgdb libhidapi-hidraw0 libusb-dev libhidapi-dev libhidapi-hidraw0-dbg`<br>
