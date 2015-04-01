@@ -100,6 +100,18 @@ sudo usermod -aG plugdev YOURUSERNAME
 sudo usermod -aG dialout YOURUSERNAME
 sudo reboot
 </pre>
+If you want to use the fancy Nemiver for Debugging you have to edit the following Files in the shown way:
+<pre>
+.../boards/pba-d-01-kw2x/dist/gdb.conf :<br>
+target extended-remote:3333
+.../boards/pba-d-01-kw2x/dist/debug.sh :<br>
+if [ "$retval" == "$unlocked_fcfield" ]; then
+echo -e "Flash configuration tested...${green} [OK]${NC}"
+#arm-none-eabi-gdb -tui --command=${1} ${2}
+#cgdb -d arm-none-eabi-gdb --command=${1} ${2}
+arm-none-eabi-gdb --batch  --command=${1} ${2}
+nemiver --remote=localhost:3333 --gdb-binary="$(which arm-none-eabi-gdb)" ${2}
+</pre>
 
 ### Important hints
 
