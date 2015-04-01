@@ -42,8 +42,8 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Martine Lenders ([[https://github.com/authmillenon]])
 
 #### CCNlite
-* Christian Mehlis ([[https://github.com/mehlis]])
-* Aljoscha Pinz ([[https://github.com/pinzaa]])
+* Oleg Hahm ([[https://github.com/OlegHahm]])
+* Kaspar Schleiser ([[https://github.com/kaspar030]])
 
 #### OpenWSN
 * Thomas Eichinger ([[https://github.com/thomaseichinger]])
@@ -70,7 +70,6 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 ### Other Libraries
 * Philipp Rosenkranz ([[https://github.com/phiros]])
-* Christian Mehlis ([[https://github.com/mehlis]])
 
 ### Build system
 * Ludwig Ortmann ([[https://github.com/ludwigortmann]])
