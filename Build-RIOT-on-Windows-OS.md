@@ -7,7 +7,8 @@ This page documents a brief description about building RIOT on Windows OS. There
      ![ARM GCC Path](http://i60.tinypic.com/2l9kvhz.jpg)
 
    - Select "Add path to environment variable"
-
+   
+   ![Add to Environment Paths](http://i61.tinypic.com/xqfh9t.jpg)
 
 **2- Installing MinGW and MSYS**
    - Download MINGW from [here](https://sourceforge.net/projects/mingw/files/latest/download) and start installation. Please select short paths without spaces for MinGW directory: e.g. c:\MinGW
