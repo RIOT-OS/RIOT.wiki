@@ -6,7 +6,7 @@ The following sections describe how to implement a `ng_netdev` enabled device.
  * An extension of [`ng_netdev_t`](http://riot-os.org/api/structng__netdev.html)
    (an instance of this will be called the *device descriptor*)
    * You can extend a struct by adding the following members
-     * `ng_netdev_driver_t *driver` (required)
+     * `ng_netdev_driver_t *driver` (required, must be a pointer to your `ng_netdev_driver_t` instance above)
      * `ng_netdev_event_cb_t event_cb` (required)
      * `kernel_pid_t mac_pid` (required)
      * add additional members as you like (e.g. your configuration options
