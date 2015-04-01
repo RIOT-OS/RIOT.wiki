@@ -91,7 +91,7 @@ BOARD=pba-d-01-kw2x make
 BOARD=pba-d-01-kw2x make flash
 BOARD=pba-d-01-kw2x make debug
 BOARD=pba-d-01-kw2x make reset
-BOARD=pba-d-01-kw2x make term (to start the terminal connection to the board, Attention: In Fedora it is possible that you have to install pyserial: sudo yum install pyserial)
+BOARD=pba-d-01-kw2x make term (to start the terminal connection to the board,<br> Attention: In Fedora it is possible that you have to install pyserial: sudo yum install pyserial)
 </pre>
 It is possible if you are using Fedora that your OpenOCD cannot connect to your Board, if so, try:<br>
 <pre>
