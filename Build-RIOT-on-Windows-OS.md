@@ -47,5 +47,5 @@ This page documents a brief description about building RIOT on Windows OS. There
     ![Build RIOT](http://i59.tinypic.com/256h9mr.jpg)
 
 **4- Flashing**
-On some platforms RIOT uses OpenOCD for flashing the nodes. Although, OpenOCD does not support Windows officially, they do provide a link to some Windows binaries of their flashing tool. You can find the link at the [OpenOCD homepage](http://openocd.org/getting-openocd/).
+- On some platforms RIOT uses OpenOCD for flashing the nodes. Although, OpenOCD does not support Windows officially, they do provide a link to some Windows binaries of their flashing tool. You can find the link at the [OpenOCD homepage](http://openocd.org/getting-openocd/).
 
