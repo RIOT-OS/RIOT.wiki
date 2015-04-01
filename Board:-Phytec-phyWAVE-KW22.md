@@ -91,19 +91,23 @@ BOARD=pba-d-01-kw2x make
 BOARD=pba-d-01-kw2x make flash
 BOARD=pba-d-01-kw2x make debug
 BOARD=pba-d-01-kw2x make reset
-BOARD=pba-d-01-kw2x make term (to start the terminal connection to the board,<br> Attention: In Fedora it is possible that you have to install pyserial: sudo yum install pyserial)
+BOARD=pba-d-01-kw2x make term (to start the terminal connection to the board)
 </pre>
-It is possible if you are using Fedora that your OpenOCD cannot connect to your Board, if so, try:<br>
+Attention: In Fedora it is possible that you have to install pyserial:
+<pre>
+sudo yum install pyserial
+</pre>
+It is possible if you are using Fedora that your OpenOCD cannot connect to your Board, if so, try:
 <pre>
 sudo groupadd plugdev
 sudo usermod -aG plugdev YOURUSERNAME
 sudo usermod -aG dialout YOURUSERNAME
 sudo reboot
 </pre>
-If you want to use the fancy Nemiver for Debugging you have to edit the following Files in the shown way:
+If you want to use the fancy Nemiver for debugging you have to edit the following files in the shown way:
 <pre>
 .../boards/pba-d-01-kw2x/dist/gdb.conf :<br>
-target extended-remote:3333
+target extended-remote:3333<br>
 .../boards/pba-d-01-kw2x/dist/debug.sh :<br>
 if [ "$retval" == "$unlocked_fcfield" ]; then
 echo -e "Flash configuration tested...${green} [OK]${NC}"
