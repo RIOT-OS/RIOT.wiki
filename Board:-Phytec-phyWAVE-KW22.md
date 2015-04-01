@@ -93,6 +93,13 @@ BOARD=pba-d-01-kw2x make debug
 BOARD=pba-d-01-kw2x make reset
 BOARD=pba-d-01-kw2x make term (to start the terminal connection to the board)
 </pre>
+It is possible if you are using Fedora that your OpenOCD cannot connect to your Board, if so try:<br>
+</pre>
+sudo groupadd plugdev
+sudo usermod -aG plugdev YOURUSERNAME
+sudo usermod -aG dialout YOURUSERNAME
+sudo reboot
+</pre>
 
 ### Important hints
 
