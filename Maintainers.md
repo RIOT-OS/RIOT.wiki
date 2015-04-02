@@ -56,8 +56,12 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Cenk Gündogan ([[https://github.com/cgundogan]])
 * Emmanuel Baccelli ([[https://github.com/emmanuelsearch]])
 
+#### AODVv2
+* Lotte Steenbrink ([[https://github.com/lotterleben]])
+
 #### CoAP
 * Martine Lenders ([[https://github.com/authmillenon]])
+* Lotte Steenbrink ([[https://github.com/lotterleben]])
 
 ### POSIX Layer
 * René Kijewski ([[https://github.com/kijewski]])
