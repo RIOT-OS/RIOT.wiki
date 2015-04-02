@@ -1,8 +1,8 @@
-## Overview
+# Overview
 
-The MSB-IoT was developed at FU Berlin and is based on a STM32F415RG MCU. For a quick getting started guide you can stick to the steps explained on [this page](https://github.com/RIOT-OS/RIOT/wiki/Getting-started-with-STM32F%5B0%7C3%7C4%5Ddiscovery-boards). Just make sure to use "msbiot" as the respective board name.
+The MSB-IoT was developed at FU Berlin and is based on a STM32F415RG MCU.
 
-## Hardware
+# Hardware
 
 ### MCU
 
@@ -113,6 +113,12 @@ The driver for the CC3000 is not yet merged into RIOT's master branch. Please se
 | IRQ Line	| PA10 (Mapped to GPIO_3 in RIOT)|
 
 ### MPU-9150 Nine-Axis MotionTracking Device
+The MSB-IoT is equipped with a MPU-9150 MotionTracking Device from Invensense. The device combines a gyroscope, a magnetometer and an accelerometer in one module.
+
+Due to licensing issues, the current MPU-9150 driver implementation for RIOT is not based on Invensense's 'Motion Driver' library and offers only a limited set of features. Nonetheless, the RIOT driver allows to configure and read values from all three sensors of the device. For an overview on the supported features, you can check the [driver's interface](https://github.com/RIOT-OS/RIOT/blob/master/drivers/include/mpu9150.h). 
+
+A sample RIOT application for the MPU-9150 that utilizes the driver can be found [here](https://github.com/RIOT-OS/RIOT/tree/master/tests/driver_mpu9150).
+
 | Product	| MPU-9150		|
 |:------------- |:--------------------- |
 | Type		| Nine-Axis MotionTracking Device (Gyro, Accel and Compass) |
@@ -121,8 +127,8 @@ The driver for the CC3000 is not yet merged into RIOT's master branch. Please se
 | Register Map | [Register Map](http://www.invensense.com/mems/gyro/documents/RM-MPU-9150A-00v4_2.pdf) |
 | Driver | [Implementation](https://github.com/RIOT-OS/RIOT/tree/master/drivers/mpu9150) and [Interface](https://github.com/RIOT-OS/RIOT/blob/master/drivers/include/mpu9150.h) |
 | I²C Device	| I2C1 (Mapped to I2C_0 in RIOT)|
-| SCL		| PA5	|
-| SDA		| PA6	|
+| SCL		| PB6	|
+| SDA		| PB7	|
 | IRQ Line | PB11 (Mapped to GPIO_6 in RIOT) |
 
 ### Other components
@@ -130,11 +136,14 @@ For the following components of the MSB-IoT, there is currently no support in RI
 * [TCA6416 16-Bit I/O Expander](http://www.ti.com/product/tca6416)
 * Micro-SD-Card Interface
 
-## Supported Toolchains
-
+# Compiling, Flashing and Debugging
+### Supported Toolchains
 We strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain for the MSB-IoT. Support for other toolchains was not tested!
 
-## Using the UART for STDIO
+### Quick start
+For a quick getting started guide you can stick to the steps explained on [this page](https://github.com/RIOT-OS/RIOT/wiki/Getting-started-with-STM32F%5B0%7C3%7C4%5Ddiscovery-boards). Just make sure to use "msbiot" as the respective board name.
+
+### Using the UART for STDIO
 The MCU's USART2 is set as the default input/output for the MSB-IoT inside RIOT (mapped to UART_0). It is initialized and configured automatically for every RIOT application and can be used for communication with your computer. The easiest way is to use an USB to TTL adapter:
 
 Step 1: Connect your adapter and the boards pin strip with RX<=>PA02, TX<=>PA03 and GND<=>GND 
