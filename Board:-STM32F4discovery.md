@@ -127,7 +127,7 @@ target state: halted
 target halted due to debug-request, current mode: Thread 
 xPSR: 0x21000000 pc: 0x0800251a msp: 0x20000c4c
 
-> flash write_image erase unlock /home/c/git/RIOT-OS/RIOT/examples/ipc_pingpong/bin/stm32f4discovery/ipc_pingpong.hex 0x08000000
+> flash write_image erase unlock /home/c/git/RIOT-OS/RIOT/examples/ipc_pingpong/bin/stm32f4discovery/ipc_pingpong.hex 0
 auto erase enabled
 auto unlock enabled
 target state: halted
