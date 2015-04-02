@@ -5,6 +5,9 @@ The MSB-IoT was developed at FU Berlin and is based on a STM32F415RG MCU. For a 
 ## Hardware
 
 ### MCU
+
+The centerpiece of the MSB-IoT is the STM32F415RG MCU. With a maximum frequency of 168 MHz it offers high performance for a microcontroller of its category. The STM32F415RG comes with a huge set of accessible communication interfaces and features that are listed [here](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1577/LN1035/PF252143?sc=internet/mcu/product/252143.jsp).
+
 | MCU 		| STM32F415RG		|
 |:------------- |:--------------------- |
 | Family	| ARM Cortex-M4 	|
@@ -23,9 +26,17 @@ The MSB-IoT was developed at FU Berlin and is based on a STM32F415RG MCU. For a 
 | Reference Manual | [Reference Manual](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/reference_manual/DM00031020.pdf) |
 | Programming Manual | [Programming Manual](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/programming_manual/DM00046982.pdf) |
 
+Due to licensing issues, RIOT's driver implementations for the STM32F4 series are not based on ST's standard peripheral library. Therefore, not every feature of the MCU is currently supported in RIOT.
+
+For an overview on the currently supported functional units please check the following directories:
+* [Peripheral implementations](https://github.com/RIOT-OS/RIOT/tree/master/cpu/stm32f4/periph) and corresponding [Interfaces](https://github.com/RIOT-OS/RIOT/tree/master/drivers/include/periph)
+* Main [STM32F4 directory](https://github.com/RIOT-OS/RIOT/tree/master/cpu/stm32f4) and [Cortex M4 directory](https://github.com/RIOT-OS/RIOT/tree/master/cpu/cortex-m4_common)
+
 ### RIOT pin mapping
 
-Please refer to [this document](https://docs.google.com/spreadsheets/d/1RLn1j5h7VIQ1zezRs5Z3A7SYCMvEukHaKjhcsyrDz6g/pubhtml) for the RIOTs pin mapping for the MSB-IoT (Please note that the document only lists ports where a PIN is mapped). The pin mapping is chosen completely arbitrary and can be altered by editing the `boards/msbiot/include/periph_conf.h` header file.
+RIOT uses its own naming scheme for GPIO pins and other functionality. The actual STM32F4 specific pins and functional units are mapped to RIOT internal enum values. Please refer to [this document](https://docs.google.com/spreadsheets/d/1RLn1j5h7VIQ1zezRs5Z3A7SYCMvEukHaKjhcsyrDz6g/pubhtml) for RIOTs pin mapping for the MSB-IoT (the document only lists ports where a PIN is mapped). 
+
+The pin mapping can be altered freely by editing the `boards/msbiot/include/periph_conf.h` header file found [here](https://github.com/RIOT-OS/RIOT/tree/master/boards/msbiot/include). Please keep in mind that changing pin mappings that are important for the integrated hardware could affect the corresponding driver implementations. The most important mappings needed for correct operation of the MSB-IoT with RIOT can be extracted from the `boards/msbiot/include/board.h` found [here](https://github.com/RIOT-OS/RIOT/tree/master/boards/msbiot/include).
 
 ### User Interface
 
