@@ -92,7 +92,8 @@ Refer to https://github.com/RIOT-OS/RIOT/wiki/OpenOCD for building OpenOCD and m
 
 On Linux you will have to add a **udev** rule for hidraw, like
 ```bash
-echo 'KERNEL=="hidraw*", SUBSYSTEM=="hidraw", MODE="0664", GROUP="plugdev"' | sudo tee -a /etc/udev/rules.d/99-usb.rules
+echo 'KERNEL=="hidraw*", SUBSYSTEM=="hidraw", MODE="0664", GROUP="plugdev"' \
+    | sudo tee -a /etc/udev/rules.d/99-usb.rules
 sudo service udev restart
 ```
 
