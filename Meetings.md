@@ -9,6 +9,7 @@ The biweekly virtual meeting happens every odd week on Wednesday at 10:00 AM CET
 * [Virtual Meeting on January 14, 2015](http://riot.pad.spline.de/6)
 * [Virtual Meeting on January 28, 2015](http://riot.pad.spline.de/7)
 * [Virtual Meeting on March 11, 2015](http://riot.pad.spline.de/8)
+* [Virtual GSOC specific Meeting on March 18, 2015](http://pad.spline.de/Ouide7Nzd8)
 * [Virtual Meeting on March 25, 2015](http://riot.pad.spline.de/10)
 
 ## Face-to-face developer meetings
