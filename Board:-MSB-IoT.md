@@ -146,10 +146,112 @@ For the following components of the MSB-IoT, there is currently no support in RI
 ### Prerequisites
 We strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain for the MSB-IoT. Support for other toolchains was not tested!
 
-
-
 ### Quick start
 For a quick getting started guide you can stick to the steps explained on [this page](https://github.com/RIOT-OS/RIOT/wiki/Getting-started-with-STM32F%5B0%7C3%7C4%5Ddiscovery-boards). Just make sure to use "msbiot" as the respective board name.
+
+### Compiling
+```
+fabian@fabian-ThinkPad-L412:~/myriot/RIOT/examples/hello-world$ BOARD=msbiot make
+Building application "hello-world" for "msbiot" with MCU "stm32f4".
+
+"make" -C /home/fabian/myriot/RIOT/boards/msbiot
+"make" -C /home/fabian/myriot/RIOT/core
+"make" -C /home/fabian/myriot/RIOT/cpu/stm32f4
+"make" -C /home/fabian/myriot/RIOT/cpu/cortex-m4_common
+"make" -C /home/fabian/myriot/RIOT/cpu/stm32f4/periph
+"make" -C /home/fabian/myriot/RIOT/drivers
+"make" -C /home/fabian/myriot/RIOT/sys
+"make" -C /home/fabian/myriot/RIOT/sys/auto_init
+   text	   data	    bss	    dec	    hex	filename
+  11116	    116	   6444	  17676	   450c	/home/fabian/myriot/RIOT/examples/hello-world/bin/msbiot/hello-world.elf
+```
+
+### Flashing
+```
+fabian@fabian-ThinkPad-L412:~/myriot/RIOT/examples/hello-world$ BOARD=msbiot make flash
+Building application "hello-world" for "msbiot" with MCU "stm32f4".
+
+"make" -C /home/fabian/myriot/RIOT/boards/msbiot
+"make" -C /home/fabian/myriot/RIOT/core
+"make" -C /home/fabian/myriot/RIOT/cpu/stm32f4
+"make" -C /home/fabian/myriot/RIOT/cpu/cortex-m4_common
+"make" -C /home/fabian/myriot/RIOT/cpu/stm32f4/periph
+"make" -C /home/fabian/myriot/RIOT/drivers
+"make" -C /home/fabian/myriot/RIOT/sys
+"make" -C /home/fabian/myriot/RIOT/sys/auto_init
+   text	   data	    bss	    dec	    hex	filename
+  11116	    116	   6444	  17676	   450c	/home/fabian/myriot/RIOT/examples/hello-world/bin/msbiot/hello-world.elf
+/home/fabian/myriot/RIOT/dist/tools/openocd/openocd.sh flash
+### Flashing Target ###
+Open On-Chip Debugger 0.8.0 (2015-03-01-08:19)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.sourceforge.net/doc/doxygen/bugs.html
+srst_only separate srst_nogate srst_open_drain connect_deassert_srst
+Info : This adapter doesn't support configurable speed
+Info : STLINK v2 JTAG v17 API v2 SWIM v4 VID 0x0483 PID 0x3748
+Info : using stlink api v2
+Info : Target voltage: 3.183191
+Info : stm32f4x.cpu: hardware has 0 breakpoints, 0 watchpoints
+Error: jtag status contains invalid mode value - communication failure
+Polling target stm32f4x.cpu failed, GDB will be halted. Polling again in 100ms
+Error: jtag status contains invalid mode value - communication failure
+Polling target stm32f4x.cpu failed, GDB will be halted. Polling again in 300ms
+    TargetName         Type       Endian TapName            State       
+--  ------------------ ---------- ------ ------------------ ------------
+ 0* stm32f4x.cpu       hla_target little stm32f4x.cpu       unknown
+target state: halted
+target halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x080002fc msp: 0x2000ab48
+Polling target stm32f4x.cpu succeeded again
+target state: halted
+target halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x080002fc msp: 0x2000ab48
+** Programming Started **
+auto erase enabled
+Info : stm32f4x errata detected - fixing incorrect MCU_IDCODE
+Info : device id = 0x10006413
+Info : flash size = 1024kbytes
+target state: halted
+target halted due to breakpoint, current mode: Thread 
+xPSR: 0x61000000 pc: 0x20000042 msp: 0x2000ab48
+wrote 16384 bytes from file /home/fabian/myriot/RIOT/examples/hello-world/bin/msbiot/hello-world.hex in 0.869447s (18.403 KiB/s)
+** Programming Finished **
+** Verify Started **
+target state: halted
+target halted due to breakpoint, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2000002e msp: 0x2000ab48
+verified 11232 bytes in 0.124356s (88.204 KiB/s)
+** Verified OK **
+shutdown command invoked
+shutdown command invoked
+Done flashing
+```
+
+### Debugging
+```
+fabian@fabian-ThinkPad-L412:~/myriot/RIOT/examples/hello-world$ BOARD=msbiot make debug
+/home/fabian/myriot/RIOT/dist/tools/openocd/openocd.sh debug
+### Starting Debugging ###
+Open On-Chip Debugger 0.8.0 (2015-03-01-08:19)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.sourceforge.net/doc/doxygen/bugs.html
+GNU gdb (GNU Tools for ARM Embedded Processors) 7.6.0.20131129-cvs
+Copyright (C) 2013 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.  Type "show copying"
+and "show warranty" for details.
+This GDB was configured as "--host=i686-linux-gnu --target=arm-none-eabi".
+For bug reporting instructions, please see:
+<http://www.gnu.org/software/gdb/bugs/>...
+Reading symbols from /home/fabian/myriot/RIOT/examples/hello-world/bin/msbiot/hello-world.elf...done.
+Remote debugging using :3333
+reset_handler () at /home/fabian/myriot/RIOT/cpu/stm32f4/startup.c:54
+54	{
+(gdb)
+```
 
 ### Using the UART for STDIO
 The MCU's USART2 is set as the default input/output for the MSB-IoT inside RIOT (mapped to UART_0). It is initialized and configured automatically for every RIOT application and can be used for communication with your computer. The easiest way is to use an USB to TTL adapter:
