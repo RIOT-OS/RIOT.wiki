@@ -3,6 +3,12 @@ The biweekly virtual meeting happens every odd week on Wednesday at 10:00 AM CET
 
 * [[Instructions for remote participation]]
 * [[Virtual Meeting on October 20, 2014]]
+* [[Virtual Meeting on November 19, 2014|Virtual-Meeting-on-November-19,-2014]]
+* [[Virtual testing meeting on November 19, 2014|Virtual-testing-meeting-on-November-19,-2014]]
+* [[Virtual Meeting on December 03, 2014|Virtual-Meeting-on-December-03,-2014]]
+* [Virtual Meeting on January 14, 2015](http://riot.pad.spline.de/6)
+* [Virtual Meeting on January 28, 2015](http://riot.pad.spline.de/7)
+* [Virtual Meeting on March 11, 2015](http://riot.pad.spline.de/8)
 
 ## Face-to-face developer meetings
 
@@ -14,13 +20,6 @@ The biweekly virtual meeting happens every odd week on Wednesday at 10:00 AM CET
 * [[@FU Berlin on June 03, 2014|Minutes from face-to-face meeting @ FU Berlin on June 03, 2014]]
 * [@Agora on July 09, 2014](http://riot.pad.spline.de/1)
 * [@Agora on July 14, 2014](http://riot.pad.spline.de/2)
-* [[Virtual Meeting on October 20, 2014|Virtual-Meeting-on-October-20,-2014]]
-* [[Virtual Meeting on November 19, 2014|Virtual-Meeting-on-November-19,-2014]]
-* [[Virtual testing meeting on November 19, 2014|Virtual-testing-meeting-on-November-19,-2014]]
-* [[Virtual Meeting on December 03, 2014|Virtual-Meeting-on-December-03,-2014]]
-* [Virtual Meeting on January 14, 2015](http://riot.pad.spline.de/6)
-* [Virtual Meeting on January 28, 2015](http://riot.pad.spline.de/7)
-* [Virtual Meeting on March 11, 2015](http://riot.pad.spline.de/8)
 
 ## Network Stack Task Force
 
