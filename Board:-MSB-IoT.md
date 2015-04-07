@@ -2,6 +2,9 @@
 
 The MSB-IoT was developed at FU Berlin and is based on a STM32F415RG MCU.
 
+![MSB-IoT](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/msbiot-components.png)
+
+
 # Hardware
 
 ### MCU
@@ -34,7 +37,10 @@ For an overview on the currently supported functional units please check the fol
 
 ### RIOT pin mapping
 
-RIOT uses its own naming scheme for GPIO pins and other functionality. The actual STM32F4 specific pins and functional units are mapped to RIOT internal enum values. Please refer to [this document](https://docs.google.com/spreadsheets/d/1RLn1j5h7VIQ1zezRs5Z3A7SYCMvEukHaKjhcsyrDz6g/pubhtml) for RIOTs pin mapping for the MSB-IoT (the document only lists ports where a PIN is mapped). 
+The following picture shows the easily accessible pins of the board:
+![MSB-IoT Pinout](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/msbiot-pinout.png)
+
+RIOT uses its own naming scheme for GPIO pins and other functionality. The actual STM32F4 specific pins and functional units are mapped to RIOT internal enum values. Please refer to [this document](https://docs.google.com/spreadsheets/d/1RLn1j5h7VIQ1zezRs5Z3A7SYCMvEukHaKjhcsyrDz6g/pubhtml) for RIOTs pin mapping for the MSB-IoT (the document only lists ports where a PIN is mapped).
 
 The pin mapping can be altered freely by editing the `boards/msbiot/include/periph_conf.h` header file found [here](https://github.com/RIOT-OS/RIOT/tree/master/boards/msbiot/include). Please keep in mind that changing pin mappings that are important for the integrated hardware could affect the corresponding driver implementations. The most important mappings needed for correct operation of the MSB-IoT with RIOT can be extracted from the `boards/msbiot/include/board.h` found [here](https://github.com/RIOT-OS/RIOT/tree/master/boards/msbiot/include).
 
