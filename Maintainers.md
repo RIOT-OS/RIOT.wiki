@@ -62,6 +62,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 #### CoAP
 * Martine Lenders ([[https://github.com/authmillenon]])
 * Lotte Steenbrink ([[https://github.com/lotterleben]])
+* Lucas Jenß ([https://github.com/x3ro])
 
 ### POSIX Layer
 * René Kijewski ([[https://github.com/kijewski]])
@@ -82,3 +83,4 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 ### Testing
 * Philipp Rosenkranz ([[https://github.com/phiros]])
 * Martine Lenders ([[https://github.com/authmillenon]])
+* Lucas Jenß ([https://github.com/x3ro])
