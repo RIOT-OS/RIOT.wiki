@@ -2,6 +2,8 @@
 The biweekly virtual meeting happens every odd week on Wednesday at 10:00 AM CET.
 
 * [[Instructions for remote participation]]
+
+### Minutes from previous meetings
 * [[Virtual Meeting on October 20, 2014]]
 * [[Virtual Meeting on November 19, 2014|Virtual-Meeting-on-November-19,-2014]]
 * [[Virtual testing meeting on November 19, 2014|Virtual-testing-meeting-on-November-19,-2014]]
