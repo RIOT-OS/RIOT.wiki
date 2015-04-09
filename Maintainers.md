@@ -26,6 +26,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 ### Radio Drivers
 * Thomas Eichinger ([[https://github.com/thomaseichinger]])
 * Kévin Roussel ([[https://github.com/rousselk]])
+* Hauke Petersen ([[https://github.com/haukepetersen]])
 
 ### Other Drivers
 * Hauke Petersen ([[https://github.com/haukepetersen]])
