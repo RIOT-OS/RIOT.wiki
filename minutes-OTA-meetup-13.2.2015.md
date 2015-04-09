@@ -23,7 +23,7 @@ define a common architecture for over the air full-system updates (excluding net
 
 
 # Architecture agreement
-as per the pdf sent to the ML (OTA Taskforce)
+as per [this PDF](https://lists.riot-os.org/pipermail/devel/attachments/20150211/7e2772a3/attachment-0001.pdf) sent to the ML (OTA Taskforce)
 * minimalistic bootloader, which may execute app specific strategy out of:
   * copy from ext to internal storage
   * select other region to boot, trigger watchdog, expect AOK flag from new image or fallback
