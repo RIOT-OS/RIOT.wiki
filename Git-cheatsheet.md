@@ -78,3 +78,29 @@ To rebase your specific branch, local and remote:
   * solve appearing conflicts if happen
 * and if everything is done apply `git push -f` to update your repository with the rebased branch  
  _note: if not using the `-f` (force) option, git will complain your local branch diverges with your remote branch, and suggests you to first pull the changes_ (which usually would be **not** what you want)
+
+
+## How to squash commits
+Squashing multiple commits to one is similar to the previous chapter *How to rebase your master on a current RIOT master*. When you are at that point to rebase the branch you are working in to the master branch, you use `git rebase -i master`. The `-i` option makes a list of all the commits in your branch that have to be rebased. You'll see something similar to this:
+```
+pick e71b606 This is commit message 1
+pick b8edd56 This is commit message 2
+pick 4030f5e This is commit message 3
+
+# Rebase 7e60b65..4030f5e onto 7e60b65
+#
+# Commands:
+#  p, pick = use commit
+#  r, reword = use commit, but edit the commit message
+#  e, edit = use commit, but stop for amending
+#  s, squash = use commit, but meld into previous commit
+#  f, fixup = like "squash", but discard this commit's log message
+#  x, exec = run command (the rest of the line) using shell
+#
+# These lines can be re-ordered; they are executed from top to bottom.
+#
+# If you remove a line here THAT COMMIT WILL BE LOST.
+#
+# However, if you remove everything, the rebase will be aborted.
+```
+To squash commits, you need to write an `s` (instead of `pick`) before the respective commit. There are also other commands you can apply (as described in that file). Then you need to save (`Ctrl + o` and `enter`) and finish the rebase (`Ctrl + x`). After that you need to go on with solving possibly introduced conflicts and pushing to your remote repository, as described in the previous chapter.
