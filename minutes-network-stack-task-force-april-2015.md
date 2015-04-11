@@ -77,5 +77,6 @@ EUI-64 (2 units)
 
 ### Expand netapi by OPT_ADD and OPT_REMOVE
 Two benefits (according to Martine):
+
 1. clearer handling of list-like options (e. g.  IPv6 addresses associated to an interface.
 2. Consolidate current boolean options to a bit field and interpret ADD/REMOVE as set/unset and SET as bit-complete assignment for option flags (resulting in less context changes for un/setting of multiple options of this type).
