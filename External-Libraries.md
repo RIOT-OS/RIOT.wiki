@@ -1,4 +1,4 @@
-RIOT supports the integration of external libraries. These libraries can be used as BSD-like packages, i.e. they are downloaded automatically at compile-time (if needed) and linked against RIOT. For more information, please see the documentation in https://github.com/RIOT-OS/RIOT/blob/master/pkg/PORTING and https://github.com/RIOT-OS/RIOT/blob/master/pkg/USING.
+RIOT supports the integration of external libraries. These libraries can be used as BSD-like packages, i.e. they are downloaded automatically at compile-time (if needed) and linked against RIOT. For more information, please see the documentation in https://github.com/RIOT-OS/RIOT/blob/master/pkg/PORTING.md and https://github.com/RIOT-OS/RIOT/blob/master/pkg/USING.md.
 
 Currently supported external libraries are:
 * [libcoap](http://libcoap.sourceforge.net/) for the [Constrained Application Protocol (CoAP)](http://datatracker.ietf.org/doc/draft-ietf-core-coap/)
