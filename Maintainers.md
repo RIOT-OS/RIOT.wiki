@@ -12,9 +12,15 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Stefan Pfeiffer ([[https://github.com/stefanpfeiffer]])
 
 ### ARM Cortex-M[034]
+#### General
 * Hauke Petersen ([[https://github.com/haukepetersen]])
 * Thomas Eichinger ([[https://github.com/thomaseichinger]])
+
+#### Freescale Kinetis
 * Joakim Gebart ([[https://github.com/gebart]])
+
+#### Atmel SAMr21
+* Baptiste Clenet [https://github.com/bapclenet]
 
 ### Atmel AVR (ATmega)
 * Hinnerk van Bruinehsen ([[https://github.com/N8Fear]])
