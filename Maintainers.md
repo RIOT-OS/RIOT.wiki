@@ -18,10 +18,10 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 #### Freescale Kinetis
 * Joakim Gebart ([[https://github.com/gebart]])
-* Johann Fischer ([https://github.com/jfischer-phytec-iot])
+* Johann Fischer (https://github.com/jfischer-phytec-iot)
 
 #### Atmel SAMr21
-* Baptiste Clenet ([https://github.com/bapclenet])
+* Baptiste Clenet (https://github.com/bapclenet)
 
 ### Atmel AVR (ATmega)
 * Hinnerk van Bruinehsen ([[https://github.com/N8Fear]])
