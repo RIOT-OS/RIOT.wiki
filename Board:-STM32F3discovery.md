@@ -129,3 +129,11 @@ make debug
 ## Supported Toolchains
 
 For using the STM32F3discovery board we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain.
+
+
+## Using UART
+
+1. connect your usb tty to: RX=PA10 TX=PA9 and GND=GND
+   - **PA10** is connected with **TX** on the UART converter 
+   - **PA9** is connected with **RX** on the UART converter
+2. done
