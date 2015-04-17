@@ -6,7 +6,7 @@ NOTE: In case you are wondering if flashing RIOT on your Arduino Due will overwr
 
 ## Hardware
 
-[![Arduino Due with RIOT pin names](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/Arduino-due-pinout-500x361.jpg)](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/Arduino-due-pinout.jpg)
+[![Arduino Due with RIOT pin names](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/Arduino-due-pinout_small.png)](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/Arduino-due-pinout.png)
 
 
 ### MCU
