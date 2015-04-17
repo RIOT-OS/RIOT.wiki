@@ -29,9 +29,7 @@ Please visit [How to Recover a unflashable MSB-A2](How-to-recover-an-unflashable
 ### Question:
 The linker says something like `RIOT/cpu/lpc2387/linkerscript.x:221 cannot move location counter backwards (from 4000fb4c to 4000ec98)`. What's wrong?
 ### Answer:
-<pre>
 Your application is too big and won't fit into RAM or the ROM of the target platform.
-</pre>
 
 ### Question:
 The flashtool says something like `You don't have permission to access /dev/ttyUSB0`. What's wrong?
