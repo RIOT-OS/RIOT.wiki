@@ -126,7 +126,7 @@ When perform "BOARD=pba-d-01 make flash" and the target is getting flashed, open
 flash configuration field erased, please reset the device
 </pre>
 Do not reset the device, the terminal print is missleading!!! <br>
-If one is disconnecting the target, or shutting down openocd during flash the target will be locked!!
+If you disconnect the target or shutting down openocd during flash the target will be locked!!
 
 #### Check for fitting .elf file
 
