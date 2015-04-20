@@ -18,7 +18,7 @@ export PATH=${PATH}:/path/to/arm-none-eabi-gcc
 
 Additionally you need to add the make tools to be able to compile your Applications. We suggest to use MinGW.
 
-Download the [MinGW Webinstaller](http://http//sourceforge.net/projects/mingw/files/) from Sourceforge.
+Download the [MinGW Webinstaller](http://sourceforge.net/projects/mingw/files/) from Sourceforge.
 
 Select from "Basic Setup": mingw32-base, mingw32-gcc-g++ and msys-base
     and from "All Packages" msys-mintty (bin).
