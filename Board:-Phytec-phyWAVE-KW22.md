@@ -63,12 +63,13 @@ Command for installing them in Ubuntu 14.04:<br>
 Command for installing them in Fedora 21 /CentOS 7:<br>
 `sudo yum install libudev-devel libusb-devel fox autoconf automake libtool cgdb hidapi-devel libftdi-devel systemd-devel arm-none-eabi-gdb arm-none-eabi-gcc arm-none-eabi-newlib`<br>
 ATTENTION: Caused by a BUG in Fedora 21 arm-none-eabi-gcc the provided Toolchain from the Repository isn't able to build RIOT-OS (and a lot more of THUMB-Code Projects) properly! Better use Linaro Toolchain or Toolchain from https://launchpad.net/gcc-arm-embedded. You have to export the Path into your $PATH or e.g. edit your ~/.bashrc file.<br>
-For building openOCD it is possible that you need also (Fedora 21 / CentOS 7):<br>
+For building openOCD you might need (Fedora 21 / CentOS 7):<br>
 `sudo yum install mpfr-devel flex gmp-devel libmpc-devel texinfo bison ncurses-libs ncurses-devel expat expat-devel make gcc gcc-c++ `<br>
 
-Install openocd with the following steps (it is possible that you must use 'sudo', depending on your rights for the installed Development-Tools):
+Install openocd (0.9.0-dev-00209-gc3ec194) with the following steps:
 <pre>
 clone git://git.code.sf.net/p/openocd/code
+git checkout c3ec194
 ./bootstrap
 ./configure --enable-cmsis-dap
 make
