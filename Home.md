@@ -27,6 +27,7 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 * [[Howto: Create a VirtualBox Image for RIOT development]]
 * [[Porting Guide]]
 * [[Thirdparty hardware support]]
+* [[Creating patchfiles]]
 
 ### Work with Github
 
