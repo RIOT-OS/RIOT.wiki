@@ -143,8 +143,12 @@ For the following components of the MSB-IoT, there is currently no support in RI
 * Micro-SD-Card Interface
 
 # Compiling, Flashing and Debugging
+This section only covers the automated functionality provided by RIOT's makefile system. If you don't want to rely on RIOT's make targets for flashing or debugging (for instance to use a different flashing tool), please check the documentation of your used tools.
+
 ### Prerequisites
 We strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain for the MSB-IoT. Support for other toolchains was not tested!
+
+RIOT's provided functionality for debugging and flashing the MSB-IoT is based on the [Open On-Chip Debugger](http://openocd.org/) tool. A wiki page with installation instructions and some other information can be found [here](https://github.com/RIOT-OS/RIOT/wiki/OpenOCD).
 
 ### Quick start
 For a quick getting started guide you can stick to the steps explained on [this page](https://github.com/RIOT-OS/RIOT/wiki/Getting-started-with-STM32F%5B0%7C3%7C4%5Ddiscovery-boards). Just make sure to use "msbiot" as the respective board name.
