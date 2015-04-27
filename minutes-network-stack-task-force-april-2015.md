@@ -80,3 +80,33 @@ Two benefits (according to Martine):
 
 1. clearer handling of list-like options (e. g.  IPv6 addresses associated to an interface.
 2. Consolidate current boolean options to a bit field and interpret ADD/REMOVE as set/unset and SET as bit-complete assignment for option flags (resulting in less context changes for un/setting of multiple options of this type).
+
+### Checksum and next header compression 
+
+[RFC 6282](https://tools.ietf.org/html/rfc6282#section-4.3.2) states:
+
+> ```
+>   With this specification, a compressor in the source transport
+>   endpoint MAY elide the UDP Checksum if it is authorized by the upper
+>   layer.  The compressor MUST NOT set the C bit unless it has received
+>   such authorization.  Requiring upper-layer authorization ensures that
+>   the intended transport peer will have sufficient means to deal with
+>   any data corruption that occurs before reaching the destination.  The
+>   upper layer MUST NOT provide the authorization unless one of the
+>   following cases is satisfied:
+>
+>   Tunneling:  In this case, 6LoWPAN is deployed as a wireless pseudo-
+>      fieldbus by tunneling existing field protocols over UDP.  If the
+>      tunneled Protocol Data Unit (PDU) possesses its own addressing,
+>      security and integrity check (e.g., IPsec Encapsulating Security
+>      Payload tunnel mode [RFC4303] or IP over UDP encapsulation), the
+>      tunneling mechanism MAY authorize eliding the UDP checksum in
+>      order to save on the encapsulation overhead.
+>
+>   Message Integrity Check:  In this case, either IPsec Authentication
+>      Header [RFC4302] or some other form of integrity check in the UDP
+>      payload that covers at least the same information as the UDP
+>      checksum (pseudo-header, data) and has at least the same strength.
+> ```
+
+How do we handle this?
