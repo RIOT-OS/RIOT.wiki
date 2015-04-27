@@ -14,7 +14,7 @@ The following table lists the platforms currently supported by RIOT:
 | [msba2](https://github.com/RIOT-OS/RIOT/wiki/Board:-MSBA2) | FU Berlin | LPC2387 | cc1100 | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | full support ||
 | pttu | ? | LPC2387 | cc1100 | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | ? |
 | olimex_lpc2148 | Olimex | LPC2148 | ? | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | ? ||
-| redbee-econotag | Redwire | MC13224 | MC13224 (on die) | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Freescale | full support ||
+| redbee-econotag | Redwire | MC13224 | MC13224 (on die) | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Freescale | basic support ||
 | [mbed_lpc1768](https://github.com/RIOT-OS/RIOT/wiki/Board:-mbed_lpc1768) | embed | LPC1768 | ethernet (on die) | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | partly supported ||
 | HiKoB Fox | HiKoB | STM32F103RE | Atmel AT86RF231 | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | partly supported ||
 | [IoT-LAB M3 node (FIT)](https://github.com/RIOT-OS/RIOT/wiki/Board:-IoT-LAB_M3) | HiKoB | STM32F103RE | Atmel AT86RF231 | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | partly supported ||
