@@ -35,18 +35,18 @@ The radio is currently untested in RIOT, but since the RF231 is somewhat support
 |:------------- |:------------- |:------------- |:------------- |
 | MCU		| MK60DN512VLL10	| partly	| See below |
 | Low-level driver | GPIO	| yes		||
-|		| PWM		| no		| not started |
-|		| UART		| yes		| RX and TX works in `examples/default` using UART1, implemented but not tested other ports |
-|		| I2C		| no		| not started, first priority after radio |
-|		| SPI		| in progress	| implemented core functionality, needs refactoring for PCS and CTAR config |
+|		| PWM		| yes		||
+|		| UART		| yes		||
+|		| I2C		| yes		||
+|		| SPI		| yes		|Master mode works, slave mode untested|
 |		| USB		| no		| not started |
-|		| RTT		| in progress	| untested, ported from Contiki |
-|		| RNG		| no		| not started |
+|		| RTT		| yes		||
+|		| RNG		| yes		||
 | 		| hwtimer	| yes		| hwtimer uses LPTMR module for timer, 32.768 kHz tick rate |
-| 		| timer		| yes		| in progress, uses PIT for additional timers, F_BUS tick rate (48 MHz default) |
-| 		| LPM/LLWU	| no		| not started, will port some code from Contiki for low power modes |
-| Radio Chip	| AT86RF212B	| no		| waiting for refactoring work being done for the IoT_Lab-M3 |
-| Accelerometer	| LIS3DH	| no		| will port from Contiki |
+| 		| timer		| yes		| uses PIT for additional timers, F_BUS tick rate (48 MHz default) |
+| 		| LPM/LLWU	| in progress	| [PR#2605](https://github.com/RIOT-OS/RIOT/pull/2605) |
+| Radio Chip	| AT86RF212B	| yes		| |
+| Accelerometer	| LIS3DH	| yes		| |
 | Flash	| M25P16	| no		| will port from Contiki |
 | FRAM	| FM25L04B	| no		| will port from Contiki |
 
