@@ -48,7 +48,7 @@ The radio is currently untested in RIOT, but since the RF231 is somewhat support
 | Radio Chip	| AT86RF212B	| yes		| |
 | Accelerometer	| LIS3DH	| yes		| |
 | Flash	| M25P16	| no		| will port from Contiki |
-| FRAM	| FM25L04B	| no		| will port from Contiki |
+| FRAM	| FM25L04B	| in progress		| [PR#2353](https://github.com/RIOT-OS/RIOT/pull/2353) |
 
 ## Toolchains
 
