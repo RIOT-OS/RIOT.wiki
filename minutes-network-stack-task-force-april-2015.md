@@ -14,6 +14,8 @@
 * Header Passing
 * Multicast/Broadcast Link-Layer Address Resolution
 * Link-Layer Address Length
+* Checksum and next header compression
+* loopback destination address
 
 ***
 
