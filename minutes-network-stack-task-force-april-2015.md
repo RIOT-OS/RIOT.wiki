@@ -8,6 +8,7 @@
 
 ## Proposed Agenda
 
+* Status of Network Stack Implementation and Release Plans
 * FIB and Reactive Routing Protocols
 * Application Layer Protocols
 * Socket API
