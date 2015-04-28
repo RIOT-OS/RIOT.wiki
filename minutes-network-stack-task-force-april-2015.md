@@ -1,4 +1,4 @@
-# Minutes from 2nd NSTF meeting on April, 2015
+# Minutes from 2nd NSTF meeting on April 30th, 2015
 
 |  | Names |
 | -------------------|------|
