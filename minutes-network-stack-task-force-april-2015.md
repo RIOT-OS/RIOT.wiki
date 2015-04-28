@@ -20,6 +20,9 @@
 
 ***
 
+### Status of Network Stack Implementation and Release Plans
+Let's start out with a small summery of the current state of the 'ng' network stack implementation (also have a look at the [TODO list](https://github.com/RIOT-OS/RIOT/issues/2278) for details).
+Once we have the network stack in place, we need to think about how to switch over to it (remove the ng_ prefix). Proposal: Le's plan a release for the end of May, do a feature freeze one week earlier and have a dedicated Hack'n'Ack night to do the transfer.
 
 ### FIB and Reactive Routing Protocols
 Though we had kind of a solution in the last NSTF meeting we came to the [conclusion](https://github.com/RIOT-OS/RIOT/pull/2211#issuecomment-81656899) that this would not up-hold for nodes with multiple reactive routing protocols.
