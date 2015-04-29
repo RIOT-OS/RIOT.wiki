@@ -3,7 +3,7 @@ Currently the RIOT FIB is a standalone implementation, meaning that beside the u
 
 ## List of things in progress
 
-- With [#2765](https://github.com/RIOT-OS/RIOT/pull/2765) I started to integrate the FIB to the RPL implementation, which is pretty far now. [@cgundogan](https://github.com/cgundogan) pointed me to an implementation flaw regarding handling of DAOs and and routes for sub-DODAGs in storing MOP [3].  
+- With [#2765](https://github.com/RIOT-OS/RIOT/pull/2765) I started to integrate the FIB to the RPL implementation, which is pretty far now. [@cgundogan](https://github.com/cgundogan) pointed me to an implementation flaw regarding handling of DAOs and routes for sub-DODAGs in storing MOP [3].  
 After some discussion I opened [#2818](https://github.com/RIOT-OS/RIOT/pull/2818) to provide a function to cope with the DAO problem in conjunction with the FIB, which seems to be a reasonable way to handle this.
 
 - To provide a more flexible and modular behaviour I've opened PR [#2763](https://github.com/RIOT-OS/RIOT/pull/2763), allowing for easily extending the FIB with new functions.  
