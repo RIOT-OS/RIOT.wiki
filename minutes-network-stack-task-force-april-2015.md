@@ -64,7 +64,7 @@ Emmanuel: maybe it's also fine to use NHDP?
 - mandatory : ICMP (in review)
 - mandatory : RPL (integration about to start, focus on storing mode first)
 - mandatory : FIB
-- mandatory : good support for IoT-LAB, SAMR21 and xBee.
+- mandatory : good support for IoT-LAB, SAMR21, xBee and native (ng_nativenet).
 - mandatory : example applications working out of the box, minimum: RPL/UDP multi-hop, UDP (single-hop), microCoAP.
 - mandatory : Socket API wrapper. 
 - mandatory : basic import of microCoAP.
