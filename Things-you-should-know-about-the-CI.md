@@ -1,3 +1,7 @@
+# HEADS UP
+
+The information below is outdated, we use Travis for CI at the moment.
+
 For [continuous integration](http://en.wikipedia.org/wiki/Continuous_integration) we use Jenkins. You can reach it at http://ci.riot-os.org. Most jobs there are configured to react on merging PRs and some react on special comments by certain users in a PR, but other scenarios (building in intervals, etc) are possible to.
 
 # Administration
