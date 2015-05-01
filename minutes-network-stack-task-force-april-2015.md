@@ -87,12 +87,12 @@ Though we had kind of a solution in the last NSTF meeting we came to the [conclu
 
 Principle: No buffering in the stack. No blocking of the network stack
 If no route available, drop the packet
-Issue1: the application is not informed about unreachability (shortcoming of the netAPI architecture, based on fire & forget) Hauke mentioned an existing concept(s) to overcome this?
-issue2: assign a routing protocol per prefix
-Issue2bis: assign per prefix/destination behaviour (what protocol is triggered if no FIB entry is there? Is default route used?)
-Issue3: where to store/handle source route? FIB indicates next hop, but who injects the source route in the header?
-Issue4: default route 0.0.0.0 must be put in if default router is known through 6LoWPAN
-Issue5: rename call to register routing protocol to the FIB to being non-reactive specific
+* **Issue1:** the application is not informed about unreachability (shortcoming of the netAPI architecture, based on fire & forget) Hauke mentioned an existing concept(s) to overcome this?
+* **issue2:** assign a routing protocol per prefix
+* **Issue2bis:** assign per prefix/destination behaviour (what protocol is triggered if no FIB entry is there? Is default route used?)
+* **Issue3:** where to store/handle source route? FIB indicates next hop, but who injects the source route in the header?
+* **Issue4:** default route 0.0.0.0 must be put in if default router is known through 6LoWPAN
+* **Issue5:** rename call to register routing protocol to the FIB to being non-reactive specific
 
 **Discussed suggestion:** another module, independent of the FIB and from the routing protocol, which stores the source routes
 
