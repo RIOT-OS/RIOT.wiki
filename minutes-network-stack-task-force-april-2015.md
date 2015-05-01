@@ -35,12 +35,12 @@ Let's start out with a small summary of the current state of the 'ng' network st
 Once we have the network stack in place, we need to think about how to switch over to it (remove the ng_ prefix). Proposal: Le's plan a release for the end of May, do a feature freeze one week earlier and have a dedicated Hack'n'Ack night to do the transfer.
 
 **Notes:**
-netdev (function-based API) and netapi (common API with 4 commands get, set, snd, rcv) merged
+`netdev` (function-based API) and `netapi` (common API with 4 commands get, set, snd, rcv) merged
 stack wise up to UDP we have "everything" to start testing, merged parts of every layer
 drivers for xBee, Atmel radios (IoT-LAB, SAMR21...)
 some stuff missing (only noMAC, NDP, ICMP, IPHC, next header compression)
 
-Kaspar wants to slightly update netdev, but should not change much (slightly more modularization and less dependency)
+Kaspar wants to slightly update `netdev`, but should not change much (slightly more modularization and less dependency)
 
 Jonas is working on MAC layer (802.15.4 compliant). Questions about where to place the CSMA implementation: in the driver? In the MAC?
 
