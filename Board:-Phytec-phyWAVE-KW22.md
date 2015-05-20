@@ -27,16 +27,16 @@ The PCB-pieces with the mounted sensors can be separated from the eval-board to 
 | Device	| ID		| Supported	| Comments	|
 |:------------- |:------------- |:------------- |:------------- |
 | MCU		| [MKW22D512](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=KW2x) 		| yes | [mainline](https://github.com/RIOT-OS/RIOT/pull/2265) |
-| Low-level driver | GPIO	| yes		| [PR](https://github.com/RIOT-OS/RIOT/pull/2328)|
-|		| PWM		| yes		| [PR](https://github.com/RIOT-OS/RIOT/pull/2328)|
-|		| UART		| yes		| [PR](https://github.com/RIOT-OS/RIOT/pull/2328)|
-|		| I2C		| yes		| [PR](https://github.com/RIOT-OS/RIOT/pull/2328)|
-|		| SPI		| yes		| [PR](https://github.com/RIOT-OS/RIOT/pull/2328) |
+| Low-level driver | GPIO	| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2328)|
+|		| PWM		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2328)|
+|		| UART		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2328)|
+|		| I2C		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2328)|
+|		| SPI		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2328) |
 |		| USB		| no		||
-|		| RTT		| yes		| [PR](https://github.com/RIOT-OS/RIOT/pull/2328) |
-|		| RNG		| yes		| [PR](https://github.com/RIOT-OS/RIOT/pull/2328) |
-| 		| Timer		| yes		| [PR](https://github.com/RIOT-OS/RIOT/pull/2328) |
-| Radio Chip	| integrated	| partly, waiting for ng_netdev		| [PR](https://github.com/RIOT-OS/RIOT/pull/2756) |
+|		| RTT		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2328) |
+|		| RNG		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2328) |
+| 		| Timer		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2328) |
+| Radio Chip	| integrated	| partly, waiting for ng_netdev		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2756) |
 | Humidity Sensor	| HDC1000	| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2070) |
 | Pressure Sensor	| MPL3115A2	| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2123) |
 | Accelerometer	| MMA8652FC	| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2119) |
