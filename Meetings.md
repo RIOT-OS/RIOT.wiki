@@ -1,5 +1,5 @@
 ## Virtual meetings
-The biweekly virtual meeting happens every odd week on Wednesday at 10:00 AM CET.
+The biweekly virtual meeting happens every odd week on Wednesday at 14:00 AM CET.
 
 * [[Instructions for remote participation]]
 
