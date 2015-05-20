@@ -92,7 +92,7 @@
 
 * The include of system headers (in <>-brackets) always precede RIOT specific includes (in quotes).
 
-## C++ compatability
+## C++ compatibility
 
 * C Header files should be always wrapped for C++ compatibility to prevent issues with name mangling, i.e. mark all the containing functions and definitions as `extern "C"`
 ``` C
