@@ -29,12 +29,11 @@ The following table lists the platforms currently supported by RIOT:
 | [pca10005](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-nrf51822) | Nordic | NRF51822QFAA | BLE | [ARM-Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Nordic | radio support missing |[Hauke Petersen](https://github.com/haukepetersen)|
 | [Samr21-xpro](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-Samr21-xpro) | Atmel/various | ATSAMR21G18A | Atmel AT86RF233 | [ARM-Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Atmel | [In Progress](https://github.com/RIOT-OS/RIOT/issues/1646) |[bapclenet](https://github.com/bapclenet)|
 | [yunjia-nrf51822](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-yunjia-nrf51822) | Yunjia/ebay | NRF51822QFAA | BLE | [ARM-Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Nordic | radio support missing |[Hauke Petersen](https://github.com/haukepetersen)|
-||
 | [Arduino Mega2560](https://github.com/RIOT-OS/RIOT/wiki/Board:-Arduino-Mega2560) |Arduino/others | ATmega2560 | n/a | AVR/[ATmega](https://github.com/RIOT-OS/RIOT/wiki/Family:-ATmega) | Atmel | LPM/SPI missing ||
 | [STM32 Nucleo-F091](https://github.com/RIOT-OS/RIOT/wiki/Board:-Nucleo-F091) |STM | STM32F091RC | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | LPM missing |[Hauke Petersen](https://github.com/haukepetersen)|
 | [STM32 Nucleo-F334](https://github.com/RIOT-OS/RIOT/wiki/Board:-nucleo-f334) |STM | STM32F334R8 | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | LPM missing |[Kaspar Schleiser](https://github.com/kaspar030)|
 | [Mulle](https://github.com/RIOT-OS/RIOT/wiki/Board:-Mulle) | Eistec | MK60DN512VLL10 | AT86RF212B | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Freescale | LPM in progress |[Joakim Gebart](https://github.com/gebart)|
-
+| [PhyWAVE Board pba-d-01-kw2x](https://github.com/RIOT-OS/RIOT/wiki/Board:-Phytec-phyWAVE-KW22) | Phytec GmbH | MKW2x family | internal | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Freescale | LPM in progress |[Johann Fischer](https://github.com/jfischer-phytec-iot)|
 Additionally there are a number of platforms for which support is planned or currently in progress:
 
 | Board | Supplier | MCU (cpu) | Radio | Family | Vendor | Status |
