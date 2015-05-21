@@ -69,6 +69,7 @@ Emmanuel: maybe it's also fine to use NHDP?
 - mandatory : Socket API wrapper. 
 - mandatory : basic import of microCoAP.
 - ADDED mandatory : explicit support for border router (e.g. Pi with 15.4 radio module)
+- ADDED mandatory? : new low-level driver model
 - optional : cc1100 driver
 - optional : device driver CC2538 radio (Zolertia PR? Hexluthor PR? available hardware at FU OpenMote) optional
 - optional : Freescale KW20XX device driver (Jonas?)
