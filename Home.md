@@ -16,7 +16,7 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 
 * [[Development Procedures]]
 * [[Coding Conventions]]
-* [[Best Programming Practices]]
+* [[Best Practice for RIOT Programming]]
 * [[Troubleshooting]]
 * [Comparing build sizes](https://github.com/RIOT-OS/RIOT/pull/1033)
 * [[Testing RIOT]]
