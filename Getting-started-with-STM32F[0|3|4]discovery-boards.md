@@ -28,7 +28,7 @@ To monitor if your example program works, it is comfortable to use a UART to USB
 
 When the preparation is done, you should be able to use the right toolchain for ARM embedded processors. You can check that by typing:
 
-`gcc -v`
+`arm-none-eabi-gcc -v`
 
 Next, switch to RIOT's *examples* directory and choose *hello-world*. Note that you have to change the `PROJECT` or in newer versions the `APPLICATION` variable in the *Makefile* to your own project name if you copy-paste the *hello-world* example to generate your own example project. The project can be compiled for the board by typing:
 
