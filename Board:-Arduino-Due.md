@@ -25,7 +25,7 @@ NOTE: In case you are wondering if flashing RIOT on your Arduino Due will overwr
 | SPIs		| 1	|
 | I2Cs		| 2 (called TWI)	|
 | Vcc		| 2.0V - 3.6V			|
-| Datasheet / Reference Manual	| [Datasheet and Reference Manual](http://www.atmel.com/Images/doc11057.pdf) |
+| Datasheet / Reference Manual	| [Datasheet and Reference Manual](http://www.atmel.com/Images/Atmel-11057-32-bit-Cortex-M3-Microcontroller-SAM3X-SAM3A_Datasheet.pdf) |
 | Board Manual	| [Board Manual](http://arduino.cc/en/Main/arduinoBoardDue)|
 | Pins          | [PINs](http://arduino.cc/en/Hacking/PinMappingSAM3X)|
 
