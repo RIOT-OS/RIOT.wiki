@@ -9,7 +9,8 @@ QUIET=1 CFLAGS="-DSCHEDSTATISTICS -DDEVELHELP" make clean all
 * `CFLAGS=-DSCHEDSTATISTICS` - enable gathering and display of scheduler statistics
 * `CFLAGS=-DDEVELHELP` - enable certain code sections useful for development
 * `CFLAGS=-DSCHED_TEST_STACK` - enable (simple) testing for stack overflows
-* `RIOT_VERSION=foo` - override the version string - useful for comparing build sizes
+* `RIOT_VERSION=foo` - build a tagged version of RIOT
+* `RIOT_VERSION_OVERRIDE` - override the version string - useful for comparing build sizes (available once https://github.com/RIOT-OS/RIOT/pull/3035 is merged)
 
 # Make Specific
 * `QUIET=1` / `QUIET=0` - enable/disable hiding of compiler invocations
