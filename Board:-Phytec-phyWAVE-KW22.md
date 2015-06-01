@@ -18,7 +18,7 @@ Designed and produced by PHYTEC Messtechnik GmbH, D-55129 Mainz.
 ## Layout / Hardware
 phyWAVE-A-Eval-Board with equipped phyWAVE-KW22 processor/radio-module.
 
-![Phytec PBA-D-01 PhyWave](https://github.com/jremmert-phytec-iot/Pictures_Phytec_IOT/blob/master/EvalBoard.png)
+![Phytec PBA-D-01 PhyWave](https://github.com/jremmert-phytec-iot/Pictures_Phytec_IOT/blob/master/EvalBoard_2.png)
 ### Details
 The PCB-pieces with the mounted sensors can be separated from the eval-board to capture sensor-values from specific spatial points.
 
