@@ -22,10 +22,8 @@ QUIET=1 CFLAGS="-DSCHEDSTATISTICS -DDEVELHELP" make clean all
 
 ## Cortex-M based
 (available once https://github.com/RIOT-OS/RIOT/pull/3119 is merged)
-* `TOOLCHAIN=gnu` - build with GNU toolchain (GCC, binutils etc)
+* `TOOLCHAIN=gnu` - build with GNU toolchain (GCC, binutils etc), this is the default
 * `TOOLCHAIN=llvm` - build with LLVM/Clang (some binutils tools are still required)
-
-The default `TOOLCHAIN` is guessed by looking at the `CC` environment variable, falling back to `TOOLCHAIN=gnu` if all identifications fail
 
 # Module Specific
 ## transceiver
