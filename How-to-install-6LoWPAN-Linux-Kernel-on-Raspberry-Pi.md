@@ -63,11 +63,12 @@ https://github.com/raspberrypi/linux/wiki/How-to-boot-using-device-tree
 sudo apt-get install libnl-3-dev libnl-genl-3-dev
 ```
 
-####~~~get them from here:~~~
-~~~https://github.com/linux-wpan/wpan-tools~~~
+####~~get them from here:~~
+https://github.com/linux-wpan/wpan-tools
+
 The current master seems to fail while configuring...
 
-#### ~~~run autoconf and make the thing~~~
+#### ~~run autoconf and make the thing~~
 ```
 cd wpan-tools
 ./autogen.sh
