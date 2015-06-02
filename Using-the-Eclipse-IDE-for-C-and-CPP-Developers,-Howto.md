@@ -62,9 +62,26 @@ Before we start it is assumed that:
   * i.e. **`make BOARD=${RIOT_BOARD} all-debug`**
 1. Then we **Apply** the changes and click **OK**
 
+### 5. Setting up the environment for the project
+1. We open a terminal and switch to to the location of the RIOT project
+  * e.g. **`cd /home/user/Development/RIOT/examples/hello-world`**
+1. Now we create a configuration **`.xml`** file for eclipse by typing:
+  * **`make BOARD=stm32f4discovery eclipsesym`**
+    * _Note: the set **`BOARD`** should be the same as set for the **`${RIOT_BOARD}`** variable in eclipse before._
+1. Now we import the generated configuration file in our eclipse project
+  * We open the project properties, menu **Project→Properties**
+  * Then select **C/C++ General→Paths and Symbols**
+    * _(optionally) we click **Restore Defaults** to delete any existing macros and include paths_
+  * We Click on **Import Settings...** and
+  * Select the generated **`eclipsesym.xml`** located in our application directory and press **Finish**
+  * We rebuild the C/C++ index to teach eclipse the new paths and symbols using **Project→C/C++ Index→Rebuild**
+
+_Note: the settings in **`eclipsesym.xml`** are specific for the selected project and **BOARD**.  
+If you start to develop another project or want to use additional compile time options these 3 steps must be repeated._
+
 After setting the project properties we hit **Project→Build All** to build the project
 
-### 5. Setting Run/Debug parameters for our specific project (native)
+### 6. Setting Run/Debug parameters for our specific project (native)
 1. We click on **Run→Run Configurations...** which opens the **Run Configurations** window
 1. There we add a **new launch configuration** (if not already present)
 1. Now we adjust the **C/C++ application:** path to the just built executable, relative from the RIOT main folder: 
@@ -74,7 +91,7 @@ After setting the project properties we hit **Project→Build All** to build the
 
 _Repeat the setup for **Debug Configurations** if not applied automatically by Eclipse, to enable debugging._
 
-### 6.1 Setting flashing/communicating parameters for our specific project (msba2)
+### 7.1 Setting flashing/communicating parameters for our specific project (msba2)
 Flashing and connecting with the **`msba2`** requires to build the **`./RIOT/boards/msba2-common/tools`**.
 So we fire up a terminal, switch to the **`./tools`** folder and execute **`make`** compiling two executables in **`./tools/bin`**
 
@@ -129,7 +146,7 @@ Now we go to **Run→External Tools→Organize Favorites...**, select our create
 
 1. as device path, e.g. **`/dev/ttyUSB0`** 
 
-### 6.2. Setting Run/Debug tools for our specific project (stm32f4discovery)
+### 7.2. Setting Run/Debug tools for our specific project (stm32f4discovery)
 We create two external tools in order to flash and to initialize the debugger on the board. If they are launched too many times it can sometimes generate conflicts, so we create two tools to clean them. 
 
 #####Notes: 
@@ -200,7 +217,7 @@ Path askpass /usr/bin/ssh-askpass
 1. We can also disable the checkbox **`Build before launch`** in the **Build** tab
 1. We **Apply** the changes and **Close** the window 
 
-#### 7. Final words
+#### 8. Final words
 Now we can:
 
 1. select a project to be build using the **`RIOT_PROJECT`** variable
@@ -209,13 +226,13 @@ Now we can:
   * e.g. **`native`** 
 1. compile the desired project hitting **Project→Build All**
 1. specific to **`native`**:
-  * setup the **C/C++ application:** path (cf. [5.3](#5-setting-rundebug-parameters-for-our-specific-project-native))
+  * setup the **C/C++ application:** path (cf. [5](#5-setting-rundebug-parameters-for-our-specific-project-native))
   * **Run** the compiled code
   * **Debug** the compiled code
 1. specific to **`msba2`**:
   * setup the **Arguments:** for flashing and communication
-    * e.g. **`/dev/ttyUSB0`** for the connected device (cf. [Flashing: 6.3](#flashing) and [Communicating: 6.3](#communicating))
-    * e.g. **`${workspace_loc:/RIOT}/examples/hello-world/bin/msba2/hello-world.hex`** (cf. [Flashing: 6.4](#flashing))
+    * e.g. **`/dev/ttyUSB0`** for the connected device (cf. [Flashing: 6.1](#flashing) and [Communicating: 6.1](#communicating))
+    * e.g. **`${workspace_loc:/RIOT}/examples/hello-world/bin/msba2/hello-world.hex`**
   * flash the codeimage on the **`msba2`** using **Run→External Tools→flash_msba2**
   * communicate with the **`msba2`** using **Run→External Tools→terminal_msba2**
 1. specific to **`stm32f4discovery`**:  
