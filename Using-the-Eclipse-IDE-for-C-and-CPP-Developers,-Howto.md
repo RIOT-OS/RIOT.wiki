@@ -62,7 +62,7 @@ Before we start it is assumed that:
   * i.e. **`make BOARD=${RIOT_BOARD} all-debug`**
 1. Then we **Apply** the changes and click **OK**
 
-### 5. Setting up the environment for the project
+### 5. Setting up paths and symbols for the project
 1. We open a terminal and switch to to the location of the RIOT project
   * e.g. **`cd /home/user/Development/RIOT/examples/hello-world`**
 1. Now we create a configuration **`.xml`** file for eclipse by typing:
@@ -226,7 +226,7 @@ Now we can:
   * e.g. **`native`** 
 1. compile the desired project hitting **Project→Build All**
 1. specific to **`native`**:
-  * setup the **C/C++ application:** path (cf. [5](#5-setting-rundebug-parameters-for-our-specific-project-native))
+  * setup the **C/C++ application:** path (cf. [6](#6-setting-rundebug-parameters-for-our-specific-project-native))
   * **Run** the compiled code
   * **Debug** the compiled code
 1. specific to **`msba2`**:
