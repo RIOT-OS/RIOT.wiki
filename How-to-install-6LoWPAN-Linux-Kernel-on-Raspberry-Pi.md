@@ -34,6 +34,13 @@ git checkout next
 http://openlabs.co/blog/archives/1-6LoWPAN-kernel-on-a-Raspberry-Pi
 Don't forget the lib dir
 
+Follow these sections:
+
+- cross-compiling
+- building the Linux kernel
+- patching the device tree
+
+
 #### But also add the option:
 ```
  Boot options -> Use appended device tree blob to zImage
