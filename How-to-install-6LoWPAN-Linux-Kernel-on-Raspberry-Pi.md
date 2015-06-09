@@ -152,9 +152,50 @@ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- bcmrpi_defconfig
 This setups the kernel with an initial configuration.
 
 Now we need to enable 802.15.4 and 6LoWPAN plus the supported devices.
-We type
+We basically follow the [Openlabs guide](http://openlabs.co/blog/archives/1-6LoWPAN-kernel-on-a-Raspberry-Pi) to provide an appropriate configuration for 802.15.4 and 6LoWPAN.
+Contrary to the guide we first patch the device tree, adding the `SPI` part to `arch/arm/boot/dts/bcm2835-rpi-b.dts`.
+
+Then we type
 ```
 make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- menuconfig
 ```
 and start to configure/enable the desired features.
 
+**TODO: add the steps here**
+
+
+### Build the new kernel
+After the configuration process we type
+```
+CROSS_COMPILE=arm-linux-gnueabihf- ARCH=arm make zImage modules dtbs -j8
+```
+and have break.  
+When finished we collect all built modules together in a `.mods` folder.
+```
+CROSS_COMPILE=arm-linux-gnueabihf- ARCH=arm INSTALL_MOD_PATH=.mods make modules_install
+```
+
+### Use the new kernel
+Now that we built a recent kernel we copy it, the modules and the firmware to our SDCard.
+First the kernel:
+```
+$ sudo cp arch/arm/boot/dts/*.dtb /media/<myusername>/boot/
+$ sudo cp arch/arm/boot/dts/overlays/*.dtb* /media/<myusername>/boot/overlays
+$ sudo scripts/mkknlimg arch/arm/boot/zImage /media/<myusername>/boot/kernel.img
+
+```
+After this is finished we copy the modules and the built firmware
+```
+$ sudo cp -r .mods/lib/* /media/<myusername>/<SDCardpatitionname>/lib
+```
+and the prebuilt firmware
+```
+$ cd ..
+$ cd firmware
+$ sudo rm -rf /media/<myusername>/<SDCardpatitionname>/opt/vc
+$ sudo cp -r hardfp/opt/* /media/<myusername>/<SDCardpatitionname>/opt
+```
+
+Now we unmount the SDCard, plug it in the RasPi and let it boot.
+
+## Build the WPAN tools (TODO) 
