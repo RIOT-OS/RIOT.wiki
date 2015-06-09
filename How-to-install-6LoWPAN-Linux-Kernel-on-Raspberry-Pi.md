@@ -101,11 +101,11 @@ http://wpan.cakelab.org/#_how_to_8217_s
 # How-to install and use 6LoWPAN on a Raspberry Pi with Linux Kernel 4.0.5+
 
 ## Objective
-This howto will guide you to
-1. Configure the Raspberry Pi Kernel for 802.15.4 and 6LoWPAN
-1. show you how to patch support for the [openlabs Raspberry-Pi-802.15.4-radio]([http://openlabs.co/OSHW/Raspberry-Pi-802.15.4-radio)
-1. compile a recent Linux kernel (rpi-4.0.y) for the Raspberry Pi
-1. and use the new built Kernel on your RasPi
+This how-to will guide you to:
+* configure the Raspberry Pi Kernel for 802.15.4 and 6LoWPAN
+* show you how to patch support for the [openlabs Raspberry-Pi-802.15.4-radio]([http://openlabs.co/OSHW/Raspberry-Pi-802.15.4-radio)
+* compile a recent Linux kernel (rpi-4.0.y) for the Raspberry Pi
+* and use the new built Kernel on your RasPi
 
 ## Make a first clean run (Prepare the RasPi)
 To start off, we obtain the official and latest Raspbian image and flash it on our SDCard.
