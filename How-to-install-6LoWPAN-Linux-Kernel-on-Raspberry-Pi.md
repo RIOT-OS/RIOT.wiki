@@ -198,4 +198,26 @@ $ sudo cp -r hardfp/opt/* /media/<myusername>/<SDCardpatitionname>/opt
 
 Now we unmount the SDCard, plug it in the RasPi and let it boot.
 
-## Build the WPAN tools (TODO) 
+## Build and install the WPAN tools
+After logging in, we need the WPAN tools to setup and use one of our 802.15.14 devices.
+First we need to install the `dh-autoreconf` package to be able to build the recent WPAN tools.
+We type 
+```
+sudo apt-get install dh-autoreconf
+```
+
+Then we clone the latest wpan-tools sources
+```
+git clone https://github.com/linux-wpan/wpan-tools
+cd wpan-tools
+```
+build them
+```
+./autogen.sh
+./configure CFLAGS='-g -O0' --prefix=/usr --sysconfdir=/etc --libdir=/usr/lib
+make
+```
+and finally install them
+```
+sudo make install
+```
