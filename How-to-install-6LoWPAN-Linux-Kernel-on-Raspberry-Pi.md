@@ -98,7 +98,7 @@ sudo make install
 For testing, follow some of the instructions at 
 http://wpan.cakelab.org/#_how_to_8217_s
 
-# How-to install and use 6LoWPAN on a Raspberri Pi with Linux Kernel 4.0.5+
+# How-to install and use 6LoWPAN on a Raspberry Pi with Linux Kernel 4.0.5+
 
 ## Objective
 This howto will guide you to
