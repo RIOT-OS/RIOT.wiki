@@ -97,3 +97,64 @@ sudo make install
 ## Now it should work? 
 For testing, follow some of the instructions at 
 http://wpan.cakelab.org/#_how_to_8217_s
+
+# How-to install and use 6LoWPAN on a Raspberri Pi with Linux Kernel 4.0.5+
+
+## Objective
+This howto will guide you to
+1. Configure the Raspberry Pi Kernel for 802.15.4 and 6LoWPAN
+1. show you how to patch support for the [openlabs Raspberry-Pi-802.15.4-radio]([http://openlabs.co/OSHW/Raspberry-Pi-802.15.4-radio)
+1. compile a recent Linux kernel (rpi-4.0.y) for the Raspberry Pi
+1. and use the new built Kernel on your RasPi
+
+## Make a first clean run (Prepare the RasPi)
+To start off, we obtain the official and latest Raspbian image and flash it on our SDCard.
+- We download the official latest [Raspbian image](https://www.raspberrypi.org/downloads/) (scroll down a bit),
+- and follow the [guides](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) to flash it on our SDCard.
+- Then we Plug the SDCard and fire our RasPi.
+ - Note if you login the first time, the username is `pi` and the password is `raspberry`
+ - Second note watch out if you have a **german keyboard layout**, the keys `y` and `z` are switched.
+- In the first run we set the filesystem to be expanded and if desired set additional options for the system using the `raspi-config` tool and let the RasPi reboot when we finished.
+- After the reboot we login and first update the system entering `sudo apt-get update` and `sudo apt-get upgrade`.
+
+## Get a new RasPi Kernel (on a Linux Host)
+We focus on cross compilation here, since we don't want to spend a night watching the build process ;).  
+First we obtain an appropriate and recent Cross GCC to build the Kernel.  
+The RasPi rquires an `arm-gnueabihf` GCC for `cortex a7` processors.
+So, the [Linaro GCC 4.9](http://releases.linaro.org/14.11/components/toolchain/binaries/arm-linux-gnueabihf/) is our candidate here.  
+We download the appropriate `tar.xz` file and decompress it.
+Now we open a terminal and export the path to the newly decompressed GCC bin directory.
+We type `export PATH=$PATH:/home/<myusername>/Downloads/gcc-linaro-4.9-2014.11-x86_64_arm-linux-gnueabihf/bin`.  
+To test if the export succeeded we type `arm-linux-gnueabihf-gcc --version` and should be provided with the version information of our cross compiler.  
+If not, the path export seems to be failed, you can check it by type in `$PATH` in the terminal.
+Note, if you use a 64 bit Linux you may also need multilib support.
+
+Now we get the RasPi latest Kernel sources from their [Git repository](https://github.com/raspberrypi)
+```
+git clone https://github.com/raspberrypi/linux.git linux-rpi
+cd linux rpi
+git checkout rpi-4.0.y
+cd ..
+```
+and the latest firmware
+```
+git clone https://github.com/raspberrypi/firmware.git firmware
+cd firmware
+git checkout next
+cd ..
+```
+### Configure the new kernel
+First we configure the sources with an appropriate configuration for the RasPi.
+We switch in the kernel source folder, typing `cd linux-rpi` followed by
+```
+make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- bcmrpi_defconfig
+```
+This setups the kernel with an initial configuration.
+
+Now we need to enable 802.15.4 and 6LoWPAN plus the supported devices.
+We type
+```
+make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- menuconfig
+```
+and start to configure/enable the desired features.
+
