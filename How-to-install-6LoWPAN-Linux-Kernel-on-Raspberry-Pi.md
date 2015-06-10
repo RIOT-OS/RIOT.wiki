@@ -147,21 +147,72 @@ cd ..
 First we configure the sources with an appropriate configuration for the RasPi.
 We switch in the kernel source folder, typing `cd linux-rpi` followed by
 ```
-make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- bcmrpi_defconfig
+make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- bcm2835_defconfig
 ```
 This setups the kernel with an initial configuration.
 
-Now we need to enable 802.15.4 and 6LoWPAN plus the supported devices.
-We basically follow the [Openlabs guide](http://openlabs.co/blog/archives/1-6LoWPAN-kernel-on-a-Raspberry-Pi) to provide an appropriate configuration for 802.15.4 and 6LoWPAN.
+Now we need to enable 802.15.4 and 6LoWPAN plus setup the supported devices.
+We basically follow the [Openlabs guide](http://openlabs.co/blog/archives/1-6LoWPAN-kernel-on-a-Raspberry-Pi) to provide an appropriate configuration for 802.15.4, 6LoWPAN using an AT86RF233 SPI transceiver.
 Contrary to the guide we first patch the device tree, adding the `SPI` part to `arch/arm/boot/dts/bcm2835-rpi-b.dts`.
+We load the file in our favorite editor and append the following part at the end of the file:
+```
+&spi0 {
+	status="okay";
+	spidev@0{
+		status = "disabled";
+	};
+	spidev@1{
+		status = "disabled";
+	};
+	at86rf233@0 {
+		compatible = "atmel,at86rf233";
+		reg = <0>;
+		interrupts = <23 1>;
+		interrupt-parent = <&gpio>;
+		reset-gpio = <&gpio 24 1>;
+		sleep-tpio = <&gpio 25 1>;
+		spi-max-frequency = <500000>;
+	};
+};
+```
 
 Then we type
 ```
 make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- menuconfig
 ```
-and start to configure/enable the desired features.
+and start to configure/enable the desired features, which are:
+* Enable 802.15.4 devices, we go to:
+```
+Networking support
+  --> Networking options
+    --> IEEE Std 802.15.4 Low-Rate Wireless Personal Area Networks support
+```
+enable the item if not already enabled, and enter the sub-menu.  
+There we set all options either to be loaded as module `<M>` or as direct part of the kernel `<*>`.
+We `< Exit >` back to `Networking options` and set `6LoWPAN Support` if not already set.
+Then we go back to root menu.
 
-**TODO: add the steps here**
+* Enable our 802.15.4 devices (e.g. our AT86RF233 SPI transceiver)
+We go to:
+```
+Device Drivers
+  --> Network device support
+    --> IEEE 802.15.4 drivers
+```
+enable it if not already enabled, and enter the sub-menu.  
+There we set our driver(s) either to be loaded as module `<M>` or as direct part of the kernel `<*>`,
+e.g. `<M>   AT86RF230/231/233/212 transceiver driver`.
+Then we go back to root menu.
+
+* Put in Boot options
+We go to:
+```
+Boot options
+  --> () Default kernel command string
+```
+hit the enter key and type `console=ttyAMA0,115200 kgdboc=ttyAMA0,115200 root=/dev/mmcblk0p2 rootfstype=ext4 rootwait` in the input field. We hit `< Ok >` and got back to the root menu.
+
+There we hit `< Save >` and store the configuration in the proposed file (`.config`), and `< Exit >` the kernel configuration menu.
 
 
 ### Build the new kernel
@@ -196,12 +247,23 @@ $ sudo rm -rf /media/<myusername>/<SDCardpatitionname>/opt/vc
 $ sudo cp -r hardfp/opt/* /media/<myusername>/<SDCardpatitionname>/opt
 ```
 
+As last step we need to tell the bootloader which device configuration it should use, i.e. `bcm2835-rpi-b.dtb`.
+We fire our favorite editor open the `/media/<myusername>/boot/config.txt`, append
+```
+device_tree=bcm2835-rpi-b.dtb
+device_tree_address=0x100
+```
+at the end and save.
+
 Now we unmount the SDCard, plug it in the RasPi and let it boot.
+If everything went fine, we should see the usual boot process.
+If you see a colored screen permanently (in case you plugged a monitor to your RasPi) something went wrong.
+
 
 ## Build and install the WPAN tools
 After logging in, we need the WPAN tools to setup and use one of our 802.15.14 devices.
 First we need to install the `dh-autoreconf` package to be able to build the recent WPAN tools.
-We type 
+We type
 ```
 sudo apt-get install dh-autoreconf
 ```
@@ -221,3 +283,6 @@ and finally install them
 ```
 sudo make install
 ```
+
+For testing, follow some of the instructions at 
+http://wpan.cakelab.org/#_how_to_8217_s
