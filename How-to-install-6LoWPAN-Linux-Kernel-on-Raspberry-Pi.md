@@ -103,59 +103,68 @@ http://wpan.cakelab.org/#_how_to_8217_s
 ## Objective
 This how-to will guide you to:
 * configure the Raspberry Pi Kernel for 802.15.4 and 6LoWPAN
-* show you how to patch support for the [openlabs Raspberry-Pi-802.15.4-radio]([http://openlabs.co/OSHW/Raspberry-Pi-802.15.4-radio)
+* patch in support for the [openlabs Raspberry-Pi-802.15.4-radio device]([http://openlabs.co/OSHW/Raspberry-Pi-802.15.4-radio)
 * compile a recent Linux kernel (rpi-4.0.y) for the Raspberry Pi
-* and use the new built Kernel on your RasPi
+* and use the new built Kernel on your Raspberry Pi
 
-## Make a first clean run (Prepare the Raspberry Pi)
+## Preparing the Raspberry Pi
 To start off, we obtain the latest Raspbian image and flash it on our SDCard.
 - We download the official image from the [Raspbian download site](https://www.raspberrypi.org/downloads/) (scroll down a bit there),
 - and follow their provided [guides](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) to flash the downloaded Raspbian image to our SDCard.
 - Then we Plug the SDCard and boot our Raspberry Pi.
  - Note, if you login the first time, the username is **`pi`** and the password is **`raspberry`**
  - Additional note, watch out if you have a **german keyboard layout**, the keys **`y`** and **`z`** are switched.
-- In the first run of our Raspberry, we set the filesystem to be expanded and set additional options for the system using the `raspi-config` tool. Then we let the Raspberry Pi reboot to finish the installation.
+- In the first run of our Raspberry, we set the filesystem to be expanded and set additional options for the system using the **`raspi-config`** tool. Then we let the Raspberry Pi reboot to finish the installation.
 - After the reboot we login and update the system by entering **`sudo apt-get update`** followed by **`sudo apt-get upgrade`**.
 
 ## Get a new Raspberry Pi kernel (on a Linux Host)
 We focus on cross compilation here, since we don't want to spend a night watching the build process ;).  
-To start we need an appropriate and recent cross GCC for ARM to build a new Raspbian kernel.  
-The Raspberry Pi rquires a GCC for `cortex a7` processors with hard fp (`arm-gnueabihf`) support.
-So, our choice for a suiting GCC here is the [Linaro GCC 4.9](http://releases.linaro.org/14.11/components/toolchain/binaries/arm-linux-gnueabihf/).  
-We download the appropriate **`tar.xz`** file and decompress it, e.g. directly in our Download folder.  
-To make the cross GCC available to build stuff, we open a terminal and export the **`PATH`** to the newly decompressed GCC bin directory.
-We type **`export PATH=$PATH:/home/<myusername>/Downloads/gcc-linaro-4.9-2014.11-x86_64_arm-linux-gnueabihf/bin`** (_Please note, this may differ for your system_).  
-To test if the export succeeded we type **`arm-linux-gnueabihf-gcc --version`** and should be provided with the version information of our cross compiler.  
-If not, the path export seems to be failed. You can check the export by entering **`$PATH`** in the terminal, which shows the content of the exported variable.
-_Please note, if you use a 64 bit Linux you may also need to install multilib support._
+To start, we need an appropriate and recent cross compiler (GCC for ARM) to build a new Raspbian kernel.  
+The Raspberry Pi requires a GCC for `cortex a7` processors with hard fp (**`arm-gnueabihf`**) support.  
+So, our choice for a suiting GCC here is the [Linaro GCC 4.9](http://releases.linaro.org/14.11/components/toolchain/binaries/arm-linux-gnueabihf/), which fulfills the requirements.  
+_Note, you can use any other suiting GCC for the build process._  
+We download the appropriate **`tar.xz`** file and decompress it, e.g. directly in directory where we downloaded the file to.  
+To make the cross GCC ready to build things, we open a terminal and export the **`PATH`** to the newly decompressed GCC bin directory.  
+We enter:
+```
+export PATH=$PATH:/home/<myusername>/Downloads/gcc-linaro-4.9-2014.11-x86_64_arm-linux-gnueabihf/bin
+```
+Doing so we tell the environment (of the current terminal) the location of the cross GCC executables.
+(_Please note, this may differ for your system_).  
+To test if the export succeeded, we type **`arm-linux-gnueabihf-gcc --version`**, which should provides us with the version information of our cross GCC.  
+If not, the path export seems to be failed. You can check the export by entering **`$PATH`** in the terminal, which shows the content of the exported variable.  
+_Please note, if you use a 64 bit Linux you may also need to install multilib support, i.e. i386 support._
 
-Now we download the latest Raspberry Pi kernel sources from their [Git repository](https://github.com/raspberrypi):
+Now we download the latest Raspberry Pi kernel sources from their [Git repository](https://github.com/raspberrypi).  
+We enter:
 ```
 git clone https://github.com/raspberrypi/linux.git linux-rpi
 cd linux rpi
 git checkout rpi-4.0.y
 cd ..
 ```
-and also the latest firmware:
+Additionally we also obtain the latest firmware files.  
+We enter:
 ```
 git clone https://github.com/raspberrypi/firmware.git firmware
 cd firmware
 git checkout next
 cd ..
 ```
+Now we have everything prepared to start configuring and building our new kernel.
 
 ### Configure the new kernel
 First we configure the sources with an appropriate configuration for the Raspberry Pi.  
-We switch in the kernel source folder, typing `cd linux-rpi` followed by:
+We switch in the kernel source folder, by entering **`cd linux-rpi`** followed by:
 ```
 make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- bcm2835_defconfig
 ```
 This provides us with an initial and basically complete configuration for the new kernel.
+In addition, we need to enable 802.15.4, 6LoWPAN and our specific transmission devices in the kernel, since its not provided in the default configuration.  
 
-Now we need to enable 802.15.4, 6LoWPAN and our specific transmission devices in the kernel, since its not provided in the default configuration.  
 We basically follow the [openlabs guide](http://openlabs.co/blog/archives/1-6LoWPAN-kernel-on-a-Raspberry-Pi), which instructs to setup an appropriate configuration for 802.15.4 and 6LoWPAN using an AT86RF233 SPI transceiver for a [net-next kernel](http://git.kernel.org/cgit/linux/kernel/git/davem/net-next.git) on a Raspberry Pi.  
-Contrary to the guide, we first patch the device tree, to support and enable AT86RF233 SPI transceiver.  
-We load the **`arch/arm/boot/dts/bcm2835-rpi-b.dts`** in our favorite editor and append the following part at the end of the file:
+Contrary to the guide, we first patch the device tree, to enable support for the AT86RF233 SPI transceiver.  
+We load the **`arch/arm/boot/dts/bcm2835-rpi-b.dts`** file in our favorite editor and append the following part at the end:
 ```
 &spi0 {
 	status="okay";
@@ -176,28 +185,28 @@ We load the **`arch/arm/boot/dts/bcm2835-rpi-b.dts`** in our favorite editor and
 	};
 };
 ```
-This enables SPI on the Raspberry Pi and tells that our AT86RF233 SPI transceiver is "connected" to it.  
+This enables SPI on the Raspberry Pi and tells the kernel that our AT86RF233 SPI transceiver may be plugged over SPI (Pins 15-26) to it.  
 
-Then we start to configure our kernel options. We type
-
+Now that we set-up the SPI connection for our AT86RF233 transceiver, we move on to configure our kernel for providing 802.15.4, 6LoWPAN and the transceiver device drivers.  
+We enter:
 ```
 make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- menuconfig
 ```
-which provides us with the kernel configuration menu to configure/enable the desired features.  
-The (additional) features we need are:
-* Enable 802.15.4 devices, we go to:
+which provides us with the kernel configuration menu to configure/enable the above named features.  
+* First we enable 802.15.4 and 6LoWPAN support in our kernel.  
+We traverse the menu to:
 ```
 Networking support
   --> Networking options
     --> IEEE Std 802.15.4 Low-Rate Wireless Personal Area Networks support
 ```
-enable the item if not already enabled, and enter the sub-menu.  
-There we set all options either to be loaded as module **`<M>`** or as direct part of the kernel **`<*>`**.
-We **`< Exit >`** back to **`Networking options`** and set **`6LoWPAN Support`** if not already set.
-Then we go back to root menu.
+enable the item if not already enabled, and enter the sub-menu of this item.  
+There we set all options either to be loaded as module **`<M>`** or as direct part of the kernel **`<*>`**.  
+We **`< Exit >`** back to **`Networking options`** and set **`6LoWPAN Support`** if not already set.  
+Then traverse back to root menu. 
 
-* Enable our 802.15.4 devices (e.g. our AT86RF233 SPI transceiver)
-We go to:
+* Now we enable the drivers for our 802.15.4 devices (e.g. our AT86RF233 SPI transceiver).  
+We traverse to:
 ```
 Device Drivers
   --> Network device support
@@ -205,61 +214,69 @@ Device Drivers
 ```
 enable it if not already enabled, and enter the sub-menu.  
 There we set our driver(s) either to be loaded as module **`<M>`** or as direct part of the kernel **`<*>`**,
-e.g. **`<M>   AT86RF230/231/233/212 transceiver driver`**.
-Then we go back to root menu.
+e.g. **`<M>   AT86RF230/231/233/212 transceiver driver`**.  
+Then we traverse back to root menu.
 
-* Put in Boot options
-We go to:
+* Finally we put in some default Boot options 
+We traverse to:
 ```
 Boot options
   --> () Default kernel command string
 ```
-hit the enter key and type **`console=ttyAMA0,115200 kgdboc=ttyAMA0,115200 root=/dev/mmcblk0p2 rootfstype=ext4 rootwait`** in the input field. We hit **`< Ok >`** and got back to the root menu.
+hit the enter key and type 
+```
+console=ttyAMA0,115200 kgdboc=ttyAMA0,115200 root=/dev/mmcblk0p2 rootfstype=ext4 rootwait
+```
+in the "popped-up" input field.  
+Then we hit **`< Ok >`** and got back to the root menu.
 
-There we hit **`< Save >`** and store the configuration in the proposed file (**`.config`**), and **`< Exit >`** the kernel configuration menu.
+There we hit **`< Save >`** and store the configuration in the proposed file (**`.config`**) followed by 
+**`< Exit >`** to leave the kernel configuration menu.
 
-
-### Build the new kernel
-After the configuration process we type
+### Build our new kernel
+After we finished our configuration, we fire the build process of our new kernel.  
+We enter:
 ```
 CROSS_COMPILE=arm-linux-gnueabihf- ARCH=arm make zImage modules dtbs -j8
 ```
 and have break.  
-When finished we collect all built modules together in a **`.mods`** folder.
+When all is finished, we collect all built modules together in a **`.mods`** folder.  
+We enter:
 ```
 CROSS_COMPILE=arm-linux-gnueabihf- ARCH=arm INSTALL_MOD_PATH=.mods make modules_install
 ```
+which copies all *`*.ko`* files to the provided directory, i.e. **`.mods`**.
 
 ### Use the new kernel
-Now that we built a recent kernel we copy it, the modules and the firmware to our SDCard.
+Now that we built a recent kernel we need to copy with the modules and the firmware to our SDCard.  
 First the kernel:
 ```
-$ sudo cp arch/arm/boot/dts/*.dtb /media/<myusername>/boot/
-$ sudo cp arch/arm/boot/dts/overlays/*.dtb* /media/<myusername>/boot/overlays
-$ sudo scripts/mkknlimg arch/arm/boot/zImage /media/<myusername>/boot/kernel.img
-
+sudo cp arch/arm/boot/dts/*.dtb /media/<myusername>/boot/
+sudo cp arch/arm/boot/dts/overlays/*.dtb* /media/<myusername>/boot/overlays
+sudo scripts/mkknlimg arch/arm/boot/zImage /media/<myusername>/boot/kernel.img
 ```
-After this is finished we copy the modules and the built firmware
+After this, we copy the modules:
 ```
-$ sudo cp -r .mods/lib/* /media/<myusername>/<SDCardpatitionname>/lib
+sudo cp -r .mods/lib/* /media/<myusername>/<SDCardpatitionname>/lib
 ```
-and the prebuilt firmware
+and the prebuilt firmware files for hard fp:
 ```
-$ cd ..
-$ cd firmware
-$ sudo rm -rf /media/<myusername>/<SDCardpatitionname>/opt/vc
-$ sudo cp -r hardfp/opt/* /media/<myusername>/<SDCardpatitionname>/opt
+cd ..
+cd firmware
+sudo rm -rf /media/<myusername>/<SDCardpatitionname>/opt/vc
+sudo cp -r hardfp/opt/* /media/<myusername>/<SDCardpatitionname>/opt
 ```
 
 As last step we need to tell the bootloader which device configuration it should use, i.e. **`bcm2835-rpi-b.dtb`**.
-We fire our favorite editor open the **`/media/<myusername>/boot/config.txt`**, append
+We fire our favorite editor open the **`/media/<myusername>/boot/config.txt`** file, append
 ```
 device_tree=bcm2835-rpi-b.dtb
 device_tree_address=0x100
 ```
-at the end and save.
-
-Now we unmount the SDCard, plug it in the Raspberry Pi and let it boot.
+at the end and save it.  
+That's it :D our SDCard is prepared to run the new kernel. 
+ 
+So, we unmount the SDCard, plug it in the Raspberry Pi and let it boot.
 If everything went fine, we should see the usual boot process.
 If you see a colored screen permanently (in case you plugged a monitor to your Raspberry Pi) something went wrong.
 
