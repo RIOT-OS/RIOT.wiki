@@ -105,7 +105,8 @@ This how-to will guide you to:
 * configure the Raspberry Pi Kernel for 802.15.4 and 6LoWPAN
 * patch in support for the [openlabs Raspberry-Pi-802.15.4-radio device]([http://openlabs.co/OSHW/Raspberry-Pi-802.15.4-radio)
 * compile a recent Linux kernel (rpi-4.0.y) for the Raspberry Pi
-* and use the new built Kernel on your Raspberry Pi
+* use the new built Kernel on your Raspberry Pi
+* and build WPAN tools to configure our 802.15.4 devices
 
 ## Preparing the Raspberry Pi
 To start off, we obtain the latest Raspbian image and flash it on our SDCard.
@@ -245,7 +246,7 @@ We enter:
 ```
 CROSS_COMPILE=arm-linux-gnueabihf- ARCH=arm INSTALL_MOD_PATH=.mods make modules_install
 ```
-which copies all *`*.ko`* files to the provided directory, i.e. **`.mods`**.
+which copies all **`.ko`** files to the provided directory, i.e. **`.mods`**.
 
 ### Use the new kernel
 Now that we built a recent kernel we need to copy with the modules and the firmware to our SDCard.  
