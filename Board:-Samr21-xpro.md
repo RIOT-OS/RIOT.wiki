@@ -110,7 +110,7 @@ See http://watr.li/samr21-dev-setup-ubuntu.html
 
 ## Supported Toolchains
 
-For using the samr21-xpro board we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](arm-gcc) toolchain.
+For using the samr21-xpro board we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain.
 
 
 ## Known Issues / Problems
