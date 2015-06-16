@@ -34,7 +34,7 @@ ping6 <IPv6-over-IEEE-802.15.4 dst>
 ```
 
 ## Compile an example application
-To use ZEP with RIOT you need to include the `ng_zep` module and increase the maximum number of interfaces `NG_NETIF_NUMOF`. The following examples are based on the [ng_networking example application](https://github.com/RIOT-OS/RIOT/tree/master/examples/ng_networking) on [[Board: native]]:
+To use ZEP with RIOT you need to include the `ng_zep` module and increase the maximum number of interfaces `NG_NETIF_NUMOF`. The following examples are based on the [ng_networking example application](https://github.com/RIOT-OS/RIOT/tree/master/examples/ng_networking) on [[Board: native]]. Be aware that you need to creat one TAP device as described in [Virtual riot network](https://github.com/RIOT-OS/RIOT/wiki/Virtual-riot-network#custom-topologies) before you can run the terminal emulation.
 
 ```bash
 $ cd examples/ng_networking
