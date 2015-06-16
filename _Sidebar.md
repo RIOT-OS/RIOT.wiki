@@ -13,6 +13,7 @@
  * [[Board: MSBA2]]
  * [[Board: Nucleo-L1]]
  * [[Board: Nucleo-F334]]
+ * [[Board: Nucleo-F303]]
  * [[Board: Nucleo-F091]]
  * [[Board: Mulle]]
  * [[Board: OpenMote]]
