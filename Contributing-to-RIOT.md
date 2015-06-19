@@ -27,7 +27,7 @@ If you've found yourself struggling to understand a particular aspect, chances a
 After you've finished writing, please publish your documentation in one of the following ways, depending on its type.
 
 #### General knowledge, HOWTOs
-Articles that focus on design aspects or how to use a particular module should be contributed to the [RIOT wiki](https://github.com/RIOT-OS/RIOT/wiki). After you've added your entry, please share it on the riot-dev mailing list so everyone is aware of its existence (and can thank you).  
+Articles that focus on design aspects or how to use a particular module should be contributed to the [RIOT wiki](https://github.com/RIOT-OS/RIOT/wiki). After you've added your entry, please share it on the riot-dev mailing list so everyone is aware of its existence (and thank you).  
 If you'd like to document a solution to minor annoyances or common pitfalls, please do not hesitate to extend the [Troubleshooting wiki page](https://github.com/RIOT-OS/RIOT/wiki/Troubleshooting). Again, please share your additions with the riot-dev mailing list.  
 
 #### Code comments, HOWTOs for particular projects
