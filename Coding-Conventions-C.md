@@ -121,6 +121,8 @@ void my_class::do_something_else() {
 
 ```
 
+## General
+
 - Use 4 spaces per indentation level.
 
 - The maximum number of characters per line is 80.
