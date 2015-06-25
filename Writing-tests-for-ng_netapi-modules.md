@@ -23,7 +23,7 @@ The tests for `NG_NETAPI_MSG_TYPE_SND` and `NG_NETAPI_MSG_TYPE_RCV` are based on
 
 If the module you test needs to set or get some kind of option from the layer it is supposed to output to (e.g. hardware address from the interface) you can use `ng_nettest_register_get()` and `ng_nettest_register_set()` to set getters/setters for these options for the neighboring layers.
 
-If `exp_pkts` is 0, the tested module's priority **MUST** be equal or higher to the testing threads priority to ensure that the *in* packets are handled by the tested module.
+If `exp_pkts` is 0, the tested module's priority **MUST** be equal or higher to the testing threads priority to ensure that the `in` packets are handled by the tested module.
 
 # Testing options
 You can test getting and setting options with `ng_nettest_get()` and `ng_nettest_set()` by just using the parameters as documented.
