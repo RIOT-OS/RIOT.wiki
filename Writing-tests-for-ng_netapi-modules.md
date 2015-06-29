@@ -13,6 +13,39 @@ There are also functions to manipulate the behavior of `ng_nettest` itself, so t
 * `ng_nettest_register_get()`: set a getter for an option.
 * `ng_nettest_register_set()`: set a setter for an option.
 
+# Initialization
+In general the functions are implemented to be used with any unittest framework. For RIOT we use a modified version of [embUnit](http://sourceforge.net/projects/embunit/), but it is not restricted to that. Furthermore, `ng_nettest` requires the main thread to have a packet queue so you have to initialize one. This means that your `main.c` has to look at minimum like this:
+
+```C
+#include <stdio.h>
+
+#include "net/ng_nettest.h"
+#include "embUnit.h"
+#include "msg.h"
+
+#define MAIN_MSG_QUEUE_SIZE (1) /* UDP does not fragment so this should suffice */
+
+static msg_t msg_queue[MAIN_MSG_QUEUE_SIZE];
+
+int main(void)
+{
+    if (ng_nettest_init() < 0) {
+        puts("Error initializing nettest thread");
+        return 1;
+    }
+
+    msg_init_queue(msg_queue, MAIN_MSG_QUEUE_SIZE);
+
+    TESTS_START();
+    /* TESTS_RUN(some_test_generator()); */
+    TESTS_END();
+
+    return 0;
+}
+```
+
+Note that your tests have to generate some `Test *` objects (through `some_test_generator()` in this example) to have the tests actually run. Please refer to "[[Testing RIOT]]" for details on how to set up unittests.
+
 # Testing data tranfer
 The tests for `NG_NETAPI_MSG_TYPE_SND` and `NG_NETAPI_MSG_TYPE_RCV` are based on the principle that a `ng_netapi` module gets some kind of input which triggers some kind of output. For `ng_nettest` both input and output must be handled through `ng_netapi`, other kinds of output or input (e.g. for interfaces) are out of scope of `ng_nettest`. Each of the test functions for this modules have four parameters that are relevant for this:
 
