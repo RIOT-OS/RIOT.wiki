@@ -23,7 +23,8 @@ In general the functions are implemented to be used with any unittest framework.
 #include "embUnit.h"
 #include "msg.h"
 
-#define MAIN_MSG_QUEUE_SIZE (1) /* UDP does not fragment so this should suffice */
+#define MAIN_MSG_QUEUE_SIZE (4) /* As long as this value stays an exponential of 2
+                                 * this can be adapted for your tests */
 
 static msg_t msg_queue[MAIN_MSG_QUEUE_SIZE];
 
