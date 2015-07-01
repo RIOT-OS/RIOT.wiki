@@ -1,5 +1,5 @@
 ## Overview
-The board has a K64F Kinetis MCU and is supported by ´cpu/kinetis_common´.
+The board has a K64F Kinetis MCU and is supported by `cpu/kinetis_common`.
 
 ## Hardware
 
