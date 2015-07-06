@@ -4,7 +4,7 @@ Designed and produced by PHYTEC Messtechnik GmbH, D-55129 Mainz.
 
 | MCU [MKW22D512](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=KW2x) 	| CM4, 32-bit, 64kB RAM |
 |-------|-----------------------------------|
-| Light| ([CLS15-22C/L213x/TR8](http://www.everlight.com/file/ProductFile/201407061648128798.pdf)) |
+| Light| ([TCS3772 Color Light-to-Digital Converter](http://ams.com/jpn/content/download/291143/1065677/file/TCS3772_Datasheet_EN_v1.pdf)) |
 | Pressure |  ([MPL3115A2](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=MPL3115A2)) |
 | Tri-axis accelerometer | ([MMA8652FC](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=MMA8652FC)) |
 | Tri-axis magnetometer | ([MAG3110FCR1](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=MAG3110)) |
@@ -41,7 +41,7 @@ The PCB-pieces with the mounted sensors can be separated from the eval-board to 
 | Pressure Sensor	| MPL3115A2	| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2123) |
 | Accelerometer	| MMA8652FC	| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2119) |
 | Magnetometer	| MAG3110FCR1	| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2121) |
-| Light Sensor	| CLS15-22C/L213x/TR8	| yes		| WIP |
+| Light Sensor	| TCS3772	| yes		| [WIP](https://github.com/RIOT-OS/RIOT/pull/3135) |
 | IR-Termopile Sensor	| TMP006	| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2148) |
 | Capacitive Button	| PCB	| no		| planned |
 
