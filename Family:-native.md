@@ -189,6 +189,17 @@ $ export CC=gcc47
 $ gmake clean all
 ```
 
+## GCC address sanitizer troubleshooting
+As of GCC 4.8 has a build-in address sanitizer (see [address sanitizer](#wiki-address-sanitizer)). There is however no build-in symbolizer in versions before GCC 4.9, so the stack backtraces will give you addresses instead of lines of code + function name. To get the later anyways you need to install the `llvm-symbolizer` and set two environment variables for libasan to use this symbolizer:
+
+### Ubuntu 14.04
+
+```
+sudo apt-get install llvm-symbolizer-3.4
+export ASAN_SYMBOLIZER_PATH=/usr/bin/llvm-symbolizer-3.4
+export ASAN_OPTIONS=symbolize=1
+```
+
 # Profiling
 
 ## Valgrind/cachegrind
@@ -220,6 +231,14 @@ make eval-gprof
 The gprof file name (gmon.out.*) contains the process ID as a suffix, so you can create profiles for several instances at the same time.
 
 You can use the gprof profile to create a call graph with dot: http://code.google.com/p/jrfonseca/wiki/Gprof2Dot
+
+## Address sanitizer
+`clang>=3.1` and `gcc>=4.8` have build-in address sanitizers to detect and display possible memory corruption bugs. For both compiler collections the `-fsanitize=address` flag is used to include this feature. RIOT has this feature integrated into its build system:
+
+```bash
+make all-asan
+make term
+```
 
 # Networking
 See here: [Virtual riot network](https://github.com/RIOT-OS/RIOT/wiki/Virtual-riot-network)
