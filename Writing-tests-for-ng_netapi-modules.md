@@ -1,5 +1,5 @@
 # Overview
-`ng_nettest` provides functionality to test `ng_netapi` based modules. For every `ng_netapi` message call there are functions to test this message:
+`ng_nettest` provides functionality to test `ng_netapi` (see [netapi](http://doc.riot-os.org/group__netapi.html)) based modules. For every `ng_netapi` message call there are functions to test this message:
 
 * **`NG_NETAPI_MSG_TYPE_SND`**:
   * `ng_nettest_send()`: to test inner-stack modules (modules that get all their communication partners through `ng_netreg`)
