@@ -48,8 +48,8 @@ Direct links for Linux:
 https://sourcery.mentor.com/GNUToolchain/package12774/public/arm-none-eabi/arm-2014.05-28-arm-none-eabi-i686-pc-linux-gnu.tar.bz2
 
 Links for both Linux and Windows versions of _Sourcery CodeBench Lite 2014.05-28 for ARM EABI_ as well as source code for the toolchain:
-
-https://sourcery.mentor.com/GNUToolchain/release2785
+http://www.mentor.com/embedded-software/downloads/scb-evaluation
+~~https://sourcery.mentor.com/GNUToolchain/release2785~~
 
 
 Please note that you will have to add the directory with executables
