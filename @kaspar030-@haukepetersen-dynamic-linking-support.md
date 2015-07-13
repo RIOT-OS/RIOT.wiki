@@ -1,6 +1,6 @@
 Gentleman,
 
-I'm writing my master thesis based in dynamic update systems to IoT.
+I'm writing my master thesis based in dynamic system update to IoT.
 I'm interested in develop a dynamic linking support to Riot-OS.
 The goal is to implement this approach to a microkernel and maybe create a new artifact about it.
 I'll probably compare these results with other monolithic kernels.
