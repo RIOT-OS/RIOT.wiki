@@ -383,6 +383,9 @@ http://wpan.cakelab.org/#_how_to_8217_s
 ### Desktop
 1. Start local Wireshark and feeding it remote live capture data from the RaspberryPi 802.15.4 interface
 ```wireshark -k -i <( ssh pi@121.211.112.121 "sudo dumpcap -P -i monitor0 -w -")```
+  - if this doesn't work for you can alternatively try:  
+```ssh pi@121.211.112.121 'sudo dumpcap -P -i monitor0 -w -' | sudo wireshark -k -i -```
+
 2. Change to the examples/ng_networking folder
 ```cd examples/ng_networking```
 3. Open terminal to Atmel SAM R21 
