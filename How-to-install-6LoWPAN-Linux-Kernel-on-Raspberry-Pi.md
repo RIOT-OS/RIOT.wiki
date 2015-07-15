@@ -178,11 +178,12 @@ We load the **`arch/arm/boot/dts/bcm2835-rpi-b.dts`** file in our favorite edito
 	at86rf233@0 {
 		compatible = "atmel,at86rf233";
 		reg = <0>;
-		interrupts = <23 1>;
+		interrupts = <23 4>;
 		interrupt-parent = <&gpio>;
 		reset-gpio = <&gpio 24 1>;
 		sleep-tpio = <&gpio 25 1>;
-		spi-max-frequency = <500000>;
+		spi-max-frequency = <6000000>;
+		xtal-trim = /bits/ 8 <0x0F>;
 	};
 };
 ```
