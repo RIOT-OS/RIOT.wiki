@@ -141,7 +141,7 @@ We enter:
 ```
 git clone https://github.com/raspberrypi/linux.git linux-rpi
 cd linux rpi
-git checkout rpi-4.0.y
+git checkout rpi-4.1.y
 cd ..
 ```
 Additionally we also obtain the latest firmware files.  
