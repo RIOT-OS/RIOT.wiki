@@ -98,13 +98,13 @@ sudo make install
 For testing, follow some of the instructions at 
 http://wpan.cakelab.org/#_how_to_8217_s
 
-# How-to install and use 6LoWPAN on a Raspberry Pi with Linux Kernel 4.0.5+
+# How-to install and use 6LoWPAN on a Raspberry Pi with Linux Kernel rpi-4.1.y
 
 ## Objective
 This how-to will guide you to:
 * configure the Raspberry Pi Kernel for 802.15.4 and 6LoWPAN
 * patch in support for the [openlabs Raspberry-Pi-802.15.4-radio device]([http://openlabs.co/OSHW/Raspberry-Pi-802.15.4-radio)
-* compile a recent Linux kernel (rpi-4.0.y) for the Raspberry Pi
+* compile a recent Linux kernel (rpi-4.1.y) for the Raspberry Pi
 * use the new built Kernel on your Raspberry Pi
 * and build WPAN tools to configure our 802.15.4 devices
 
