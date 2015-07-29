@@ -169,8 +169,8 @@ Continuing.
 
 ### Using UART
 
-The UART pins are configured in `boards/yunjia-nrf51822/include/periph_conf.h`.
-The default values are PIN 1 and 2.
+The UART pins are configured in [`boards/yunjia-nrf51822/include/periph_conf.h`](https://github.com/RIOT-OS/RIOT/blob/master/boards/yunjia-nrf51822/include/periph_conf.h).
+The default values are PIN 1: `UART_RX` and Pin 2: `UART_TX`.
 
 The default Baud rate is `115 200`.
 
