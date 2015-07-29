@@ -177,4 +177,11 @@ The default Baud rate is `115 200`.
 ### Troubleshooting
 #### Protected at factory (error writing to flash at address 0x000... )
 
-run "nrf51 mass_erase" to remove the protected flag on the boot-loader region. RIOT does not use the proprietary nordic "soft-device".
+This step may be executed before the first programming of the board. OpenOCD provides the "nrf51 mass_erase" command to remove the protected flag on the boot-loader region. RIOT does not use the proprietary Nordic "soft-device". This is how to run the mass erase:
+
+1. Open two terminal windows.
+2. In one window, go to the RIOT root folder and run the regarding OpenOCD configuration script with: `openocd -f boards/yunjia-nrf51822/dist/openocd.cfg`.
+3. In the second terminal, connect to the device via telnet: `telnet 127.0.0.1 4444`.
+4. If you are successfully connected via telnet, first type `halt` and then `nrf51 mass_erase`.
+
+This should have erased the whole memory of the device.
