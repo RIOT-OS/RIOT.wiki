@@ -394,3 +394,89 @@ http://wpan.cakelab.org/#_how_to_8217_s
 4. Run network command
 ```ping6 fe80::ff:fe00:c07f```
 5. You should see packets in Wireshark.
+
+Example Gateway Configuration using ULAs (Unique Local Addresses)
+================================
+
+### Requirements:
+- Laptop (Linux)
+- Raspberry Pi with a Linux as decribed above
+- 801.15.4 openlabs adapater for Pi
+- Sensor node running RIOT (ng_networking example)
+
+### 802.15.4 Settings:
+
+- NID: 		0x23
+- Channel: 	12
+
+### Notes
+- More sensible prefix length should be possible.
+
+External Host
+-------------
+###OS X Remote Host
+
+Tried it. It doesn't like /120 prefixes and manual static IPv6 routes. Could work with /64 prefixes but I didn't try that yet.
+	
+or
+
+###Linux Remote Host
+	# Load ipv6 kernel module
+	modprobe ipv6
+
+	# Set ULA address
+	ifconfig eth0 inet6 add fd2d:0388:6a7b:0001:0000:0000:0000:0002/120
+
+	# Add route for gateway
+	ip -6 route add fd2d:388:6a7b:3::1/120 dev eth0
+
+	# Add route for IoT devices
+	ip -6 route add fd2d:388:6a7b:2::/120 via fd2d:388:6a7b:3::1
+
+Raspberry Pi: Border Gateway
+----------------------------
+	# configure 6LoWPAN interface for channel 12 and PAN ID 0x23
+	kill -s KILL `pgrep ifplugd`
+	modprobe ipv6
+	ifconfig wpan0 down
+	ifconfig lowpan0 down
+	iwpan phy phy0 set channel 0 12
+	ip link add link wpan0 name lowpan0 type lowpan
+	iwpan dev wpan0 set pan_id 0x23
+	ifconfig wpan0 up
+	ifconfig lowpan0 up
+
+	# gateway scenario setup
+	sysctl -w net.ipv6.conf.all.forwarding=1
+
+	# set ULA on eth0
+	ifconfig eth0 inet6 add fd2d:0388:6a7b:0003:0000:0000:0000:0001/120
+
+	# set ULA on lowpan0
+	ifconfig lowpan0 inet6 add fd2d:0388:6a7b:0002:0000:0000:0000:0001/120
+
+	# add route for remote host
+	ip -6 route add fd2d:388:6a7b:1::/120 dev eth0
+
+SAM R21: IoT Device
+-------------------
+	# Set 802.15.4 channel
+	ifconfig 7 set channel 12
+
+	# Set ULA address
+	ifconfig 7 add fd2d:0388:6a7b:0002:0000:0000:0000:0003/120
+
+Testing from RIOT
+-----------------
+	# The first ping the gateway
+	ping6 3 fd2d:0388:6a7b:2::2 3 2000
+	      | |                   | |
+	      | |                   | +------- Timeout in milliseconds
+	      | |                   +--------- Size in bytes
+	      | +----------------------------- Target address
+	      +------------------------------- Number of pings
+	      
+	# Ping the remote host
+	ping6 3 fd2d:0388:6a7b:1::1 3 2000
+
+
