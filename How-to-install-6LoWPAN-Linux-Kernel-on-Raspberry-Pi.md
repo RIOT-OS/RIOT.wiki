@@ -334,7 +334,8 @@ Now we can start to configure our device.
 For testing, follow some of the instructions at 
 http://wpan.cakelab.org/#_how_to_8217_s
 
-# 802.15.4 Monitoring Example
+802.15.4 Monitoring Example
+================================
 
 ## Prerequisites
 * Hardware
@@ -478,5 +479,4 @@ Testing from RIOT
 	      
 	# Ping the remote host
 	ping6 3 fd2d:0388:6a7b:1::1 3 2000
-
 
