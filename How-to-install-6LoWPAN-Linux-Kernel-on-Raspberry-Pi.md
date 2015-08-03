@@ -310,9 +310,11 @@ http://wpan.cakelab.org/#_how_to_8217_s
 ```sudo iwpan dev wpan0 set pan_id 0xbeef```
 4. Create monitoring interface
 ```sudo iwpan phy phy0 interface add monitor%d type monitor```
-5. Bring monitoring interface up
-```sudo ifconfig monitor0 up```
-6. Set the correct channel, the RIOT example/ng_networking uses channel 17 by default
+5. Bring the wpan interface down
+```sudo ip link set wpan0 down```
+6. Bring monitoring interface up
+```sudo ip link set monitor0 up```
+7. Set the correct channel, the RIOT example/ng_networking uses channel 17 by default
 ```sudo iwpan phy phy0 set channel 0 17```
 
 ## Monitoring
@@ -360,7 +362,7 @@ or
 	modprobe ipv6
 
 	# Set ULA address
-	ifconfig eth0 inet6 add fd2d:0388:6a7b:0001:0000:0000:0000:0002/120
+	ip address add fd2d:0388:6a7b:0001:0000:0000:0000:0002/120 dev eth0
 
 	# Add route for gateway
 	ip -6 route add fd2d:388:6a7b:3::1/120 dev eth0
@@ -373,22 +375,22 @@ Raspberry Pi: Border Gateway
 	# configure 6LoWPAN interface for channel 12 and PAN ID 0x23
 	kill -s KILL `pgrep ifplugd`
 	modprobe ipv6
-	ifconfig wpan0 down
-	ifconfig lowpan0 down
+	ip link set wpan0 down
+	ip link set lowpan0 down
 	iwpan phy phy0 set channel 0 12
 	ip link add link wpan0 name lowpan0 type lowpan
 	iwpan dev wpan0 set pan_id 0x23
-	ifconfig wpan0 up
-	ifconfig lowpan0 up
+	ip link set wpan0 up
+	ip link set lowpan0 up
 
 	# gateway scenario setup
 	sysctl -w net.ipv6.conf.all.forwarding=1
 
 	# set ULA on eth0
-	ifconfig eth0 inet6 add fd2d:0388:6a7b:0003:0000:0000:0000:0001/120
+	ip address add fd2d:0388:6a7b:0003:0000:0000:0000:0001/120 dev eth0
 
 	# set ULA on lowpan0
-	ifconfig lowpan0 inet6 add fd2d:0388:6a7b:0002:0000:0000:0000:0001/120
+	ip address add fd2d:0388:6a7b:0002:0000:0000:0000:0001/120 dev lowpan0
 
 	# add route for remote host
 	ip -6 route add fd2d:388:6a7b:1::/120 dev eth0
