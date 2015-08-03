@@ -140,7 +140,7 @@ Now we download the latest Raspberry Pi kernel sources from their [Git repositor
 We enter:
 ```
 git clone https://github.com/raspberrypi/linux.git linux-rpi
-cd linux rpi
+cd linux-rpi
 git checkout rpi-4.1.y
 cd ..
 ```
