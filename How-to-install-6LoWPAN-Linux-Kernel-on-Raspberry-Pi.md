@@ -2,10 +2,6 @@
 
 Table of Contents
 =================
-
-    * [<a class="internal present" href="/RIOT-OS/RIOT/wiki/Home">Home</a> ](#home" aria-hidden="true"><span class="octicon octicon-link"></span></a><a class="internal present)
-    * [<a class="internal present" href="/RIOT-OS/RIOT/wiki/RIOT-Platforms">Supported platforms</a> ](#supported-platforms" aria-hidden="true"><span class="octicon octicon-link"></span></a><a class="internal present)
-    * [Further Information](#further-information)
   * [How-to install and use 6LoWPAN on a Raspberry Pi with Linux Kernel rpi-4.1.y](#how-to-install-and-use-6lowpan-on-a-raspberry-pi-with-linux-kernel-rpi-41y)
     * [Objective](#objective)
     * [Preparing the Raspberry Pi](#preparing-the-raspberry-pi)
