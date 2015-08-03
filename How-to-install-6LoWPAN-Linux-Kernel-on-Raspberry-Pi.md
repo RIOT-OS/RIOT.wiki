@@ -109,6 +109,11 @@ This how-to will guide you to:
 * and build WPAN tools to configure our 802.15.4 devices
 
 ## Preparing the Raspberry Pi
+
+### For debugging, connect a UART adapter to the Pi, see for pinout:
+ http://elinux.org/RPi_Low-level_peripherals
+
+### Getting and installing Raspbian
 To start off, we obtain the latest Raspbian image and flash it on our SDCard.
 - We download the official image from the [Raspbian download site](https://www.raspberrypi.org/downloads/) (scroll down a bit there),
 - and follow their provided [guides](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) to flash the downloaded Raspbian image to our SDCard.
