@@ -218,7 +218,7 @@ sudo make install
 ## Configure your WPAN device
 Please note: 
 Before we can begin to setup our connected device with the previously built **`wpan-tools`**,
-we need to put the connected interface, e.g. **`wpan0`**, down.  
+we need to put the connected interface, e.g. **`wpan0`**, down. (Be cautious, it might be that the at86 adapter will get assigned a different name, e.g. **`wpan1`** if another wireless interface is connected.)
 To check if the device is up and active we enter **`ifconfig`** and should be presented with a list of running interfaces including our **`wpan0`**.  
 Now usually the **`ifplugd`** daemon is active in Raspbian. Basically it activates connected interfaces automatically.  
 So before we can set our **`wpan0`** interface down, we need to prevent that the **`ifplugd`** daemon reactivates the device back immediately.  
