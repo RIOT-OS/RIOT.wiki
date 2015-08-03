@@ -271,31 +271,23 @@ http://wpan.cakelab.org/#_how_to_8217_s
 
 ### RaspberryPi (with OpenLabs Raspberry Pi 802.15.4 radio)
 1. Follow the build and setup instructions from above
-2. Configure IP of the RaspberryPi
- 1. Insert SD card into reader
- 2. Append your IP configuration (```ip=121.211.112.121```) in the first line of cmdline.txt on the boot partition
- 3. Return SD card to the RaspberryPi
-3. Connect the RaspberryPi to network and power
-4. Connect to the RaspberryPi via SSH
-```ssh pi@121.211.112.121```
-5. For easy of reconnection add your public key to ```~/.ssh/authorized_keys``` (in case it does not exist yet, just create folder and file) 
-6. Quit potentially running system deamon
+2. Quit potentially running system deamon
 ```sudo kill -s KILL `pgrep ifplugd` ```
-7. Set a PAN_ID
+3. Set a PAN_ID
 ```sudo iwpan dev wpan0 set pan_id 0xbeef```
-8. Create monitoring interface
+4. Create monitoring interface
 ```sudo iwpan phy phy0 interface add monitor%d type monitor````
-9. Bring monitoring interface up
+5. Bring monitoring interface up
 ```sudo ifconfig monitor0 up```
-10. Set the correct channel, the RIOT example/ng_networking uses channel 17 by default
+6. Set the correct channel, the RIOT example/ng_networking uses channel 17 by default
 ```sudo iwpan phy phy0 set channel 0 17```
 
 ## Monitoring
 ### Desktop
 1. Start local Wireshark and feeding it remote live capture data from the RaspberryPi 802.15.4 interface
-```wireshark -k -i <( ssh pi@121.211.112.121 "sudo dumpcap -P -i monitor0 -w -")```
+```wireshark -k -i <( ssh pi@<Raspberry_PI_IP> "sudo dumpcap -P -i monitor0 -w -")```
   - if this doesn't work for you can alternatively try:  
-```ssh pi@121.211.112.121 'sudo dumpcap -P -i monitor0 -w -' | sudo wireshark -k -i -```
+```ssh pi@<Raspberry_PI_IP> 'sudo dumpcap -P -i monitor0 -w -' | sudo wireshark -k -i -```
 
 2. Change to the examples/ng_networking folder
 ```cd examples/ng_networking```
