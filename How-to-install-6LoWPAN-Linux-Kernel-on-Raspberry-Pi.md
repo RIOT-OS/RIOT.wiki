@@ -309,7 +309,7 @@ http://wpan.cakelab.org/#_how_to_8217_s
 3. Set a PAN_ID
 ```sudo iwpan dev wpan0 set pan_id 0xbeef```
 4. Create monitoring interface
-```sudo iwpan phy phy0 interface add monitor%d type monitor````
+```sudo iwpan phy phy0 interface add monitor%d type monitor```
 5. Bring monitoring interface up
 ```sudo ifconfig monitor0 up```
 6. Set the correct channel, the RIOT example/ng_networking uses channel 17 by default
