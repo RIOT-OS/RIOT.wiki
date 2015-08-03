@@ -1,5 +1,42 @@
 # How-to install and use 6LoWPAN on a Raspberry Pi with Linux Kernel rpi-4.1.y
 
+Table of Contents
+=================
+
+    * [<a class="internal present" href="/RIOT-OS/RIOT/wiki/Home">Home</a> ](#home" aria-hidden="true"><span class="octicon octicon-link"></span></a><a class="internal present)
+    * [<a class="internal present" href="/RIOT-OS/RIOT/wiki/RIOT-Platforms">Supported platforms</a> ](#supported-platforms" aria-hidden="true"><span class="octicon octicon-link"></span></a><a class="internal present)
+    * [Further Information](#further-information)
+  * [How-to install and use 6LoWPAN on a Raspberry Pi with Linux Kernel rpi-4.1.y](#how-to-install-and-use-6lowpan-on-a-raspberry-pi-with-linux-kernel-rpi-41y)
+    * [Objective](#objective)
+    * [Preparing the Raspberry Pi](#preparing-the-raspberry-pi)
+      * [For debugging, connect a UART adapter to the Pi, see for pinout:](#for-debugging-connect-a-uart-adapter-to-the-pi-see-for-pinout)
+      * [Getting and installing Raspbian](#getting-and-installing-raspbian)
+    * [Get a new Raspberry Pi kernel (on a Linux Host)](#get-a-new-raspberry-pi-kernel-on-a-linux-host)
+      * [Configure the new kernel](#configure-the-new-kernel)
+      * [Build our new kernel](#build-our-new-kernel)
+      * [Use the new kernel](#use-the-new-kernel)
+    * [Install some needed packets on the Pi:](#install-some-needed-packets-on-the-pi)
+    * [Build and install the WPAN tools](#build-and-install-the-wpan-tools)
+    * [Configure your WPAN device](#configure-your-wpan-device)
+  * [802.15.4 Monitoring Example](#802154-monitoring-example)
+    * [Prerequisites](#prerequisites)
+    * [Setup](#setup)
+      * [Atmel SAM R21](#atmel-sam-r21)
+      * [RaspberryPi (with OpenLabs Raspberry Pi 802.15.4 radio)](#raspberrypi-with-openlabs-raspberry-pi-802154-radio)
+    * [Monitoring](#monitoring)
+      * [Desktop](#desktop)
+  * [Example Gateway Configuration using ULAs (Unique Local Addresses)](#example-gateway-configuration-using-ulas-unique-local-addresses)
+      * [Requirements:](#requirements)
+      * [802.15.4 Settings:](#802154-settings)
+      * [Notes](#notes)
+    * [External Host](#external-host)
+      * [OS X Remote Host](#os-x-remote-host)
+      * [Linux Remote Host](#linux-remote-host)
+    * [Raspberry Pi: Border Gateway](#raspberry-pi-border-gateway)
+    * [SAM R21: IoT Device](#sam-r21-iot-device)
+    * [Testing from RIOT](#testing-from-riot)
+
+
 ## Objective
 This how-to will guide you to:
 * configure the Raspberry Pi Kernel for 802.15.4 and 6LoWPAN
