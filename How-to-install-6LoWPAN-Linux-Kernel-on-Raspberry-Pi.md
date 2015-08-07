@@ -395,6 +395,9 @@ Raspberry Pi: Border Gateway
 	# add route for remote host
 	ip -6 route add fd2d:388:6a7b:1::/120 dev eth0
 
+        # disable 6LoWPAN UDP header compression (RIOT does not support this yet)
+        rmmod nhc_udp
+
 SAM R21: IoT Device
 -------------------
 	# Set 802.15.4 channel
