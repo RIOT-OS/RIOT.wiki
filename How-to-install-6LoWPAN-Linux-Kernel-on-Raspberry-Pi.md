@@ -322,7 +322,11 @@ http://wpan.cakelab.org/#_how_to_8217_s
 1. Start local Wireshark and feeding it remote live capture data from the RaspberryPi 802.15.4 interface
 ```wireshark -k -i <( ssh pi@<Raspberry_PI_IP> "sudo dumpcap -P -i monitor0 -w -")```
   - if this doesn't work for you can alternatively try:  
-```ssh pi@<Raspberry_PI_IP> 'sudo dumpcap -P -i monitor0 -w -' | sudo wireshark -k -i -```
+```ssh pi@<Raspberry_PI_IP> 'sudo dumpcap -P -i monitor0 -w -' | sudo wireshark -k -i -```  
+*Note, on the command line you may be prompted with:  
+`[sudo] password for <username>: pi@<Raspberry_PI_IP>'s password:`  
+It requires to enter the `[sudo]` password for your local `<username>` first, which fires wireshark, and to enter the password for the RaspberryPI afterwards which starts passing the dumpcap to wireshark.*
+
 
 2. Change to the examples/ng_networking folder
 ```cd examples/ng_networking```
