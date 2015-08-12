@@ -1,10 +1,10 @@
 * [Strange make error](#question)
-* [MSB-A2 is unflashable](#question-2)
-* [Cannot move location counter backwards](#question-3)
-* [Wrong permission error at make flash](#question-4)
-* [Flashing stops working](#question-5)
-* [Undefined references](#question-6)
-* [How to break in gdb at the current position](#question-7)
+* [MSB-A2 is unflashable](#question-1)
+* [Cannot move location counter backwards](#question-2)
+* [Wrong permission error at make flash](#question-3)
+* [Flashing stops working](#question-4)
+* [Undefined references](#question-5)
+* [How to break in gdb at the current position](#question-6)
 
 
 ### Question:
