@@ -1,3 +1,12 @@
+* [Strange make error](#question)
+* [MSB-A2 is unflashable](#question-2)
+* [Cannot move location counter backwards](#question-3)
+* [Wrong permission error at make flash](#question-4)
+* [Flashing stops working](#question-5)
+* [Undefined references](#question-6)
+* [How to break in gdb at the current position](#question-7)
+
+
 ### Question:
 When I run `make` in the RIOT repository, I get something like:
 ```
@@ -10,16 +19,6 @@ make: *** [all] Error 1
 What am I missing?
 ### Answer:
 You have to run `make` from within your application directory, not directly from the RIOT repository.
-***
-### Question:
-When I try to build my newly created application I get:
-`bin/msba2/swsoci/core.a(kernel_init.o): In function `kernel_init':
-kernel_init.c:(.text+0x9c): undefined reference to `main'
-collect2: ld returned 1 exit status`
-### Answer:
-Make sure that you have
-1. correctly set the APPLICATION environment variable and
-2. appended UseModule <your_application_name> to the application's Makefile
 ***
 ### Question:
 My MSB-A2 hangs in a reset loop and remains unflashable. How can I recover this node?
