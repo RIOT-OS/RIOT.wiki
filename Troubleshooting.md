@@ -72,3 +72,9 @@ collect2: error: ld returned 1 exit status
 Due to inconsistencies in the Make build system, it may happen that some dependencies are not build correctly after an error or misconfiguration. In order to build everything unconditionally it's safe to call `make -B clean all`.
 
 ***
+### Question:
+How can I break at the current position in `gdb`? Hitting Ctrl+C gives me a `^CRemote connection closed`.
+
+### Answer:
+Try to use `make debug-server` and `make debug` in another terminal window. Otherwise Ctrl+C is passed through to the gdb server and kills it.
+***
