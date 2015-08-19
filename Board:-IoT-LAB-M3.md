@@ -74,7 +74,7 @@ The M3 Open Node can be used standalone without a gateway connected to the M3 Op
 For debugging you need to open a terminal. Here you simply have to call `make debug` - assuming that the current directory is your application directory. It establishes an openocd connection to the device and starts gdb connected to the openocd instance. For example, it should look something like this
 ```
 [user@host RIOT]$ cd examples/default/
-[user@host default]$ BOARD=iotlab_M3 make
+[user@host default]$ BOARD=iotlab-m3 make
 Building application default for iotlab-m3 w/ MCU stm32f1.
 ...
 [user@hostdefault]$ BOARD=iotlab-m3 make debug
