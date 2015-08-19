@@ -13,7 +13,7 @@
 
 ## Layout
 
-![IoT-LAB_M3 Layout](https://devgrenoble.senslab.info/wp-content/uploads/2013/10/m3opennode.png)
+![IoT-LAB M3 Layout](https://devgrenoble.senslab.info/wp-content/uploads/2013/10/m3opennode.png)
 
 ## Implementation Status
 
@@ -52,7 +52,7 @@ Working:
 ### Programming and Debugging
 
 In order to program (flash) and debug the node you need [OpenOCD](http://openocd.sourceforge.net/) and an ARM version of gdb (`arm-none-eabi-gdb`), which provided by most toolchains. Most Linux distributions provide also a package for OpenOCD. The required configuration files are provided by RIOT.
-When starting the debugger with `make debug BOARD=iot-lab_M3` GDB connects to openocd, loads the elf-file and puts the MCU into halt state. Befor setting breakpoints it is sometimes needed to use the following workflow
+When starting the debugger with `make debug BOARD=iotlab-m3` GDB connects to openocd, loads the elf-file and puts the MCU into halt state. Befor setting breakpoints it is sometimes needed to use the following workflow
 ```bash
 monitor reset run
 monitor reset halt
@@ -67,18 +67,18 @@ The M3 Open Node can reset, debug and program the STM32 on JTAG through the FTDI
 * a 3.3 volts for the consumption monitoring of the STM32, the RF component and the sensors
 
 The M3 Open Node can be used standalone without a gateway connected to the M3 Open node connector. The powering of the board is then assumed by a battery or by the USB connector  The choice of the power input is done electronically (power management).
-![IoT-LAB_M3 architecture](https://devgrenoble.senslab.info/wp-content/uploads/2013/10/archiopenm3.png)
+![IoT-LAB M3 architecture](https://devgrenoble.senslab.info/wp-content/uploads/2013/10/archiopenm3.png)
 
 ## Debugging
 
 For debugging you need to open a terminal. Here you simply have to call `make debug` - assuming that the current directory is your application directory. It establishes an openocd connection to the device and starts gdb connected to the openocd instance. For example, it should look something like this
 ```
 [user@host RIOT]$ cd examples/default/
-[user@host default]$ BOARD=iot-lab_M3 make
-Building application default for iot-lab_M3 w/ MCU stm32f1.
+[user@host default]$ BOARD=iotlab_M3 make
+Building application default for iotlab-m3 w/ MCU stm32f1.
 ...
-[user@hostdefault]$ BOARD=iot-lab_M3 make debug
-RIOT/boards/hikob-common/dist/debug.sh RIOT/boards/iot-lab_M3/dist/gdb.conf RIOT/examples/default/bin/iot-lab_M3/default.elf
+[user@hostdefault]$ BOARD=iotlab-m3 make debug
+RIOT/boards/hikob-common/dist/debug.sh RIOT/boards/iotlab-m3/dist/gdb.conf RIOT/examples/default/bin/iotlab-m3/default.elf
 Open On-Chip Debugger 0.8.0 (2014-07-27-20:18)
 Licensed under GNU GPL v2
 For bug reports, read
@@ -92,7 +92,7 @@ and "show warranty" for details.
 This GDB was configured as "--host=x86_64-apple-darwin10 --target=arm-none-eabi".
 For bug reporting instructions, please see:
 <http://www.gnu.org/software/gdb/bugs/>...
-Reading symbols from RIOT/examples/default/bin/iot-lab_M3/default.elf...done.
+Reading symbols from RIOT/examples/default/bin/iotlab-m3/default.elf...done.
 idle_thread (arg=<optimized out>) at RIOT/core/kernel_init.c:67
 67	            lpm_set(LPM_IDLE);
 JTAG tap: stm32f1x.cpu tap/device found: 0x3ba00477 (mfg: 0x23b, part: 0xba00, ver: 0x3)
