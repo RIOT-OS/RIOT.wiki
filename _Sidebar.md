@@ -7,7 +7,7 @@
  * [[Board: Arduino Due]]
  * [[Board: CC2538DK]]
  * [[Board: HikoB Fox]]
- * [[Board: IoT LAB_M3]]
+ * [[Board: IoT LAB M3]]
  * [[Board: LimiFrog-v1]]
  * [[Board: mbed_lpc1768]]
  * [[Board: MSB-IoT]]
