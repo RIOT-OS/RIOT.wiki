@@ -46,8 +46,19 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * René Kijewski ([[https://github.com/kijewski]])
 
 ### Network Stack
+#### GNRC (general)
+* Martine Lenders ([[https://github.com/authmillenon]])
+* Hauke Petersen ([[https://github.com/haukepetersen]])
+
 #### 6LoWPAN
 * Martine Lenders ([[https://github.com/authmillenon]])
+
+#### IPv6
+* Martine Lenders ([[https://github.com/authmillenon]])
+
+#### UDP
+* Martine Lenders ([[https://github.com/authmillenon]])
+* Hauke Petersen ([[https://github.com/haukepetersen]])
 
 #### CCNlite
 * Oleg Hahm ([[https://github.com/OlegHahm]])
@@ -75,6 +86,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 ### POSIX Layer
 * René Kijewski ([[https://github.com/kijewski]])
 * Martin Landsmann ([[https://github.com/BytesGalore]])
+* Martine Lenders ([[https://github.com/authmillenon]]) (networking)
 
 ### C++ support
 * Martin Landsmann ([[https://github.com/BytesGalore]])
