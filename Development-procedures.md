@@ -23,7 +23,7 @@
 6. Only RIOT maintainers have commit rights to the main RIOT repository.
     However, even they have to create pull requests to submit their changes. A
     RIOT contributor cannot acknowledge his own pull request. All current RIOT
-    maintainers are listed in the wiki.
+    maintainers are listed in the wiki ([[Maintainers]]).
 
 7. Keep commits to the point, e.g., don't add whitespace/typo fixes to other
    code changes. If changes are layered, layer the patches.
