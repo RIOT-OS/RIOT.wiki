@@ -77,13 +77,15 @@ If you want to do any networking, you'll need to create the virtual interfaces t
 
 Your RIOT instances will be able to communicate with each other with the help of *tap devices*, one per RIOT. To enable this, a *tapbridge* connecting these tap devices has to be created using the tapsetup script.
 
-	../../cpu/native/tapsetup.sh create
+	2014.12: ../../cpu/native/tapsetup.sh create
+        Newer: ../../dist/tools/tapsetup/tapsetup -c
 
 This will set up a bridge for *two* tap devices to communicate over. This is enough for now, but if you want to use more than two devices later on, remember to append the number of devices you need to the command above.
 
 After you are done with experimenting you can use the following line to delete the tap interfaces:
 
-	../../cpu/native/tapsetup.sh delete
+	2014.12: ../../cpu/native/tapsetup.sh delete
+        Newer: ../../dist/tools/tapsetup/tapsetup -d
 
 ## running your first project
 
