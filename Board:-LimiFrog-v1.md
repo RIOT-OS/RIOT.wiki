@@ -1,0 +1,66 @@
+## Overview
+The LimiFrog-v1 is actualy the La BlueFrog. The follow up version of the LaBlueFrog board is called LimiFrog, hence the name LimiFrog-v1. It features a variety sensors as well as OLED Display and BLE (Bluetooth Low-Energy) Module. Example programms and documentation for this board can be found on [Github] (https://github.com/La-BlueFrog/LBF-V2-SW-WIP).
+
+## Hardware
+![Limifrog-v1](http://www.la-bluefrog.io/wordpress/wp-content/uploads/2015/07/LeadingPhoto-W500px.jpg)
+
+### MCU
+| MCU 		| STM32L151RC
+|:------------- |:--------------------- |
+| Family	| ARM Cortex-M3 	|
+| Vendor	| ST Microelectronics	|
+| RAM		| 32Kb	|
+| Flash		| 256Kb				|
+| Frequency	| 32MHz (no external oscilator connected) |
+| FPU		| no				|
+| Timers	| 8 (8x 16-bit, 1x 32-bit [TIM5])	|
+| ADCs		| 1x 42-channel 12-bit			|
+| UARTs		| 3 				|
+| SPIs		| 2					|
+| I2Cs		| 2 				|
+| Vcc		| 1.65V - 3.6V			|
+| Datasheet 	| [Datasheet](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datasheet/DM00048356.pdf) |
+| Reference Manual | [Reference Manual](http://www.st.com/web/en/resource/technical/document/reference_manual/CD00240193.pdf) |
+| Programming Manual | [Programming Manual](http://www.st.com/web/en/resource/technical/document/programming_manual/CD00228163.pdf) |
+
+## User Inferface
+
+2 Buttons:
+
+| PIN	|
+|:----- |
+| PA15 (IN) |
+| PC8 (IN) |
+
+1 LED:
+
+| NAME	| LED_RED|
+| -----	| -----	|
+| Color	| red	|
+| Pin	| PC3	|
+
+## Implementation Status
+
+| Device	| ID		| Supported	| Comments	|
+|:------------- |:------------- |:------------- |:------------- |
+| MCU		| STM32L151RC	| partly	| Energy saving modes not fully utilized |
+| Low-level driver | GPIO	| yes		||
+|		| PWM		| yes		||
+|		| UART		| yes		||
+|		| I2C		| yes		||
+|		| SPI		| yes		||
+| 		| Timer		| yes		||
+| Ambient Light Sensor| ST VL6180X | no		| planned|
+| Accelerometer	| ST LSM6DS3	| no		| planned |
+| Magnetometer	| ST LIS3MDL	| no		| planned |
+| Gyroscope	| ST LSM6DS3	| no		| planned |
+| atmospheric pressure (and altitude) sensor	| ST SLPS25H	| no		| planned |
+| Microphone	| Knowles SPU0414HR5H-SB	| no		| planned |
+| OLED Display	| Densitron DD-160128FC-1A	| no		| planned |
+| BLE	| Panasonic PAN1740	| no		| planned |
+
+## Flashing and Debugging the device
+
+The LimiFrog-v1 has no on-board programmer nor USB-UART converter. It can be programmed by using the integrated ST-Link/V2 programmer of any STM32Fx-discovery board. See [here] (https://github.com/RIOT-OS/RIOT/wiki/Board%3A-yunjia-nrf51822#flashing-and-debugging) for an example. Another way is to use a stand-alone ST-Link V2 programmer as shown in the picture.
+
+To debugg the device also use a stand-alone UART converter and connect it to the pins PC10 and PC11 and keep the programmer plugged.
