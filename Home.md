@@ -26,9 +26,10 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 * [[Porting Guide]]
 
 ### Some helpers while developing
-* [[Comparing build sizes]]
 * [[Testing RIOT]]
 * [[Using CPP on RIOT]]
+* [[The Make Build System]]
+* [[Comparing build sizes]]
 
 ### Integration of external tools
 * [[Build RIOT on Windows OS]]
