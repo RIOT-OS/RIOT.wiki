@@ -14,19 +14,29 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 
 ## Developer guide
 
+### Organizational
+
 * [[Development Procedures]]
 * [[Coding Conventions]]
+
+### General hints
 * [[Best Practice for RIOT Programming]]
+* [[Debugging]]
 * [[Troubleshooting]]
+* [[Porting Guide]]
+
+### Some helpers while developing
 * [[Comparing build sizes]]
 * [[Testing RIOT]]
 * [[Using CPP on RIOT]]
+
+### Integration of external tools
 * [[Build RIOT on Windows OS]]
 * [[Using the Eclipse IDE for C and CPP|Using the Eclipse IDE for C and CPP Developers, Howto]]
-* [[External Libraries]]
-* [[Debugging]]
 * [[Howto: Create a VirtualBox Image for RIOT development]]
-* [[Porting Guide]]
+
+### Other features of RIOT
+* [[External Libraries]]
 * [[Thirdparty hardware support]]
 * [[Removed Features]]
 
