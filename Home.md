@@ -18,6 +18,7 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 
 * [[Development Procedures]]
 * [[Coding Conventions]]
+* [[Guidelines for Creating a Good Pull Request]]
 
 ### General hints
 * [[Best Practice for RIOT Programming]]
