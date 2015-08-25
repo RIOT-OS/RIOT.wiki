@@ -3,6 +3,7 @@ The LimiFrog-v1 is actualy the La BlueFrog. The follow up version of the LaBlueF
 
 ## Hardware
 ![Limifrog-v1](http://www.la-bluefrog.io/wordpress/wp-content/uploads/2015/07/LeadingPhoto-W500px.jpg)
+![limifrog-v1 pinout](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/limifrog-v1_pinout.png)
 
 ### MCU
 | MCU 		| STM32L151RC
@@ -62,5 +63,8 @@ The LimiFrog-v1 is actualy the La BlueFrog. The follow up version of the LaBlueF
 ## Flashing and Debugging the device
 
 The LimiFrog-v1 has no on-board programmer nor USB-UART converter. It can be programmed by using the integrated ST-Link/V2 programmer of any STM32Fx-discovery board. See [here] (https://github.com/RIOT-OS/RIOT/wiki/Board%3A-yunjia-nrf51822#flashing-and-debugging) for an example. Another way is to use a stand-alone ST-Link V2 programmer as shown in the picture.
+
+![limifrog-v1 wiring](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/limifrog-v1_wiring.png)
+![limifrog-v1](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/limifrog-v1_conntected.png)
 
 To debugg the device also use a stand-alone UART converter and connect it to the pins PC10 and PC11 and keep the programmer plugged.
