@@ -37,7 +37,7 @@ If you are unsure what a label is about or which labels you should apply to a PR
 - `NEEDS SQUASHING` the commits in this PR should be sqashed prior to merging
 - `Newbie-Task-Candidate` a good task if you're new to RIOT - not too complicated, might give you an insight
 - `Request for Comments` a draft PR or brain storming issue - should encourage others to provide input
-- `WIP` unfinished PR - might be interesting to look into if you need the feature/issue it implements/fixes
+- `WIP` (Work In Progress) unfinished PR - might be interesting to look into if you need the feature/issue it implements/fixes
 - `Waiting For Other PR` - depends on a different PR (should be mentioned in the PR description), can be
 merged only after the other PR has been merged
 - `Ready for CI build` enables the CI to perform compile tests
