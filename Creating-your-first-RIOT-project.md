@@ -49,8 +49,12 @@ This is the heart of your ``main.c`` file. If you run your compiled project late
 
 Instead of ``NULL``, we'll have to pass an array of ``shell_command_t``s, each containing the command name, command description and the function that the command should call, as well as an all-null line to terminate the list like so:
 
-	void hello_world(char *str) {
-    	printf("hello world!\n");
+	int hello_world(int argc, char **argv) {
+        /* Suppress compiler errors */
+        (void)argc;
+        (void)argv;
+        printf("hello world!\n");
+        return 0;
 	}
 
 	const shell_command_t shell_commands[] = {
