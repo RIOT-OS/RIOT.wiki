@@ -1,5 +1,5 @@
 # Overview
-`gnrc_nettest` provides functionality to test `gnrc_netapi` (see [netapi](http://doc.riot-os.org/group__net__grnc__netapi.html)) based modules. For every `gnrc_netapi` message call there are functions to test this message:
+`gnrc_nettest` provides functionality to test `gnrc_netapi` (see [netapi](http://doc.riot-os.org/group__net__gnrc__netapi.html)) based modules. For every `gnrc_netapi` message call there are functions to test this message:
 
 * **`GNRC_NETAPI_MSG_TYPE_SND`**:
   * `gnrc_nettest_send()`: to test inner-stack modules (modules that get all their communication partners through `gnrc_netreg`)
