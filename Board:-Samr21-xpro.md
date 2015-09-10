@@ -124,3 +124,6 @@ Tracked in https://github.com/RIOT-OS/RIOT/issues/2228
 
 ### User Button
 When using the SW0 user button as interrupt source it appears that this is triggered when just tipping on the button and not really pressing it.
+
+### Not flashable by OpenOCD anymore
+It can happen that OpenOCD is not able to program the board, because of wrong clock configuration or low power modes. In this case you can use [this little tool](https://github.com/ataradov/edbg) to erase the flash. Just follow the instructions to build it and run `./edbg -e` to erase the flash. Then press the reset button and you're able to program via OpenOCD again.
