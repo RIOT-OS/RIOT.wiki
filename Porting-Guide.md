@@ -47,7 +47,6 @@ interfaces for timers and a generic IO function and power mode management.
 List of files:
 ```bash
 atomic_arch.h
-hwtimer_arch.h
 irq_arch.h
 lpm_arch.h
 reboot_arch.h
@@ -55,6 +54,11 @@ thread_arch.h
 ```
 
 Implementing these interfaces is mandatory but not limited to these.
+
+For ARM CortexM* MCUs the most interfaces are already implemented and only leave you with
+```bash
+lpm_arch.h
+```
 
 Documentation can be found [here](http://riot-os.org/api/group__core.html)
 
