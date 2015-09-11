@@ -140,12 +140,12 @@ To follow the progress watch [`RIOT/drivers/include/periph/`](https://github.com
 
 ## Steps to take
 
-1. Create file and folder structure [TODO: prepare template to copy]
+1. Create file and folder structure
 2. write/find `linkerscript.ld` for your CPU
-3. write/find startup code for your CPU (`startup.c`)
+3. implement CPU initialisation (`cpu.c`)
 4. implement `LED_*` macros in `board.h`
 5. implement UART driver
-6. implement timer driver and map to hwtimer
+6. implement timer driver and map to hwtimer (hwtimer will be replaced by xtimer with #3520)
 7. implement stack setup and context switching in `thread_arch.c`
 8. implement remaining CPU/core interfaces
 9. Congratulations, you have got a basic port
