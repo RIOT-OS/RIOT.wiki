@@ -1,5 +1,5 @@
 ## Overview
-LimiFrog-v1 arose from the La BlueFrog board. LimiFrog-v1 contains the first hardware revision. LimiFrog-v2 will follow. LimiFrog features a variety of sensors as well as an OLED Display and a BLE (Bluetooth Low-Energy) module.
+LimiFrog-v1 arose from the La BlueFrog board. LimiFrog-v1 contains the first hardware revision of that kickstarter project. LimiFrog-v2 is already there and the RIOT support will follow. [LimiFrog](http://www.limifrog.io/home-en-kickstarter/) features a variety of sensors as well as an OLED Display and a BLE (Bluetooth Low-Energy) module.
 
 ## Hardware
 ![Limifrog-v1](http://www.la-bluefrog.io/wordpress/wp-content/uploads/2015/07/LeadingPhoto-W500px.jpg)
