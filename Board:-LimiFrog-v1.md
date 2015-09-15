@@ -1,5 +1,5 @@
 ## Overview
-The LimiFrog-v1 is actualy the La BlueFrog. The follow up version of the LaBlueFrog board is called LimiFrog, hence the name LimiFrog-v1. It features a variety sensors as well as OLED Display and BLE (Bluetooth Low-Energy) Module. Example programms and documentation for this board can be found on [Github] (https://github.com/La-BlueFrog/LBF-V2-SW-WIP).
+LimiFrog-v1 arose from the La BlueFrog board. LimiFrog-v1 contains the first hardware revision. LimiFrog-v2 will follow. LimiFrog features a variety of sensors as well as an OLED Display and a BLE (Bluetooth Low-Energy) module. Example programs and documentation for this board can be found on [Github] (https://github.com/La-BlueFrog/LBF-V2-SW-WIP).
 
 ## Hardware
 ![Limifrog-v1](http://www.la-bluefrog.io/wordpress/wp-content/uploads/2015/07/LeadingPhoto-W500px.jpg)
@@ -62,9 +62,9 @@ The LimiFrog-v1 is actualy the La BlueFrog. The follow up version of the LaBlueF
 
 ## Flashing and Debugging the device
 
-The LimiFrog-v1 has no on-board programmer nor USB-UART converter. It can be programmed by using the integrated ST-Link/V2 programmer of any STM32Fx-discovery board. See [here] (https://github.com/RIOT-OS/RIOT/wiki/Board%3A-yunjia-nrf51822#flashing-and-debugging) for an example. Another way is to use a stand-alone ST-Link V2 programmer as shown in the picture.
+The LimiFrog-v1 has no on-board programmer nor an USB-UART converter. It can be programmed by using the integrated ST-Link/V2 programmer of any STM32Fx-discovery board. See [here] (https://github.com/RIOT-OS/RIOT/wiki/Board%3A-yunjia-nrf51822#flashing-and-debugging) for an example. Another way is to use a stand-alone ST-Link V2 programmer as shown in the picture.
 
 ![limifrog-v1 wiring](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/limifrog-v1_wiring.png)
 ![limifrog-v1](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/limifrog-v1_conntected.png)
 
-To debugg the device also use a stand-alone UART converter and connect it to the pins PC10 and PC11 and keep the programmer plugged.
+To debug the device you may also want to use a stand-alone UART converter and connect it to the pins PC10 and PC11 and keep the programmer plugged.
