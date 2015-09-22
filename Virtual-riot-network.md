@@ -3,7 +3,7 @@ nativenet module uses TAP devices (https://www.kernel.org/doc/Documentation/netw
 
 # Your first topology (2 nodes, 1 hop)
 
-The easiest way is to use the shell script ```RIOT/cpu/native/tapsetup.sh create 2``` which sets up a bridge for *two* tap devices to communicate over (say tap0 and tap1).
+The easiest way is to use the shell script ```RIOT/dist/tools/tapsetup/tapsetup -c 2``` which sets up a bridge for *two* tap devices to communicate over (say tap0 and tap1).
 
 Under Ubuntu or Debian, if the script fails because it does not find ```brctl``` install the bridge utils, for example using apt-get ```sudo apt-get install bridge-utils ```
 
