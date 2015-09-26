@@ -155,7 +155,7 @@ Basic information about the IoT-Lab Testbed can be found in their [wiki](https:/
 To compile the `gnrc_networking` example for the `iotlab-m3`, the following command can be executed.
 
 ```
-BOARD=iotlab-m3 make all
+$ BOARD=iotlab-m3 make all
 ```
 
 ### Starting an Experiment
@@ -224,7 +224,7 @@ m3-1;rpl root 1 2001:db8::1
 ```
 
 To see more information about the state of RPL, the `rpl` command can be used.
-Here an example output for the `rpl` command invoked on the root node:
+Here is an example output of the `rpl` command invoked on the root node:
 ```
 1443298078.165285;m3-1;> rpl
 1443298078.166202;m3-1;instance table: [X]     [ ]
@@ -234,3 +234,18 @@ Here an example output for the `rpl` command invoked on the root node:
 1443298078.168186;m3-1;instance [1 | mop: 2 | ocp: 0 | mhri: 256 | mri 0]
 1443298078.170135;m3-1;        dodag [2001:db8::1 | R: 256 | CL: 0s | TR(I=[8,20], k=10, c=0, TC=lus, TI=lus)]
 ```
+
+And here is an example output of `rpl` invoked on a node that participates in the DODAG:
+```
+1443298350.449564;m3-2;> rpl
+1443298350.450321;m3-2;instance table: [X]     [ ]
+1443298350.451315;m3-2;dodag table:    [X]     [ ]     [ ]     [ ]
+1443298350.451427;m3-2;parent table:   [X]     [ ]     [ ]     [ ]     [ ]     [ ]
+1443298350.451550;m3-2;
+1443298350.452254;m3-2;instance [1 | mop: 2 | ocp: 0 | mhri: 256 | mri 0]
+1443298350.454278;m3-2;        dodag [2001:db8::1 | R: 512 | CL: 0s | TR(I=[8,20], k=10, c=0, TC=lus, TI=lus)]
+1443298350.456276;m3-2;                parent [addr: fe80::3432:4833:46de:7d02 | rank: 256 | lifetime: lus]
+```
+
+Within a couple of seconds, all nodes should have correctly configured routes and you should be able to ping or send udp packets from one node to any other node that participates in the RPL dodag.
+The `fibroute` command can be used to dump the dynamically configured routes.
