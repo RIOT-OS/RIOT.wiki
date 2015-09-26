@@ -165,7 +165,7 @@ In this tutorial the `Makefile` method will be used.
 To start an experiment execute:
 
 ```
-IOTLAB_USER=<iotlab_user> IOTLAB_PHY_NODES=1-3+6-9 IOTLAB_EXP_NAME=test IOTLAB_DURATION=60 BOARD=iotlab-m3 make -B clean iotlab-exp -I ../../dist/testbed-support
+$ IOTLAB_USER=<iotlab_user> IOTLAB_PHY_NODES=1-3+6-9 IOTLAB_EXP_NAME=test IOTLAB_DURATION=60 BOARD=iotlab-m3 make -B clean iotlab-exp -I ../../dist/testbed-support
 ```
 This command may prompt for a password to authenticate your IoT-Lab account. You will need to use the same password, which you would use for the IoT-Lab [dashboard](https://www.iot-lab.info/testbed).
 
@@ -175,14 +175,14 @@ This command may prompt for a password to authenticate your IoT-Lab account. You
 |IOTLAB_PHY_NODES|Choose the nodes for the experiment. If a node is not available, the Makefile will return with an error specifying which nodes are busy|
 |IOTLAB_EXP_NAME|Name of the experiment|
 IOTLAB_DURATION|Duration in minutes|
-|BOARD|the board to use: iotlab-m3|
+|BOARD|The board to use: iotlab-m3|
 More information and further parameters can be found in the [Readme](../blob/master/dist/testbed-support/README.iotlab.md).
 
 The `iotlab-exp` target builds the application, starts an experiment at the testbed and uploads the binary to all nodes allocated for this experiment.
 
 Assuming the experiment started successfully, you can then communicate with the nodes directly from the command line like this:
 ```
-IOTLAB_USER=<iotlab_user> BOARD=iotlab-m3 make iotlab-term -I ../../dist/testbed-support
+$ IOTLAB_USER=<iotlab_user> BOARD=iotlab-m3 make iotlab-term -I ../../dist/testbed-support
 ```
 
 This command may prompt you for a password if your SSH key that you uploaded to the IoT-Lab Testbed for SSH usage is password protected.
@@ -190,3 +190,47 @@ This command may prompt you for a password if your SSH key that you uploaded to 
 Once you are connected, the serial aggregator of the iot-lab testbed will be started and you have a console from where you can control every node.
 
 ### Starting RPL
+Each command issued in the serial aggregator will be transmitted to all nodes used for the current experiment. In order to direct a command specifically to a single node, the node id must be prepended to this command.
+
+Before starting RPL, a global IPv6 address must be configured for the root node. In this tutorial, node 1 will be used as the RPL root.
+```
+m3-1;ifconfig 7 add 2001:db8::1
+1443297528.351524;m3-1;> ifconfig 7 add 2001:db8::1
+1443297528.352779;m3-1;success: added 2001:db8::1/64 to interface 7
+```
+Afterwards, RPL must be started on interface 7 for all nodes:
+```
+rpl init 7
+1443297759.620212;m3-1;> rpl init 7
+1443297759.620212;m3-1;successfully initialized RPL on interface 7
+1443297759.620212;m3-2;> rpl init 7
+1443297759.620212;m3-2;successfully initialized RPL on interface 7
+1443297759.620212;m3-3;> rpl init 7
+1443297759.620212;m3-3;successfully initialized RPL on interface 7
+1443297759.620212;m3-6;> rpl init 7
+1443297759.620212;m3-6;successfully initialized RPL on interface 7
+1443297759.620212;m3-7;> rpl init 7
+1443297759.620212;m3-7;successfully initialized RPL on interface 7
+1443297759.620212;m3-8;> rpl init 7
+1443297759.620212;m3-8;successfully initialized RPL on interface 7
+1443297759.620212;m3-9;> rpl init 7
+1443297759.620212;m3-9;successfully initialized RPL on interface 7
+```
+Now a DODAG can be started on the root node with the following command:
+```
+m3-1;rpl root 1 2001:db8::1
+1443297984.009225;m3-1;> rpl root 1 2001:db8::1
+1443297984.010086;m3-1;successfully added a new RPL DODAG
+```
+
+To see more information about the state of RPL, the `rpl` command can be used.
+Here an example output for the `rpl` command invoked on the root node:
+```
+1443298078.165285;m3-1;> rpl
+1443298078.166202;m3-1;instance table: [X]     [ ]
+1443298078.167158;m3-1;dodag table:    [X]     [ ]     [ ]     [ ]
+1443298078.167273;m3-1;parent table:   [ ]     [ ]     [ ]     [ ]     [ ]     [ ]
+1443298078.168186;m3-1;
+1443298078.168186;m3-1;instance [1 | mop: 2 | ocp: 0 | mhri: 256 | mri 0]
+1443298078.170135;m3-1;        dodag [2001:db8::1 | R: 256 | CL: 0s | TR(I=[8,20], k=10, c=0, TC=lus, TI=lus)]
+```
