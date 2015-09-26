@@ -2,8 +2,8 @@
 ## [Prerequisites](#prerequisites-1)
 ## [Preparation](#preparation-1)
 ## [Tutorial](#tutorial-1)
-## [Routing with RPL using Native](#Routing-with-RPL-using-Native-1)
-## [Routing with RPL using the IoT-Lab Testbed](#Routing-with-RPL-using-the-IoT-Lab-Testbed-1)
+## [Routing with RPL using Native](#routing-with-rpl-using-native-1)
+## [Routing with RPL using the IoT-Lab Testbed](#routing-with-rpl-using-the-iot-lab-testbed-1)
 
 # Prerequisites
 Please have a look at the [[Quick-Start-Guide]] and [[Creating-your-first-RIOT-project]].
