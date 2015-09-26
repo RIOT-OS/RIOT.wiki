@@ -1,7 +1,7 @@
 # Table of Contents
 1. [Prerequisites](#prerequisites)
 2. [Preparation](#preparation)
-3. [Tutorial](#tutorial)
+3. [Tutorials](#tutorials)
     1. [Routing with RPL using Native](#routing-with-rpl-using-native)
     2. [Routing with RPL using the IoT-Lab Testbed](#routing-with-rpl-using-the-iot-lab-testbed)
 
@@ -12,7 +12,7 @@ Please have a look at the [[Quick-Start-Guide]] and [[Creating-your-first-RIOT-p
 For routing capabilities it is necessary that the RPL implementation is compiled into your RIOT application.
 This can be achieved by adding `gnrc_rpl` to the `USEMODULE` variable in your application's `Makefile`. You can consult [this Makefile](../blob/master/examples/gnrc_networking/Makefile) for a complete example.
 
-# Tutorial
+# Tutorials
 For the following tutorials the [gnrc_networking](../blob/master/examples/gnrc_networking/) example will be used. All commands listed here will be issued from within the `examples/gnrc_networking` directory. You may use your own application after adjusting the `Makefile` accordingly as described in the [Preparation](#Preparation).
 
 ## Routing with RPL using Native
