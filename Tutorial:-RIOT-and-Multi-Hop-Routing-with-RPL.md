@@ -11,6 +11,9 @@ For the following tutorials the [gnrc_networking](../blob/master/examples/gnrc_n
 ## Routing with RPL using Native
 Information about the native port of RIOT can be found in [[Family:-native]] and [[Board:-native]]
 
+### Downside
+Because all nodes are connected via the `tapbr0` bridge, all nodes are reachable to each other within a single hop. Therefore, it is not possible to test real multi-hop communication with this method. [[Virtual-riot-network]] describes how native nodes can be deployed with a virtualized network topology using tap interfaces. However, currently it is not possible to use RIOT together with desvirt. See [RIOT#3908](https://github.com/RIOT-OS/RIOT/pull/3908) and [desvirt#17](https://github.com/des-testbed/desvirt/pull/17) for more information.
+
 ### Creating Tap Interfaces
 The native RIOT instances communicate through tap interfaces. We provide a  [script](../blob/master/dist/tools/tapsetup/tapsetup) that supports the setup and cleanup of such interfaces.
 
@@ -145,9 +148,6 @@ Destination                   Flags  Next Hop                      Flags  Expire
 ::                            0x0003 fe80::d069:49ff:fede:b38c     0x0003 68.6874646
 ```
 
-### Downside
-Because all nodes are connected via the `tapbr0` bridge, all nodes are reachable to each other within a single hop. Therefore, it is not possible to test real multi-hop communication with the previous method. [[Virtual-riot-network]] describes how native nodes can be deployed with a virtualized network topology using tap interfaces. However, currently it is not possible to use RIOT together with desvirt. See [RIOT#3908](https://github.com/RIOT-OS/RIOT/pull/3908) and [desvirt#17](https://github.com/des-testbed/desvirt/pull/17) for more information.
-
 ## Routing with RPL using the IoT-Lab Testbed
 Basic information about the IoT-Lab Testbed can be found in their [wiki](https://github.com/iot-lab/iot-lab/wiki/Riot-support). This tutorial will cover only the `iotlab-m3` nodes, but the following commands should also be applicable for the `wsn430` nodes.
 
@@ -216,7 +216,7 @@ rpl init 7
 1443297759.620212;m3-9;> rpl init 7
 1443297759.620212;m3-9;successfully initialized RPL on interface 7
 ```
-Now a DODAG can be started on the root node with the following command:
+Now, a DODAG can be started on the root node with the following command:
 ```
 m3-1;rpl root 1 2001:db8::1
 1443297984.009225;m3-1;> rpl root 1 2001:db8::1
