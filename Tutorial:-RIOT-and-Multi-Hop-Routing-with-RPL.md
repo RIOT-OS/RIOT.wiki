@@ -1,5 +1,5 @@
 # Table of Contents
-## [Prerequisites](#Prerequisites)
+## [Prerequisites](.#Prerequisites)
 ## [Preparation](#Preparation)
 ## [Tutorial](#Tutorial)
 ## [Routing with RPL using Native](#Routing with RPL using Native)
