@@ -149,4 +149,44 @@ Destination                   Flags  Next Hop                      Flags  Expire
 Because all nodes are connected via the `tapbr0` bridge, all nodes are reachable to each other within a single hop. Therefore, it is not possible to test real multi-hop communication with the previous method. [[Virtual-riot-network]] describes how native nodes can be deployed with a virtualized network topology using tap interfaces. However, currently it is not possible to use RIOT together with desvirt. See [RIOT#3908](https://github.com/RIOT-OS/RIOT/pull/3908) and [desvirt#17](https://github.com/des-testbed/desvirt/pull/17) for more information.
 
 ## Routing with RPL using the IoT-Lab Testbed
-TODO
+Basic information about the IoT-Lab Testbed can be found in their [wiki](https://github.com/iot-lab/iot-lab/wiki/Riot-support). This tutorial will cover only the `iotlab-m3` nodes, but the following commands should also be applicable for the `wsn430` nodes.
+
+### Compiling for the iotlab-m3 Nodes
+To compile the `gnrc_networking` example for the `iotlab-m3`, the following command can be executed.
+
+```
+BOARD=iotlab-m3 make all
+```
+
+### Starting an Experiment
+An experiment can be started either by using the IoT-Lab [dashboard](https://www.iot-lab.info/testbed) or by using a [Makefile](../blob/master/dist/testbed-support/Makefile.iotlab) that is provided by RIOT.
+In this tutorial the `Makefile` method will be used.
+
+To start an experiment execute:
+
+```
+IOTLAB_USER=<iotlab_user> IOTLAB_PHY_NODES=1-3+6-9 IOTLAB_EXP_NAME=test IOTLAB_DURATION=60 BOARD=iotlab-m3 make -B clean iotlab-exp -I ../../dist/testbed-support
+```
+This command may prompt for a password to authenticate your IoT-Lab account. You will need to use the same password, which you would use for the IoT-Lab [dashboard](https://www.iot-lab.info/testbed).
+
+|Parameter|Description|
+|---------|-----------|
+|IOTLAB_USER|Specify your Iot-Lab account name. The same name used for the [dashboard](https://www.iot-lab.info/testbed)|
+|IOTLAB_PHY_NODES|Choose the nodes for the experiment. If a node is not available, the Makefile will return with an error specifying which nodes are busy|
+|IOTLAB_EXP_NAME|Name of the experiment|
+IOTLAB_DURATION|Duration in minutes|
+|BOARD|the board to use: iotlab-m3|
+More information and further parameters can be found in the [Readme](../blob/master/dist/testbed-support/README.iotlab.md).
+
+The `iotlab-exp` target builds the application, starts an experiment at the testbed and uploads the binary to all nodes allocated for this experiment.
+
+Assuming the experiment started successfully, you can then communicate with the nodes directly from the command line like this:
+```
+IOTLAB_USER=<iotlab_user> BOARD=iotlab-m3 make iotlab-term -I ../../dist/testbed-support
+```
+
+This command may prompt you for a password if your SSH key that you uploaded to the IoT-Lab Testbed for SSH usage is password protected.
+
+Once you are connected, the serial aggregator of the iot-lab testbed will be started and you have a console from where you can control every node.
+
+### Starting RPL
