@@ -1,7 +1,7 @@
 # Table of Contents
-## [Prerequisites](#Prerequisites-1)
-## [Preparation](#Preparation-1)
-## [Tutorial](#Tutorial-1)
+## [Prerequisites](#prerequisites-1)
+## [Preparation](#preparation-1)
+## [Tutorial](#tutorial-1)
 ## [Routing with RPL using Native](#Routing-with-RPL-using-Native-1)
 ## [Routing with RPL using the IoT-Lab Testbed](#Routing-with-RPL-using-the-IoT-Lab-Testbed-1)
 
