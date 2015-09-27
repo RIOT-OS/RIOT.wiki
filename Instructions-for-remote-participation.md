@@ -1,4 +1,4 @@
-For remote discussions with use the videoconferencing software [PlaceCam](http://www.daviko.com/videokonferenz/22-1-PlaceCam-3.html). Thanks to [daviko](http://www.daviko.com) for sponsoring!  PlaceCam is available for Linux, Windows, MacOS, iOS and Android.
+For remote discussions we use the videoconferencing software [PlaceCam](http://www.daviko.com/videokonferenz/22-1-PlaceCam-3.html). Thanks to [daviko](http://www.daviko.com) for sponsoring!  PlaceCam is available for Linux, Windows, MacOS, iOS and Android.
 
 ## Join the call
 * Before the meeting starts, we will send a URL via the corresponding mailing list. Open this URL in your web browser.
