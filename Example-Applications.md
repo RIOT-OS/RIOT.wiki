@@ -11,17 +11,17 @@ This example provides 6LoWPAN border router on any node that is equipped with an
 #### [gnrc_networking](https://github.com/RIOT-OS/RIOT/tree/master/examples/gnrc_networking)
 For experimenting with the GNRC IPv6/6LoWPAN network stack. Per default this example acts as a router and allows for setting static routes as well as using RPL.
 
-### [hello-world](https://github.com/RIOT-OS/RIOT/tree/master/examples/hello-world)
+#### [hello-world](https://github.com/RIOT-OS/RIOT/tree/master/examples/hello-world)
 Guess what!
 
-### [ipc_pingpong](https://github.com/RIOT-OS/RIOT/tree/master/examples/ipc_pingpong)
+#### [ipc_pingpong](https://github.com/RIOT-OS/RIOT/tree/master/examples/ipc_pingpong)
 For demonstrating RIOT's IPC capabilities.
 
-### [posix_sockets](https://github.com/RIOT-OS/RIOT/tree/master/examples/posix_sockets)
+#### [posix_sockets](https://github.com/RIOT-OS/RIOT/tree/master/examples/posix_sockets)
 Using the well-known POSIX (BSD) sockets in RIOT.
 
-### [riot_and_cpp](https://github.com/RIOT-OS/RIOT/tree/master/examples/riot_and_cpp)
+#### [riot_and_cpp](https://github.com/RIOT-OS/RIOT/tree/master/examples/riot_and_cpp)
 How to write an C++ application in RIOT.
 
-### [timer_periodic_wakeup(https://github.com/RIOT-OS/RIOT/tree/master/examples/timer_periodic_wakeup)
+#### [timer_periodic_wakeup(https://github.com/RIOT-OS/RIOT/tree/master/examples/timer_periodic_wakeup)
 Demonstrates how to configure a periodic wakeup event using the xtimer.
