@@ -32,6 +32,7 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 * [[Using CPP on RIOT]]
 * [[The Make Build System]]
 * [[Comparing build sizes]]
+* [[Use Docker to build RIOT]]
 
 ### Integration of external tools
 * [[Build RIOT on Windows OS]]
