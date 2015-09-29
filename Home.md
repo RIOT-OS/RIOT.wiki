@@ -57,6 +57,7 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 * [[FAQ]]
 * [[Meetings]]
 * [[RIOT-Platforms]]
+* [[Example Applications]]
 * [[Future-Hardware-Platforms]]
 * [Working with RIOT in the FIT IoT-Lab](https://github.com/iot-lab/iot-lab/wiki/Riot-support)
 * [[How to install 6LoWPAN Linux Kernel on Raspberry Pi]]
