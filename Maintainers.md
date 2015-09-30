@@ -17,7 +17,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Thomas Eichinger ([[https://github.com/thomaseichinger]])
 
 #### Freescale Kinetis
-* Joakim Gebart ([[https://github.com/gebart]])
+* Joakim Nohlgård ([[https://github.com/gebart]])
 * Johann Fischer (https://github.com/jfischer-phytec-iot)
 
 #### Atmel SAMr21
@@ -34,6 +34,10 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Thomas Eichinger ([[https://github.com/thomaseichinger]])
 * Kévin Roussel ([[https://github.com/rousselk]])
 * Hauke Petersen ([[https://github.com/haukepetersen]])
+
+#### Atmel AT86RF2xx
+* Daniel Krebs ([[https://github.com/daniel-k]])
+* Joakim Nohlgård ([[https://github.com/gebart]])
 
 ### Other Drivers
 * Hauke Petersen ([[https://github.com/haukepetersen]])
