@@ -9,6 +9,7 @@
 * [[Creating your first RIOT project]]
 * [Tutorial: Using and Developing with RIOT](http://www.codeproject.com/Articles/840499/RIOT-Tutorial)
 * [[Tutorial: RIOT and Multi Hop Routing with RPL]]
+* [Howto: Setting up a RIOT 6LoWPAN Border Router (6LBR)](https://github.com/RIOT-OS/RIOT/blob/master/examples/gnrc_border_router/README.md)
 * meet other RIOT developers in #riot-os on freenode.net
 
 Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if you encounter any type of problem with RIOT, including missing documentation!
