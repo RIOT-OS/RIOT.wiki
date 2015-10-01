@@ -23,5 +23,5 @@ Using the well-known POSIX (BSD) sockets in RIOT.
 #### [riot_and_cpp](https://github.com/RIOT-OS/RIOT/tree/master/examples/riot_and_cpp)
 How to write an C++ application in RIOT.
 
-#### [timer_periodic_wakeup(https://github.com/RIOT-OS/RIOT/tree/master/examples/timer_periodic_wakeup)
+#### [timer_periodic_wakeup](https://github.com/RIOT-OS/RIOT/tree/master/examples/timer_periodic_wakeup)
 Demonstrates how to configure a periodic wakeup event using the xtimer.
