@@ -4,7 +4,7 @@ C++ supported platforms are marked in this [list](https://github.com/RIOT-OS/RIO
 ### Dependencies
 On 64-bit host systems you need to install a cross-compiler gcc for 32-bit platforms to build for [[Board: native]]. Find below the required packages for your Linux distribution
 
-* Ubuntu: `gcc-multilib`, `g++-multilib`.
+* Ubuntu: `gcc-multilib`, `g++-multilib` (for GCC).
 
 ### Variables to control C++ build procedure
 * CXX: c++ compiler. (provided by RIOT in every boards)
