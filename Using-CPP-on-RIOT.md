@@ -1,6 +1,11 @@
 This wiki page is meant for those who has starting difficulties at developing C++ programs to run on RIOT OS. We currently support the basic C++, and OOP programming in native and several arm platforms. 
 C++ supported platforms are marked in this [list](https://github.com/RIOT-OS/RIOT/issues/1323)
 
+### Dependencies
+On 64-bit host systems you need to install a cross-compiler gcc for 32-bit platforms. Find below the required packages for your Linux distribution
+
+* Ubuntu: `gcc-multilib`, `g++-multilib`.
+
 ### Variables to control C++ build procedure
 * CXX: c++ compiler. (provided by RIOT in every boards)
 * CPPMIX: not null to switch the linker from LINK to CXX. (can be set automatically or manually by user)
