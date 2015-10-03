@@ -39,16 +39,15 @@ The radio is currently untested in RIOT, but since the RF231 is somewhat support
 |		| UART		| yes		||
 |		| I2C		| yes		||
 |		| SPI		| yes		|Master mode works, slave mode untested|
-|		| USB		| no		| not started |
+|		| USB		| no		| [PR#3890](https://github.com/RIOT-OS/RIOT/pull/3890) |
 |		| RTT		| yes		||
 |		| RNG		| yes		||
-| 		| hwtimer	| yes		| hwtimer uses LPTMR module for timer, 32.768 kHz tick rate |
-| 		| timer		| yes		| uses PIT for additional timers, F_BUS tick rate (48 MHz default) |
+| 		| timer		| yes		| uses LPTMR module for TIMER_0 (used by xtimer), 32.768 kHz tick rate. PIT for additional timers, F_BUS tick rate (48 MHz default) |
 | 		| LPM/LLWU	| in progress	| [PR#2605](https://github.com/RIOT-OS/RIOT/pull/2605) |
 | Radio Chip	| AT86RF212B	| yes		| |
 | Accelerometer	| LIS3DH	| yes		| |
 | Flash	| M25P16	| no		| will port from Contiki |
-| FRAM	| FM25L04B	| in progress		| [PR#2353](https://github.com/RIOT-OS/RIOT/pull/2353) |
+| FRAM	| FM25L04B	| yes		| |
 
 ## Toolchains
 
