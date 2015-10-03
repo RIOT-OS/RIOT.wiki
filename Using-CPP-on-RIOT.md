@@ -2,7 +2,7 @@ This wiki page is meant for those who has starting difficulties at developing C+
 C++ supported platforms are marked in this [list](https://github.com/RIOT-OS/RIOT/issues/1323)
 
 ### Dependencies
-On 64-bit host systems you need to install a cross-compiler gcc for 32-bit platforms. Find below the required packages for your Linux distribution
+On 64-bit host systems you need to install a cross-compiler gcc for 32-bit platforms to build for [[Board: native]]. Find below the required packages for your Linux distribution
 
 * Ubuntu: `gcc-multilib`, `g++-multilib`.
 
