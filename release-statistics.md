@@ -50,6 +50,20 @@
     65	Christian Mehlis<br />
 </td>
     </tr>
+    <tr>
+        <td>2014.12</td>
+        <td>27900</td>
+        <td>[[856743 (716609)|cloc results for 2014.12]]</td>
+        <td>217 days</td>
+        <td>1240</td>
+        <td>2094 files changed, 195774 insertions(+), 60602 deletions(-)</td>
+        <td>   243	Oleg Hahm<br />
+   231	Ludwig Ortmann<br />
+   209	Hauke Petersen<br />
+   149	René Kijewski<br />
+    74	Martine Lenders<br />
+</td>
+    </tr>
 </table>
 
 1. `find . -type f -not -regex '\./\.git/.*' | wc -l`
