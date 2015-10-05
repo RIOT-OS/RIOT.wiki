@@ -25,10 +25,10 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 ### Atmel AVR (ATmega)
 * Hinnerk van Bruinehsen ([[https://github.com/N8Fear]])
-* Ludwig Ortmann ([[https://github.com/LudwigOrtmann]])
+* Ludwig Knüpfer ([[https://github.com/LudwigOrtmann]])
 
 ### Native
-* Ludwig Ortmann ([[https://github.com/LudwigOrtmann]])
+* Ludwig Knüpfer ([[https://github.com/LudwigOrtmann]])
 
 ### Radio Drivers
 * Thomas Eichinger ([[https://github.com/thomaseichinger]])
@@ -101,7 +101,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Philipp Rosenkranz ([[https://github.com/phiros]])
 
 ### Build system
-* Ludwig Ortmann ([[https://github.com/ludwigortmann]])
+* Ludwig Knüpfer ([[https://github.com/ludwigortmann]])
 * René Kijewski ([[https://github.com/kijewski]])
 
 ### Testing
