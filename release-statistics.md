@@ -64,6 +64,20 @@
     74	Martine Lenders<br />
 </td>
     </tr>
+    <tr>
+        <td>2015.09</td>
+        <td>16646</td>
+        <td>[[17698763 (685802)|cloc results for 2015.09]]</td>
+        <td>277 days</td>
+        <td>2506</td>
+        <td>2578 files changed, 318050 insertions(+), 133915 deletions(-)</td>
+        <td>   468	Martine Lenders<br />
+   406	Joakim Gebart<br />
+   370	Hauke Petersen<br />
+   334	Kaspar Schleiser<br />
+   236	Oleg Hahm<br />
+</td>
+    </tr>
 </table>
 
 1. `find . -type f -not -regex '\./\.git/.*' | wc -l`
