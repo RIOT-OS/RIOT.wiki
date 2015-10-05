@@ -53,7 +53,7 @@
     <tr>
         <td>2014.12</td>
         <td>27900</td>
-        <td>[[17514275 (506812)|cloc results for 2014.12]]</td>
+        <td>[[306696 (269321)|cloc results for 2014.12]]</td>
         <td>217 days</td>
         <td>1240</td>
         <td>2094 files changed, 195774 insertions(+), 60602 deletions(-)</td>
@@ -67,7 +67,7 @@
     <tr>
         <td>2015.09</td>
         <td>16646</td>
-        <td>[[17698763 (685802)|cloc results for 2015.09]]</td>
+        <td>[[491184 (448311)|cloc results for 2015.09]]</td>
         <td>277 days</td>
         <td>2506</td>
         <td>2578 files changed, 318050 insertions(+), 133915 deletions(-)</td>
