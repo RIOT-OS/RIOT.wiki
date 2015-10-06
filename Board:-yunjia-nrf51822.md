@@ -172,6 +172,8 @@ Continuing.
 The UART pins are configured in [`boards/yunjia-nrf51822/include/periph_conf.h`](https://github.com/RIOT-OS/RIOT/blob/master/boards/yunjia-nrf51822/include/periph_conf.h).
 The default values are PIN 1: `UART_RX` and Pin 2: `UART_TX` _(also compare schematic above)_.
 
+The BLE400 development board contains a CP2102 accessible through /dev/tty.SLAB_USBtoUART. You have to edit periph_conf.h to use it with UART_RX pin 11 and UART_TX pin 9. 
+
 The default Baud rate is `115 200`.
 
 ### Troubleshooting
