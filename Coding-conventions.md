@@ -61,7 +61,7 @@
 * Do NOT use CamelCase. Function, variable and file names as well as enums, structs or typedefs are written in lowercase with underscores.
 ```
     /* instead of: */
-    void CameCaseNamenFunction(int camelCaseNamedVar);
+    void CameCaseNamedFunction(int camelCaseNamedVar);
  
     /* write: */
     void camel_case_named_function(int camel_case_named_var);
