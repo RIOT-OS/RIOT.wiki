@@ -5,7 +5,8 @@ microcontroller with 64Kb of RAM and 512Kb of ROM.
 
 ## Hardware
 
-![STM32F3discovery image](http://media.digikey.com/Photos/STMicro%20Photos/MFG_NUCLEO.jpg)
+![nucleo image](http://media.digikey.com/Photos/STMicro%20Photos/MFG_NUCLEO.jpg)
+![nucleo-f303 pinout](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/nucleo-f303_pinout.png)
 
 
 ### MCU
