@@ -3,6 +3,7 @@
 * [[Quick Start Guide]]
 * [Introduction to RIOT](https://github.com/RIOT-OS/RIOT/wiki/Introduction)
 * [[Contributing to RIOT]]
+* [[Documentation 101]]
 * [[Meetings]]
 * [Google Summer of Code 2015](https://github.com/RIOT-OS/RIOT/wiki/GSOC-2015)
 * [[Virtual RIOT network]]
