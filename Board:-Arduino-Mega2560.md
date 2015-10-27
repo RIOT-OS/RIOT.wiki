@@ -37,8 +37,9 @@ We use the open `avrdude` tool to write the new code into the ATmega2560's flash
 While there is basic support in RIOT, there are still some parts missing:
 * Timer implementation needs love (ideally simulate a 32bit timer by adding an overflow counter to the implementation)
 * LPM driver missing
-* ~GPIO driver missing~ (See https://github.com/RIOT-OS/RIOT/pull/2799)
-* ~SPI~/I2C/TWI driver missing (See https://github.com/RIOT-OS/RIOT/pull/4045)
+* ~~GPIO driver missing~~ (See https://github.com/RIOT-OS/RIOT/pull/2799)
+* ~~SPI driver missing~~ (See https://github.com/RIOT-OS/RIOT/pull/4045)
+* I2C/TWI driver missing
 * ADC driver missing
 * PWM driver missing
 
