@@ -136,7 +136,7 @@ instance [1 | mop: 2 | ocp: 0 | mhri: 256 | mri 0]
                 parent [addr: fe80::d069:49ff:fede:b38c | rank: 256 | lifetime: 118s]
 ```
 This node is part of the RPL-DODAG with the DODAG-ID `2001:db8::1` and Instance Id `1`.
-Furthermore, this node's rank is `R: 512`, and the preferred parent has the link-local IPv6 address `fe80::d069:49ff:fede:b38c`. This parent's rank is `rank: 256`, therefore we know that this must be the root of this RPL-DODAG.
+Furthermore, this node's rank is `R: 512`, and the preferred parent has the link-local IPv6 address `fe80::d069:49ff:fede:b38c`. This parent's rank is `rank: 256`, therefore we know that this parent must be the root of this RPL-DODAG.
 
 Note that all participating nodes in the RPL-DODAG have configured automatically a global IPv6 address matching the prefix from the DODAG-ID. Verify with `ifconfig`.
 
