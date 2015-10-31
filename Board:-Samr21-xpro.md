@@ -70,7 +70,7 @@ Please refer to [this tracker](https://github.com/RIOT-OS/RIOT/issues/1646) to s
 | MCU		| samd21	| partly	| Energy saving modes not fully utilized |
 | Low-level driver | GPIO	| yes		||
 |		| PWM		| no		||
-|		| UART		| partly	| only one UART by now|
+|		| UART		| yes	        | two UARTs by now|
 |		| I2C		| yes		||
 |		| SPI		| yes		||
 |		| USB		| no		||
