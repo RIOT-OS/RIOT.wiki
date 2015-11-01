@@ -73,6 +73,7 @@ Please refer to [this tracker](https://github.com/RIOT-OS/RIOT/issues/1646) to s
 |		| UART		| yes	        | two UARTs by now|
 |		| I2C		| yes		||
 |		| SPI		| yes		||
+|               | ADC           | yes           | PA04 & PA05 disabled by default due to EDBG's use of them for UART, can be enabled from `periph_conf.h`|
 |		| USB		| no		||
 |		| RTT		| yes		||
 |		| RTC		| yes		|  |
