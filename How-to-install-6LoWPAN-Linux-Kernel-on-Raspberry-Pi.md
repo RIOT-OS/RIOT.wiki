@@ -314,7 +314,7 @@ http://wpan.cakelab.org/#_how_to_8217_s
 ```sudo ip link set wpan0 down```
 6. Bring monitoring interface up
 ```sudo ip link set monitor0 up```
-7. Set the correct channel, the RIOT example/ng_networking uses channel 17 by default
+7. Set the correct channel, the RIOT example/ng_networking uses channel 26 by default
 ```sudo iwpan phy phy0 set channel 0 17```
 
 ## Monitoring
