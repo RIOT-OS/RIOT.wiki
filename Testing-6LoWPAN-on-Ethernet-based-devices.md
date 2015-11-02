@@ -1,5 +1,3 @@
-_This documents a feature that is not merged yet. See PR [#2627](https://github.com/RIOT-OS/RIOT/pull/2627)_
-
 # Introduction
 
 [6LoWPAN](https://tools.ietf.org/html/rfc4944) was designed to enable IPv6 over IEEE 802.15.4 networks. There are [RFCs](http://tools.ietf.org/html/rfc7428) and [drafts](https://tools.ietf.org/html/draft-ietf-6lo-btle-13) [in](https://tools.ietf.org/html/draft-ietf-6lo-nfc-00) [the](https://tools.ietf.org/html/draft-ietf-6lo-dect-ule-01) [work](https://tools.ietf.org/html/draft-ietf-6lo-6lobac-01) for other low power and/or lossy link-layers, but for testing purposes it makes sense to also enable 6LoWPAN traffic on established link-layers as Ethernet. For this purpose wireshark included a [ZEP](https://www.wireshark.org/docs/dfref/z/zep.html) (**Z**igbee **E**ncapsulation **P**rotocol) dissector which encapsulates IEEE 802.15.4 packets in UDP packets:
@@ -21,9 +19,9 @@ _This documents a feature that is not merged yet. See PR [#2627](https://github.
 ## TL;DR
 ### Compile
 ```bash
-$ cd examples/ng_networking
-$ export USEMODULE=ng_zep
-$ export CFLAGS=-DNG_NETIF_NUMOF=2
+$ cd examples/gnrc_networking
+$ export USEMODULE="gnrc_zep gnrc_nomac"
+$ export CFLAGS=-DGNRC_NETIF_NUMOF=2
 $ make all term
 ```
 
@@ -34,62 +32,21 @@ ping6 <IPv6-over-IEEE-802.15.4 dst>
 ```
 
 ## Compile an example application
-To use ZEP with RIOT you need to include the `ng_zep` module and increase the maximum number of interfaces `NG_NETIF_NUMOF`. The following examples are based on the [ng_networking example application](https://github.com/RIOT-OS/RIOT/tree/master/examples/ng_networking) on [[Board: native]]. Be aware that you need to creat one TAP device for each virtual node as described in [Virtual riot network](https://github.com/RIOT-OS/RIOT/wiki/Virtual-riot-network#custom-topologies) before you can run the terminal emulation.
+To use ZEP with RIOT you need to include the `gnrc_zep` module and increase the maximum number of interfaces `GNRC_NETIF_NUMOF`. The following examples are based on the [gnrc_networking example application](https://github.com/RIOT-OS/RIOT/tree/master/examples/gnrc_networking) on [[Board: native]]. Be aware that you need to creat one TAP device for each virtual node as described in [Virtual riot network](https://github.com/RIOT-OS/RIOT/wiki/Virtual-riot-network#custom-topologies) before you can run the terminal emulation.
 
 ```bash
-$ cd examples/ng_networking
-$ export USEMODULE=ng_zep
-$ export CFLAGS=-DNG_NETIF_NUMOF=2
+$ cd examples/gnrc_networking
+$ export USEMODULE="gnrc_zep gnrc_nomac"
+$ export CFLAGS=-DGNRC_NETIF_NUMOF=2
 $ make all term
 ```
 ```
-Building application "ng_networking" for "native" with MCU "native".
+Building application "gnrc_networking" for "native" with MCU "native".
 
-"make" -C /home/user/RIOT-OS/RIOT/boards/native
-"make" -C /home/user/RIOT-OS/RIOT/boards/native/drivers
-"make" -C /home/user/RIOT-OS/RIOT/core
-"make" -C /home/user/RIOT-OS/RIOT/cpu/native
-"make" -C /home/user/RIOT-OS/RIOT/cpu/native/ng_net
-"make" -C /home/user/RIOT-OS/RIOT/cpu/native/periph
-"make" -C /home/user/RIOT-OS/RIOT/drivers
-"make" -C /home/user/RIOT-OS/RIOT/sys
-"make" -C /home/user/RIOT-OS/RIOT/sys/auto_init
-"make" -C /home/user/RIOT-OS/RIOT/sys/auto_init/netif
-"make" -C /home/user/RIOT-OS/RIOT/sys/hashes
-"make" -C /home/user/RIOT-OS/RIOT/sys/net/application_layer/ng_zep
-"make" -C /home/user/RIOT-OS/RIOT/sys/net/crosslayer/ng_inet_csum
-"make" -C /home/user/RIOT-OS/RIOT/sys/net/crosslayer/ng_netapi
-"make" -C /home/user/RIOT-OS/RIOT/sys/net/crosslayer/ng_netif
-"make" -C /home/user/RIOT-OS/RIOT/sys/net/crosslayer/ng_netif/hdr
-"make" -C /home/user/RIOT-OS/RIOT/sys/net/crosslayer/ng_netreg
-"make" -C /home/user/RIOT-OS/RIOT/sys/net/crosslayer/ng_pktbuf
-"make" -C /home/user/RIOT-OS/RIOT/sys/net/crosslayer/ng_pktdump
-"make" -C /home/user/RIOT-OS/RIOT/sys/net/link_layer/ng_netdev_eth
-"make" -C /home/user/RIOT-OS/RIOT/sys/net/link_layer/ng_nomac
-"make" -C /home/user/RIOT-OS/RIOT/sys/net/network_layer/ng_icmpv6
-"make" -C /home/user/RIOT-OS/RIOT/sys/net/network_layer/ng_icmpv6/echo
-"make" -C /home/user/RIOT-OS/RIOT/sys/net/network_layer/ng_ipv6
-"make" -C /home/user/RIOT-OS/RIOT/sys/net/network_layer/ng_ipv6/addr
-"make" -C /home/user/RIOT-OS/RIOT/sys/net/network_layer/ng_ipv6/hdr
-"make" -C /home/user/RIOT-OS/RIOT/sys/net/network_layer/ng_ipv6/nc
-"make" -C /home/user/RIOT-OS/RIOT/sys/net/network_layer/ng_ipv6/netif
-"make" -C /home/user/RIOT-OS/RIOT/sys/net/network_layer/ng_ndp
-"make" -C /home/user/RIOT-OS/RIOT/sys/net/network_layer/ng_sixlowpan
-"make" -C /home/user/RIOT-OS/RIOT/sys/net/network_layer/ng_sixlowpan/frag
-"make" -C /home/user/RIOT-OS/RIOT/sys/net/network_layer/ng_sixlowpan/netif
-"make" -C /home/user/RIOT-OS/RIOT/sys/net/transport_layer/ng_udp
-"make" -C /home/user/RIOT-OS/RIOT/sys/od
-"make" -C /home/user/RIOT-OS/RIOT/sys/posix
-"make" -C /home/user/RIOT-OS/RIOT/sys/ps
-"make" -C /home/user/RIOT-OS/RIOT/sys/random
-"make" -C /home/user/RIOT-OS/RIOT/sys/shell
-"make" -C /home/user/RIOT-OS/RIOT/sys/shell/commands
-"make" -C /home/user/RIOT-OS/RIOT/sys/timex
-"make" -C /home/user/RIOT-OS/RIOT/sys/uart0
-"make" -C /home/user/RIOT-OS/RIOT/sys/vtimer
+[...]
    text	   data	    bss	    dec	    hex	filename
- 161685	    576	 140640	 302901	  49f35	/home/user/RIOT-OS/RIOT/examples/ng_networking/bin/native/ng_networking.elf
-/home/user/RIOT-OS/RIOT/examples/ng_networking/bin/native/ng_networking.elf tap0 
+ 161685	    576	 140640	 302901	  49f35	/home/user/RIOT-OS/RIOT/examples/gnrc_networking/bin/native/gnrc_networking.elf
+/home/user/RIOT-OS/RIOT/examples/gnrc_networking/bin/native/gnrc_networking.elf tap0 
 RIOT native uart0 initialized.
 RIOT native interrupts/signals initialized.
 LED_GREEN_OFF
@@ -106,7 +63,7 @@ All up, running the shell now
 ```
 
 ## ZEP initialization
-Since the ZEP device needs an IPv6 destination to send the encapsulated IEEE 802.15.4 frames to, it can't be initialized automatically. So if you type `ifconfig` you will just see your `ng_nativenet` interface (we denote the TAP interface's name in front of the RIOT shell prompt here to distinguish between the different nodes)
+Since the ZEP device needs an IPv6 destination to send the encapsulated IEEE 802.15.4 frames to, it can't be initialized automatically. So if you type `ifconfig` you will just see your `netdev2_tap` interface (we denote the TAP interface's name in front of the RIOT shell prompt here to distinguish between the different nodes)
 
 ```
 tap0> ifconfig
@@ -117,13 +74,13 @@ Iface  8   HWaddr: 62:c7:30:0d:6a:2c
            inet6 addr: ff02::1:ff0d:6a2c/128  scope: local [multicast]
 ```
 
-To initialize the ZEP interface you need to acquire the IPv6 address of the `ng_nativenet` interface of the target node (`fe80::6450:32ff:fed5:ce81` in our case):
+To initialize the ZEP interface you need to acquire the IPv6 address of the `netdev2_tap` interface of the target node (`fe80::6450:32ff:fed5:ce81` in our case):
 
 ```bash
 $ PORT=tap1 make term
 ```
 ```
-/home/user/RIOT-OS/RIOT/examples/ng_networking/bin/native/ng_networking.elf tap1 
+/home/user/RIOT-OS/RIOT/examples/gnrc_networking/bin/native/gnrc_networking.elf tap1 
 RIOT native uart0 initialized.
 RIOT native interrupts/signals initialized.
 LED_GREEN_OFF
