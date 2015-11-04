@@ -109,6 +109,24 @@ yaourt -S openocd-git
 ### Ubuntu
 See http://watr.li/samr21-dev-setup-ubuntu.html
 
+
+## Connecting multiple boards
+
+If you have multiple boards connected to the same computer and want to flash, this is what you can do:
+
+First, run `make list-ttys`. This will show you a list of currently connected boards, their serial numbers and the names of their TTYs:
+
+    Atmel Corp. EDBG CMSIS-DAP serial: 'ATML2127031800002124', tty(s): ttyACM0
+    Atmel Corp. EDBG CMSIS-DAP serial: 'ATML2127031800002145', tty(s): ttyACM1
+
+knowing your serial number, you can flash, open a terminal or debug a specific board like this:
+
+    BOARD=samr21-xpro SERIAL="ATML2127031800002124" make flash
+    BOARD=samr21-xpro SERIAL="ATML2127031800002124" make term
+    BOARD=samr21-xpro SERIAL="ATML2127031800002124" make debug
+
+
+
 ## Supported Toolchains
 
 For using the samr21-xpro board we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain.
