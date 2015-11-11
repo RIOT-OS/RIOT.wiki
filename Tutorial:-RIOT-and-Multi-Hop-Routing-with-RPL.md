@@ -172,7 +172,7 @@ In this tutorial the `Makefile` method will be used.
 To start an experiment execute:
 
 ```
-$ IOTLAB_USER=<iotlab_user> IOTLAB_PHY_NODES=1-3+6-9 IOTLAB_EXP_NAME=test IOTLAB_DURATION=60 BOARD=iotlab-m3 make -B clean iotlab-exp -I ../../dist/testbed-support
+$ IOTLAB_USER=<iotlab_user> IOTLAB_PHY_NODES=1-3+6-9 IOTLAB_EXP_NAME=test IOTLAB_DURATION=60 BOARD=iotlab-m3 make -B clean iotlab-exp
 ```
 This command may prompt for a password to authenticate your IoT-Lab account. You will need to use the same password, which you would use for the IoT-Lab [dashboard](https://www.iot-lab.info/testbed).
 
@@ -189,7 +189,7 @@ The `iotlab-exp` target builds the application, starts an experiment at the test
 
 Assuming the experiment started successfully, you can then communicate with the nodes directly from the command line like this:
 ```
-$ IOTLAB_USER=<iotlab_user> BOARD=iotlab-m3 make iotlab-term -I ../../dist/testbed-support
+$ IOTLAB_USER=<iotlab_user> BOARD=iotlab-m3 make iotlab-term
 ```
 
 This command may prompt you for a password if your SSH key that you uploaded to the IoT-Lab Testbed for SSH usage is password protected.
