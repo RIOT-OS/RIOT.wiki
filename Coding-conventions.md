@@ -9,7 +9,7 @@
 * There must be no trailing whitespace in any line. 
   * The script `/dist/tools/whitespacecheck/check.sh master || exit` can be used to detect whitespaces at the end of line(s) that would lead to Travis build error(s)
 * Please obey the Linux coding style as described in https://www.kernel.org/doc/Documentation/CodingStyle with the following modifications and additions:
-* You can use [astyle](http://astyle.sourceforge.net/) and sed with the provided option files: https://github.com/RIOT-OS/RIOT/blob/master/.astylerc and https://github.com/RIOT-OS/RIOT/blob/master/keyword_space.sed (run `find . -name "*.[c|h]" | xargs astyle --options=.astylerc` and `find . -name "*.[c|h]"  | xargs sed -i -f keyword_space.sed`
+* You can use [uncrustify](http://uncrustify.sourceforge.net/) with the provided option files: https://github.com/RIOT-OS/RIOT/blob/master/uncrustify-riot.cfg
 
 ## Types
 
