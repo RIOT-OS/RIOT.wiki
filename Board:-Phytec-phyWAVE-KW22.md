@@ -44,6 +44,7 @@ The PCB-pieces with the mounted sensors can be separated from the eval-board to 
 | Light Sensor	| TCS3772	| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/3135) |
 | IR-Termopile Sensor	| TMP006	| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2148) |
 | Capacitive Button	| PCB	| no		| planned |
+| USB device support	| integrated	| yes		| [WIP](https://github.com/RIOT-OS/RIOT/pull/3890)|
 
 ## Toolchains
 
