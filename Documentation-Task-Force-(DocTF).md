@@ -1,3 +1,7 @@
+## Charter
+
+The main goal of the DocTF is to improve the overall quality and coverage of RIOT's documentation. Particular, high level documentation of the architecture and the various modules should be added.
+
 ## Members
 
 * [Martine Lenders](https://github.com/authmillenon)
