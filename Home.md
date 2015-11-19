@@ -3,7 +3,7 @@
 * [[Quick Start Guide]]
 * [Introduction to RIOT](https://github.com/RIOT-OS/RIOT/wiki/Introduction)
 * [[Contributing to RIOT]]
-* [[Documentation 101]]
+* [Documentation overview](Documentation-101)
 * [[Meetings]]
 * [[Virtual RIOT network]]
 * [[Creating your first RIOT project]]
