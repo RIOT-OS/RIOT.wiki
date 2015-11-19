@@ -7,5 +7,5 @@ Within the RIOT community *Task Forces* are-typically short-living-arrangements 
 
 ### Concluded task forces
 
-* [[Timer-Task-Force]]
-* [Network Stack Task Force (NSTF)](minutes-network-task-force-feb-2015)
+* [[Timer-Task-Force]] which resulted in the xtimer.
+* [Network Stack Task Force (NSTF)](minutes-network-task-force-feb-2015) which resulted in the gnrc network stack
