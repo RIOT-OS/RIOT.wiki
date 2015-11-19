@@ -6,7 +6,6 @@
 * [Documentation overview](Documentation-101)
 * [Task Forces](https://github.com/RIOT-OS/RIOT/wiki/Task-Forces)
 * [[Meetings]]
-* [[Virtual RIOT network]]
 * [[Creating your first RIOT project]]
 * meet other RIOT developers in #riot-os on freenode.net
 
