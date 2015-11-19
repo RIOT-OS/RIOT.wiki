@@ -10,7 +10,7 @@ Each Task Force consists of a small number of RIOT developers and has its own Wi
 
 ## Currently active Task Forces
 
-* [Documentation TF (DocTF)](DocTF)
+* [Documentation TF (DocTF)](https://github.com/RIOT-OS/RIOT/wiki/Documentation-Task-Force-%28DocTF%29)
 Shepherds: [Hauke Petersen](mailto:hauke.petersen@fu-berlin.de) and [Martine Lenders](mailto:authmillenon@gmail.com)
 
 ## Dormant Task Forces
