@@ -20,12 +20,8 @@ This page is used to collect requirements and suggestions concerning a hwtimer/v
 * what granularity to use? msec,usec,nsec, timer ticks, a combination?
 
 ## current state:
-* timer.h: timer hardware abstraction, using ticks
-* hwtimer: low-level timer multiplexing, one timer.h timer using the same ticks
-* vtimer: higher-level timer multiplexing, using one hwtimer, usecs
-
-* first two look OK, are stable
-* vtimer sucks
+* xtimer has been implemented
+* missing usage of possibly present low-power timer / RTT / RTC
 
 ## observations
 * at 70Mhz ticks, theoretical timer granularity can reach 14ns. Factor 10 speed increase is probable before the next timer revamp. That means that we have to use nanoseconds granularity (in the API) if we want to not waste hardware potential now or in the future. That also means that 32bit timer values would overflow in seconds.
