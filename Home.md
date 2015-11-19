@@ -4,6 +4,7 @@
 * [Introduction to RIOT](https://github.com/RIOT-OS/RIOT/wiki/Introduction)
 * [[Contributing to RIOT]]
 * [Documentation overview](Documentation-101)
+* [Task Forces](https://github.com/RIOT-OS/RIOT/wiki/Task-Forces)
 * [[Meetings]]
 * [[Virtual RIOT network]]
 * [[Creating your first RIOT project]]
