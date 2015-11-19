@@ -1,11 +1,27 @@
-Within the RIOT community *Task Forces* are-typically short-living-arrangements to achieve a well-defined goal. This goal might be either designing a concept and/or implementing such a concept or improving the quality of a certain feature or property of RIOT. Each task force consists of a small number of RIOT developers and has its own Wiki page.
+Within the RIOT community, *Task Forces* are (typically short-lived) efforts to achieve a well-defined goal. This goal might be either designing a concept and/or implementing such a concept or improving the quality of a certain feature/property of RIOT. 
 
-### Currently chartered task forces
+Each Task Force consists of a small number of RIOT developers and has its own Wiki page. One or two shepherds are identified per task force as the main contact(s) for this activity.
+
+**Creating a new Task Force**. If you wish to launch a new task force, go ahead, create your wikipage, name your shepherd(s), and report your progress or summarize the latest stand of your discussions on devel@riot-os.org. RIOT maintainers will contact you in the rare case where duplicate or very closely-related work has been detected elsewhere, and if joining forces might make sense.
+
+**Dissolving an existing Task Force**. Dissolving an existing Task Force happens either as the shepherd(s) declare the TF has concluded, or declare the TF is abandoned, or (ii) when the shepherds are unreachable, the TF has been dormant for a long time and RIOT maintainers declare the TF dissolved.
+
+## Currently active Task Forces
 
 * [Documentation TF (DocTF)](DocTF)
+Shepherds: [Hauke Petersen](mailto:hauke.petersen@fu-berlin.de) and [Martine Lenders](mailto:authmillenon@gmail.com)
+
+## Dormant Task Forces
+
 * [Over-the-Air Updates (OTATF)](minutes-OTA-meetup-13.2.2015)
 
-### Concluded task forces
+## Concluded Task Forces
 
-* [[Timer-Task-Force]] which resulted in the xtimer.
-* [Network Stack Task Force (NSTF)](minutes-network-task-force-feb-2015) which resulted in the gnrc network stack
+* [[Timer-Task-Force]]. Main result: xtimer. 
+Shepherd: [Kaspar Schleiser](mailto:kaspar@schleiser.de)
+* [Network Stack Task Force (NSTF)](minutes-network-task-force-feb-2015). Main result: gnrc network stack. 
+Shepherds: [Hauke Petersen](mailto:hauke.petersen@fu-berlin.de) and [Martine Lenders](mailto:authmillenon@gmail.com)
+
+## Archived & Abandoned Task Forces
+
+* none so far!
