@@ -143,7 +143,7 @@ If the test fails, the flash or debug process will abort.
 If the target-flash is empty or there is a wrong config loaded to the flash, openocd won't work in the described way above. One can fix this following:<br>
 * push and hold reset and start openocd in the RIOT-application build-directory.
  <pre>
-openocd -f ../../boards/pba-d-01-kw2x/dist/mkw22d512.cfg
+openocd -f ../../boards/pba-d-01-kw2x/dist/openocd.cfg
 telnet localhost 4444
 reset halt
 </pre>
