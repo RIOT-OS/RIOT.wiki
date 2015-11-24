@@ -83,6 +83,7 @@ Add hidraw permissions:
 `KERNEL=="hidraw*", SUBSYSTEM=="hidraw", MODE="0664", GROUP="plugdev"
 ls -l /dev/hidraw*`
 </pre>
+* Reattach the USB-target in order to accept the changes for the CMSIS-DAP USB debugger.
 
 ### Debug Steps
 
