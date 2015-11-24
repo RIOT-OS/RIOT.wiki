@@ -1,6 +1,5 @@
 ## Start the RIOT
 
-* [[Quick Start Guide]]
 * [Introduction to RIOT](http://doc.riot-os.org/index.html)
 * [[Contributing to RIOT]]
 * [Documentation overview](Documentation-101)
