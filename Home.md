@@ -1,7 +1,7 @@
 ## Start the RIOT
 
 * [[Quick Start Guide]]
-* [Introduction to RIOT](https://github.com/RIOT-OS/RIOT/wiki/Introduction)
+* [Introduction to RIOT](http://doc.riot-os.org/index.html)
 * [[Contributing to RIOT]]
 * [Documentation overview](Documentation-101)
 * [Task Forces](https://github.com/RIOT-OS/RIOT/wiki/Task-Forces)
