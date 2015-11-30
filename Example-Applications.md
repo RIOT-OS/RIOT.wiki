@@ -3,7 +3,7 @@ RIOT provides a couple of a example applications to demonstrate some important f
 The following gives a short overview about the example applications. More detailed information can be found in the README files inside the corresponding example application directory.
 
 #### [arduino_hello-world](https://github.com/RIOT-OS/RIOT/tree/master/examples/arduino_hello-world)
-This application shows how you can run Arduino sketsches on top or RIOT.
+This application shows how you can run Arduino sketches on top or RIOT.
 
 #### [default](https://github.com/RIOT-OS/RIOT/tree/master/examples/default)
 Demonstrates some basic features like the shell, reading sensors, or sending packets directly over the link layer. The scope of this application varies between different boards.
