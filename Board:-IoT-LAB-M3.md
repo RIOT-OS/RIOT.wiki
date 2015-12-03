@@ -11,9 +11,14 @@
 | radio chipset	 | [AT86RF231](http://www.atmel.com/images/doc8111.pdf) |
 | | a IEEE802.15.4-compliant radio at 2.4 GHz |
 
-## Layout
+## Board HW overview
 
 ![IoT-LAB M3 Layout](https://devgrenoble.senslab.info/wp-content/uploads/2013/10/m3opennode.png)
+
+### Board Architecture
+![IoT-LAB M3 Architecture](https://github.com/iot-lab/iot-lab/wiki/Images/archiopenm3.png)
+
+### [Board schematics](http://github.com/iot-lab/iot-lab/wiki/Docs/openm3-schematics.pdf), wiring, pinouts, etc...
 
 ## Implementation Status
 
