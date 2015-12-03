@@ -8,7 +8,7 @@ This application shows how you can run Arduino sketches on top or RIOT.
 #### [default](https://github.com/RIOT-OS/RIOT/tree/master/examples/default)
 Demonstrates some basic features like the shell, reading sensors, or sending packets directly over the link layer. The scope of this application varies between different boards.
 
-#### [gnrc_border_routert](https://github.com/RIOT-OS/RIOT/tree/master/examples/gnrc_border_router)
+#### [gnrc_border_router](https://github.com/RIOT-OS/RIOT/tree/master/examples/gnrc_border_router)
 This example provides 6LoWPAN border router on any node that is equipped with an additional IPv6 capable network interface or a second serial port.
 
 #### [gnrc_networking](https://github.com/RIOT-OS/RIOT/tree/master/examples/gnrc_networking)
@@ -19,6 +19,9 @@ Guess what!
 
 #### [ipc_pingpong](https://github.com/RIOT-OS/RIOT/tree/master/examples/ipc_pingpong)
 For demonstrating RIOT's IPC capabilities.
+
+#### [microcoap_server](https://github.com/RIOT-OS/RIOT/tree/master/examples/microcoap_server)
+gnrc + conn + microcoap based CoAP server example.
 
 #### [posix_sockets](https://github.com/RIOT-OS/RIOT/tree/master/examples/posix_sockets)
 Using the well-known POSIX (BSD) sockets in RIOT.
