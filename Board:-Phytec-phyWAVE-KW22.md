@@ -152,6 +152,7 @@ telnet localhost 4444
 reset halt
 </pre>
 * release reset
+* still in that terminal, type the following to overwrite the flash memory with e.g. your hello world binary
  <pre>
-flash write_image erase examples/hello-world/bin/pba-d-01/hello-world.elf
+flash write_image erase examples/hello-world/bin/pba-d-01-kw2x/hello-world.elf
 </pre>
