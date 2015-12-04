@@ -145,6 +145,9 @@ If the target-flash is empty or there is a wrong config loaded to the flash, ope
 * push and hold reset and start openocd in the RIOT-application build-directory.
  <pre>
 openocd -f ../../boards/pba-d-01-kw2x/dist/openocd.cfg
+</pre>
+* Open an other Terminal and type:
+<pre>
 telnet localhost 4444
 reset halt
 </pre>
