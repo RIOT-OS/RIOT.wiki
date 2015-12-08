@@ -24,7 +24,6 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Baptiste Clenet (https://github.com/bapclenet)
 
 ### Atmel AVR (ATmega)
-* Hinnerk van Bruinehsen ([[https://github.com/N8Fear]])
 * Ludwig Knüpfer ([[https://github.com/LudwigOrtmann]])
 
 ### Native
@@ -87,6 +86,9 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Lotte Steenbrink ([[https://github.com/lotterleben]])
 * Lucas Jenß ([https://github.com/x3ro])
 
+#### TFTP
+* Nick van IJzenoorn ([[https://github.com/DipSwitch]])
+
 ### POSIX Layer
 * René Kijewski ([[https://github.com/kijewski]])
 * Martin Landsmann ([[https://github.com/BytesGalore]])
@@ -94,7 +96,6 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 ### C++ support
 * Martin Landsmann ([[https://github.com/BytesGalore]])
-* DangNhat Pham-Huu ([[https://github.com/dangnhat]])
 * Raphael Hiesgen ([[https://github.com/josephnoir]])
 
 ### Other Libraries
