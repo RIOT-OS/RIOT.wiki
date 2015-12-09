@@ -31,6 +31,8 @@ Hold down the SELECT pushbutton while pressing RESET to activate the MCU's inter
 
 `make flash`
 
+Activating this bootloader is NOT enabled if the flash content is in factory default state (e.g. after unboxing). To set the bits in the CCA accordingly you have to follow the guidelines found [here](http://processors.wiki.ti.com/index.php/CC2538_Bootloader_Backdoor). To manage this first time access you have to download the ["Uniflash"](http://processors.wiki.ti.com/index.php/Category:CCS_UniFlash) tool at TI's website.
+
 Some Linux machines may not recognize the CC2538DK's vendor and product ID automatically.
 If a /dev/ttyUSBx device does not appear, try specifying these codes to the FTDI driver manually:
 
