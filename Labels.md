@@ -42,6 +42,7 @@ If you are unsure what a label is about or which labels you should apply to a PR
 merged only after the other PR has been merged
 - `Ready for CI build` enables the CI to perform compile tests
 - `backporting-needed` - a PR with this label set signals that it contains a bug fix for an issue also present in the latest supported release and should be backported to the corresponding release branch
+- `*TF` - labels ending in `TF` belong to a certain [Task Force](https://github.com/RIOT-OS/RIOT/wiki/Task-Forces)
 - Labels applied to closed but possibly relevant issues (so you might want to look for those):
   - `memo` the issue/PR will not be fixed/finished now, might be useful for reference
   - `wontfix` the issue will most likely never be fixed
