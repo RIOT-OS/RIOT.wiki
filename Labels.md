@@ -41,6 +41,7 @@ If you are unsure what a label is about or which labels you should apply to a PR
 - `Waiting For Other PR` - depends on a different PR (should be mentioned in the PR description), can be
 merged only after the other PR has been merged
 - `Ready for CI build` enables the CI to perform compile tests
+- `backporting-needed` - a PR with this label set signals that it contains a bug fix for an issue also present in the latest supported release and should be backported to the corresponding release branch
 - Labels applied to closed but possibly relevant issues (so you might want to look for those):
   - `memo` the issue/PR will not be fixed/finished now, might be useful for reference
   - `wontfix` the issue will most likely never be fixed
