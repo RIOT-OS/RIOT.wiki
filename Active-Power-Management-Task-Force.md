@@ -1,4 +1,5 @@
 # Active Power Management TF
+Shepard: Jon Pattison
 ## Background
 At the microcontroller (MCU) level there are several ways to reduce power usage. Some methods for reducing power consumption are:
 * Slow down the clocks, especially the main clock for the core (CPU and main logic) of the device.
