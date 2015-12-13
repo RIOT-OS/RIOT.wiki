@@ -31,55 +31,67 @@ Some of the requirements for an implementation of Active Power Management (APM) 
 
 ## Proposed Interface
 
-    #define APMF_IS_DEVICE                 1
-	#define APMF_RESPONSE_TIME_DONT_CARE   2
-	#define APMF_FREQUENCY_EXACT           4
-	#define APMF_FREQUENCY_DONT_CARE       8
-	#define APMF_FREQUENCY_MAX            16
-	
-	/* Indicates requirements to the APM system. The flags
-	* have the following meanings: APMF_IS_DEVICE - the apm_id
-	* field identifies a peripheral device. If APMF_IS_DEVICE is 
-	* not set then apm_id is a thread pid. APMF_FREQUENCY_EXACT
-	* signifies that the frequency_hz parameter contains the exact
-	* frequency that this process or device requires.
-	* APMF_FREQUENCY_DONT_CARE indicates that the frequency_hz
-	* parameter should be ignored. The APMF_FREQUENCY_MAX flag 
-	* indicates that this process or device needs the fastest
-	* clock frequency available. The max_response_time parameter
-	* indicates the maximum tolerable wakeup delay time for this 
-	* process or device in microseconds.
-	* If the PMF_RESPONSE_TIME_DONT_CARE flag is set then
-	* max_response_time is ignored.
-	*
-	* apm_set_requirements() can be called by any thread or device
-	* driver at any time.
-	*/
+    /**
+    * @brief   Modify the parameters of apm_set_requirements().
+    *
+    * These flags are binary OR'd with the frequency_hz parameter:
+    * APMF_FREQUENCY_EXACT signifies that the specified frequency is the exact frequency that this
+    * thread or device requires.
+    * APMF_FREQUENCY_DONT_CARE indicates that the device or thread doesn't care about clock frequency.
+    * APMF_FREQUENCY_MAX indicates that this thread or device needs the fastest clock frequency available.
+    *
+    * This flag replaces the max_response_time parameter:
+    * APMF_RESPONSE_TIME_DONT_CARE The thread or device doesn't care how long it takes to wake up.
+    *
+    * @{
+    */
+    #define APMF_RESPONSE_TIME_DONT_CARE	0xFFFF
+    #define APMF_FREQUENCY_EXACT            0x8000000000000000ull;
+    #define APMF_FREQUENCY_DONT_CARE        0x4000000000000000ull;
+    #define APMF_FREQUENCY_MAX              0x2000000000000000ull;
+    /** @} */
+    
+    /**
+    * @brief   Changes the operating requirements of a thread or device.
+    * @param[in]   apm_id		Identifies the thread or device that the requirements apply to.
+    * @param[in]   frequency_hz    	Desired clock frequency in hertz.
+    * @param[in]   max_response_time	Maximum tolerable wakeup delay time for this thread or device
+    *                                  in microseconds.
+    *
+    * apm_set_requirements() can be called by any thread or device driver at any time.
+    *
+    * kernel_pid_t will cast to apm_deviceid_t.
+    */
+    void apm_set_requirements(apm_deviceid_t apm_id, uint64_t frequency_hz, uint16_t max_response_time);
+    
+    /**
+    * @brief   Changes the power state of a peripheral device
+    * @param[in]   power_state The new desired power state.
+    * @param[in]   deviceid    APM Identifier for the peripheral device.
+    *
+    * @return    The previous power state of the device.
+    *
+    * This function gives a process the ability to turn a peripheral device on or off. In cases where
+    * the peripheral power can’t be turned off, but the clock to the device can be gated, the peripheral
+    * clock will be stopped or started as appropriate.
+    */
+    int apm_set_device_power(apm_power_state_t power_state, apm_deviceid_t deviceid);
+    
+    /**
+    * @brief   Attempts to minimize the power state of the MCU
+    * @param[in]   must_return When set to 1 this parameter prevents the MCU from entering a power down
+    *                          state that halts program execution.
+    *
+    * This function attempts to minimize the power usage of the MCU  without violating the constraints
+    * imposed by threads and devices. It is normally called from the idle thread.
+    *
+    * NOTE: It is possible that this function could put the MCU in such
+    * a deep sleep mode that cycling power to the MCU or signalling on
+    * a specific pin of the MCU (causing a reboot) is the only way to
+    * wake the device if must_return == 0.
+    */
+    void apm_reduce_power(int must_return = 1);
 
-    void apm_set_requirements(apm_flags_t flags, apm_pid_t apm_id, uint32_t frequency_hz, uint16_t max_response_time);
-
-	/* An optional parameter is passed to the xtimer_usleep_until()
-	* function to indicate sensitivity to wake-up delay.
-	* max_response_time indicates tolerable wake-up delay in
-	* microseconds.
-	*/
-	
-	void xtimer_usleep_until(uint32_t *last_wakeup, uint32_t usecs, uint16_t max_response_time = 0);
-	
-	/* This function gives the application (or maybe device driver)
-	* the ability to turn a peripheral on or off. In cases where the
-	* peripheral power can’t be turned off, but the clock to the
-	* device can be gated, the peripheral clock will be stopped or
-	* started as appropriate.
-	*
-	* The return value of this function is the previous power state
-	* for the device.
-	*/
-	
-	#define APMF_POWER_OFF  0
-	#define APMF_POWER_ON   1
-	
-    int apm_set_device_power(apm_flags_t flags, apm_deviceid_t deviceid);
 
 ## Request for Comment
 
