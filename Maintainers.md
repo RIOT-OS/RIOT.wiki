@@ -15,6 +15,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 #### General
 * Hauke Petersen ([[https://github.com/haukepetersen]])
 * Thomas Eichinger ([[https://github.com/thomaseichinger]])
+* Nick van IJzenoorn ([[https://github.com/DipSwitch]])
 
 #### Freescale Kinetis
 * Joakim Nohlgård ([[https://github.com/gebart]])
@@ -22,6 +23,9 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 #### Atmel SAMr21
 * Baptiste Clenet (https://github.com/bapclenet)
+
+#### STM32
+* Nick van IJzenoorn ([[https://github.com/DipSwitch]])
 
 ### Atmel AVR (ATmega)
 * Ludwig Knüpfer ([[https://github.com/LudwigOrtmann]])
