@@ -1,6 +1,6 @@
 ## Start the RIOT
 
-* [Introduction to RIOT](http://doc.riot-os.org/index.html)
+* [Introduction to RIOT](https://github.com/RIOT-OS/RIOT/wiki/Introduction)
 * [[Contributing to RIOT]]
 * [Documentation overview](Documentation-101)
 * [Task Forces](https://github.com/RIOT-OS/RIOT/wiki/Task-Forces)
