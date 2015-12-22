@@ -103,7 +103,15 @@ With yaourt:
 ```
 yaourt -S hidapi-git
 yaourt -S openocd-git
-# edit PKGBUILD, add "cmsis-dap hidapi-libusb" to "_features"
+# edit PKGBUILD, make sure "hidapi-libusb" is in "_features"
+```
+
+The **udev** rules for Arch differ a little from the example given above:
+On Linux you will have to add a **udev** rule for hidraw, like
+```bash
+echo 'KERNEL=="hidraw*", SUBSYSTEM=="hidraw", MODE="0664", GROUP="uucp"' \
+    | sudo tee -a /etc/udev/rules.d/99-usb.rules
+sudo udevadm control --reload
 ```
 
 ### Ubuntu
