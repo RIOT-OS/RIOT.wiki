@@ -107,7 +107,6 @@ yaourt -S openocd-git
 ```
 
 The **udev** rules for Arch differ a little from the example given above:
-On Linux you will have to add a **udev** rule for hidraw, like
 ```bash
 echo 'KERNEL=="hidraw*", SUBSYSTEM=="hidraw", MODE="0664", GROUP="uucp"' \
     | sudo tee -a /etc/udev/rules.d/99-usb.rules
