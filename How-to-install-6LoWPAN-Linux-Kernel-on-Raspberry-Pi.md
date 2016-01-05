@@ -77,7 +77,7 @@ _Please note, if you use a 64 bit Linux you may also need to install multilib su
 Now we download the latest Raspberry Pi kernel sources from their [Git repository](https://github.com/raspberrypi).  
 We enter:
 ```
-git clone https://github.com/raspberrypi/linux.git linux-rpi
+git clone --depth 1 https://github.com/raspberrypi/linux.git linux-rpi
 cd linux-rpi
 git checkout rpi-4.1.y
 cd ..
@@ -85,7 +85,7 @@ cd ..
 Additionally we also obtain the latest firmware files.  
 We enter:
 ```
-git clone https://github.com/raspberrypi/firmware.git firmware
+git clone --depth 1 https://github.com/raspberrypi/firmware.git firmware
 cd firmware
 git checkout next
 cd ..
