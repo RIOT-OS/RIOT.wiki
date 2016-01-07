@@ -23,15 +23,16 @@ The PCB-pieces with the mounted sensors can be separated from the evaluation boa
 | Device	| ID		| Supported	| Comments	|
 |:------------- |:------------- |:------------- |:------------- |
 | MCU		| [MKW22D512](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=KW2x) 		| yes | [mainline](https://github.com/RIOT-OS/RIOT/pull/2265) |
-| Low-level driver | GPIO	| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2328)|
-|		| PWM		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2328)|
-|		| UART		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2328)|
-|		| I2C		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2328)|
-|		| SPI		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2328) |
+| phyWAVE board support | [phyWAVE](http://www.phytec.de/de/produkte/internet-of-things/phywave.html) 		| yes | [mainline](https://github.com/RIOT-OS/RIOT/pull/2059) |
+| Low-level driver | GPIO	| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2265)|
+|		| PWM		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2265)|
+|		| UART		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2265)|
+|		| I2C		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2265)|
+|		| SPI		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2265) |
 |		| USB-Device	| yes		| [WIP](https://github.com/RIOT-OS/RIOT/pull/3890)|
-|		| RTT		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2328) |
-|		| RNG		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2328) |
-| 		| Timer		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2328) |
+|		| RTT		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2265) |
+|		| RNG		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2265) |
+| 		| Timer		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2265) |
 | Radio Chip	| integrated	| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2756) |
 | Humidity Sensor	| [HDC1000](http://www.ti.com/lit/ds/symlink/hdc1000.pdf)	| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2070) |
 | Pressure Sensor	| [MPL3115A2](http://www.nxp.com/products/sensors/pressure-sensors/barometric-pressure-15-to-115-kpa/20-to-110kpa-absolute-digital-pressure-sensor:MPL3115A2?)	| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2123) |
