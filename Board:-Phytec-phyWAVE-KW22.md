@@ -28,7 +28,7 @@ The PCB-pieces with the mounted sensors can be separated from the evaluation boa
 |		| UART		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2328)|
 |		| I2C		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2328)|
 |		| SPI		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2328) |
-|		| USB		| no		||
+|		| USB-Device	| yes		| [WIP](https://github.com/RIOT-OS/RIOT/pull/3890)|
 |		| RTT		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2328) |
 |		| RNG		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2328) |
 | 		| Timer		| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2328) |
@@ -40,4 +40,3 @@ The PCB-pieces with the mounted sensors can be separated from the evaluation boa
 | Light Sensor	| [TCS3772](https://ams.com/jpn/content/download/291143/1065677/file/TCS3772_Datasheet_EN_v1.pdf)	| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/3135) |
 | IR-Termopile Sensor	| [TMP006](http://www.ti.com/product/TMP006)	| yes		| [mainline](https://github.com/RIOT-OS/RIOT/pull/2148) |
 | Capacitive Button	| PCB	| no		| planned |
-| USB device support	| integrated	| yes		| [WIP](https://github.com/RIOT-OS/RIOT/pull/3890)|
