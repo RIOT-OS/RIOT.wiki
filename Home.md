@@ -1,3 +1,6 @@
+## News
+The first [RIOT Summit](http://summit.riot-os.org) is coming. Join us July 15-16, 2016 in Berlin!
+
 ## Start the RIOT
 
 * [Introduction to RIOT](https://github.com/RIOT-OS/RIOT/wiki/Introduction)
