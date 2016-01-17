@@ -36,6 +36,7 @@
  * [[Board: TelosB]]
  * [[Board: WSN430]]
  * [[Board: Zolertia Z1]]
+ * [[Board: Zolertia remote]]
  * [[Board: eZ430-Chronos]]
 * [[Family: native]]
  * [[Board: native]]
