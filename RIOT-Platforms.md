@@ -9,7 +9,7 @@ The following table lists the platforms currently supported by RIOT:
 | telosb | Memsic | MSP430x16x | cc2420 | MSP430 | TI | full support ||
 | wsn430-v1_3b | INRIA | MSP430x16x | cc1100 | MSP430 | TI | full support ||
 | wsn430-v1_4 | INRIA | MSP430x16x | cc2420 | MSP430 | TI | full support ||
-| [Z1](https://github.com/RIOT-OS/RIOT/wiki/Board:-Zolertia-Z1) | Zolertia | MSP430x16x | cc2420 | MSP430 | TI | partial support (sensors and external flash not supported yet) |||
+| [Z1](https://github.com/RIOT-OS/RIOT/wiki/Board:-Zolertia-Z1) | Zolertia | MSP430x16x | cc2420 | MSP430 | TI | basic support ||
 | [RE-Mote](https://github.com/RIOT-OS/RIOT/wiki/Board:-Zolertia-remote) | Zolertia | CC2538 | CC2538/CC1200 | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | TI | basic support ||
 | avsextrem | FU Berlin | LPC2387 | cc1100 | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | full support ||
 | [msba2](https://github.com/RIOT-OS/RIOT/wiki/Board:-MSBA2) | FU Berlin | LPC2387 | cc1100 | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | full support ||
