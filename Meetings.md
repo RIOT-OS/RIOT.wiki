@@ -1,6 +1,8 @@
 ## Virtual meetings
-The biweekly virtual meeting happens every odd week on Wednesday at 14:00 AM CET.
+The "biweekly" meeting potentially happens every odd week on Wednesdays at 14:00 AM CET. It will **only** take place if a proposed agenda exists. Otherwise the meeting will be skipped. The items for the agenda can be put to a pad (see the link below this text). You're required to participate in a meeting if you put a topic on the agenda. During the meeting some minutes should be collected in the pad. Minutes from past meetings are listed further below. If a meeting actually took place, the link to the minutes will move downwards to the archive and a new link for the next meeting will be opened and listed here by a maintainer.
 
+
+* [[Agenda for the next virtual meeting]]
 * [[Instructions for remote participation]]
 
 ### Minutes from previous meetings
