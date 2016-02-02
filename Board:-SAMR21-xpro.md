@@ -153,3 +153,6 @@ When using the SW0 user button as interrupt source it appears that this is trigg
 
 ### Not flashable by OpenOCD anymore
 It can happen that OpenOCD is not able to program the board, because of wrong clock configuration or low power modes. In this case you can use [this little tool](https://github.com/ataradov/edbg) to erase the flash. Just follow the instructions to build it and run `./edbg -e` to erase the flash. Then press the reset button and you're able to program via OpenOCD again.
+
+### Flashing might not work in Virtual Box with Mac OS X as host
+It might happen that OpenOCD works once inside Virtual Box. But when you try to flash again, you could get a CMSIS-DAP related error.
