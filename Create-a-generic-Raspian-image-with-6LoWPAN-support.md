@@ -197,4 +197,4 @@ cd /opt/src/rpi_wpan/firmware
 sudo rm -rf <path/to/root-mount>/opt/vc
 sudo cp -r hardfp/opt/* <path/to/root-mount>/opt
 ```
-* that's it, now unmount both partition an eject the Raspian SD-card
+* that's it, now unmount both partitions an eject the Raspian SD-card
