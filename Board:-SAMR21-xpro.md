@@ -155,4 +155,4 @@ When using the SW0 user button as interrupt source it appears that this is trigg
 It can happen that OpenOCD is not able to program the board, because of wrong clock configuration or low power modes. In this case you can use [this little tool](https://github.com/ataradov/edbg) to erase the flash. Just follow the instructions to build it and run `./edbg -e` to erase the flash. Then press the reset button and you're able to program via OpenOCD again.
 
 ### Flashing might not work in Virtual Box with Mac OS X as host
-It might happen that flashing through OpenOCD works once inside Virtual Box. But when you try to flash again, you could get a CMSIS-DAP related error. So, you should avoid the usage of Virtual Box and work directly with OS X.
+It might happen that flashing through OpenOCD works once inside Virtual Box. But when you try to flash again, you could get a CMSIS-DAP related error. It seems to only happen with USB3.0 ports. You can take a look at [Vagrant](http://en.wikipedia.org/wiki/Vagrant_%28software%29) and use a virtual Linux to run the virtual RIOT, and flash from OS X.
