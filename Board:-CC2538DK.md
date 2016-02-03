@@ -38,6 +38,8 @@ If a /dev/ttyUSBx device does not appear, try specifying these codes to the FTDI
 
 `echo 0403 a6d1 > /sys/bus/usb-serial/drivers/ftdi_sio/new_id`
 
+If the path */sys/bus/usb-serial/drivers/ftdi_sio/* doesn't exist, you also have to load the module *ftdi_sio* by hand.
+
 RIOT will use /dev/ttyUSB1 by default, but if the UART is given a different device name, you can specity it to RIOT using the PORT variable:
 
 `make PORT=/dev/ttyUSB2 flash`
