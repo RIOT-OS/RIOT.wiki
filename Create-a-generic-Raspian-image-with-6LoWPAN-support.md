@@ -155,3 +155,46 @@ console=ttyAMA0,115200 kgdboc=ttyAMA0,115200 root=/dev/mmcblk0p2 rootfstype=ext4
 * do this for both Pi configurations
 
 #### build Kernel and modules (all Pi variants)
+
+* compile the modified Linux Kernels by running the following commands in both directories:
+```
+CROSS_COMPILE=arm-linux-gnueabihf- ARCH=arm make zImage modules dtbs -j4
+```
+* you can modify parameter `-j` to match number of cpu cores of your system: the more, the better
+* afterwards compile and install all Kernel modules, running:
+```
+CROSS_COMPILE=arm-linux-gnueabihf- ARCH=arm INSTALL_MOD_PATH=.mods make modules_install
+```
+
+#### release the Kraken ... aehm Kernels
+
+* plug the SD-card with the prepared Raspian Image into a card reader of your Linux system
+* likely your system will automount the `boot` and `root` partition somewhere, check where
+* first we deploy the Kernel for Pi B and B+
+```
+cd /opt/src/rpi_wpan/linux-rpi
+sudo cp arch/arm/boot/dts/*.dtb <path/to/boot-mount>/
+sudo cp arch/arm/boot/dts/overlays/*.dtb* <path/to/boot-partition>/overlays
+sudo scripts/mkknlimg arch/arm/boot/zImage <path/to/boot-partition>/kernel.img
+```
+* next copy the Kernel modules to the _root_ partition (_not_ boot!):
+```
+sudo cp -r .mods/lib/* <path/to/root-mount>/lib
+```
+* now, we copy the Kernel for Pi 2B:
+```
+cd /opt/src/rpi_wpan/linux-rpi2
+
+sudo cp arch/arm/boot/dts/*.dtb <path/to/boot-mount>/
+sudo cp arch/arm/boot/dts/overlays/*.dtb* <path/to/boot-partition>/overlays
+sudo scripts/mkknlimg arch/arm/boot/zImage <path/to/boot-partition>/kernel7.img
+```
+* _Note_: the Kernel image name is `kernel7.img`!
+* finally we copy the new firmware files to the `root` partition:
+```
+cd ..
+cd /opt/src/rpi_wpan/firmware
+sudo rm -rf <path/to/root-mount>/opt/vc
+sudo cp -r hardfp/opt/* <path/to/root-mount>/opt
+```
+* that's it, now unmount both partition an eject the Raspian SD-card
