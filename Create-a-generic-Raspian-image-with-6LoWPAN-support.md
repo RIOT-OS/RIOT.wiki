@@ -117,3 +117,41 @@ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- bcm2709_defconfig
 ```
 
 * _Note_: do not append this section, you have to modify it inline!!
+
+#### Kernel menuconfig (all Pi variants)
+
+With the previous steps we configured the SPI for the Atmel IEEE 802.15.4 transceiver, now we have add Kernel support for IEEE 802.15.4 and 6LoWPAN.
+
+* run Kernel configuration with
+```
+make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- menuconfig
+```
+
+* enable general support for 802.15.4 and 6LoWPAN, goto:
+```
+Networking support
+  --> Networking options
+    --> IEEE Std 802.15.4 Low-Rate Wireless Personal Area Networks support
+```
+* check all boxes (submenu too) and set them to `<M>` to build the required Kernel module
+* go back to top menu using `<EXIT>` in the bottom menu
+* next we add the network driver support, i.e., for the Atmel transceiver; goto:
+```
+Device Drivers
+  --> Network device support
+    --> IEEE 802.15.4 drivers
+```
+* again check all boxes with `<M>`, submenus too and go back to the top menu
+* finally we set some boot options, goto:
+```
+Boot options
+  --> () Default kernel command string
+```
+* in the popup box enter:
+```
+console=ttyAMA0,115200 kgdboc=ttyAMA0,115200 root=/dev/mmcblk0p2 rootfstype=ext4 rootwait
+```
+* go back to the top menu again and exit, saving the configuration with `<OK>``
+* do this for both Pi configurations
+
+#### build Kernel and modules (all Pi variants)
