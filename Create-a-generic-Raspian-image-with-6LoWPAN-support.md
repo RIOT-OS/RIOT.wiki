@@ -1,6 +1,6 @@
 # Create a generic Raspian image with 6LoWPAN support
 
-## Objectives
+##1.  Objectives
 
 This guide shows how to create a modified Raspian Image that supports 6LoWPAN and runs on any variant of the Raspberry Pi, namely B, B+, and 2B. Step-by-step we will do the following:
 
@@ -9,11 +9,11 @@ This guide shows how to create a modified Raspian Image that supports 6LoWPAN an
 * install these Kernels into Raspian
 * install WPAN tools and configure 6LoWPAN devices
 
-## Prepare the Raspberry Pi
+##2. Prepare the Raspberry Pi
 
-## New Linux Kernels for the Pi
+##3. New Linux Kernels for the Pi
 
-### Download sources
+###3.1 Download sources
 
 * create a base directory and change owner to your user:
 ```
@@ -39,7 +39,7 @@ git clone --depth 1 https://github.com/raspberrypi/firmware.git firmware
 
 * now we should have 3 directories under `/opt/src/rpi_wpan/` namely `firmware`, `linux-rpi`, and `linux-rpi2`
 
-### Build and Configure the Kernel 
+###3.2 Configure the Kernel 
 
 #### special steps for for Raspi B and B+
 
@@ -154,7 +154,7 @@ console=ttyAMA0,115200 kgdboc=ttyAMA0,115200 root=/dev/mmcblk0p2 rootfstype=ext4
 * go back to the top menu again and exit, saving the configuration with `<OK>``
 * do this for both Pi configurations
 
-#### build Kernel and modules (all Pi variants)
+###3.3 build Kernel and modules (all Pi variants)
 
 * compile the modified Linux Kernels by running the following commands in both directories:
 ```
@@ -166,7 +166,7 @@ CROSS_COMPILE=arm-linux-gnueabihf- ARCH=arm make zImage modules dtbs -j4
 CROSS_COMPILE=arm-linux-gnueabihf- ARCH=arm INSTALL_MOD_PATH=.mods make modules_install
 ```
 
-#### release the Kraken ... aehm Kernels
+###3.4 release the Kraken ... aehm Kernels
 
 * plug the SD-card with the prepared Raspian Image into a card reader of your Linux system
 * likely your system will automount the `boot` and `root` partition somewhere, check where
