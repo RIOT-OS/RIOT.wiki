@@ -1,19 +1,19 @@
-# Create a generic Raspian image with 6LoWPAN support
+# Create a generic Raspbian image with 6LoWPAN support
 
 ##1.  Objectives
 
-This guide shows how to create a modified Raspian Image that supports 6LoWPAN and runs on any variant of the Raspberry Pi, namely B, B+, and 2B. Step-by-step we will do the following:
+This guide shows how to create a modified Raspbian Image that supports 6LoWPAN and runs on any variant of the Raspberry Pi, namely B, B+, and 2B. Step-by-step we will do the following:
 
-* prepare an initial Raspian image for any Raspberry Pi
+* prepare an initial Raspbian image for any Raspberry Pi
 * configure and build Linux Kernels for Pi B,B+, and 2B
-* install these WPAN capable Kernels into Raspian
+* install these WPAN capable Kernels into Raspbian
 * install WPAN tools and configure 6LoWPAN devices
 
-##2 Prepare Raspian Image
+##2 Prepare Raspbian Image
 
-###2.1 Get and install Raspian
-* First, we need the latest Raspian Image, downlowd [here](https://www.raspberrypi.org/downloads/raspbian/)
-* there are 2 variants, namely _Raspian Jessie_ and _Raspian Jessie Lite_, choose wisely:
+###2.1 Get and install Raspbian
+* First, we need the latest Raspbian Image, downlowd [here](https://www.raspberrypi.org/downloads/raspbian/)
+* there are 2 variants, namely _Raspbian Jessie_ and _Raspbian Jessie Lite_, choose wisely:
   * if your Pi will be a server and a shell is all you need, go for the _lite_ version
   * if you need a full fledged desktop GUI, e.g. with web browser, take standard Raspian
 * under the hood they are basically the same, no worries here!
@@ -21,14 +21,14 @@ This guide shows how to create a modified Raspian Image that supports 6LoWPAN an
 * for the impatient, it boils down to this:
 ```
 # OSX, use diskutil to find right disk
-sudo dd if=<path/to/raspian.img> of=/dev/rdisk<N> bs=1m
+sudo dd if=<path/to/raspbian.img> of=/dev/rdisk<N> bs=1m
 # Linux, check 'ls /dev' for any new '/dev/sdX' 
-sudo dd if=<path/to/raspian.img> of=/dev/sdX bs=4M 
+sudo dd if=<path/to/raspbian.img> of=/dev/sdX bs=4M 
 ```
 
 * but a take a look at the guides!
 
-###2.2 Preconfigure Raspian
+###2.2 Preconfigure Raspbian
 
 * plug the SDcard into your Pi and boot
   * login into the Pi with _user_ `pi` and password `raspberry`
@@ -39,7 +39,7 @@ sudo dd if=<path/to/raspian.img> of=/dev/sdX bs=4M
   * fix keyboard layout, locals and timezone
   *  if you need [help](https://www.raspberrypi.org/documentation/configuration/raspi-config.md)
 * if you have Internet connectivity:
-  * update Raspian `sudo apt-get update && sudo apt-get upgrade`
+  * update Raspbian `sudo apt-get update && sudo apt-get upgrade`
   * install your favorite editor, that is _VIM_: `sudo apt-get install vim`
 * done, unplug the Pi, eject the SD card and proceed
 
@@ -200,7 +200,7 @@ CROSS_COMPILE=arm-linux-gnueabihf- ARCH=arm INSTALL_MOD_PATH=.mods make modules_
 
 ###3.4 release the Kraken ... aehm Kernels
 
-* plug the SD-card with the prepared Raspian Image into a card reader of your Linux system
+* plug the SD-card with the prepared Raspbian Image into a card reader of your Linux system
 * likely your system will automount the `boot` and `root` partition somewhere, check where
 * first we deploy the Kernel for Pi B and B+
 ```
@@ -228,6 +228,6 @@ cd /opt/src/rpi_wpan/firmware
 sudo rm -rf <path/to/root-mount>/opt/vc
 sudo cp -r hardfp/opt/* <path/to/root-mount>/opt
 ```
-* that's it, now unmount both partitions an eject the Raspian SD-card
+* that's it, now unmount both partitions an eject the Raspbian SD-card
 
 ##4 Install WPAN tools and configure 6LoWPAN devices 
