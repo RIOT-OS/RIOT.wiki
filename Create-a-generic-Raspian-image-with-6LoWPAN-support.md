@@ -4,14 +4,46 @@
 
 This guide shows how to create a modified Raspian Image that supports 6LoWPAN and runs on any variant of the Raspberry Pi, namely B, B+, and 2B. Step-by-step we will do the following:
 
-* prepare an initial Raspian image
+* prepare an initial Raspian image for any Raspberry Pi
 * configure and build Linux Kernels for Pi B,B+, and 2B
-* install these Kernels into Raspian
+* install these WPAN capable Kernels into Raspian
 * install WPAN tools and configure 6LoWPAN devices
 
-##2. Prepare the Raspberry Pi
+##2 Prepare Raspian Image
 
-##3. New Linux Kernels for the Pi
+###2.1 Get and install Raspian
+* First, we need the latest Raspian Image, downlowd [here](https://www.raspberrypi.org/downloads/raspbian/)
+* there are 2 variants, namely _Raspian Jessie_ and _Raspian Jessie Lite_, choose wisely:
+  * if your Pi will be a server and a shell is all you need, go for the _lite_ version
+  * if you need a full fledged desktop GUI, e.g. with web browser, take standard Raspian
+* under the hood they are basically the same, no worries here!
+* Second, we need to write the Image to a SDcard, OS specific guides are available [here](https://www.raspberrypi.org/documentation/installation/installing-images/)
+* for the impatient, it boils down to this:
+```
+# OSX, use diskutil to find right disk
+sudo dd if=<path/to/raspian.img> of=/dev/rdisk<N> bs=1m
+# Linux, check 'ls /dev' for any new '/dev/sdX' 
+sudo dd if=<path/to/raspian.img> of=/dev/sdX bs=4M 
+```
+
+* but a take a look at the guides!
+
+###2.2 Preconfigure Raspian
+
+* plug the SDcard into your Pi and boot
+  * login into the Pi with _user_ `pi` and password `raspberry`
+  * _Note_: standard keyboard layout is _english_ so beware `y` and `z`!
+* first some initial configurations, run `sudo raspi-config`, and:
+  * expand filesystem
+  * change default password
+  * fix keyboard layout, locals and timezone
+  *  if you need [help](https://www.raspberrypi.org/documentation/configuration/raspi-config.md)
+* if you have Internet connectivity:
+  * update Raspian `sudo apt-get update && sudo apt-get upgrade`
+  * install your favorite editor, that is _VIM_: `sudo apt-get install vim`
+* done, unplug the Pi, eject the SD card and proceed
+
+##3 New Linux Kernels for the Pi
 
 ###3.1 Download sources
 
@@ -184,7 +216,6 @@ sudo cp -r .mods/lib/* <path/to/root-mount>/lib
 * now, we copy the Kernel for Pi 2B:
 ```
 cd /opt/src/rpi_wpan/linux-rpi2
-
 sudo cp arch/arm/boot/dts/*.dtb <path/to/boot-mount>/
 sudo cp arch/arm/boot/dts/overlays/*.dtb* <path/to/boot-partition>/overlays
 sudo scripts/mkknlimg arch/arm/boot/zImage <path/to/boot-partition>/kernel7.img
@@ -198,3 +229,5 @@ sudo rm -rf <path/to/root-mount>/opt/vc
 sudo cp -r hardfp/opt/* <path/to/root-mount>/opt
 ```
 * that's it, now unmount both partitions an eject the Raspian SD-card
+
+##4 Install WPAN tools and configure 6LoWPAN devices 
