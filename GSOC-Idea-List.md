@@ -8,7 +8,25 @@ There are three categories of project ideas:
 
 ## System
 
-### Project S1: Supporting RIOT in ns3
+### Project S1: RIOT micropython port
+
+Project Category: System
+
+Brief explanation: "MicroPython is a lean and fast implementation of the Python
+3 programming language that is optimised to run on a microcontroller." The goal
+of this project is to create a port of the micropython interpreter to RIOT, so
+that any RIOT board can be programmed using the ease and expressiveness of
+Python.
+A prototype port has already been created which can be used.
+
+Expected results: Port of the micropython interpreter to RIOT, integrated in
+RIOT's build system. Binding of micropython's libraries to RIOT's C API.
+
+Knowledge Prerequisite: C, Python, git, some notions of programming
+theory, and embedded programming.
+
+
+### Project S2: Supporting RIOT in ns3
 
 Project Category: System
 
@@ -19,25 +37,6 @@ Expected results: multiple, networked instances of RIOT can be simulated within 
 Knowledge Prerequisite: C, C++, Python, git, ns3.
 
 Any of these are optional but not all of them.
-
-
-### Project S2: RIOT as an RPython module
-
-Project Category: System
-
-Brief explanation: RPython is a subset of the Python language that can
-be compiled to C. The goal of this project is two-fold (i) to use [PyPy](http://pypy.org/)
-to compile RPython to C which can be compiled along with RIOT for
-embedded devices, and (ii) to develop an RPython module to interface
-with RIOT.
-
-Expected results: Implementation of an RPython module to allow the
-development of RPython applications that interface with RIOT.
-Integration of PyPy for embedded devices.
-
-Knowledge Prerequisite: C, Python, git, some notions of programming
-theory, and embedded programming.
-
 
 
 ## Network
