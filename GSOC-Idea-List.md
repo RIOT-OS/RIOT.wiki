@@ -17,6 +17,7 @@ Brief explanation: "MicroPython is a lean and fast implementation of the Python
 of this project is to create a port of the micropython interpreter to RIOT, so
 that any RIOT board can be programmed using the ease and expressiveness of
 Python.
+
 A prototype port has already been created which can be used.
 
 Expected results: Port of the micropython interpreter to RIOT, integrated in
