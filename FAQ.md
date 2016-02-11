@@ -37,7 +37,7 @@ There is a dedicated page on [contributing](https://github.com/RIOT-OS/RIOT/wiki
 #### I have an issue with RIOT code I can't solve. How can I get help?
 
 Log an issue in GitHub. Then post to the mailing list devel@riot-os.org and/or users@riot-os.org.
-You're also welcome to ask in the IRC channel #riot-os at irc.freenode.net, but don't be disappointed if everyone there is busy.
+You're also welcome to ask in the IRC channel #riot-os at [freenode.net](http://webchat.freenode.net), but don't be disappointed if everyone there is busy.
 
 #### Does RIOT run as-is on my hardware?
 
