@@ -4,17 +4,17 @@
 
 ### Email:
 
+### GitHub ID:
+
 ### Country: 
 
 ### Institution: 
 
-### Timezone 
+### Timezone:
 
-### IM contact info
+### IM contact info:
 
-### Skype ID
-
-### GitHub ID
+### Skype ID:
 
 ### Advisor: 
 If any, indicate a contact faculty staff who supervises you locally
