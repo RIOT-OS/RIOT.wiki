@@ -52,8 +52,7 @@ Expected results: A running BLE stack that is able to connect to a smartphone.
 
 Knowledge Prerequisite: C, git, prior knowledge about Bluetooth Low Energy is a plus but not required
 
-
-### Project N2: Implementation of LwM2M
+### Project N2: Implementation of LwM2M [to be removed]
 
 Project Category: Network
 
@@ -62,6 +61,14 @@ Brief explanation: LwM2M is one of the leading application layer protocols used 
 Expected results: Support for LwM2M in RIOT, validated by cross-testing against at least one existing LwM2M implementation.
 
 Knowledge Prerequisite: C, git, prior knowledge about LwM2M is a plus but not required
+
+### Project N2: Implement MQTT-SN
+
+Project Category: Network
+
+Expected results: MQTT-SN support in RIOT
+
+Knowledge Prerequisite: C, git, networking basics
 
 
 ## Application
