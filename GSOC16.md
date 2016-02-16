@@ -10,7 +10,9 @@ If you already want to start, please consider the following remarks:
 
 1. Contributing to RIOT is easy: just write code and PR it via Github. For more details see [Contributing to RIOT](Contributing-to-RIOT)
 
-1. Last year's application template form can be found [here](GSOC-Student-Application-Template). This gives you an idea about the application. The final procedure will be posted as soon as RIOT was accepted as mentoring organization. But don't expect this process to change much this year, and in particular: the first step for applicants is to pick an [issue](https://github.com/RIOT-OS/RIOT/issues), fix it and pull-request it.
+1. Last year's application template form can be found [here](GSOC-Student-Application-Template). This gives you an idea about the application. The final procedure will be posted as soon as RIOT was accepted as mentoring organization. 
+
+Concerning applications: don't expect the process to change much this year. In particular: the first step for applicants is to pick an [issue](https://github.com/RIOT-OS/RIOT/issues) on the GitHub tracker, fix it and pull-request it.
 
 Concerning topics: we will soon announce some (and applicants are free to also propose their own topics). 
 
