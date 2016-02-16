@@ -1,13 +1,16 @@
 Thanks for your interest !
 
 Yes, it is probable that RIOT participates as mentoring org for GSOC 2016. 
-Stay tuned for details, which we will give out as soon we can.
+Details about the involvement of RIOT in GSOC 2016 will be posted soon.
 
-For reference, last year's application template form can be found at [here](https://github.com/RIOT-OS/RIOT/wiki/GSOC-Student-Application-Template) and [announcement email](https://lists.riot-os.org/pipermail/devel/2015-March/002113.html). Don't expect this process to change much this year, and in particular: the first step for applicants is to pick an issue in the issue tracker on GitHub, fix it and pull-request it.
+If you already want to start, please consider the following remarks.
+
+1. Before start asking very general questions via devel mailing list, please familiarize yourself with RIOT.
+1. Contributing to RIOT is easy: just write code and PR it via Github. For more details see [Contributing to RIOT](Contributing-to-RIOT)
+1. Last year's application template form can be found [here](GSOC-Student-Application-Template). This gives you an idea about the application. The final procedure will be posted as soon as RIOT was accepted as mentoring organization. But don't expect this process to change much this year, and in particular: the first step for applicants is to pick an [issue](https://github.com/RIOT-OS/RIOT/issues), fix it and pull-request it.
 
 Concerning topics: we will soon announce some (and applicants are free to also propose their own topics). 
 
 Cheers,
 
 RIOT maintainers
-
