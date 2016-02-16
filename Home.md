@@ -1,7 +1,7 @@
 ## News
 The first [RIOT Summit](http://summit.riot-os.org) is coming. Join us July 15-16, 2016 in Berlin!
 
-Preliminary details about [Google Summer of Code 2016](https://github.com/RIOT-OS/RIOT/wiki/GSOC16-(Preliminary-details)).
+Preliminary details about [Google Summer of Code 2016](https://github.com/RIOT-OS/RIOT/wiki/GSOC16).
 
 ## Start the RIOT
 
