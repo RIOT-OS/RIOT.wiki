@@ -11,8 +11,10 @@ Use `BOARD=mulle` for building RIOT for this platform.
 
 https://github.com/eistec/mulle/wiki/Datasheets contains a list of relevant documentation for the components.
 
-| MCU	| MK60DN512VLL10 – Cortex-M4, 512 kB flash, 64kB RAM |
+| MCU	| MK60DN512VLL10 – Cortex-M4 |
 |-------|-----------------------------------|
+| RAM	| 64kB |
+| Flash	| 512kB|
 | radio chipset	 | AT86RF212B, sub-GHz IEEE802.15.4 transceiver, similar to the AT86RF233 |
 | external flash memory	| Micron M25P16 16 Mbits external NOR flash, used for storing configuration, measurements and other slow changing non-volatile data |
 | external FRAM memory	| Cypress/Ramtron FM25L04B 4 Kbits external F-RAM, used for storing counters and other rapidly changing non-volatile data |
