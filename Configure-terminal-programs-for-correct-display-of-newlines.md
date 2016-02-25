@@ -10,3 +10,11 @@ This page tries to collect needed settings for common terminal programs that wil
 ## picocom
 
 Start with ```--imap lfcrlf``` parameter.
+
+## gtkterm
+* Graphical method:
+   * Open the `configuration` menu 
+   * Click on 'CR LF auto'
+* Manual method:
+   * Edit the file ~/.gtktermrc
+   * Change value of `crlfauto` option to `True`
