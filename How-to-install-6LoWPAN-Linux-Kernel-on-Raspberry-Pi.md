@@ -128,11 +128,16 @@ We load the **`arch/arm/boot/dts/bcm2835-rpi-b.dts`** file in our favorite edito
 This enables SPI on the Raspberry Pi and tells the kernel that our AT86RF233 SPI transceiver may be plugged over SPI (Pins 15-26) to it.  
 
 Now that we set-up the SPI connection for our AT86RF233 transceiver, we move on to configure our kernel for providing 802.15.4, 6LoWPAN and the transceiver device drivers.  
+
 We enter:
 ```
 make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- menuconfig
 ```
-which provides us with the kernel configuration menu to configure/enable the above named features.  
+which provides us with the kernel configuration menu to configure/enable the above named features. 
+If the menu does not appear, then we need to install a package by entering:
+```
+sudo apt-get install libncurses5-dev
+```
 * First we enable 802.15.4 and 6LoWPAN support in our kernel.  
 We traverse the menu to:
 ```
