@@ -133,10 +133,6 @@ We enter:
 make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- menuconfig
 ```
 which provides us with the kernel configuration menu to configure/enable the above named features.  
-If the menu does not appear then install ncurses
-```
-sudo apt-get install ncurses-dev
-```
 * First we enable 802.15.4 and 6LoWPAN support in our kernel.  
 We traverse the menu to:
 ```
