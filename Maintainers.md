@@ -52,7 +52,13 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Kaspar Schleiser ([[https://github.com/kaspar030]])
 * René Kijewski ([[https://github.com/kijewski]])
 
+### xtimer
+* Kaspar Schleiser ([[https://github.com/kaspar030]])
+
 ### Network Stack
+#### netdev2
+* Kaspar Schleiser ([[https://github.com/kaspar030]])
+
 #### GNRC (general)
 * Martine Lenders ([[https://github.com/authmillenon]])
 * Hauke Petersen ([[https://github.com/haukepetersen]])
