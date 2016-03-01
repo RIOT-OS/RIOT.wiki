@@ -31,3 +31,5 @@ Currently RIOT supports flashing the OpenMote using a Segger JLink JTAG adapter.
 `make flash`
 
 from your application folder.
+
+Mac OS users may experiment a command line expecting `connect`. Just type it and the process will continue.
