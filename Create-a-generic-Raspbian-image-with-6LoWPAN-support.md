@@ -1,5 +1,7 @@
 # Create a generic Raspbian image with 6LoWPAN support
 
+*UPDATE*: The text below is outdated, please refer to these [guides](https://github.com/RIOT-Makers/wpan-raspbian/wiki) and its associated [repo](https://github.com/RIOT-Makers/wpan-raspbian). 
+
 ##1.  Objectives
 
 This guide shows how to create a modified Raspbian Image that supports 6LoWPAN and runs on any variant of the Raspberry Pi, namely B, B+, and 2B. Step-by-step we will do the following:
