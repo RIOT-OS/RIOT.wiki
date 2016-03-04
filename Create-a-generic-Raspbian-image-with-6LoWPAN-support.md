@@ -1,6 +1,6 @@
 # Create a generic Raspbian image with 6LoWPAN support
 
-*UPDATE*: The text below is outdated, please refer to these [guides](https://github.com/RIOT-Makers/wpan-raspbian/wiki) and its associated [repo](https://github.com/RIOT-Makers/wpan-raspbian). 
+**UPDATE** The text below is outdated, please refer to these [guides](https://github.com/RIOT-Makers/wpan-raspbian/wiki) and its associated [repo](https://github.com/RIOT-Makers/wpan-raspbian) **UPDATE**
 
 ##1.  Objectives
 
