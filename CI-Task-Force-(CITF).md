@@ -49,3 +49,17 @@ Work item 1 defines mandatory and optional requirements, they are listed in the 
 ### optional
 
 * run tests on real hardware
+
+## W2 - CI candidates
+
+Let's keep an open mind here and list any viable candidate, even if we have valid (but personal) objections on a certain software. For starters and some initial pointers there is an overview on [Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_continuous_integration_software).
+
+### Overview
+
+- [Buildbot](http://buildbot.net)
+- [CruiseControl](http://cruisecontrol.sourceforge.net)
+- [Jenkins](https://jenkins-ci.org)
+- [Kaspars CI](https://github.com/kaspar030/riot-ci)
+- [Strider](https://github.com/Strider-CD/strider)
+
+### Evaluation
