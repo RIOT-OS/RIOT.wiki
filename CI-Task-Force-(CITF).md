@@ -1,0 +1,51 @@
+# Continuous Integration Task Force (CITF)
+
+**Shepherds**: Kaspar Schlesier
+
+## Charter
+
+The primary goal of _CITF_ is to improve on the current situation of automated builds and tests for RIOT OS, aka. _continuous integration_. 
+
+## Work Items and Milestones
+
+### WP1
+* __W1__ Define mandatory and optional CI requirements
+* __W2__ Select and evaluate candidates for a RIOT CI
+* __M1__ Final decision on RIOT CI framework
+
+### WP2
+* __W3__ Plan CI hardware and system architecture
+  - hardware for CI master and slaves
+  - linux distro, e.g. CentOS7, Debian, Ubuntu LTS
+  - virtualization? VMs, container 
+* __W4__ Setup and deploy RIOT CI framework
+* __W5__ Test and evaluate CI implementation
+* __M2__ CI ready to replace Travis
+
+***
+
+## W1 - Requirements
+
+Work item 1 defines mandatory and optional requirements, they are listed in the following subsections. To avoid confusion each point _should_ be briefly explained.  
+
+### mandatory
+* builds RIOT
+* fast and scalable
+  - master-slave architecture to scale-out
+  - allow for multiple, parallel job exec
+* stable and reliable
+  - should run 24/7
+  - regular updates
+* github-integration
+  - monitors github for changes
+  - i.e., commits, pull request
+* user management
+  - log into CI with different roles, e.g. admin, user
+  - grant rights to view, create, modify, delete jobs
+  - grant rights to add, remove CI slaves
+* web interface
+  - view CI jobs, even without login
+
+### optional
+
+* run tests on real hardware
