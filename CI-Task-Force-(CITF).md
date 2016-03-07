@@ -1,6 +1,6 @@
 # Continuous Integration Task Force (CITF)
 
-**Shepherds**: Kaspar Schlesier
+**Shepherds**: Kaspar Schleiser
 
 ## Charter
 
