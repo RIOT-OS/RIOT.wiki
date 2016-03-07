@@ -14,8 +14,11 @@ The primary goal of _CITF_ is to improve on the current situation of automated b
 
 ### WP1
 * __W1__ Define mandatory and optional CI requirements
+  - due: March 2016
 * __W2__ Select and evaluate candidates for a RIOT CI
+  - due: April 2016 
 * __M1__ Final decision on RIOT CI framework
+  - due: May 2016
 
 ### WP2
 * __W3__ Plan CI hardware and system architecture
