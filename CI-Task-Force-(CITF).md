@@ -1,6 +1,10 @@
 # Continuous Integration Task Force (CITF)
 
-**Shepherds**: Kaspar Schleiser
+__Members__:
+
+* [Kaspar Schleiser](https://github.com/kaspar030) (_Shepherd_)
+* [Sebastian Meiling](https://github.com/smlng)
+
 
 ## Charter
 
