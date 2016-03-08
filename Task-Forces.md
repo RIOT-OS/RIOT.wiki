@@ -10,16 +10,16 @@ Each Task Force consists of a small number of RIOT developers and has its own Wi
 
 ## Currently active Task Forces
 
-* [Documentation TF (DocTF)](https://github.com/RIOT-OS/RIOT/wiki/Documentation-Task-Force-%28DocTF%29)
-Shepherds: [Hauke Petersen](mailto:hauke.petersen@fu-berlin.de) and [Martine Lenders](mailto:authmillenon@gmail.com)
-* [[Active-Power-Management-Task-Force]]
-Shepherds: [Jon Pattison](https://github.com/punchcard60) and [Kaspar Schleiser](https://github.com/kaspar030)
 * [CI Task Force (CITF)](https://github.com/RIOT-OS/RIOT/wiki/CI-Task-Force-%28CITF%29)
 Shepherds: [Kaspar Schleiser](https://github.com/kaspar030)
 
 ## Dormant Task Forces
 
 * [Over-the-Air Updates (OTATF)](minutes-OTA-meetup-13.2.2015)
+* [Documentation TF (DocTF)](https://github.com/RIOT-OS/RIOT/wiki/Documentation-Task-Force-%28DocTF%29)
+Shepherds: [Hauke Petersen](mailto:hauke.petersen@fu-berlin.de) and [Martine Lenders](mailto:authmillenon@gmail.com)
+* [[Active-Power-Management-Task-Force]]
+Shepherds: [Jon Pattison](https://github.com/punchcard60) and [Kaspar Schleiser](https://github.com/kaspar030)
 
 ## Concluded Task Forces
 
