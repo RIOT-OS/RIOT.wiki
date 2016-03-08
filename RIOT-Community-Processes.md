@@ -12,7 +12,7 @@ The community self-organizes using the open processes described below.
 
 ### Contributors
 
-Code contributions are very welcome. In order to streamline and harmonize code quality, contributors must follow the dedicated [development process](https://github.com/RIOT-OS/RIOT/wiki/Development-procedures). Aside of code contributions, you can also contribute to RIOT on other aspects, e.g. by actively participating in technical and non-technical discussions within the community.
+Code contributions are very welcome. In order to streamline and harmonize code quality, contributors must follow the dedicated [development process](https://github.com/RIOT-OS/RIOT/wiki/Development-procedures). Aside of code contributions, you can also contribute to RIOT on other aspects, e.g. by actively participating in technical and non-technical discussions within the community. Regular and interim virtual meetings are announced on the [devel mailing list](https://lists.riot-os.org/mailman/listinfo/devel).
 
 ### Maintainers
 
