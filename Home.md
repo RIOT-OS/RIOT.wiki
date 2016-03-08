@@ -7,7 +7,7 @@ The first [RIOT Summit](http://summit.riot-os.org) is coming. Join us July 15-16
 * [[Contributing to RIOT]]
 * [Documentation overview](Documentation-101)
 * [Task Forces](https://github.com/RIOT-OS/RIOT/wiki/Task-Forces)
-* [Community Processes]https://github.com/RIOT-OS/RIOT/wiki/RIOT-Community-Processes
+* [Community Processes](https://github.com/RIOT-OS/RIOT/wiki/RIOT-Community-Processes)
 * [[Meetings]]
 * [[Creating your first RIOT project]]
 * meet other RIOT developers in #riot-os on freenode.net
