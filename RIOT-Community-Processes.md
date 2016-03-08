@@ -37,4 +37,4 @@ Coordinator status consists essentially in duties (bringing up topics, debates a
 
 Coordinators can propose to give coordinator status to contributors that have been noticed as particularly active in this domain. The decision to grant this status is then taken via consensus among coordinators. If there is consensus on granting the status to a particular contributor, a coordinator will contact personally this contributor to propose the status, which the contributor can then accept (or turn down).
 
-To contact coordinators, email the generic mailing list riot@riot-os.org
+To contact coordinators, the best is to email the generic mailing list riot@riot-os.org
