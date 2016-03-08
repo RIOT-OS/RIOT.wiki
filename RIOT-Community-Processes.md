@@ -10,10 +10,6 @@ The community around RIOT gathers many IoT developers and users from around the 
 
 The community self-organizes using the open processes described below.
 
-### Task Forces
-
-Parts of the community are gathered in [Task Forces](https://github.com/RIOT-OS/RIOT/wiki/Task-Forces), which provides a specific venue focusing on a particular technical topic. 
-
 ### Contributors
 
 Code contributions are very welcome. In order to streamline and harmonize code quality, contributors must follow the dedicated [development process](https://github.com/RIOT-OS/RIOT/wiki/Development-procedures). Aside of code contributions, you can also contribute to RIOT on other aspects, e.g. by actively participating in technical and non-technical discussions within the community.
@@ -28,6 +24,9 @@ We are constantly looking for more maintainers. So if you are up for that, pleas
 
 To contact maintainers, the best is to interact over actual RIOT code on [GitHub](https://github.com/RIOT-OS/RIOT/pulls).
 
+### Task Forces
+
+Parts of the community are gathered in [Task Forces](https://github.com/RIOT-OS/RIOT/wiki/Task-Forces), which provides a specific venue focusing on a particular technical topic. 
 
 ### Coordinators
 
