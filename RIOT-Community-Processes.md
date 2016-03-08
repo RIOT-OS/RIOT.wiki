@@ -32,7 +32,7 @@ Parts of the community are gathered in [Task Forces](https://github.com/RIOT-OS/
 
 Among contributors, some are also interested in discussing RIOT matters and perspectives, beyond coding RIOT. In short, maintainers focus on technical aspects, while coordinators focus on non-technical aspects of RIOT activity. Of course, there is a strong overlap between maintainers and coordinators. 
 
-Coordinator status consists essentially in duties (bringing up topics, debates and deal with the overhead). Sometimes, coordinator status brings some moral reward (e.g. when an initiative does bring organizational improvements, in the end ;). 
+Coordinator status consists essentially in duties (bringing up topics, debates and deal with the overhead). But sometimes, coordinator status does bring some moral reward (e.g. when an initiative brings organizational improvements, in the end ;). 
 
 Coordinators can propose to give coordinator status to contributors that have been noticed as particularly active in this domain. The decision to grant this status is then taken via consensus among coordinators. If there is consensus on granting the status to a particular contributor, a coordinator will contact personally this contributor to propose the status, which the contributor can then accept (or turn down).
 
