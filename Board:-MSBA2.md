@@ -30,6 +30,7 @@ Working:
  - CodeSourcery 2013.11
  - CodeSourcery 2014.05 (only hello-world tested)
  - CodeSourcery 2008q3
+ - [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) 5.2.1 20151202 (release) (only [`default`](https://github.com/RIOT-OS/RIOT/tree/master/examples/default) tested)
 
 Not Working:
  - Arm launchpad 2013-2
