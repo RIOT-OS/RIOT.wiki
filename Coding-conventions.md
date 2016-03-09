@@ -10,6 +10,7 @@
   * The script `/dist/tools/whitespacecheck/check.sh master || exit` can be used to detect whitespaces at the end of line(s) that would lead to Travis build error(s)
 * Please obey the Linux coding style as described in https://www.kernel.org/doc/Documentation/CodingStyle with the following modifications and additions:
 * You can use [uncrustify](http://uncrustify.sourceforge.net/) with the provided option files: https://github.com/RIOT-OS/RIOT/blob/master/uncrustify-riot.cfg
+* Use empty braces for empty while loops waiting for a hardware register instead of semicolon. `while (HW_STATUS != STATUS_OK) {}` is correct, `while (HW_STATUS != STATUS_OK);` is wrong.
 
 ## Types
 
