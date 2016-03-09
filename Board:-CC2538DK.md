@@ -49,5 +49,69 @@ To flash using a Segger JLink JTAG adapter you need to install Segger's JLinkExe
 `make PROGRAMMER=jlink flash`
 
 
-# Mac OSX users
-Please refer to the [Contiki guide](https://github.com/contiki-os/contiki/tree/master/platform/cc2538dk) in order to load the correct FTDI driver.
+# Mac OSX **El Capitan** users
+Be prevented that you'll need to disable Apple's System Integrity Protection to allow FTDI unsigned drivers to be loaded on your Mac.
+
+To do this, reboot in recovery mode, by pressing simultaneously `cmd + R` while booting.
+Then, on the recovery mode go to Utilities/Terminal and type:
+
+```
+# csrutil status
+```
+
+If you see something like:
+
+```
+System Integrity Protection status: enabled.
+```
+
+You should disable it by typing:
+
+```
+# csrutil disable
+```
+
+then reboot 
+
+```
+# reboot
+```
+
+and be sure that your System Integrity Protection is disabled
+
+```
+$ csrutil status
+System Integrity Protection status: disabled.
+```
+
+Afterwards you'll be able to install this [driver](https://cdn.sparkfun.com/assets/learn_tutorials/7/4/FTDIUSBSerialDriver_v2_3.dmg).
+
+If everything goes OK reboot your Mac and then edit `/System/Library/Extensions/FTDIUSBSerialDriver.kext/Contents/Info.plist` with a text editor.
+Add the following block somewhere under `IOKitPersonalities`:
+```
+<key>TI_XDS100v3</key>
+<dict>
+<key>CFBundleIdentifier</key>
+  <string>com.FTDI.driver.FTDIUSBSerialDriver</string>
+  <key>IOClass</key>
+  <string>FTDIUSBSerialDriver</string>
+  <key>IOProviderClass</key>
+  <string>IOUSBInterface</string>
+  <key>bConfigurationValue</key>
+  <integer>1</integer>
+  <key>bInterfaceNumber</key>
+  <integer>1</integer>
+  <key>idProduct</key>
+  <integer>42705</integer>
+  <key>idVendor</key>
+  <integer>1027</integer>
+</dict>
+```
+
+Reboot again and then type:
+
+```
+$ sudo kextload /System/Library/Extensions/FTDIUSBSerialDriver.kext
+```
+
+If everything worked, the XDS will be enumerated as `/dev/tty.usbserial-<serial-number>`
