@@ -2,7 +2,7 @@
 The biweekly meeting potentially happens every odd week on Wednesdays at 14:00 AM CET. It will **only** take place if a proposed agenda exists. Otherwise the meeting will be skipped. The items for the agenda can be put to a pad (see the link below this text). You're required to participate in a meeting if you put a topic on the agenda. During the meeting some minutes should be collected in the pad. Minutes from past meetings are listed further below. If a meeting actually took place, the link to the minutes will move downwards to the archive and a new link for the next meeting will be opened and listed here by a maintainer.
 
 
-* [Agenda for the next virtual meeting](http://www.yourpart.eu/p/riot-2016-03-09-virtual-meeting)
+* [Agenda for the next virtual meeting](http://www.yourpart.eu/p/riot-2016-03-23-virtual-meeting)
 * [[Instructions for remote participation]]
 
 ### Minutes from previous meetings
@@ -22,6 +22,7 @@ The biweekly meeting potentially happens every odd week on Wednesdays at 14:00 A
 * [Virtual Meeting on July 15, 2015](http://riot.pad.spline.de/15)
 * [Virtual Meeting on August 12, 2015](http://riot.pad.spline.de/17)
 * [Virtual Meeting on October 07, 2015](http://riot.pad.spline.de/21)
+* [Virtual Meeting on March 09, 2016](http://www.yourpart.eu/p/riot-2016-03-09-virtual-meeting)
 
 ## Face-to-face developer meetings
 
