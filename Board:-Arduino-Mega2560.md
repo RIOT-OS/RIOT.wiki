@@ -116,3 +116,37 @@ With PR [#1696](https://github.com/RIOT-OS/RIOT/pull/1696) merged the following 
 For a full rebuild and debug cycle use the following command:
 
 `make BOARD=arduino-mega2560 PROGRAMMER=dragon_isp clean all flash debug`
+
+# Mac OSX El Capitan users
+Mac users can flash this Arduino board by installing `avr-gcc` and `avrdude` from `brew`.
+Debug is possible but is not covered in this wiki, if you need it, please refer to this [page](https://www.obdev.at/products/crosspack/index.html).
+
+## Toolchain installation
+You should have installed `brew` to follow this instructions. Otherwise, [install](http://digitizor.com/install-homebrew-osx-el-capitan/) it.
+
+Then, add a repository:
+
+```
+$ brew tap osx-cross/avr
+```
+
+Afterwards, install `avr-gcc`:
+
+```
+$ brew install avr-libc
+```
+
+And finally:
+
+```
+$ brew install avrdude --with-usb
+```
+
+With this you should be allowed to compile and to flash code to the Arduino Mega.
+
+## Troubleshooting for serial connection
+In OSX El Capitan, there is no native driver working for the serial connection.
+
+In order to install it, you must download and install a CDC-ACM driver from [here](http://eng.aten.eu/products/Mobility-&-USB/USB-Converters/USB-to-Serial-Converter~UC232A.html) (Go to Resources/Software & Driver/Mac Software).
+
+A reboot should be enough to find your Arduino on `/dev/tty.usbmodem*`
