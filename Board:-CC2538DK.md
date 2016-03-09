@@ -47,3 +47,7 @@ RIOT will use /dev/ttyUSB1 by default, but if the UART is given a different devi
 To flash using a Segger JLink JTAG adapter you need to install Segger's JLinkExe tool, then specify `PROGRAMMER=jlink` when flashing:
 
 `make PROGRAMMER=jlink flash`
+
+
+# Mac OSX users
+Please refer to the [Contiki guide](https://github.com/contiki-os/contiki/tree/master/platform/cc2538dk) in order to load the correct FTDI driver.
