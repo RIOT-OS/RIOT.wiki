@@ -69,7 +69,6 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 * [[FAQ]]
 * [[Meetings]]
 * [[RIOT-Platforms]]
-* [Google Summer of Code 2015](https://github.com/RIOT-OS/RIOT/wiki/GSOC-2015)
 * [[Example Applications]]
 * [[Future-Hardware-Platforms]]
 * [[RIOT Vision]]
