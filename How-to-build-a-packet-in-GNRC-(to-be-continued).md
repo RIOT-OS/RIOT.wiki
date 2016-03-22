@@ -31,5 +31,9 @@ Now, the packet is composed of two packet snips, as shown in the following figur
 
 Similarly, when this packet is further pushed to layer_1, the protocol located at layer_1 will use gnrc_pktbuf_add() to add its own header to the packet, then, the complete packet may look like in the following figure,
 
+`char ly1head[2] = {C,C};      /* the layer_1 header */ `
+
+`pkt = gnrc_pktbuf_add(pkt, ly1head, sizeof(ly1head) , GNRC_NETTYPE_LAYER_1); `
+
 ![three snips](https://github.com/zhuoshuguo/figures/blob/master/Visio-threesnips.jpg)
 
