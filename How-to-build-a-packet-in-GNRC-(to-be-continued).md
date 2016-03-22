@@ -9,7 +9,7 @@ Assuming that you are in a network stack that has 3 layers, as shown below, and 
 
 For instance, for creating a new packet snip that has a content of ''AAA'' at layer_3, you can use gnrc_pktbuf_add() function as below:
 
-`gnrc_pktsnip_t *= pkt;       /* the packet snip pointer */`
+`gnrc_pktsnip_t* pkt;       /* the packet snip pointer */`
 
 `char raw_data[3] = {A, A, A};`
 
