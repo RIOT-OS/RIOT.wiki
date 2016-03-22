@@ -37,3 +37,4 @@ Similarly, when this packet is further pushed to layer_1, the protocol located a
 
 ![three snips](https://github.com/zhuoshuguo/figures/blob/master/Visio-threesnips.jpg)
 
+When the packet is sent out and if everything is correct, the receiver will receive the packet that has a content of "CCBBBAAA".
