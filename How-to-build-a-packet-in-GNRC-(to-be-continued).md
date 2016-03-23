@@ -55,4 +55,5 @@ When the packet is sent out and if everything is correct, the receiver will rece
 
 ## References
 * [gnrc packet snip structure](http://riot-os.org/api/structgnrc__pktsnip.html) 
-* [gnrc_pktbuf_add and related functions](http://riot-os.org/api/pktbuf_8h.html)
+* [gnrc_pktbuf_add() and other related functions](http://riot-os.org/api/pktbuf_8h.html)
+* [Protocol types defined in GNRC](http://riot-os.org/api/nettype_8h.html)
