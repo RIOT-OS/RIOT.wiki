@@ -82,4 +82,5 @@ gnrc_netif_hdr_set_src_addr(nethdr, src_addr, src_addr_len);
 * [gnrc packet snip structure](http://riot-os.org/api/structgnrc__pktsnip.html) 
 * [gnrc_pktbuf_add() and other related functions](http://riot-os.org/api/pktbuf_8h.html)
 * [Protocol types defined in GNRC](http://riot-os.org/api/nettype_8h.html)
+* [Network interfaces](http://riot-os.org/api/group__net__gnrc__netif.html)
 * [Generic network interface header](http://riot-os.org/api/group__net__gnrc__netif__hdr.html)
