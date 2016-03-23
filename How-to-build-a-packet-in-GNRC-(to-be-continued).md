@@ -29,6 +29,8 @@ Assuming that the packet created at LAYER_3 has been pushed to LAYER_2 (i.e., th
 By doing this, the layer_2 header is added/attached to the existing packet, and the packet is now composed of two packet snips, as shown in the following figure.
 ![](https://github.com/zhuoshuguo/figures/blob/master/Visio-twosnips.jpg)
 
+Note that, the order of the snips in a packet will be reversed depending on if you send the packet or if you received it. For sending (the packet is pushed from higher layer), the snip order is from (in the network stack) lowest protocol snip to the highest, for receiving the order is from highest snip to the lowest. 
+
 Similarly, when this packet is further pushed to layer_1, the protocol located at layer_1 will use gnrc_pktbuf_add() to add its own header to the packet:
 
 `char ly1head[2] = {'C','C'};      /* the layer_1 header */ `
