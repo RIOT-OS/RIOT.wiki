@@ -39,7 +39,7 @@ For locating the previous packet snip after you have added a new snip, you can s
 
 ` previos_snip = pkt->next;`   
 
-Now, previos_snip is pointing to the packet snip which was created at layer_3 that has a data content of "AAA".
+Now, previos_snip is pointing to the previous packet snip created by (normally) the upper layer (here, it is layer_3) that has a data content of "AAA".
 
 Similarly, when this packet is further pushed to layer_1, the protocol located at layer_1 will use gnrc_pktbuf_add() to add its own header to the packet:
 
