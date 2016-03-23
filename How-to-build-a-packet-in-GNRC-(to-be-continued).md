@@ -26,14 +26,16 @@ Assuming that the packet created at LAYER_3 has been pushed to LAYER_2 (i.e., th
 
 `pkt = gnrc_pktbuf_add(pkt, ly2head, sizeof(ly2head) , GNRC_NETTYPE_LAYER_2); `
 
-Now, the packet is composed of two packet snips, as shown in the following figure.
+By doing this, the layer_2 header is added/attached to the existing packet, and the packet is now composed of two packet snips, as shown in the following figure.
 ![](https://github.com/zhuoshuguo/figures/blob/master/Visio-twosnips.jpg)
 
-Similarly, when this packet is further pushed to layer_1, the protocol located at layer_1 will use gnrc_pktbuf_add() to add its own header to the packet, then, the complete packet may look like in the following figure,
+Similarly, when this packet is further pushed to layer_1, the protocol located at layer_1 will use gnrc_pktbuf_add() to add its own header to the packet:
 
 `char ly1head[2] = {'C','C'};      /* the layer_1 header */ `
 
-`pkt = gnrc_pktbuf_add(pkt, ly1head, sizeof(ly1head) , GNRC_NETTYPE_LAYER_1); `
+`pkt = gnrc_pktbuf_add(pkt, ly1head, sizeof(ly1head) , GNRC_NETTYPE_LAYER_1); 
+`
+then, the complete packet may look like in the following figure.
 
 ![three snips](https://github.com/zhuoshuguo/figures/blob/master/Visio-threesnips.jpg)
 
