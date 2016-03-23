@@ -10,7 +10,7 @@ Assuming that you are in a network stack that has 3 layers, as shown below, and 
 For instance, for creating a new packet snip that has a content of ''AAA'' at layer_3, you can use gnrc_pktbuf_add() function as below:
 
 ```
-gnrc_pktsnip_t* pkt;       /* the packet snip pointer */
+gnrc_pktsnip_t* pkt;     /* the packet snip pointer */
 uint8_t raw_data[3] = {'A', 'A', 'A'};
 pkt = gnrc_pktbuf_add(NULL, raw_data, sizeof(raw_data) , GNRC_NETTYPE_LAYER_3);
 ```
@@ -22,7 +22,7 @@ When you want to create a new packet, you need to set the first input-parameter 
 ## Add a packet snip (header) to an existing packet
 Assuming that the packet created at LAYER_3 has been pushed to LAYER_2 (i.e., the pointer pkt has been relayed to LAYER_2), and, in case that you are now at LAYER_2 for adding a LAYER_2 header to the packet for continuing constructing the packet. To doing this, you use gnrc_pktbuf_add() as below:
 ```
-uint8_t ly2head[4] = {'B','B','B','B'};      /* the layer_2 header */ 
+uint8_t ly2head[4] = {'B','B','B','B'};    /* the layer_2 header */ 
 pkt = gnrc_pktbuf_add(pkt, ly2head, sizeof(ly2head) , GNRC_NETTYPE_LAYER_2); 
 ```
 
@@ -36,7 +36,7 @@ Note that, the order of the snips in a packet will be reversed depending on if y
 For locating the previous packet snip after you have added a new snip, you can simply do:
 
 ```
-gnrc_pktsnip_t* previous_snip;       /* create a snip pointer for holding the previous snip*/
+gnrc_pktsnip_t* previous_snip; /* create a snip pointer for holding the previous snip*/
 previous_snip = pkt->next;
 ```
 
@@ -45,7 +45,7 @@ Now, previous_snip is pointing to the previous packet snip created by (normally)
 Similarly, when this packet is further pushed to layer_1, the protocol located at layer_1 may probably use gnrc_pktbuf_add() to add its own header to the packet:
 
 ```
-uint8_t ly1head[2] = {'C','C'};      /* the layer_1 header */ 
+uint8_t ly1head[2] = {'C','C'};  /* the layer_1 header */ 
 pkt = gnrc_pktbuf_add(pkt, ly1head, sizeof(ly1head) , GNRC_NETTYPE_LAYER_1); 
 ```
 
@@ -56,7 +56,7 @@ then, the complete packet may look like in the following figure.
 When the packet is sent out and if everything is correct, the receiver will receive the packet that has a content of "CCBBBBAAA".
 
 ## How to add a netif (network interface) header
-Assume you have a packet pushed from upper layer, and you want to add a netif header to this packet before sending, here is example for how to do this:
+Assume you have received a packet pushed from upper layer (`gnrc_pktsnip_t* pkt`), and you want to add a netif header to this packet before sending, here is example for how to do this:
 
 ```
 gnrc_netif_hdr_t *nethdr;
@@ -70,7 +70,7 @@ dst_addr[1] = 0x34;
 src_addr[0] = 0x56;  /*assume that your source short address is 0x5678*/
 src_addr[1] = 0x78;
 
-pkt = gnrc_pktbuf_add(pkt, NULL, sizeof(gnrc_netif_hdr_t)+src_addr_len+dst_addr_len,  GNRC_NETTYPE_NETIF);
+pkt = gnrc_pktbuf_add(pkt,NULL,sizeof(gnrc_netif_hdr_t)+src_addr_len+dst_addr_len, GNRC_NETTYPE_NETIF);
 
 nethdr = (gnrc_netif_hdr_t*) pkt->data;
 
