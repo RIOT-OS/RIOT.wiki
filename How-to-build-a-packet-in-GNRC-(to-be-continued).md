@@ -35,8 +35,7 @@ Similarly, when this packet is further pushed to layer_1, the protocol located a
 
 `char ly1head[2] = {'C','C'};      /* the layer_1 header */ `
 
-`pkt = gnrc_pktbuf_add(pkt, ly1head, sizeof(ly1head) , GNRC_NETTYPE_LAYER_1); 
-`
+`pkt = gnrc_pktbuf_add(pkt, ly1head, sizeof(ly1head) , GNRC_NETTYPE_LAYER_1); `
 then, the complete packet may look like in the following figure.
 
 ![three snips](https://github.com/zhuoshuguo/figures/blob/master/Visio-threesnips.jpg)
