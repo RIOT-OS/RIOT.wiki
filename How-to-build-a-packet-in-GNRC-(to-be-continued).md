@@ -11,7 +11,7 @@ For instance, for creating a new packet snip that has a content of ''AAA'' at la
 
 `gnrc_pktsnip_t* pkt;       /* the packet snip pointer */`
 
-`char raw_data[3] = {'A', 'A', 'A'};`
+`uint8_t raw_data[3] = {'A', 'A', 'A'};`
 
 `pkt = gnrc_pktbuf_add(NULL, raw_data, sizeof(raw_data) , GNRC_NETTYPE_LAYER_3);`
 
@@ -22,18 +22,26 @@ When you want to create a new packet, you need to set the first input-parameter 
 ## Add a packet snip (header) to an existing packet
 Assuming that the packet created at LAYER_3 has been pushed to LAYER_2 (i.e., the pointer pkt has been relayed to LAYER_2), and, in case that you are now at LAYER_2 for adding a LAYER_2 header to the packet for continuing constructing the packet. To doing this, you use gnrc_pktbuf_add() as below:
 
-`char ly2head[4] = {'B','B','B','B'};      /* the layer_2 header */ `
+`uint8_t ly2head[4] = {'B','B','B','B'};      /* the layer_2 header */ `
 
 `pkt = gnrc_pktbuf_add(pkt, ly2head, sizeof(ly2head) , GNRC_NETTYPE_LAYER_2); `
 
 By doing this, the layer_2 header is added/attached to the existing packet, and the packet is now composed of two packet snips, as shown in the following figure.
 ![](https://github.com/zhuoshuguo/figures/blob/master/Visio-twosnips.jpg)
 
+Now, the pointer of the packet (pkt) is pointing to the new packet snip, since the return of the gnrc_pktbuf_add() function is the pointer to the packet part that represents the new gnrc_pktsnip_t.
 Note that, the order of the snips in a packet will be reversed depending on if you send the packet or if you received it. For sending (the packet is pushed from higher layer), the snip order is from (in the network stack) lowest protocol snip to the highest, for receiving the order is from highest snip to the lowest. 
+
+For locating the previous packet snip after you have added a new snip, you can simply do:
+
+` gnrc_pktsnip_t* previos_snip;       /* create a snip pointer for holding the previous snip*/`
+` previos_snip = pkt->next;      
+
+Now, previos_snip is pointing to the packet snip which was created at layer_3 that has a data content of "AAA".
 
 Similarly, when this packet is further pushed to layer_1, the protocol located at layer_1 will use gnrc_pktbuf_add() to add its own header to the packet:
 
-`char ly1head[2] = {'C','C'};      /* the layer_1 header */ `
+`uint8_t ly1head[2] = {'C','C'};      /* the layer_1 header */ `
 
 `pkt = gnrc_pktbuf_add(pkt, ly1head, sizeof(ly1head) , GNRC_NETTYPE_LAYER_1); `
 then, the complete packet may look like in the following figure.
