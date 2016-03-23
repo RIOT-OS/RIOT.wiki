@@ -58,7 +58,7 @@ Assume you have a packet pushed from upper layer, and you want to add a netif he
 
 `gnrc_netif_hdr_t *nethdr;`
  
-`uint8_t dst_addr[2];`
+`uint8_t dst_addr[2];\n`
 `uint8_t src_addr[2];`
     
 `uint8_t dst_addr_len=2;`
