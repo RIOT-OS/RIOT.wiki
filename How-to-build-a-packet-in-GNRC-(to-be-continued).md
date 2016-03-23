@@ -56,10 +56,11 @@ When the packet is sent out and if everything is correct, the receiver will rece
 ## How to add a netif (network interface) header
 Assume you have a packet pushed from upper layer, and you want to add a netif header to this packet before sending, here is example for how to do this:
 
-`gnrc_netif_hdr_t *nethdr;`
- 
-`uint8_t dst_addr[2];
-uint8_t src_addr[2];`
+`
+gnrc_netif_hdr_t *nethdr;
+ uint8_t dst_addr[2];
+ uint8_t src_addr[2];
+`
     
 `uint8_t dst_addr_len=2;`
 `uint8_t src_addr_len=2;`
