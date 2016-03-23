@@ -53,6 +53,31 @@ then, the complete packet may look like in the following figure.
 
 When the packet is sent out and if everything is correct, the receiver will receive the packet that has a content of "CCBBBBAAA".
 
+## How to add a netif (network interface) header
+Assume you have a packet pushed from upper layer, and you want to add a netif header to this packet before sending, here is example for how to do this:
+
+`gnrc_netif_hdr_t *nethdr;`
+ 
+`uint8_t dst_addr[2];`
+`uint8_t src_addr[2];`
+    
+`uint8_t dst_addr_len=2;`
+`uint8_t src_addr_len=2;`
+
+`dst_addr[0] = 0x12;  /*assume that your destination short address is 0x1234*/` 
+`dst_addr[1] = 0x34;`
+    
+`src_addr[0] = 0x56;  /*assume that your source short address is 0x5678*/`
+`src_addr[1] = 0x78;`
+
+`pkt = gnrc_pktbuf_add(pkt, NULL, sizeof(gnrc_netif_hdr_t)+src_addr_len+dst_addr_len,  GNRC_NETTYPE_NETIF);`
+
+`nethdr = (gnrc_netif_hdr_t*) pkt->data;`
+
+`gnrc_netif_hdr_init(nethdr, src_addr_len, dst_addr_len);`
+`gnrc_netif_hdr_set_dst_addr(nethdr, dst_addr, dst_addr_len);`
+`gnrc_netif_hdr_set_src_addr(nethdr, src_addr, src_addr_len);`
+
 ## References
 * [gnrc packet snip structure](http://riot-os.org/api/structgnrc__pktsnip.html) 
 * [gnrc_pktbuf_add() and other related functions](http://riot-os.org/api/pktbuf_8h.html)
