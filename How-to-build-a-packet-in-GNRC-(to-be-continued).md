@@ -35,11 +35,11 @@ Note that, the order of the snips in a packet will be reversed depending on if y
 
 For locating the previous packet snip after you have added a new snip, you can simply do:
 
-` gnrc_pktsnip_t* previos_snip;       /* create a snip pointer for holding the previous snip*/`
+` gnrc_pktsnip_t* previous_snip;       /* create a snip pointer for holding the previous snip*/`
 
-` previos_snip = pkt->next;`   
+` previous_snip = pkt->next;`   
 
-Now, previos_snip is pointing to the previous packet snip created by (normally) the upper layer (here, it is layer_3) that has a data content of "AAA".
+Now, previous_snip is pointing to the previous packet snip created by (normally) the upper layer (here, it is layer_3) that has a data content of "AAA".
 
 Similarly, when this packet is further pushed to layer_1, the protocol located at layer_1 may probably use gnrc_pktbuf_add() to add its own header to the packet:
 
