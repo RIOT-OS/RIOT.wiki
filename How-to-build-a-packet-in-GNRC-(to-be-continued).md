@@ -52,3 +52,6 @@ then, the complete packet may look like in the following figure.
 ![three snips](https://github.com/zhuoshuguo/figures/blob/master/Visio-threesnips.jpg)
 
 When the packet is sent out and if everything is correct, the receiver will receive the packet that has a content of "CCBBBBAAA".
+
+## Reference
+* [gnrc packet snip](http://riot-os.org/api/structgnrc__pktsnip.html) 
