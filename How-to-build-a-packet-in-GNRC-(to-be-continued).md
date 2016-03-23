@@ -19,8 +19,8 @@ When you want to create a new packet, you need to set the first input-parameter 
 
 ![](https://github.com/zhuoshuguo/figures/blob/master/Visio-one-snip.jpg)
 
-## Add another packet snip (header) to an existing packet
-Assuming that the packet created at LAYER_3 has been pushed to LAYER_2 (i.e., the pointer pkt has been relayed to LAYER_2), and you are now at LAYER_2 for adding a LAYER_2 header to the packet for continuing constructing the packet. To doing this, you use gnrc_pktbuf_add() as below:
+## Add a packet snip (header) to an existing packet
+Assuming that the packet created at LAYER_3 has been pushed to LAYER_2 (i.e., the pointer pkt has been relayed to LAYER_2), and, in case that you are now at LAYER_2 for adding a LAYER_2 header to the packet for continuing constructing the packet. To doing this, you use gnrc_pktbuf_add() as below:
 
 `char ly2head[4] = {'B','B','B','B'};      /* the layer_2 header */ `
 
