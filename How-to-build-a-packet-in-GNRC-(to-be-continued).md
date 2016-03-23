@@ -5,7 +5,7 @@ Also, it briefly shows the packet structure in GNRC, i.e., how a packet is build
 ## Build a new packet snip
 Assuming that you are in a network stack that has 3 layers, as shown below, and you are now at the top layer (LAYER_3) for creating a new packet for sending to another node.
 
-![](https://github.com/zhuoshuguo/figures/blob/master/Visio-net_stack.jpg)
+![](https://github.com/zhuoshuguo/figures/blob/master/Visio-net_stack.jpg | height = 100px)
 
 For instance, for creating a new packet snip that has a content of ''AAA'' at layer_3, you can use gnrc_pktbuf_add() function as below:
 
