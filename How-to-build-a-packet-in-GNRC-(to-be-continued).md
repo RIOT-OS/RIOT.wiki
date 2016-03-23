@@ -53,5 +53,6 @@ then, the complete packet may look like in the following figure.
 
 When the packet is sent out and if everything is correct, the receiver will receive the packet that has a content of "CCBBBBAAA".
 
-## Reference
-* [gnrc packet snip](http://riot-os.org/api/structgnrc__pktsnip.html) 
+## References
+* [gnrc packet snip structure](http://riot-os.org/api/structgnrc__pktsnip.html) 
+* [gnrc_pktbuf_add and related functions](http://riot-os.org/api/pktbuf_8h.html)
