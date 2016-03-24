@@ -56,7 +56,7 @@ then, the complete packet may look like in the following figure.
 When the packet is sent out and if everything is correct, the receiver will receive the packet that has a content of "CCBBBBAAA".
 
 ## How to add a netif (network interface) header
-Assume you have received a packet pushed from upper layer (`gnrc_pktsnip_t* pkt`), and you want to add a netif header to this packet before sending, here is example for how to do this:
+Assume you have received a packet pushed from upper layer (`gnrc_pktsnip_t* pkt`), and you want to add a netif header to this packet (if there is no netif header yet) before sending, here is an example for how to do this:
 
 ```
 gnrc_netif_hdr_t *nethdr;
