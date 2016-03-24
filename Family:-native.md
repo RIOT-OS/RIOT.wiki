@@ -59,7 +59,6 @@ As a rule of thumb: native is developed primarily on Arch Linux, so this should 
 ## Working:
 - Arch Linux
 - Debian 7 Wheezy (Stable)
-- Ubuntu 12.04 Precise Pangloin (LTS) - is it? (comes with libc 2.15)
 - Ubuntu 13.10 Saucy Salamander
 - Ubuntu 14.04 Trusty Tahr
 - Ubuntu 14.10 Utopic Unicorn
