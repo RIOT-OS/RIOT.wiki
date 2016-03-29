@@ -27,6 +27,9 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 #### STM32
 * Nick van IJzenoorn ([[https://github.com/DipSwitch]])
 
+#### Texas Instruments CC2538
+* Ian Martin ([[https://github.com/hexluthor]])
+
 ### Atmel AVR (ATmega)
 * Ludwig Knüpfer ([[https://github.com/LudwigOrtmann]])
 
