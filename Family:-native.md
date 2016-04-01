@@ -259,85 +259,14 @@ kill -SIGTERM 14363
 ```
 
 # UART
-The native UART can be configured at runtime for IO redirection via sockets.
 
-## TCP
-Use the `-t` parameter to specify a TCP port to listen at.
+Use the `-c` parameter to specify `/dev/tty*` devices.
 
 Example:
-```
-./bin/native/default.elf tap0 -d -t 4711
-RIOT pid: 13704
-```
-Now you can connect to the processes UART by connecting to the TCP socket at the specified port.
 
-Example:
 ```
-nc localhost 4711
-help
-Command              Description
----------------------------------------
-reboot               Reboot the node
-id                   Gets or sets the node's id.
-ps                   Prints information about running threads.
-date                 Gets or sets current date and time.
-cur                  Prints current and average power consumption.
-rstcur               Resets coulomb counter.
-addr                 Gets or sets the address for the transceiver
-eui64                Gets or sets the EUI-64 for the transceiver
-chan                 Gets or sets the channel for the transceiver
-txtsnd               Sends a text message to a given node via the transceiver
-pan                  Gets or sets the pan id for the transceiver
-monitor              Enables or disables address checking for the transceiver
-mersenne_init        initializes the PRNG
-mersenne_get         returns 32 bit of pseudo randomness
->
+./bin/native/devault.elf tap0 -c /dev/ttyS0 -c /dev/ttyS1
 ```
-
-## UNIX
-Use the `-u` option to redirect IO to a UNIX socket.
-
-Example:
-```
-./bin/native/default.elf tap0 -u -d
-RIOT pid: 13902
-```
-
-Now you can connect to the processes UART by connecting to the UNIX socket which is created in `/tmp/riot.tty.PID`
-
-Example:
-```
-nc -U /tmp/riot.tty.13902
-help
-Command              Description
----------------------------------------
-reboot               Reboot the node
-id                   Gets or sets the node's id.
-ps                   Prints information about running threads.
-date                 Gets or sets current date and time.
-cur                  Prints current and average power consumption.
-rstcur               Resets coulomb counter.
-addr                 Gets or sets the address for the transceiver
-eui64                Gets or sets the EUI-64 for the transceiver
-chan                 Gets or sets the channel for the transceiver
-txtsnd               Sends a text message to a given node via the transceiver
-pan                  Gets or sets the pan id for the transceiver
-monitor              Enables or disables address checking for the transceiver
-mersenne_init        initializes the PRNG
-mersenne_get         returns 32 bit of pseudo randomness
->
-```
-
-## File Output
-To save output that happens while no socket is connected, you can use the `-o` option.
-
-Example:
-```
-./bin/native/default.elf tap0 -d -u -o
-RIOT pid: 14924
-```
-
-Now the process writes its output to `/tmp/riot.stdout.PID` where `PID` is the process ID. Note that the output is not written to the file while a socket is connected.
 
 # Data Type Sizes
 
