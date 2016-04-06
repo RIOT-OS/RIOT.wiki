@@ -13,7 +13,7 @@
 
 ## Board HW overview
 
-![IoT-LAB M3 Layout](https://devgrenoble.senslab.info/wp-content/uploads/2013/10/m3opennode.png)
+![IoT-LAB M3 Layout](https://www.iot-lab.info/wp-content/uploads/2013/10/m3opennode.png)
 
 ### Board Architecture
 
@@ -68,7 +68,7 @@ The M3 Open Node can reset, debug and program the STM32 on JTAG through the FTDI
 
 The M3 Open Node can be used standalone without a gateway connected to the M3 Open node connector. The powering of the board is then assumed by a battery or by the USB connector  The choice of the power input is done electronically (power management).
 
-![IoT-LAB M3 architecture](https://devgrenoble.senslab.info/wp-content/uploads/2013/10/archiopenm3.png)
+![IoT-LAB M3 architecture](https://www.iot-lab.info/wp-content/uploads/2013/10/archiopenm3.png)
 
 ## Debugging
 
