@@ -26,25 +26,19 @@
 |:------------- |:------------- |:------------- |:------------- |
 | MCU		| [STM23F103REY](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/reference_manual/CD00171190.pdf)	| partly	| Energy saving modes not fully utilized |
 | Low-level driver | GPIO	| yes		||
-|		| PWM		| no		||
-|		| UART		| full		||
+|		| PWM		| no		| #4227|
+|		| UART		| yes		||
 |		| I2C		| yes		||
-|		| SPI		| yes		| one SPI device for now	|
+|		| SPI		| yes		||
 |		| USB		| no		||
 |		| RTT		| yes		||
-|		| RNG		| no		| no HW module |
-| 		| Timer		| full		||
-| Radio Chip	| AT86RF231	| partly		| will be remodelled soon |
-| Accelerometer	| L3G4200D	| yes		| planned |
-| Magnetometer	| L3G4200D	| yes		| planned |
-| Gyroscope	| LSM303DLHC	| yes		| planned |
-| Pressure Sensor	| LPS331AP	| yes		| planned |
-| Light Sensor	| ISL29020	| yes		| planned |
-
-##### Note on at86rf231 radio driver
-
-The current implementation of the radio driver for the at86rf231 chip uses the basic operation modes. This gives
-you basic sending and receiving functionality but no hardware address filtering and no auto-ACKs etc. Due to the fact this radio device is an IEEE 802.15.4 compliant device it supports radio channels from 11 to 26. When trying to set a channel out of range the driver returns an error and prints a message with `DEVELHELP` enabled.
+| 		| Timer		| yes		||
+| Radio Chip	| AT86RF231	| yes		||
+| Accelerometer	| L3G4200D	| yes		| |
+| Magnetometer	| L3G4200D	| yes		| |
+| Gyroscope	| LSM303DLHC	| yes		| |
+| Pressure Sensor | LPS331AP	| yes		|  |
+| Light Sensor	| ISL29020	| yes		| |
 
 ## Toolchains
 
