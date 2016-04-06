@@ -1,5 +1,7 @@
 ## Components
 
+Check if I can edit
+
 | MCU	| [ST2M32F103REY](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1031/LN1565/PF164485) – 32-bits, 64kB RAM |
 |-------|-----------------------------------|
 |sensors	| Light ([ISL29020](http://www.intersil.com/en/products/optoelectronics/ambient-light-sensors/light-to-digital-sensors/ISL29020.html)) |
