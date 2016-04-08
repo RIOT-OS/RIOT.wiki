@@ -120,7 +120,7 @@ We load the **`arch/arm/boot/dts/bcm2835-rpi-b.dts`** file in our favorite edito
 		interrupt-parent = <&gpio>;
 		reset-gpio = <&gpio 24 1>;
 		sleep-gpio = <&gpio 25 1>;
-		spi-max-frequency = <6000000>;
+		spi-max-frequency = <3000000>;
 		xtal-trim = /bits/ 8 <0x0F>;
 	};
 };
