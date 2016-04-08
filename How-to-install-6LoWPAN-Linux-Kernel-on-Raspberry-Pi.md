@@ -94,16 +94,25 @@ Now we have everything prepared to start configuring and building our new kernel
 
 ### Configure the new kernel
 First we configure the sources with an appropriate configuration for the Raspberry Pi.  
-We switch in the kernel source folder, by entering **`cd linux-rpi`** followed by:
+We switch in the kernel source folder, by entering **`cd linux-rpi`**. For the Raspberry 1, we use
 ```
 make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- bcm2835_defconfig
 ```
+For the Raspberry 2, we first need to export `KERNEL=kernel7`, e.g. by using
+```
+export KERNEL=kernel7
+```
+and then call
+```
+make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- bcm2709_defconfig
+```
+
 This provides us with an initial and basically complete configuration for the new kernel.
 In addition, we need to enable 802.15.4, 6LoWPAN and our specific transmission devices in the kernel, since its not provided in the default configuration.  
 
 We basically follow the [openlabs guide](http://openlabs.co/blog/archives/1-6LoWPAN-kernel-on-a-Raspberry-Pi), which instructs to setup an appropriate configuration for 802.15.4 and 6LoWPAN using an AT86RF233 SPI transceiver for a [net-next kernel](http://git.kernel.org/cgit/linux/kernel/git/davem/net-next.git) on a Raspberry Pi.  
 Contrary to the guide, we first patch the device tree, to enable support for the AT86RF233 SPI transceiver.  
-We load the **`arch/arm/boot/dts/bcm2835-rpi-b.dts`** file in our favorite editor and append the following part at the end:
+For the Raspberry 1 we load the **`arch/arm/boot/dts/bcm2835-rpi-b.dts`**, for the Raspberry 2  **`arch/arm/boot/dts/bcm2709-rpi-2-b.dts`** in our favorite editor and append the following part at the end:
 ```
 &spi0 {
 	status="okay";
@@ -213,12 +222,17 @@ sudo cp -r hardfp/opt/* /media/<myusername>/<SDCardpatitionname>/opt
 ```
 
 As last step we need to tell the bootloader which device configuration it should use, i.e. **`bcm2835-rpi-b.dtb`**.
-We fire our favorite editor open the **`/media/<myusername>/boot/config.txt`** file, append
+We fire our favorite editor open the **`/media/<myusername>/boot/config.txt`** file and for the Raspberry 1 append
 ```
 device_tree=bcm2835-rpi-b.dtb
 device_tree_address=0x100
 ```
-at the end and save it.  
+for the Raspberry 2, we append
+```
+device_tree=bcm2709-rpi-2-b.dtb
+device_tree_address=0x100
+```
+Finally we save the changes to the file.
 That's it :D our SDCard is prepared to run the new kernel. 
  
 So, we unmount the SDCard, plug it in the Raspberry Pi and let it boot.
