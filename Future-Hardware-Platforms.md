@@ -36,6 +36,7 @@ This page should be a starting point for a discussion on: "What's the next prima
    * no radio, but 2 SPI interface for connecting transceivers
 
 ## Microchip MRF24J40MA 
+   * WIP in PR [#5099](https://github.com/RIOT-OS/RIOT/pull/5099)
    * 802.15.4 module
    * certified module - could be used worldwide
    * easy to integrate into a hardware-design
