@@ -143,7 +143,7 @@ To follow the progress watch [`RIOT/drivers/include/periph/`](https://github.com
 1. Create file and folder structure
 2. write/find `linkerscript.ld` for your CPU
 3. implement CPU initialisation (`cpu.c`)
-4. implement `LED_*` macros in `board.h`
+4. implement `LED*` macros in `board.h`
 5. implement UART driver
 6. implement timer driver and map to hwtimer (hwtimer will be replaced by xtimer with [#3520](https://github.com/RIOT-OS/RIOT/pull/3525))
 7. implement stack setup and context switching in `thread_arch.c`
