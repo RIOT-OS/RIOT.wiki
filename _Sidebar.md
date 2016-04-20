@@ -6,6 +6,7 @@
  * [[Board: Airfy Beacon]]
  * [[Board: Arduino Due]]
  * [[Board: CC2538DK]]
+ * [[Board: CC2650STK]]
  * [[Board: HikoB Fox]]
  * [[Board: IoT LAB M3]]
  * [[Board: LimiFrog-v1]]
