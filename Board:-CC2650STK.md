@@ -32,3 +32,11 @@ The process is relying on proprietary TI softsoftware. If you're on Windows you 
 On Linux, there's an application called [Uniflash](http://www.ti.com/tool/uniflash). Sadly, you'll have to install the whole IDE just to get the scripting interface :-[
 
 No idea about MacOSX.
+
+In order to flash the CC2650STK you need to plug the XDS110 probe through the JTAG and so-called "DevPack" connectors. Note that the back of the SensorTag case has a removable plastic cut-out: as a result the XDS110 can be used while the CC2650STK is still protected in its case. For the flashing process to be successful, the CC2650STK needs to be powered by a working battery.
+
+Once your application code has compiled, you need to indicate the path to your CCS UniFlash tool. You can do it in two ways:
+
+1. Add `export UNIFLASH_PATH = your_path` to `boards/cc2650stk/Makefile.include` and then run `make BOARD=cc2650stk flash`
+
+2. Use the command `make BOARD=cc2650stk UNIFLASH_PATH=your_path flash` to flash the board
