@@ -429,6 +429,9 @@ SAM R21: IoT Device
 	# Set ULA address
 	ifconfig 7 add fd2d:0388:6a7b:0002:0000:0000:0000:0003/120
 
+        # Set default route
+        fibroute add :: via <RPi link-local address on lowpan0>
+
 Testing from RIOT
 -----------------
 	# The first ping the gateway
