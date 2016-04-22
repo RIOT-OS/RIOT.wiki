@@ -85,7 +85,13 @@
         <td></td>
         <td>631</td>
         <td>980 files changed, 59779 insertions(+), 12115 deletions(-)</td>
-        <td></td>
+        <td>
+   180  Hauke Petersen
+    91  Oleg Hahm
+    87  Cenk Gündoğan
+    67  Martine Lenders
+    38  Kaspar Schleiser
+</td>
     </tr>
 </table>
 
