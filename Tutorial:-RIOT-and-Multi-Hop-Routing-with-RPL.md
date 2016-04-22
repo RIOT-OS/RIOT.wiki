@@ -19,7 +19,7 @@ For the following tutorials the [gnrc_networking](../blob/master/examples/gnrc_n
 Information about the native port of RIOT can be found in [[Family:-native]] and [[Board:-native]]
 
 ### Downside
-Because all nodes are connected via the `tapbr0` bridge, all nodes are reachable to each other within a single hop. Therefore, it is not possible to test real multi-hop communication with this method. [[Virtual-riot-network]] describes how native nodes can be deployed with a virtualized network topology using tap interfaces. However, currently it is not possible to use RIOT together with desvirt. See [RIOT#3908](https://github.com/RIOT-OS/RIOT/pull/3908) and [desvirt#17](https://github.com/des-testbed/desvirt/pull/17) for more information.
+Because all nodes are connected via the `tapbr0` bridge, all nodes are reachable to each other within a single hop. Therefore, it is not possible to test real multi-hop communication with this method. [[Virtual-riot-network]] describes how native nodes can be deployed with a virtualized network topology using tap interfaces. See [README.desvirt.md](https://github.com/RIOT-OS/RIOT/blob/master/dist/tools/desvirt/README.desvirt.md) for more info.
 
 ### Creating Tap Interfaces
 The native RIOT instances communicate through tap interfaces. We provide a  [script](../blob/master/dist/tools/tapsetup/tapsetup) that supports the setup and cleanup of such interfaces.
@@ -172,7 +172,7 @@ In this tutorial the `Makefile` method will be used.
 To start an experiment execute:
 
 ```
-$ IOTLAB_USER=<iotlab_user> IOTLAB_PHY_NODES=1-3+6-9 IOTLAB_EXP_NAME=test IOTLAB_DURATION=60 BOARD=iotlab-m3 make -B clean iotlab-exp
+$ IOTLAB_USER=<iotlab_user> IOTLAB_PHY_NODES=1-3+6-9 IOTLAB_EXP_NAME=test IOTLAB_DURATION=60 BOARD=iotlab-m3 make iotlab-exp
 ```
 This command may prompt for a password to authenticate your IoT-Lab account. You will need to use the same password, which you would use for the IoT-Lab [dashboard](https://www.iot-lab.info/testbed).
 
