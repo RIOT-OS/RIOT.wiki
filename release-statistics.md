@@ -80,17 +80,32 @@
     </tr>
 <tr>
         <td>2015.12</td>
-        <td>980</td>
-        <td></td>
-        <td></td>
-        <td>631</td>
-        <td>980 files changed, 59779 insertions(+), 12115 deletions(-)</td>
+        <td>5057</td>
+        <td>3872809 (506891)</td>
+        <td>104 days</td>
+        <td>633</td>
+        <td>981 files changed, 59888 insertions(+), 12053 deletions(-)</td>
         <td>
    180  Hauke Petersen<br />
     91  Oleg Hahm<br />
     87  Cenk Gündoğan<br />
     67  Martine Lenders<br />
     38  Kaspar Schleiser<br />
+</td>
+    </tr>
+<tr>
+        <td>2016.04</td>
+        <td>5335</td>
+        <td>3924766 (553906)</td>
+        <td>124 days</td>
+        <td>1196</td>
+        <td>1522 files changed, 91712 insertions(+), 42251 deletions(-)</td>
+        <td>
+   335	Hauke Petersen<br />
+   165	Joakim Nohlgård<br />
+   123	Kaspar Schleiser<br />
+   118	Oleg Hahm<br />
+   112	Martine Lenders<br />
 </td>
     </tr>
 </table>
