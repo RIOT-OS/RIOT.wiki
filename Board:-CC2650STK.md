@@ -10,7 +10,23 @@ Use `BOARD=cc2650stk` for building RIOT for this platform.
 
 ## Components
 
-The board has 20kB RAM and 128kB flash memory.
+| MCU 		| CC2650f128 		|
+|:------------- |:--------------------- |
+| Family	| ARM Cortex-M3 	|
+| Vendor	| Texas Instruments	|
+| RAM		| 20kb	|
+| Flash		| 12kb				|
+| Frequency - Standby	| 31.26kHz, 32kHz or 32.768kHz |
+| Frequency - Active / Idle	| 48MHz |
+| RF core	| ARM Cortex-M0 CPU, 4kb RAM				|
+| Timers	| 4x 32-bit	|
+| ADCs		| 1x 12-bit (8 channels)		|
+| UARTs		| 2 				|
+| SPIs		| 2					|
+| I2C		| 1 				|
+| I2S		| 1 				|
+| Datasheet 	| [Datasheet](http://www.ti.com/lit/ds/symlink/cc2650.pdf) |
+| Reference Manual | [Reference Manual](http://www.ti.com/lit/ug/swcu117d/swcu117d.pdf) |
 
 ## Implementation Status
 
@@ -20,7 +36,7 @@ Right now, the UART, buttons, and LEDS work reliably.
 
 ## Toolchains
 
-arm-none-eabi works fine.
+The arm-none-eabi toolchain works fine. You can get it [here](https://launchpad.net/gcc-arm-embedded/+download).
 
 ## Programming and Debugging
 
@@ -35,8 +51,11 @@ No idea about MacOSX.
 
 In order to flash the CC2650STK you need to plug the XDS110 probe through the JTAG and so-called "DevPack" connectors. Note that the back of the SensorTag case has a removable plastic cut-out: as a result the XDS110 can be used while the CC2650STK is still protected in its case. For the flashing process to be successful, the CC2650STK needs to be powered by a working battery.
 
-Once your application code has compiled, you need to indicate the path to your CCS UniFlash tool. You can do it in two ways:
+Once your application code has compiled, you need to indicate the path to your UniFlash tool. You can do it in two ways:
 
 1. Add `export UNIFLASH_PATH = your_path` to `boards/cc2650stk/Makefile.include` and then run `make BOARD=cc2650stk flash`
 
-2. Use the command `make BOARD=cc2650stk UNIFLASH_PATH=your_path flash` to flash the board
+2. Use the command `make BOARD=cc2650stk UNIFLASH_PATH=your_path flash` to flash the board. 
+If you're lazy you can create an alias to do it `alias cc2650stkmake='make BOARD=cc2650stk UNIFLASH_PATH=/home/florent/ti flash'`
+
+In both cases you can add `term` at the end of the `make` command to enter the pyterm console directly. After the board has been flashed, it needs to be manually reset using the reset button on the XDS110 probe.
