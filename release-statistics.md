@@ -86,11 +86,11 @@
         <td>631</td>
         <td>980 files changed, 59779 insertions(+), 12115 deletions(-)</td>
         <td>
-   180  Hauke Petersen
-    91  Oleg Hahm
-    87  Cenk Gündoğan
-    67  Martine Lenders
-    38  Kaspar Schleiser
+   180  Hauke Petersen<br />
+    91  Oleg Hahm<br />
+    87  Cenk Gündoğan<br />
+    67  Martine Lenders<br />
+    38  Kaspar Schleiser<br />
 </td>
     </tr>
 </table>
