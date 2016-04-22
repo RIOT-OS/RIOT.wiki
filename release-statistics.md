@@ -78,6 +78,15 @@
    236	Oleg Hahm<br />
 </td>
     </tr>
+<tr>
+        <td>2016.04</td>
+        <td>980</td>
+        <td></td>
+        <td></td>
+        <td>631</td>
+        <td>980 files changed, 59779 insertions(+), 12115 deletions(-)</td>
+        <td></td>
+    </tr>
 </table>
 
 1. `find . -type f -not -regex '\./\.git/.*' | wc -l`
