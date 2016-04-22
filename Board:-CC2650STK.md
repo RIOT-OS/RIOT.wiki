@@ -32,7 +32,14 @@ Use `BOARD=cc2650stk` for building RIOT for this platform.
 
 It's an ongoing process...
 
-Right now, the UART, buttons, and LEDS work reliably.
+| Module 		| Status 		| |
+|:------------- |:--------------------- |:--------------------- |
+| Cortex-M3	| Partial support	| Missing: energy saving features |
+| UART | OK	| |
+| LEDS | OK | |
+| Hardware buttons | OK | |
+| Timers		| Unstable	| See [#5631](https://github.com/RIOT-OS/RIOT/issues/5361)|
+| RF core | Work in progress | See [here](https://github.com/yogo1212/RIOT/tree/cc26x0_rfc). |
 
 ## Toolchains
 
