@@ -63,6 +63,6 @@ Once your application code has compiled, you need to indicate the path to your U
 1. Add `export UNIFLASH_PATH = your_path` to `boards/cc2650stk/Makefile.include` and then run `make BOARD=cc2650stk flash`
 
 2. Use the command `make BOARD=cc2650stk UNIFLASH_PATH=your_path flash` to flash the board. 
-If you're lazy you can create an alias to do it `alias cc2650stkmake='make BOARD=cc2650stk UNIFLASH_PATH=/home/florent/ti flash'`
+If you're lazy you can create an alias to do it with the following command: `alias cc2650stkmake='make BOARD=cc2650stk UNIFLASH_PATH=your_path flash'`
 
 In both cases you can add `term` at the end of the `make` command to enter the pyterm console directly. After the board has been flashed, it needs to be manually reset using the reset button on the XDS110 probe.
