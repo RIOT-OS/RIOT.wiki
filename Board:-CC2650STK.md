@@ -14,11 +14,11 @@ Use `BOARD=cc2650stk` for building RIOT for this platform.
 |:------------- |:--------------------- |
 | Family	| ARM Cortex-M3 	|
 | Vendor	| Texas Instruments	|
-| RAM		| 20kb	|
-| Flash		| 12kb				|
+| RAM		| 20KB	|
+| Flash		| 128KB				|
 | Frequency - Standby	| 31.26kHz, 32kHz or 32.768kHz |
 | Frequency - Active / Idle	| 48MHz |
-| RF core	| ARM Cortex-M0 CPU, 4kb RAM				|
+| RF core	| ARM Cortex-M0 CPU, 4KB RAM				|
 | Timers	| 4x 32-bit	|
 | ADCs		| 1x 12-bit (8 channels)		|
 | UARTs		| 2 				|
