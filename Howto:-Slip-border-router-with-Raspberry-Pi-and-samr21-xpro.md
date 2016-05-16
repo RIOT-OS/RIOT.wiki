@@ -13,7 +13,8 @@ Though this tutorial uses a Raspberry Pi and a `samr21-xpro`, it should also wor
 - Raspberry Pi running Raspian
 - Atmel samr21-xpro
 - USB-to-serial converter
-
+- Clone RIOT git repo on your pi
+ 
 ### Before we start
 - checkout RIOT on the Pi (we need the `dist/tools/tunslip/tunslip6.sh` script and `pyterm`)
 - build and flash the border router application `examples/gnrc_border_router` to the `samr21-xpro`
@@ -38,6 +39,7 @@ net.ipv6.conf.all.forwarding=1
 
 ### On the Pi
 On the pi, we need to run `tunslip6` script to set up the TUN device that receives network traffic through the slip interface. This is done by simply calling the `tunslip6` script provided by RIOT (the examples expects the script to be in the PATH variable...):
+NOTE : if tunslip6 is not compiled yet, go to RIOT/dist/tool and send  make command ->  `pi@raspberry $ make`
 ```
 riot@pi:~ $ sudo tunslip6 2001:470:53f9::99/48 -t tun0 -s /dev/ttyUSB0
 ```
@@ -81,6 +83,14 @@ Thats it for the configuration of the Pi.
 
 ### Configure RIOT
 Now its time to configure RIOT. For this connect to the RIOT shell using for example pyterm from your Pi (again: the example expects that pyterm is in your PATH):
+**_NOTE_** :  if you don't have pyterm in your path yet, you can find it in the RIOT distro.
+              * `$cd RIOT/dist/tool/pyterm`
+              * `$sudo python setup.py install
+              * `$sudo python ./pyterm
+              * if the command above gives back : "_ImportError: No module named serial_" , you need to install the pySerial utility : `$sudo pip install pyserial`
+
+
+
 ```
 riot@pi:~ $ pyterm -p /dev/ttyACM0
 ```
