@@ -91,9 +91,9 @@ Now its time to configure RIOT. For this connect to the RIOT shell using for exa
 
 **_NOTE_** :  if you don't have pyterm in your path yet, you can find it in the RIOT distro.
 ```
-* riot@pi~ $ cd RIOT/dist/tool/pyterm
-* riot@pi~ $ sudo python setup.py install
-* riot@pi~ $ sudo python ./pyterm
+ riot@pi~ $ cd RIOT/dist/tool/pyterm
+ riot@pi~ $ sudo python setup.py install
+ riot@pi~ $ sudo python ./pyterm
 ```
 
 if the command above gives back : "_ImportError: No module named serial_" , you need to install the pySerial utility : 
@@ -101,7 +101,7 @@ if the command above gives back : "_ImportError: No module named serial_" , you 
 riot@pi~ $  pip install pyserial
 ```
 
-
+Then you should be able to run the pyterm utility
 
 ```
 riot@pi:~ $ pyterm -p /dev/ttyACM0
