@@ -5,7 +5,7 @@ RIOT node connected via slip as a border router.
 
 Though this tutorial uses a Raspberry Pi and a `samr21-xpro`, it should also work with any other computer running Linux and with any other RIOT node that has networking support.
 
-**NOTE:** This howto expects, that your PI has direct IPv6 connectivity via Wifi/Ethernet for your connected RIOT network to be able to connect to the outside world. If this is not the case, you can configure the Pi to use some kind of IPv6 Tunnel, e.g. have a look [here](https://www.raspberrypi.org/forums/viewtopic.php?f=36&t=88054)
+**NOTE:** This howto expects, that your PI has direct IPv6 connectivity via Wifi/Ethernet for your connected RIOT network to be able to connect to the outside world (Enabling ipv6 on RPI http://weblog.aklmedia.nl/tag/raspberry-pi/). If this is not the case, you can configure the Pi to use some kind of IPv6 Tunnel, e.g. have a look [here](https://www.raspberrypi.org/forums/viewtopic.php?f=36&t=88054)
 
 ## Prerequisites
 
