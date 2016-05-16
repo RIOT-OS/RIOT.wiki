@@ -100,6 +100,7 @@ Now its time to configure RIOT. For this connect to the RIOT shell using for exa
 if the command above gives back : "_ImportError: No module named serial_" , you need to install the pySerial utility : 
 ```
 riot@pi~ $  pip install pyserial
+riot@pi~ $ sudo python ./pyterm
 ```
 
 Then you should be able to run the pyterm utility
