@@ -45,6 +45,7 @@ On the pi, we need to run `tunslip6` script to set up the TUN device that receiv
 riot@pi~ $ make
 ```
 
+run the tunslip6 script now
 ```
 riot@pi:~ $ sudo tunslip6 2001:470:53f9::99/48 -t tun0 -s /dev/ttyUSB0
 ```
