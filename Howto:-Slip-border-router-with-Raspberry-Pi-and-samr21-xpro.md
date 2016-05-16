@@ -89,12 +89,17 @@ Thats it for the configuration of the Pi.
 ### Configure RIOT
 Now its time to configure RIOT. For this connect to the RIOT shell using for example pyterm from your Pi (again: the example expects that pyterm is in your PATH):
 
-```
 **_NOTE_** :  if you don't have pyterm in your path yet, you can find it in the RIOT distro.
-              * riot@pi~ $ cd RIOT/dist/tool/pyterm
-              + riot@pi~ $ sudo python setup.py install
-              + riot@pi~ $ sudo python ./pyterm
-              + if the command above gives back : "_ImportError: No module named serial_" , you need to install the pySerial utility : riot@pi~ $  pip install pyserial
+```
+* riot@pi~ $ cd RIOT/dist/tool/pyterm
+* riot@pi~ $ sudo python setup.py install
+* riot@pi~ $ sudo python ./pyterm
+```
+
+if the command above gives back : "_ImportError: No module named serial_" , you need to install the pySerial utility : 
+```
+riot@pi~ $  pip install pyserial
+```
 
 
 
