@@ -39,7 +39,9 @@ net.ipv6.conf.all.forwarding=1
 
 ### On the Pi
 On the pi, we need to run `tunslip6` script to set up the TUN device that receives network traffic through the slip interface. This is done by simply calling the `tunslip6` script provided by RIOT (the examples expects the script to be in the PATH variable...):
+
 **NOTE** : if tunslip6 is not compiled yet, go to RIOT/dist/tool and send  make command ->  `pi@raspberry $ make`
+
 ```
 riot@pi:~ $ sudo tunslip6 2001:470:53f9::99/48 -t tun0 -s /dev/ttyUSB0
 ```
