@@ -5,7 +5,7 @@ RIOT node connected via slip as a border router.
 
 Though this tutorial uses a Raspberry Pi and a `samr21-xpro`, it should also work with any other computer running Linux and with any other RIOT node that has networking support.
 
-**NOTE:** This howto expects, that your PI has direct IPv6 connectivity via Wifi/Ethernet for your connected RIOT network to be able to connect to the outside world (for enabling the ipv6 on Rpi there are a lot of tutorials). If this is not the case, you can configure the Pi to use some kind of IPv6 Tunnel, e.g. have a look [here](https://www.raspberrypi.org/forums/viewtopic.php?f=36&t=88054)
+**NOTE**: This howto expects, that your PI has direct IPv6 connectivity via Wifi/Ethernet for your connected RIOT network to be able to connect to the outside world (for enabling the ipv6 on Rpi there are a lot of tutorials). If this is not the case, you can configure the Pi to use some kind of IPv6 Tunnel, e.g. have a look [here](https://www.raspberrypi.org/forums/viewtopic.php?f=36&t=88054)
 
 ## Prerequisites
 
@@ -40,7 +40,7 @@ net.ipv6.conf.all.forwarding=1
 ### On the Pi
 On the pi, we need to run `tunslip6` script to set up the TUN device that receives network traffic through the slip interface. This is done by simply calling the `tunslip6` script provided by RIOT (the examples expects the script to be in the PATH variable...):
 
-**NOTE** : if tunslip6 is not compiled yet, go to RIOT/dist/tool and send  _make_ command:
+**NOTE**: if tunslip6 is not compiled yet, go to RIOT/dist/tool and send  _make_ command:
 ```
 riot@pi~ $ make
 ```
