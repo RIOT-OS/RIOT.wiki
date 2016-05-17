@@ -22,6 +22,7 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 * [[Testing 6LoWPAN on Ethernet based devices]]
 * [Working with RIOT in the FIT IoT-Lab](https://github.com/iot-lab/iot-lab/wiki/Riot-support)
 * [[How to install 6LoWPAN Linux Kernel on Raspberry Pi]]
+* [[Slip border router with Raspberry Pi and samr21 xpro]]
 * [[RIOT and Cooja]]
 
 ## Developer guide
