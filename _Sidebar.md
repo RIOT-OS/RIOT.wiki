@@ -33,6 +33,7 @@
  * [[Board: Zolertia remote]]
 * [[Family: ATmega]]
  * [[Board: Arduino Mega2560]]
+ * [[Board: Arduino Uno]]
 * [[Family: MSP430]]
  * [[Board: MSB-430H]]
  * [[Board: TelosB]]
