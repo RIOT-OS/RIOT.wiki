@@ -28,3 +28,6 @@ Flashing RIOT on the Arduino Uno is quite straight forward, just connect your Ar
 This should take care of everything!
 
 We use the open `avrdude` tool to write the new code into the ATmega328p's flash
+
+##Caution
+Don't except having a working network stack due to very limited resources.
