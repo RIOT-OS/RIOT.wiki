@@ -24,6 +24,14 @@
         uint8_t b;
     } foobar_t;
 ```
+* Use of a seperate line typedef for structs is allowed for forward declarations, e.g.,
+```
+    typedef struct mystruct mystruct_t;
+    [...]
+    struct mystruct {
+         [...]
+    };
+```
 * Guidelines for pointer types (as long as it is reasonable):
   - use `char *` for strings and only for strings
   - use `uint8_t[]` as type for arbitrary byte buffers, but use `void *` to pass them around.
