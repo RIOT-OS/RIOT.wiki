@@ -24,6 +24,12 @@
         uint8_t b;
     } foobar_t;
 ```
+* Guidelines for pointer types (as long as it is reasonable):
+  - use `char *` for strings and only for strings
+  - use `uint8_t[]` as type for arbitrary byte buffers, but use `void *` to pass them around.
+    `uint8_t[]` because we're dealing with bytes and not characters, `void *` to avoid unnecessary casting shall the need arise to have their content to have a certain type
+  - use `uint8_t *` to pass "typed" byte buffers, e.g., link-layer addresses, where it avoids unnecessary temporary variable
+  - use `void *` for generic typing
 
 ## Variables
 
