@@ -19,7 +19,7 @@ For further informations about the example _**gnrc_border_router**_ visit this [
  
 ### Before we start
 - checkout RIOT on the Pi (we need the `dist/tools/tunslip/tunslip6.sh` script and `pyterm`)
-- build and flash the border router application `examples/gnrc_border_router` to the `samr21-xpro`
+- build and flash the border router application `examples/gnrc_border_router` to the `samr21-xpro` as explained [_**here**_](http://watr.li/samr21-dev-setup-ubuntu.html)
 - connect the USB-to-serial Adapter to the second UART on the `samr21-xpro`. the pin mapping is
 ```
 SAM  <->  Converter
