@@ -68,6 +68,7 @@ If you're lazy you can create an alias to do it with the following command: `ali
 In both cases you can add `term` at the end of the `make` command to enter the pyterm console directly. After the board has been flashed, it needs to be manually reset using the reset button on the XDS110 probe.
 
 ***
+UNDER CONSTRUCTION
 ***
 # **Bluetooth Low Energy on the CC2650STK**
 This section is meant to provide information regarding the BLE specifications as well as their implementation on the CC2650.
