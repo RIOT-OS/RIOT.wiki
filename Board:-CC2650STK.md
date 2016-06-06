@@ -66,3 +66,66 @@ Once your application code has compiled, you need to indicate the path to your U
 If you're lazy you can create an alias to do it with the following command: `alias cc2650stkmake='make BOARD=cc2650stk UNIFLASH_PATH=your_path flash'`
 
 In both cases you can add `term` at the end of the `make` command to enter the pyterm console directly. After the board has been flashed, it needs to be manually reset using the reset button on the XDS110 probe.
+
+***
+***
+# **Bluetooth Low Energy on the CC2650STK**
+This section is meant to provide information regarding the BLE specifications as well as their implementation on the CC2650.
+
+Reference: Bluetooth Core Specifications v4.2 Vol.6 Chap. 2.0
+
+## BLE packet format for advertising channels
+
+| Field                   | Size    | Definition        | Description |
+|:------------------------|:--------|:------------------|:----------------------|
+| Preamble                | 1 byte  | BLE specification | Always 10101010b for advertising channel packets  |
+| Access Address          | 4 bytes | BLE specification | Always 0x8E89BED6 for advertising channel packets |
+| Payload Data Unit (PDU) | 2 to 257 bytes | User defined | Advertising Channel PDU |
+| CRC                     | 3 bytes | BLE specification | Result of a polynomial calculated based on the PDU |
+
+### PDU for advertising channels
+![pdu](https://cloud.githubusercontent.com/assets/14371243/15826178/dac1490a-2c06-11e6-95fb-4d27bdb7fd8d.png)
+
+The RF Core will automatically build the PDU based on the content of the radio operation command. The following table describes the format of the PDU for advertising channels, as well as the corresponding variables in the RIOT command.
+
+```
+typedef struct __attribute__ ((aligned(4))) {
+    radio_op_command_t ropCmd;
+    uint8_t channel;
+    struct {
+		uint8_t init:7;
+		uint8_t bOverride:1;
+	} whitening;
+    void *pParams; //points toward a structure of type rfc_ble_param_advertiser_t
+    void *pOutput;
+} ble_rop_cmd_t;
+```
+
+| Field                 | Size    | RIOT variable | Description                                                   |
+|:----------------------|:--------|:--------------|:------------------------------------------------------------|
+| PDU Type              | 4 bits | `ropCmd.commandNo` | PDU Type is solely dependant on the command type. See below. |
+| RFU                   | 2 bits | - | Reserved for Future Use (RFU): [You can't touch this.](https://www.youtube.com/watch?v=otCpCn0l4Wo) Assumed to be 0. |
+| TxAdd                 | 1 bit  | `pParams->advConfig.deviceAddrType` | The field value is specific to the PDU type. |
+| RxAdd                 | 1 bit  | - | The field value is specific to the PDU type. According to the TI documentation ([23.6.4.4](http://www.ti.com/lit/ug/swcu117d/swcu117d.pdf)), this field is not available to configure and thus assumed to be 0. |
+| Length                | 6 bits | `pParams->advLen` + 6| Indicates the length of the payload field in bytes. 6 is added to account for the advertiser address. The payload length ranges from 6 to 37 bytes. |
+| RFU                   | 2 bits | - | Reserved for Future Use (RFU): [You can't touch this.](https://www.youtube.com/watch?v=otCpCn0l4Wo) Assumed to be 0. |
+| Advertiser address (Payload) | 6 bytes | `pParams->pDeviceAddress` | The different formats of address types are illustrated [here](https://cloud.githubusercontent.com/assets/14371243/15826564/4c7f5f54-2c08-11e6-8051-dc0a018f6e42.png).|
+| Advertiser data (Payload) | 0-31 bytes | `pParams->pAdvData` | Warning: if `pParams->advLen=0` the advertiser data are disregarded.|
+
+As mentioned in the table above, the content of some of the PDU fields are intertwined. These relationships are established in the following tables. Please note that the configuration of the RxAdd is not possible on the CC2650 (RxAdd=0 ∀ Command No) and thus displayed for information purposes only.
+
+| Command No | Denomination in BLE specs  | Value of PDU Type | Value of TxAdd and RxAdd | Description |
+|:-----------|:---------------------------|:------------------|:---------------|:------------|
+| CMD_BLE_ADV | ADV_IND | 0000b | TxAdd: advertiser's address is public (0) or random (1). RxAdd: not defined. | Connectable undirected advertising event |
+| CMD_BLE_ADV_DIR | ADV_DIRECT_IND | 0001b | TxAdd: advertiser's address is public (0) or random (1). RxAdd: initiator's address is public (0) or random (1). | Connectable directed advertising event |
+| CMD_BLE_ADV_NC | ADV_NONCONN_IND | 0010b | TxAdd: advertiser's address is public (0) or random (1). RxAdd: not defined. | Non-connectable undirected advertising event |
+| CMD_BLE_ADV_SCAN | ADV_SCAN_IND | 0110b | TxAdd: advertiser's address is public (0) or random (1). RxAdd: not defined. | Scannable undirected advertising event|
+
+## BLE packet format for data channels
+
+| Field                   | Size    | Definition        | Description |
+|:------------------------|:--------|:------------------|:----------------------|
+| Preamble                | 1 byte  | BLE specification | Equal to 10101010b (LSB of Access Address is 0) or 01010101b (LSB of Access Address is 1) for data channel.|
+| Access Address          | 4 bytes | BLE specification | Randomly generated under constraints. |
+| Payload Data Unit (PDU) | 2 to 257 bytes | User defined | Data Channel PDU|
+| CRC                     | 3 bytes | BLE specification | Result of a polynomial calculated based on the PDU |
