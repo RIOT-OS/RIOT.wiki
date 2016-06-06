@@ -49,7 +49,7 @@ riot@pi~ $ make
 
 run the tunslip6 script now
 ```
-riot@pi:~ $ sudo tunslip6 2001:470:53f9::99/48 -t tun0 -s /dev/ttyUSB0
+riot@pi:~ $ sudo ./tunslip6 2001:470:53f9::99/48 -t tun0 -s /dev/ttyUSB0
 ```
 The used IP address (`2001:470:53f9::99`) should be using your global IPv6 prefix as assigned by your router/ISP/whatever.
 
