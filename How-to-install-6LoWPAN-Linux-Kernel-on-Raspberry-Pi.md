@@ -50,6 +50,7 @@ This how-to will guide you to:
 To start off, we obtain the latest Raspbian image and flash it on our SDCard.
 - We download the official image from the [Raspbian download site](https://www.raspberrypi.org/downloads/) (scroll down a bit there),
 - and follow their provided [guides](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) to flash the downloaded Raspbian image to our SDCard.
+I suggest you to use a faster way than the command line way for installing (and make backups) Raspbian on RPI, like **_Win32diskimager_** under _Windows _or under _Mac-OSX_ (in my case) **ApplePi-Backer** (http://www.tweaking4all.com/software/macosx-software/macosx-apple-pi-baker/). 
 - Then we Plug the SDCard and boot our Raspberry Pi.
  - Note, if you login the first time, the username is **`pi`** and the password is **`raspberry`**
  - Additional note, watch out if you have a **german keyboard layout**, the keys **`y`** and **`z`** are switched.
@@ -444,4 +445,3 @@ Testing from RIOT
 	      
 	# Ping the remote host
 	ping6 3 fd2d:0388:6a7b:1::1 3 2000
-
