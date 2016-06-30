@@ -1,3 +1,9 @@
+The `RE-Mote` has two versions, a first prototype A only distributed to beta testers, and its following revision A, commercially available.  The following section focuses on the revision A.
+
+The official RE-Mote wiki page is maintained by Zolertia at:
+
+https://github.com/Zolertia/Resources/wiki
+
 # Components
 
 | MCU   | [CC2538 (ARM Cortex-M3 with on-board 2.4GHz radio)](http://www.ti.com/product/CC2538) |
@@ -8,9 +14,29 @@
 | Peripherals | RTCC, built-in battery charger for LiPo batteries, External WDT (optional), Micro-SD |
 | Others | RGB LED, power management block (150nA when the mote is shutdown)                         |
 
-# Todo
+# Porting status
 
-The CC2538 is not fully supported yet, core components as 2.4GHz and I2C/SPI interfaces are currently not ported (but in progress).  The CC1200 is not ported also.
+In terms of hardware support, the following drivers have been implemented:
+
+* CC2538 System-on-Chip:
+* UART
+* Random number generator
+* Low Power Modes
+* General-Purpose Timers
+* I2C/SPI library
+* LEDs
+* Buttons
+* RF switch to programatically drive either 2.4GHz or sub-1GHz to a single RP-SMA
+
+And under work or pending at cc2538 base cpu:
+
+* RF 2.4GHz built-in in CC2538
+* Built-in core temperature and battery sensor.
+* CC1200 sub-1GHz radio interface.
+* Micro-SD external storage.
+* ADC
+* USB (in CDC-ACM).
+* uDMA Controller.
 
 # Layout
 
@@ -22,5 +48,25 @@ The RE-Mote has built-in support to flash over USB using the BSL.  Previous vers
 
 e.g.
 ```Bash
-$ make BOARD=remote flash
+$ make BOARD=remote-reva flash
 ```
+
+The RE-Mote in its current Revision A has the following pin-out:
+
+![RE-Mote pin-out (front)](https://github.com/contiki-os/contiki/blob/master/platform/zoul/images/remote-pinout-front.png)
+![RE-Mote pin-out (back)](https://github.com/contiki-os/contiki/blob/master/platform/zoul/images/remote-pinout-back.png)
+
+# Pin out and connectors
+
+## RE-Mote ports and connectors
+
+![](http://i.imgur.com/TF21Hin.png)
+
+![](http://i.imgur.com/J7aisKJ.png)
+
+## RE-Mote on-board connectors pin-out
+
+The RE-Mote uses the [Molex 5-pin WM4903-ND male header connector](http://datasheets.globalspec.com/ds/5843/DigiKey/6D12815C-098E-40A3-86A0-22A3C50B75BA) to connect digital sensors based on I2C and SPI protocols, as well as other sensors or actuators you may need to connect.  The pins are 2.54 mm spaced and the connector has the following pin-out:
+
+![](http://i.imgur.com/2DZ17PV.png)
+![](http://i.imgur.com/q7Hb7Y8.png)
