@@ -15,7 +15,7 @@ Shepherds: [Kaspar Schleiser](https://github.com/kaspar030)
 
 ## Dormant Task Forces
 
-* [Over-the-Air Updates (OTATF)](minutes-OTA-meetup-13.2.2015)
+* [[Over-the-Air Updates (OTATF)]] Shepherds: [Ludwig Knüpfer](mailto:ludwig.knuepfer@fu-berlin.de)
 * [Documentation TF (DocTF)](https://github.com/RIOT-OS/RIOT/wiki/Documentation-Task-Force-%28DocTF%29)
 Shepherds: [Hauke Petersen](mailto:hauke.petersen@fu-berlin.de) and [Martine Lenders](mailto:authmillenon@gmail.com)
 * [[Active-Power-Management-Task-Force]]
