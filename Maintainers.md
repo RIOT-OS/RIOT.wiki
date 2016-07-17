@@ -32,6 +32,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 ### Atmel AVR (ATmega)
 * Ludwig Knüpfer ([[https://github.com/LudwigOrtmann]])
+* Francisco Acosta ([[https://github.com/kYc0o]])
 
 ### Native
 * Ludwig Knüpfer ([[https://github.com/LudwigOrtmann]])
@@ -40,6 +41,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Thomas Eichinger ([[https://github.com/thomaseichinger]])
 * Kévin Roussel ([[https://github.com/rousselk]])
 * Hauke Petersen ([[https://github.com/haukepetersen]])
+* Francisco Acosta ([[https://github.com/kYc0o]])
 
 #### Atmel AT86RF2xx
 * Daniel Krebs ([[https://github.com/daniel-k]])
@@ -49,6 +51,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Hauke Petersen ([[https://github.com/haukepetersen]])
 * Stefan Pfeiffer ([[https://github.com/stefanpfeiffer]])
 * Peter Kietzmann ([[https://github.com/PeterKietzmann]])
+* Francisco Acosta ([[https://github.com/kYc0o]])
 
 ## Kernel and system libraries
 ### Kernel (core)
