@@ -6,6 +6,7 @@
 # Members
 
 - [Ludwig Knüpfer](https://github.com/LudwigKnuepfer)
+- Francisco Acosta (https://github.com/kYc0o)
 
 # Meeting Notes
 
