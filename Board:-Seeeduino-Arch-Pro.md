@@ -67,7 +67,7 @@ make debug-server
 ```
 
 ## Image checksum
-LPC ARM Cortext MCUs need a [flash image checksum](https://community.nxp.com/thread/389046). When running `make flash`, this checksum is automatically generated and inserted in the firmware.
+LPC ARM Cortext MCUs need a [flash image checksum](https://community.nxp.com/thread/389046). When running `make flash`, this checksum is automatically generated and inserted into the firmware image right before flashing.
 
 It depends on the [lpc_checksum](https://pypi.python.org/pypi/lpc_checksum) command-line utility, which can be installed using using `pip install lpc_checksum` or `pip3 install lpc_checksum`.
 
