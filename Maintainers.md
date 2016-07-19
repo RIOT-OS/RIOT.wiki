@@ -69,17 +69,17 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Kaspar Schleiser ([[https://github.com/kaspar030]])
 
 #### GNRC (general)
-* Martine Lenders ([[https://github.com/authmillenon]])
+* Martine Lenders ([[https://github.com/miri64]])
 * Hauke Petersen ([[https://github.com/haukepetersen]])
 
 #### 6LoWPAN
-* Martine Lenders ([[https://github.com/authmillenon]])
+* Martine Lenders ([[https://github.com/miri64]])
 
 #### IPv6
-* Martine Lenders ([[https://github.com/authmillenon]])
+* Martine Lenders ([[https://github.com/miri64]])
 
 #### UDP
-* Martine Lenders ([[https://github.com/authmillenon]])
+* Martine Lenders ([[https://github.com/miri64]])
 * Hauke Petersen ([[https://github.com/haukepetersen]])
 
 #### CCNlite
@@ -101,13 +101,22 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Lotte Steenbrink ([[https://github.com/lotterleben]])
 
 #### CoAP
-* Martine Lenders ([[https://github.com/authmillenon]])
 * Lotte Steenbrink ([[https://github.com/lotterleben]])
 * Lucas Jenß ([https://github.com/x3ro])
 * Alexandre Abadie ([[https://github.com/aabadie]])
 
 #### TFTP
 * Nick van IJzenoorn ([[https://github.com/DipSwitch]])
+
+#### conn
+* Kaspar Schleiser ([[https://github.com/kaspar030]])
+* Martine Lenders ([[https://github.com/miri64]])
+
+#### lwIP pkg
+* Martine Lenders ([[https://github.com/miri64]])
+
+#### emb6 pkg
+* Martine Lenders ([[https://github.com/miri64]])
 
 #### MAC
 * Shuguo Zhuo ([[https://github.com/zhuoshuguo]])
@@ -118,7 +127,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 ### POSIX Layer
 * René Kijewski ([[https://github.com/kijewski]])
 * Martin Landsmann ([[https://github.com/BytesGalore]])
-* Martine Lenders ([[https://github.com/authmillenon]]) (networking)
+* Martine Lenders ([[https://github.com/miri64]]) (networking)
 
 ### C++ support
 * Martin Landsmann ([[https://github.com/BytesGalore]])
@@ -129,5 +138,5 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * René Kijewski ([[https://github.com/kijewski]])
 
 ### Testing
-* Martine Lenders ([[https://github.com/authmillenon]])
+* Martine Lenders ([[https://github.com/miri64]])
 * Lucas Jenß ([https://github.com/x3ro])
