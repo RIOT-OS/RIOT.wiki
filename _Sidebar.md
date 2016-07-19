@@ -24,6 +24,7 @@
  * [[Board: RFduino]]
  * [[Board: SAMR21-xpro]]
  * [[Board: SAML21-xpro]]
+ * [[Board: Seeeduino Arch-Pro]]
  * [[Board: Spark Core]]
  * [[Board: STM32F0discovery]]
  * [[Board: STM32F3discovery]]
