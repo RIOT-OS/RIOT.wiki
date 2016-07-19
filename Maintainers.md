@@ -102,6 +102,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Martine Lenders ([[https://github.com/authmillenon]])
 * Lotte Steenbrink ([[https://github.com/lotterleben]])
 * Lucas Jenß ([https://github.com/x3ro])
+* Alexandre Abadie ([[https://github.com/aabadie]])
 
 #### TFTP
 * Nick van IJzenoorn ([[https://github.com/DipSwitch]])
