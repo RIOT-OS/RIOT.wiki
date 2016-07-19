@@ -1,5 +1,3 @@
-# Seeeduino Arch Pro
-
 ## Overview
 The Seeeduino Arch Pro is an 32-bit ARM Cortex M3 microprocessor development board, featuring an Arduino-compatible shield interface and a RJ-45 network interface.
 
