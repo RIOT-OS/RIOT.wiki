@@ -52,6 +52,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Stefan Pfeiffer ([[https://github.com/stefanpfeiffer]])
 * Peter Kietzmann ([[https://github.com/PeterKietzmann]])
 * Francisco Acosta ([[https://github.com/kYc0o]])
+* Alexandre Abadie ([[https://github.com/aabadie]])
 
 ## Kernel and system libraries
 ### Kernel (core)
