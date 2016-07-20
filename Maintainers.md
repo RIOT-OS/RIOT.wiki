@@ -4,7 +4,6 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 ## Hardware Modules
 ### MSP430
-* Kévin Roussel ([[https://github.com/rousselk]])
 * Oleg Hahm ([[https://github.com/OlegHahm]])
 
 ### ARM7
@@ -38,7 +37,6 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 ### Radio Drivers
 * Thomas Eichinger ([[https://github.com/thomaseichinger]])
-* Kévin Roussel ([[https://github.com/rousselk]])
 * Hauke Petersen ([[https://github.com/haukepetersen]])
 * Francisco Acosta ([[https://github.com/kYc0o]])
 
