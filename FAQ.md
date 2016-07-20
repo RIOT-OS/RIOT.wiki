@@ -60,3 +60,7 @@ The required RAM is `data + bss`, ROM is `text + data`.
 ### My terminal doesn't recognize newlines coming from RIOT over serial!
 
 See [this page](https://github.com/RIOT-OS/RIOT/wiki/Configure-terminal-programs-for-correct-display-of-newlines).
+
+### Does RIOT supports Raspberry PI?
+
+No. From the RIOT point of view the Raspberry PI is a supercomputer. RIOT targets mostly systems that are too constrained to run Linux (less than 1MB of RAM, no MMU). However, it is supported to run [RIOT native](https://github.com/RIOT-OS/RIOT/wiki/Family:-native) on platforms like the Raspberry PI.
