@@ -116,14 +116,10 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Martin Landsmann ([[https://github.com/BytesGalore]])
 * Raphael Hiesgen ([[https://github.com/josephnoir]])
 
-### Other Libraries
-* Philipp Rosenkranz ([[https://github.com/phiros]])
-
 ### Build system
 * Ludwig Knüpfer ([[https://github.com/ludwigortmann]])
 * René Kijewski ([[https://github.com/kijewski]])
 
 ### Testing
-* Philipp Rosenkranz ([[https://github.com/phiros]])
 * Martine Lenders ([[https://github.com/authmillenon]])
 * Lucas Jenß ([https://github.com/x3ro])
