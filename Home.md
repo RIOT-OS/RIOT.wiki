@@ -16,7 +16,7 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 
 ## Tutorials and Howtos
 
-* [Tutorial: Using and Developing with RIOT](http://www.codeproject.com/Articles/840499/RIOT-Tutorial)
+* ~~[Tutorial: Using and Developing with RIOT](http://www.codeproject.com/Articles/840499/RIOT-Tutorial)~~ (outdated)
 * [[Tutorial: RIOT and Multi Hop Routing with RPL]]
 * [Howto: Setting up a RIOT 6LoWPAN Border Router (6LBR)](https://github.com/RIOT-OS/RIOT/blob/master/examples/gnrc_border_router/README.md)
 * [[Testing 6LoWPAN on Ethernet based devices]]
