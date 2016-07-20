@@ -9,7 +9,6 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 ### ARM7
 * Kaspar Schleiser ([[https://github.com/kaspar030]])
-* Stefan Pfeiffer ([[https://github.com/stefanpfeiffer]])
 
 ### ARM Cortex-M[034]
 #### General
@@ -49,7 +48,6 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 ### Other Drivers
 * Hauke Petersen ([[https://github.com/haukepetersen]])
-* Stefan Pfeiffer ([[https://github.com/stefanpfeiffer]])
 * Peter Kietzmann ([[https://github.com/PeterKietzmann]])
 * Francisco Acosta ([[https://github.com/kYc0o]])
 * Alexandre Abadie ([[https://github.com/aabadie]])
