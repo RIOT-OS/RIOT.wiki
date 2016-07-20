@@ -109,6 +109,9 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 #### TFTP
 * Nick van IJzenoorn ([[https://github.com/DipSwitch]])
 
+#### MAC
+* Shuguo Zhuo ([[https://github.com/zhuoshuguo]])
+
 ### USB Device Stack
 * Johann Fischer (https://github.com/jfischer-phytec-iot)
 
