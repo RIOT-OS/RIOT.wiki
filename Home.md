@@ -21,6 +21,7 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 * [Howto: Setting up a RIOT 6LoWPAN Border Router (6LBR)](https://github.com/RIOT-OS/RIOT/blob/master/examples/gnrc_border_router/README.md)
 * [[Testing 6LoWPAN on Ethernet based devices]]
 * [Working with RIOT in the FIT IoT-Lab](https://github.com/iot-lab/iot-lab/wiki/Riot-support)
+* [Setting up IPv6 over BLE using nRF52 Series and RIOT](https://devzone.nordicsemi.com/blogs/981/setting-up-ipv6-over-ble-using-nrf52-series-and-ri/)
 * [[How to install 6LoWPAN Linux Kernel on Raspberry Pi]]
 * [[How to: Slip border router with Raspberry Pi and samr21 xpro]]
 * [[RIOT and Cooja]]
