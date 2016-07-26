@@ -7,3 +7,6 @@ The intention for this page is just to give RIOT newbies a guide to develop or p
 ## Prerequisites:
 * First: You need two pieces of hardware - at least one microcontroller board (well known to work with RIOT) and the **Radio Module** for which you want to write the software driver. Blind programming (without having the hardware) maybe interesting, but doesn't make sense....
 * Be shure you have all the documents of the module (which provides you information about connecting the module to the big wide world) and also from the silicon (which can provide you information about protocols, timings, register-sets and so on...)
+* You need a working toolchain and a working programming environment (e.g. Eclipse) 
+* You need a hardware emulation probe which provides you the possibily to programm your firmware onto the microcontroller-board 
+* And last, but not least you probably need an oscilloscope for measuring the traffic which is going on between the microcontroller board and the radio module (or should I say - "which should go on between....") 
