@@ -9,6 +9,7 @@ The first [RIOT Summit](http://summit.riot-os.org) was a great success!
 * [Task Forces](https://github.com/RIOT-OS/RIOT/wiki/Task-Forces)
 * [Community Processes](https://github.com/RIOT-OS/RIOT/wiki/RIOT-Community-Processes)
 * [[Meetings]]
+* [Initial Setup and Tutorials](https://github.com/RIOT-OS/Tutorials)
 * [[Creating your first RIOT project]]
 * meet other RIOT developers in #riot-os on freenode.net
 
