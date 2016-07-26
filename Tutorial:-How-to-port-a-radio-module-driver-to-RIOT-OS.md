@@ -4,3 +4,6 @@
 
 The intention for this page is just to give RIOT newbies a guide to develop or port a driver for their prefered radio module. In fact there are actually many boards supported by RIOT OS but only a few radio modules. Maybe this page can help to change the situation. 
 
+## Prerequisites:
+* First: You need two pieces of hardware - at least one microcontroller board (well known to work with RIOT) and the **Radio Module** for which you want to write the software driver. Blind programming (without having the hardware) maybe interesting, but doesn't make sense....
+* Be shure you have all the documents of the module (which provides you information about connecting the module to the big wide world) and also from the silicon (which can provide you information about protocols, timings, register-sets and so on...)
