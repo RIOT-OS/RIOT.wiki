@@ -41,6 +41,8 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 * [[Debugging]]
 * [[Troubleshooting]]
 * [[Porting Guide]]
+* [[Tutorial: How to port a radio module driver to RIOT OS]]
+
 
 ### Some helpers while developing
 * [[Testing RIOT]]
