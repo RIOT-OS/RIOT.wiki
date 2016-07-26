@@ -12,6 +12,6 @@ The intention for this page is just to give RIOT newbies a guide to develop or p
 * And last, but not least you probably need an **oscilloscope** for measuring the traffic which is going on between the microcontroller board and the radio module (or should I say - "which should go on between....") 
 
 ## Hints about "How to Start"
-* Take a look into the code of software-drivers which could be used as a blue-print for your own driver. In the case of a netdev2-radio-driver this could be the code for the Atmel at86rf2xx family. The datasheet for this piece of silicon would be also helpful to understand what's going in in this driver.
-* Stick together your hardware parts. Most of the radio modules are using SPI as the communication pipeline between the microcontroller and the radio-module. But don't forget the other necessary signals (chip-select(s), reset-line, interrupt-line(s), wake/sleep e.g.) 
+* Take a look into the code of software-drivers which could be used as a blue-print for your own driver. In the case of a **netdev2-radio-driver** this could be the code for the Atmel at86rf2xx family. The datasheet for this piece of silicon would be also helpful to understand what's going in in this driver - if not all parts are described in this tutorial ;-)
+* Stick together your hardware parts. Most of the radio modules are using an SPI-Interface as the communication pipeline between the microcontroller and the radio-module. But don't forget the other necessary signals (chip-select(s), reset-line, interrupt-line(s), wake/sleep e.g.) and Last but not least the power-supply (VCC, GND).
   
