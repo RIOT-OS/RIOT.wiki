@@ -20,20 +20,28 @@ The intention for this page is just to give RIOT newbies a guide to develop or p
 We have to create a directory unter the /drivers path which has the name of the later create driver and under this an include directory
 
 mkdir ~/RIOT/drivers/<driver-name>
+
 mkdir ~/RIOT/drivers/<driver-name>/include
 
 ### Which files have to be created?
 The following file have to be created or copied from another driver
 
 ~/RIOT/drivers/<driver-name>/Makefile
+
 ~/RIOT/drivers/<driver-name>/<driver-name>.c
+
 ~/RIOT/drivers/<driver-name>/<driver-name>_internal.c
+
 ~/RIOT/drivers/<driver-name>/<driver-name>_getset.c
+
 ~/RIOT/drivers/<driver-name>/<driver-name>_netdev.c
 
 ~/RIOT/drivers/<driver-name>/include/<driver-name>_registers.h
+
 ~/RIOT/drivers/<driver-name>/include/<driver-name>_params.h
+
 ~/RIOT/drivers/<driver-name>/include/<driver-name>_internal.c
+
 ~/RIOT/drivers/<driver-name>/include/<driver-name>_netdev.h
 
 ~/RIOT/drivers/include/<driver-name>.h
@@ -41,4 +49,5 @@ The following file have to be created or copied from another driver
 ### Which files have to be altered? 
 
 ~/RIOT/drivers/Makefile.dep
+
 ~/RIOT/drivers/Makefile.include
