@@ -11,17 +11,18 @@ The intention for this page is just to give RIOT newbies a guide to develop or p
 * You need a '''hardware emulation probe''' which provides you the possibily to programm your firmware onto the microcontroller-board and which provides you the possibility to trace through the code....
 * And last, but not least you probably need an '''oscilloscope''' for measuring the traffic which is going on between the microcontroller board and the radio module (or should I say - "which should go on between....") 
 
-?## Hints about "How to Start"
+== ''' Hints about "How to Start" ''' ==
 * Take a look into the code of software-drivers which could be used as a blue-print for your own driver. In the case of a **netdev2-radio-driver** this could be the code for the Atmel at86rf2xx family. The datasheet for this piece of silicon would be also helpful to understand what's going in in this driver - if not all parts are described in this tutorial ;-)
 * Stick together your hardware parts (microcontroller-board and radio-module). Most of the radio modules are using an SPI-Interface as the communication pipeline between the microcontroller and the radio-module. But don't forget the other necessary signals (chip-select(s), reset-line, interrupt-line(s), wake/sleep e.g.) and Last but not least the power-supply (VCC, GND).
   
-## Preview:
-### Which directories have to be created?
+== ''' Preview: ''' ==
+=== Which directories have to be created? ===
 We have to create a directory unter the /drivers path which has the name of the later create driver and under this an include directory
-
+<pre>
 mkdir ~/RIOT/drivers/<driver-name>
 
 mkdir ~/RIOT/drivers/<driver-name>/include
+</pre>
 
 === Which files have to be created? ===
 The following file have to be created or copied from another driver
@@ -48,7 +49,8 @@ The following file have to be created or copied from another driver
 </pre>
 
 === Which files have to be altered? ===
-
+<pre>
 ~/RIOT/drivers/Makefile.dep
 
 ~/RIOT/drivers/Makefile.include
+</pre>
