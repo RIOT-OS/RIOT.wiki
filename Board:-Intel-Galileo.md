@@ -1,3 +1,7 @@
+## Status
+
+RIOT does not run on this hardware.
+
 ## Hardware
 
 ![Intel Galileo](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/Intel-Galileo.jpg)
