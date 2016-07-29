@@ -10,4 +10,4 @@
 - Network: Tap Interface
 - UART: Runtime configurable - `/dev/tty*` are supported
 - Timers: Host timer
-- LEDs: One red and one green LED - state changes are printed to the UART at the moment
+- LEDs: One red and one green LED - state changes are printed to the UART
