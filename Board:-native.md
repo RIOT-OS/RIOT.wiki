@@ -9,6 +9,5 @@
 - Flash: Host file system
 - Network: Tap Interface
 - UART: Runtime configurable - `/dev/tty*` are supported
-- Timers: Host timer - 4 emulated timers are available per default
+- Timers: Host timer
 - LEDs: One red and one green LED - state changes are printed to the UART at the moment
-- Energy Meter: LTC1450 emulation using host timer
