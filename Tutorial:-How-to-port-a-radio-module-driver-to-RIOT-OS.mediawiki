@@ -92,4 +92,4 @@ somewhere in the RIOT/boards/<board-name>/include/board.h file.......
                                      .sleep_pin = GPIO_PIN(PORT_B, 9), \
                                      .reset_pin = GPIO_PIN(PORT_B, 8)}
 </pre>
-Note: Here we see that the module is connected to SPI_1. The chip-select signal is connected to Port_B/12 port pin, the interrupt is connected to Port_A/15 port pin, the sleep signal is connected to Port_B/9 pin and last but not least the reset-input of the radio module is driven by the Port_B/8 port pin.
+Note: In this example we see that the module is connected to SPI_1. The chip-select signal is connected to Port_B/12 port pin, the interrupt is connected to Port_A/15 port pin, the sleep signal is connected to Port_B/9 pin and last but not least the reset-input of the radio module is driven by the Port_B/8 port pin.
