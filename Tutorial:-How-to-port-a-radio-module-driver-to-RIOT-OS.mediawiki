@@ -61,6 +61,9 @@ The following file have to be created or copied from another driver
 
 === Which files have to be altered? ===
 <pre>
+~/RIOT/boards/<board-name>/include/board.h
+</pre>
+<pre>
 ~/RIOT/drivers/Makefile.dep
 
 ~/RIOT/drivers/Makefile.include
