@@ -28,6 +28,10 @@ mkdir ~/RIOT/drivers/<driver-name>
 mkdir ~/RIOT/drivers/<driver-name>/include
 </pre>
 
+<pre>
+mkdir ~/RIOT/sys/auto_init/netif/auto_init_<driver-name>.c
+</pre>
+
 === Which files have to be created? ===
 The following file have to be created or copied from another driver
 <pre>
@@ -60,4 +64,13 @@ The following file have to be created or copied from another driver
 ~/RIOT/drivers/Makefile.dep
 
 ~/RIOT/drivers/Makefile.include
+</pre>
+
+== ''' Let's start ''' ==
+=== Altering the boards Makefile.dep ===
+* if you want to invoke the usage of the driver automatically together with a special board you have to add the following the following lines to the dependency-makefile of the board:
+<pre>
+ifneq (,$(filter netdev_default gnrc_netdev_default,$(USEMODULE)))
+   USEMODULE += <driver-name>
+endif 
 </pre>
