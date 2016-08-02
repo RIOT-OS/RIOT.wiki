@@ -74,3 +74,19 @@ ifneq (,$(filter netdev_default gnrc_netdev_default,$(USEMODULE)))
    USEMODULE += <driver-name>
 endif 
 </pre>
+
+=== How to tell RIOT about the hardware connection of the radio module ===
+* Most IEEE802154 radio modules are connected to a microcontroller by the usage of an SPI interface
+* In the board.h file you tell the system which SPI interface of the microcontroller will be used and also which additional GPIOs are used for the control signals of the radio module
+* One example of the paragraph which defines the connectivity is shown here (example micro-controller is a STM32)
+<pre>
+somewhere in the RIOT/boards/<board-name>/include/board.h file.......
+
+#define <driver-name>_PARAMS_BOARD      {.spi = SPI_1, \
+                                     .spi_speed = SPI_SPEED_5MHZ, \
+                                     .cs_pin = GPIO_PIN(PORT_B, 12), \
+                                     .int_pin = GPIO_PIN(PORT_A, 15), \
+                                     .sleep_pin = GPIO_PIN(PORT_B, 9), \
+                                     .reset_pin = GPIO_PIN(PORT_B, 8)}
+</pre>
+Note: Here we see that the module is connected to SPI_1. The chip-select signal is connected to Port_B/12 port pin, the interrupt is connected to Port_A/15 port pin, the sleep signal is connected to Port_B/9 pin and last but not least the reset-input of the radio module is driven by the Port_B/8 port pin.
