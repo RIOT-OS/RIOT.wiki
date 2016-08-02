@@ -1,5 +1,4 @@
-> [[https://github.com/RIOT-OS/RIOT/wiki | Back to the Wiki-Main-Page]]
-
+> [https://github.com/RIOT-OS/RIOT/wiki  Back to the Wiki-Main-Page]
 ----
 
 ====  Attention: Work in progress (content is coming step by step / feel free and make corrections and add your experience) ====
@@ -100,4 +99,4 @@ Note: In this example we see that the module is connected to SPI_1. The chip-sel
 
 ----
 
-> [[https://github.com/RIOT-OS/RIOT/wiki | Back to the Wiki-Main-Page]]
+> [https://github.com/RIOT-OS/RIOT/wiki Back to the Wiki-Main-Page]
