@@ -77,7 +77,7 @@ endif
 
 === How to tell RIOT about the hardware connection of the radio module ===
 * Most IEEE802154 radio modules are connected to a microcontroller by the usage of an SPI interface
-* In the board.h file you tell the system which SPI interface of the microcontroller will be used and also which additional GPIOs are used for the control signals of the radio module
+* In the board.h file (RIOT/boards/include/board.h) you can tell the system which SPI interface of the microcontroller will be used and also which additional GPIOs are used for the control signals of the radio module
 * One example of the paragraph which defines the connectivity is shown here (example micro-controller is a STM32)
 <pre>
 somewhere in the RIOT/boards/<board-name>/include/board.h file.......
