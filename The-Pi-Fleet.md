@@ -6,7 +6,7 @@ between developers who are physically distributed around the globe.
 
 # Overview
 
-The PiHub is running a Salt master that is used to manage the nodes.  The
+The PiHub is running a [Salt](https://saltstack.com/community/) master that is used to manage the nodes.  The
 RasPis are running a Raspbian image that has been customized to automatically
 bootstrap Salt.
 
