@@ -77,6 +77,7 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 * [[Example Applications]]
 * [[Future-Hardware-Platforms]]
 * [[RIOT Vision]]
+* [[Development Infrastructure]]
 
 ## Hardware dependent information
 
