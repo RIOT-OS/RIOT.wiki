@@ -39,7 +39,7 @@ Naming of the API
     - Name was picked to differ from the old sockets because it isn't socket
 * Con `conn`:
     - `conn` basically behaves like sockets (just look at the function-calls)
-    - new-commers 
+    - New-comers might search for "something like sockets" anyway 
     - Name change would show API change better and ultimately would be less
       confusing for users of `conn`
 * Result: `sock` as name for the new API
