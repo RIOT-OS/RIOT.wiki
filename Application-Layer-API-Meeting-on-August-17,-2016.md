@@ -18,7 +18,7 @@ Meeting Details
 * Cenk Gündoghan
 * Kaspar Schleiser
 * Martine Lenders (Chair)
-* Peter Kiezmann
+* Peter Kietzmann
 * Simon Brummer
 
 ### Protocol
