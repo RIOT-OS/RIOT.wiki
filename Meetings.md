@@ -36,6 +36,7 @@ The biweekly meeting potentially happens every odd week on Wednesdays at 14:00 A
 * [[@FU Berlin on June 03, 2014|Minutes from face-to-face meeting @ FU Berlin on June 03, 2014]]
 * [@Agora on July 09, 2014](http://riot.pad.spline.de/1)
 * [@Agora on July 14, 2014](http://riot.pad.spline.de/2)
+* [[Application Layer API Meeting on August 17, 2016]]
 
 ## Network Stack Task Force
 
