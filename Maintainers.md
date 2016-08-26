@@ -20,7 +20,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Johann Fischer (https://github.com/jfischer-phytec-iot)
 
 #### Atmel SAMr21
-* Baptiste Clenet (https://github.com/bapclenet)
+* Baptiste Clenet (https://github.com/biboc)
 
 #### STM32
 * Nick van IJzenoorn ([[https://github.com/DipSwitch]])
