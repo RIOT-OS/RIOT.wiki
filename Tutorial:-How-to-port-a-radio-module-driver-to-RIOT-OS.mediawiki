@@ -99,6 +99,13 @@ Note: In this example we see that the module is connected to SPI_1. The chip-sel
 
 ATTENTION: Configuration for ALTERNATIVE microcontroller SPI-PIN-Configurations (e.g. due to the use of the microcontrollers pin-multiplexers) have to be configured otherwise. 
 
+==== Check if the register access is working on the microcontroller side ====
+One of the first things which have be checked is if the SPI interface to the microcontroller. 
+<pre>
+- are all pins soldered correct?
+- is the SPI interface configured correctly? (protocol, speed etc.)
+</pre>
+Note: It might be a good idea to write a shell command to print out all the register values of the radio module. With this command all changes of register values could be monitored and you can review if the register values after changes are set up correctly (write access check).  
 
 ----
 
