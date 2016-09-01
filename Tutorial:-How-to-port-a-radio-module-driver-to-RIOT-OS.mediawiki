@@ -107,7 +107,7 @@ registers (address map / register map).
 ==== Check if the register access is working on the microcontroller side ====
 One of the first things which have be checked is if the SPI interface to the microcontroller. 
 <pre>
-are all pins soldered correct?
+are all pins soldered correctly?
 is the SPI interface configured correctly? (protocol, speed etc.)
 </pre>
 Note 1: It might be a good idea to write a shell command to print out all the register values of the radio module. With this command all changes of register values could be monitored and you can review if the register values after changes are set up correctly (write access check).  
