@@ -100,9 +100,10 @@ Note: In this example we see that the module is connected to SPI_1. The chip-sel
 ATTENTION: Configuration for ALTERNATIVE microcontroller SPI-PIN-Configurations (e.g. due to the use of the microcontrollers pin-multiplexers) have to be configured otherwise. 
 
 === Access to the radio module registers ===
-The file ~/RIOT/drivers/<radio-module-name>/<radio-module-name>_internal.c provides all the hardware related functions to access the registers inside of the radio chip. 
-The file ~/RIOT/drivers/<radio-module-name>/include/<radio-module-name>_registers.h provides the addresses of the
-registers (address map / register map). 
+The file ~/RIOT/drivers/<radio-chip-name>/<radio-chip-name>_internal.c provides all the hardware related functions to access the registers inside of the radio chip.
+
+The file ~/RIOT/drivers/<radio-chip-name>/include/<radio-chip-name>_registers.h provides the addresses of the registers inside of the address-map/register-map. 
+
 
 ==== Check if the register access is working on the microcontroller side ====
 One of the first things which have be checked is if the SPI interface to the microcontroller. 
