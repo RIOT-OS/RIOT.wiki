@@ -101,9 +101,8 @@ ATTENTION: Configuration for ALTERNATIVE microcontroller SPI-PIN-Configurations 
 
 === Access to the radio module registers ===
 The file ~/RIOT/drivers/<radio-chip-name>/<radio-chip-name>_internal.c provides all the hardware related functions to access the registers inside of the radio chip.
-
-The file ~/RIOT/drivers/<radio-chip-name>/include/<radio-chip-name>_registers.h provides the addresses of the registers inside of the address-map/register-map. 
-
+ 
+The file ~/RIOT/drivers/<radio-chip-name>/include/<radio-chip-name>_registers.h provides the addresses of the registers inside of the address-map/register-map.
 
 ==== Check if the register access is working on the microcontroller side ====
 One of the first things which have be checked is if the SPI interface to the microcontroller. 
