@@ -32,7 +32,7 @@ mkdir ~/RIOT/drivers/<driver-name>/include
 </pre>
 
 <pre>
-mkdir ~/RIOT/sys/auto_init/netif/auto_init_<driver-name>.c
+touch ~/RIOT/sys/auto_init/netif/auto_init_<driver-name>.c
 </pre>
 
 === Which files have to be created? ===
