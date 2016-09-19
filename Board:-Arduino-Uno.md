@@ -22,7 +22,7 @@ The Arduino Uno is one of the Arduino boards. It's one of the cheapset board to 
 | Datasheet / Reference Manual	| [Datasheet and Reference Manual](http://www.atmel.com/images/atmel-8271-8-bit-avr-microcontroller-atmega48a-48pa-88a-88pa-168a-168pa-328-328p_datasheet_complete.pdf) |
 | Board Manual	| [Board Manual](https://www.arduino.cc/en/Main/ArduinoBoardUno)|
 
-Flashing RIOT on the Arduino Uno is quite straight forward, just connect your Arduino Mega2560 using the programming port to your host computer and type:
+Flashing RIOT on the Arduino Uno is quite straight forward, just connect your Arduino Uno using the programming port to your host computer and type:
 
 `make BOARD=arduino-uno flash`
 
