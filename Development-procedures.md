@@ -12,6 +12,7 @@
 
 4. New features and fixes will always be submitted as pull requests. A pull
    request will be merged if the RIOT maintainers acknowledge the request.
+   We currently use [GitHub's Review](https://help.github.com/articles/reviewing-changes-in-pull-requests/) feature to comment and acknowledge PRs.
    Before it will get merged, the pull request has to stay open long enough
    to discuss possible issues, but no longer than 30 days. The more extensive
    the changes in the pull request, the more time should be given for
