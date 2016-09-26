@@ -35,6 +35,7 @@
 * [[Family: ATmega]]
  * [[Board: Arduino Mega2560]]
  * [[Board: Arduino Uno]]
+ * [[Board: Arduino Duemilanove]]
 * [[Family: MSP430]]
  * [[Board: MSB-430H]]
  * [[Board: TelosB]]
