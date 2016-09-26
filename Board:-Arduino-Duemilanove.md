@@ -7,3 +7,10 @@ In fact, The Uno is just an evolution of the Duemilanove/Atmega328 version, with
 Otherwise it's the same.
 
 For details, please look at the [Uno page.](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-Arduino-Uno/)
+
+## Flashing the device
+Flashing RIOT on the Arduino Duemilanove is quite straight forward, just connect your Arduino Uno using the programming port to your host computer and type:
+
+`make BOARD=arduino-duemilanove flash`
+
+This should take care of everything!
