@@ -1,9 +1,6 @@
-## WIP !!
-see : https://github.com/RIOT-OS/RIOT/pull/5451
-
 ## Overview
 
-The Arduino Uno is one of the Arduino boards. It's one of the cheapset board to start and discover with electronics and embedded coding. It is based on Atmel's AVR architecture and sports an ATmega328p MCU. It is like many Arduinos extensible by using shields.
+The Arduino Uno is one of the cheapest board to start and discover with electronics and embedded coding. It is based on Atmel's AVR architecture and sports an ATmega328p MCU. It is like many Arduinos extensible by using shields.
 
 ### MCU
 | MCU 		| ATmega328p		|
