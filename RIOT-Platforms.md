@@ -34,7 +34,7 @@ The following table lists the platforms currently supported by RIOT:
 | [msba2](https://github.com/RIOT-OS/RIOT/wiki/Board:-MSBA2) | FU Berlin | LPC2387 | cc1100 | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | basic support ||
 | pttu | ? | LPC2387 | cc1100 | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | ? |
 | [mbed_lpc1768](https://github.com/RIOT-OS/RIOT/wiki/Board:-mbed_lpc1768) | embed | LPC1768 | ethernet (on die) | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | partly supported ||
-| [SODAQ-autonomo](https://github.com/RIOT-OS/RIOT/wiki/Board:-sodaq-autonomo) | Atmel/various | ATSAMD21J18A | n/a | [ARM-Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Atmel | basic support |[keestux](https://github.com/keestux) |
+| [SODAQ-autonomo](https://github.com/RIOT-OS/RIOT/wiki/Board:-sodaq-autonomo) | SODAQ | ATSAMD21J18A | n/a | [ARM-Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Atmel | basic support |[keestux](https://github.com/keestux) |
 
 Additionally there are a number of platforms for which support is planned or currently in progress:
 
