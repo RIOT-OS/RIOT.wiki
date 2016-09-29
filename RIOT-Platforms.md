@@ -21,7 +21,7 @@ The following table lists the platforms currently supported by RIOT:
 | [Arduino Mega2560](https://github.com/RIOT-OS/RIOT/wiki/Board:-Arduino-Mega2560) |Arduino/others | ATmega2560 | n/a | AVR/[ATmega](https://github.com/RIOT-OS/RIOT/wiki/Family:-ATmega) | Atmel | LPM/SPI missing ||
 | [STM32 Nucleo-F091](https://github.com/RIOT-OS/RIOT/wiki/Board:-Nucleo-F091) |STM | STM32F091RC | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | LPM missing |[Hauke Petersen](https://github.com/haukepetersen)|
 | [STM32 Nucleo-F334](https://github.com/RIOT-OS/RIOT/wiki/Board:-nucleo-f334) |STM | STM32F334R8 | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | LPM missing |[Kaspar Schleiser](https://github.com/kaspar030)|
-| [STM32 Nucleo-F446](https://github.com/RIOT-OS/RIOT/wiki/Board:-nucleo-f446) |STM | STM32F446RE | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | LPM missing |[Alexandre Abadie](https://github.com/aabadie)|
+| [STM32 Nucleo-F446](https://github.com/RIOT-OS/RIOT/wiki/Board:-nucleo-f446) |STM | STM32F446RE | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | LPM missing ||
 | msb-430 | FU Berlin | MSP430x16x | cc1020 | MSP430 | TI | partly supported ||
 | msb-430h | FU Berlin | MSP430x16x | cc1100 | MSP430 | TI | basic support ||
 | chronos | TI | CC430 | cc1100 | MSP430 | TI | basic support ||
