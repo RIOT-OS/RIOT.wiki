@@ -4,8 +4,8 @@ The Nucleo-F446 is a board from ST's Nucleo family supporting a ARM Cortex-M4 ST
 
 ## Hardware
 
-![STM32F3discovery image](http://media.digikey.com/Photos/STMicro%20Photos/MFG_NUCLEO.jpg)
-![nucleo-f334 pinout](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/nucleo-f334_pinout.png)
+![Nucleo64 F446](http://www.open-electronics.org/wp-content/uploads/2015/08/Figura2-500x467.png)
+
 
 
 ### MCU
