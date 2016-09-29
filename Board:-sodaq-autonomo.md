@@ -20,11 +20,11 @@ The Autonomo is available from the SODAQ [shop](http://shop.sodaq.com/).
 | FPU		| no				|
 | Timers	| 6 (1x 16-bit, 2x 24-bit, 3x 32-bit)	|
 | ADCs		| 1x 12-bit (8 channels)			|
-| UARTs		| max 6 (shared with SPI and I2C) 				|
+| UARTs		| max 6 (SERCOMs shared with SPI and I2C) 				|
 | SPIs		| max 6 (see UART)					|
 | I2Cs		| max 6 (see UART) 				|
 | Vcc		| 1.8V - 3.6V			|
-| Datasheet 	| [Datasheet](http://www.atmel.com/Images/Atmel-42223-SAM-R21_Datasheet.pdf) |
+| Datasheet 	| [Datasheet](http://www.atmel.com/Images/Atmel-42181-SAM-D21_Datasheet.pdf) |
 
 ### User Interface
 
@@ -55,6 +55,30 @@ Please refer to [this tracker](https://github.com/RIOT-OS/RIOT/issues/1646) to s
 | 		| Timer		| yes	        ||
 
 
+
+## Features of the board
+
+Besides the SAMD21 the board has the following features:
+
+| Feature | Description |
+|:------ |:--- |
+| Compatibility        | Arduino M0 compatible |
+| Size                 | 58.5 x 33.5 mm |
+| Operating Voltage    | 3.3V |
+| Digital I/O Pins     | 16, with 12 PWM, UART, SPI and TWI (I2C) |
+| Analog Input Pins    | 6, 12-bit ADC channels |
+| Analog Output Pins   | 10-bit DAC |
+| External Interrupts  | Available on all pins except pin 4 |
+| DC Current per I/O pin | 7 mA |
+| EEPROM               | Up to 16KB by emulation |
+| Clock Speed          | 48 MHz |
+| Debug                | Serial Wire Interface |
+| Communications       | Bee compatible slot for communication modules with software switchable power |
+| Storage              | 16Mbit Dataflash Module and Micro SD card holder |
+| Power                | 5V USB power and/or 3.7V LiPo battery |
+| Power switch         | Software switchable power for connected devices up to 1A |
+| Charging             | Solar charge controller, up to 500mA charge current |
+| LED's                | Yellow charge LED and green LED on pin 13 |
 
 ## Flashing the device
 
