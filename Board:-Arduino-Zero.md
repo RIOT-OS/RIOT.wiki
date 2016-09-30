@@ -10,7 +10,7 @@ This board is available [here](https://store.arduino.cc/product/GBX00003).
 
 
 ### MCU
-| MCU 		| ATSAMD21J18A 		|
+| MCU 		| ATSAMD21G18A 		|
 |:------------- |:--------------------- |
 | Family	| ARM Cortex-M0+        |
 | Vendor        | Atmel                 |
