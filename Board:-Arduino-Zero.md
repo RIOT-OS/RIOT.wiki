@@ -43,11 +43,11 @@ Notice that the initial support for the Arduino Zero was based on samr21-xpro an
 |:------------- |:------------- |:------------- |:------------- |
 | MCU		| samd21	| partly	| Energy saving modes not fully utilized |
 | Low-level driver | GPIO	| yes		||
-|		| PWM		| tp be tested		||
+|		| PWM		| to be tested		||
 |		| UART		| yes	        | two UARTs|
 |		| I2C		| yes		||
 |		| SPI		| yes		||
-|               | ADC           | to be tested           | |
+|               | ADC           | not implemented           | |
 |		| USB		| no		||
 |		| RTT		| yes		||
 |		| RTC		| yes		|  |
