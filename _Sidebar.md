@@ -5,6 +5,7 @@
 * [[Family: ARM]]
  * [[Board: Airfy Beacon]]
  * [[Board: Arduino Due]]
+ * [[Board: Arduino Zero]]
  * [[Board: CC2538DK]]
  * [[Board: CC2650STK]]
  * [[Board: HikoB Fox]]
