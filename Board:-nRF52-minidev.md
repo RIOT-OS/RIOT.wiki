@@ -1,0 +1,69 @@
+## Overview:
+There are some nameless simple development Boards with an nRF52832 available. These boards providing access to most SoC ports. There are two buttons (RST, KEY), two LED’s (Pin 30, 31), a voltage regulator and a current messurment shunt on board. A serial connection and flashing must be provided by external Hardware.
+
+The nRF52832 is a SoC with a 32-bit ARM® Cortex™-M4F CPU with 512kB Flash and 64kB RAM. The embedded 2.4GHz transceiver supports Bluetooth low energy, ANT and proprietary 2.4 GHz protocol stack. It is on air compatible with the nRF51 Series, nRF24L and nRF24AP Series products from Nordic Semiconductor.
+
+## Hardware:
+![nRF52 minimal development board](https://github.com/d00616/temp/raw/master/nrf52-minidev.jpg)
+
+| MCU 		| NRF52832 		|
+|:------------- |:--------------------- |
+| Family	| ARM Cortex-M4F 	|
+| Vendor	| Nordic Semiconductor	|
+| RAM		| 64Kb	|
+| Flash		| 512Kb				|
+| Frequency	| 64MHz |
+| FPU		| yes				|
+| Timers	| 5 (32-bit)	|
+| RTC	| 3	|
+| ADCs		| 1x 12-bit (8 channels)		|
+| UARTs		| 1 				|
+| SPIs		| 3					|
+| I2Cs		| 2 				|
+| I2S		| 1 				|
+| PWM		| 3*4 Channels 				|
+| Radio         | 2.4GHz BLE compatiple, -20 dBm to +4 dBm output, -96 dBm RX sensitivity |
+| Vcc		| 1.7V - 3.6V			|
+| Datasheet 	| [Datasheet](https://www.nordicsemi.com/eng/Products/Bluetooth-low-energy/nRF52832) |
+| Reference Manual | [Reference Manual](http://infocenter.nordicsemi.com/index.jsp?topic=%2Fcom.nordic.infocenter.nrf52%2Fdita%2Fnrf52%2Fnrf52_series.html&cp=1) |
+
+##Pin layout
+|MCU pin|Board pin|Function|
+|:-----------|:-----------|:----------|
+|0| D11? |   32kHZ|
+|1| D12? |   32kHZ|
+|2| D07 | |
+|3| D08 | |
+|4| D09 | KEY |
+|5| D10 | |
+|6| n.c. | |
+|7| D14 | |
+|8| n.c. | |
+|9| n.c. | |  
+|10| n.c. | |
+|11|  D18 | RXD |
+|12|  D19 | TXD |
+|13|  D20, D24 | |
+|14|  D21 | |
+|15|  D22 | |
+|16|  D23 | |
+|17| n.c. | |
+|18|  D25 | |
+|19|  D26 | |
+|20|  D27 | |
+|21|  RST | RESET |
+|22|  D28 | |
+|23|  D29 | |
+|24|  D30 | |
+|25|  D00 | |
+|26|  D01 | |
+|27|  D02 | |
+|28|  D03 | |
+|29|  D04 | |
+|30|  D05 | LED0 |
+|31|  D06 | LED1 |
+|  |  V33 | 3.3V for MCU |
+|  |  D13 | ? |
+|  |  D15 | ? |
+|  |  D16 | ? |
+|  |  D17 | ? |
