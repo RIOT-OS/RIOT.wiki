@@ -26,6 +26,7 @@ The biweekly meeting potentially happens every odd week on Wednesdays at 14:00 A
 * [Virtual Meeting on March 23, 2016](http://www.yourpart.eu/p/riot-2016-03-23-virtual-meeting)
 * [Virtual Meeting on June 15, 2016](http://www.yourpart.eu/p/riot-2016-05-17-virtual-meeting)
 * [Virtual Meeting on October 5, 2016](http://www.yourpart.eu/p/riot-2016-10-05-virtual-meeting)
+
 ## Face-to-face developer meetings
 
 * [[Minutes from the RIOT meeting @ IETF 87]]
