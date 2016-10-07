@@ -14,3 +14,6 @@ The main goal of the DocTF is to improve the overall quality and coverage of RIO
 ## Meeting minutes
 
 [First virtual meeting on November 19, 2015](http://riot.pad.spline.de/24)
+
+## Note 
+If you'd like to improve RIOT's documentation and are looking for a place to start, have a look at [the issues tagged with DocTF](https://github.com/RIOT-OS/RIOT/issues?utf8=✓&q=is%3Aissue%20is%3Aopen%20label%3ADocTF)
