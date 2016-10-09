@@ -30,41 +30,39 @@ The nRF52832 is a SoC with a 32-bit ARM® Cortex™-M4F CPU with 512kB Flash and
 ##Pin layout
 |MCU pin|Board pin|Function|
 |:-----------|:-----------|:----------|
-|P0.0| D11? |   32kHZ|
-|P0.1| D12? |   32kHZ|
+|P0.0| n.c. | |
+|P0.1| n.c. | |
 |P0.2| D07 | |
 |P0.3| D08 | |
 |P0.4| D09 | KEY |
 |P0.5| D10 | |
-|P0.6| n.c. | |
+|P0.6| D13 | |
 |P0.7| D14 | |
-|P0.8| n.c. | |
+|P0.8| D15 | |
 |P0.9| n.c. | |  
-|P0.10| n.c. | |
+|P0.10| n.c. | NFC antenna 2 (unusable) |
 |P0.11|  D18 | RXD (software defined) |
 |P0.12|  D19 | TXD (software defined) |
-|P0.13|  D20, D24 | |
+|P0.13|  D20 | |
 |P0.14|  D21 | |
 |P0.15|  D22 | |
 |P0.16|  D23 | |
-|P0.17| n.c. | |
+|P0.17|  D24 | |
 |P0.18|  D25 | |
 |P0.19|  D26 | |
 |P0.20|  D27 | |
 |P0.21|  RST | RESET |
-|P0.22|  D28 | |
-|P0.23|  D29 | |
-|P0.24|  D30 | |
-|P0.25|  D00 | |
-|P0.26|  D01 | |
-|P0.27|  D02 | |
-|P0.28|  D03 | |
-|P0.29|  D04 | |
-|P0.30|  D05 | LED0 |
-|P0.31|  D06 | LED1 |
+|P0.22|  D28 | near Radio! -> Low drive, low frequency I/O only. |
+|P0.23|  D29 | near Radio! -> Low drive, low frequency I/O only. |
+|P0.24|  D30 | near Radio! -> Low drive, low frequency I/O only. |
+|P0.25|  D00 | near Radio! -> Low drive, low frequency I/O only. |
+|P0.26|  D01 | near Radio! -> Low drive, low frequency I/O only. |
+|P0.27|  D02 | near Radio! -> Low drive, low frequency I/O only. |
+|P0.28|  D03 | near Radio! -> Low drive, low frequency I/O only. |
+|P0.29|  D04 | near Radio! -> Low drive, low frequency I/O only. |
+|P0.30|  D05 | LED0, near Radio! -> Low drive, low frequency I/O only. |
+|P0.31|  D06 | LED1, near Radio! -> Low drive, low frequency I/O only. |
 |  |  V33 | 3.3V for MCU |
-|  |  D13 | ? |
-|  |  D15 | ? |
 |  |  D16 | ? |
 |  |  D17 | ? |
 |  | VBUS | 5V input |
@@ -75,3 +73,5 @@ The nRF52832 is a SoC with a 32-bit ARM® Cortex™-M4F CPU with 512kB Flash and
 |  | TD1  | n.c. |
 | SWDIO | TMS  |  |
 | SWCLK | TCK  |  |
+
+Caution: NFC is not usable with this board.
