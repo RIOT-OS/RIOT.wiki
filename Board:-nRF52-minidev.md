@@ -74,4 +74,8 @@ The nRF52832 is a SoC with a 32-bit ARM® Cortex™-M4F CPU with 512kB Flash and
 | SWDIO | TMS  |  |
 | SWCLK | TCK  |  |
 
-Caution: NFC is not usable with this board.
+**Caution**: NFC is not usable with this board.
+
+## Current measurement:
+
+There are two pins for current measurement on board. Don't connect these pins to GND!. The left pin is at 3.3V level and the right pin is connected to V33. Divide the measured voltage between this pins by 20 to get the current.
