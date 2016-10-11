@@ -68,7 +68,7 @@ The standard method for flashing RIOT to the saml21-xpro is using OpenOCD. Pleas
 
 If you attempt to flash a board, and OpenOCD throws a `Couldn't find part correspoding to DID XXXXXXXX` error, you will need to compile your own OpenOCD from source.
 
-Refer to https://github.com/RIOT-OS/RIOT/wiki/OpenOCD for general instructions on building OpenOCD and make sure "cmsis-dap" and "hidapi-libusb" are enabled.  Do not use the OpenOCD source indicated in the general instructions, but rather the version [located here](https://github.com/msolters/openocd), which includes support for B-variant devices.
+Refer to https://github.com/RIOT-OS/RIOT/wiki/OpenOCD for general instructions on building OpenOCD and make sure "cmsis-dap" and "hidapi-libusb" are enabled. 
 
 On Linux you will have to add a **udev** rule for hidraw, like
 ```bash
