@@ -9,6 +9,7 @@
  * Select the priorities carefully.
  * Minimize stack usage with `DEVELHELP` and `CREATE_STACKTEST`.
  * Use threads to increase flexibility, modularity, and robustness by leveraging IPC.
+ * Use unsigned or signed integer (`unsigned`, `int`, `size_t` or `ssize_t`) for loop variables wherever possible, but keep in mind that on some platforms an `int` has a width of only 16-bit. In general, you should avoid types like `uint8_t` for loop iterators as they will probably make it more expensive on some platforms.
 
 ### Don'ts
  * Don't use too many threads. Try not to use more than one thread per module. Don't create threads for one-time tasks.
