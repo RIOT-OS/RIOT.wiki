@@ -51,6 +51,7 @@ Check the list of open issues labeled native in the [github issue tracker](https
 
 ## Not Working:
 - gnu libc 2.15
+- gnu libc 2.16
 - gcc 4.6.3 (only tried in conjunction with gnu libc 2.15)
 
 # Host Systems
