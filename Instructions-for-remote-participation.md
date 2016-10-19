@@ -1,4 +1,22 @@
-For remote discussions we use the videoconferencing software [PlaceCam](http://www.daviko.com/videokonferenz/22-1-PlaceCam-3.html). Thanks to [daviko](http://www.daviko.com) for sponsoring!  PlaceCam is available for Linux, Windows, MacOS, iOS and Android.
+
+# Remote Discussions
+
+For remote discussions we use [Mumble](http://wiki.mumble.info/wiki/Main_Page). Mumble is available for Linux, OS X, Windows, Android etc.
+
+## Join the call
+* At the time of the meeting just connect to Server: riot-labs.de, Port: 64738
+* The password for the meeting will be sent just before the meeting on the mailing list
+
+## During the call
+* Use push-to-talk mode of operation as much as possible.
+* Avoid noisy places.
+* Please use a headset.
+* If you cannot use a headset, try to avoid acoustic echo (and/or enable echo cancellation).
+
+
+# Videoconferencing
+
+For videoconferencing (e.g. visuals during Hack&Acks) we might use [PlaceCam](http://www.daviko.com/videokonferenz/22-1-PlaceCam-3.html). Thanks to [daviko](http://www.daviko.com) for sponsoring!  PlaceCam is available for Linux, Windows, MacOS, iOS and Android.
 
 ## Join the call
 * Before the meeting starts, we will send a URL via the corresponding mailing list. Open this URL in your web browser.
