@@ -30,13 +30,13 @@
    - Martine will prepare also prepare project for that on GitHub after the release
  * Martine needs `gnrc_sock` for the [Hackathon on Oct 29][Ladies that FOSS], so early review of [#5772][5772] (incl. dependencies) would be appreciated
 
-## Road-map after the release
+# Road-map after the release
  * Emmanuel, Kaspar and Oleg collected data for a road-map for after 2016.10 for better overview over priorities
  * Will share draft with maintainers for review and editing [[in the wiki]]
  * Divided by areas with assigned contacts/steering persons
  * Current assignments are tentative
 
-## BLE
+# BLE
  * Last week: OpenIoT summit (Oleg attended, see [mail][OpenIoT summary] [note: sadly only posted to internal steering mailing list :(])
  * Open Source Implementations for BLE out there (e.g [MyNewt][MyNewt BLE] sadly of incompatible license, APL)
  * Maybe someone wants to provide a pkg?
