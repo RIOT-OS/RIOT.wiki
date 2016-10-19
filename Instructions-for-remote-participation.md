@@ -4,8 +4,12 @@
 For remote discussions we use [Mumble](http://wiki.mumble.info/wiki/Main_Page). Mumble is available for Linux, OS X, Windows, Android etc.
 
 ## Join the call
-* At the time of the meeting just connect to Server: riot-labs.de, Port: 64738
-* The password for the meeting will be sent just before the meeting on the mailing list
+* At the time of the meeting just connect to
+   - **Server:** riot-labs.de
+   - **Port:** 64738*
+   - if this is your first time you might need to create a server entry for that:
+      + click "Add New..." in the "Connect" menu entry and enter the parameters above
+* The **password** for the meeting will be sent just before the meeting on the mailing list
 
 ## During the call
 * Use push-to-talk mode of operation as much as possible.
