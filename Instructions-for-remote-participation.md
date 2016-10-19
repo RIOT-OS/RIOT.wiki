@@ -16,6 +16,7 @@ For remote discussions we use [Mumble](http://wiki.mumble.info/wiki/Main_Page). 
 * Avoid noisy places.
 * Please use a headset.
 * If you cannot use a headset, try to avoid acoustic echo (and/or enable echo cancellation).
+* Deactivate Text-to-speech under "Configure -> Text-To-Speech"
 
 
 # Videoconferencing
