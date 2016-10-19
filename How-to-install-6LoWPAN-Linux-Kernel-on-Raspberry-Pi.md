@@ -41,6 +41,8 @@ This how-to will guide you to:
 * use the new built Kernel on your Raspberry Pi
 * and build WPAN tools to configure our 802.15.4 devices
 
+_Note_: Further information and help to enable LoWPAN on a Raspberry Pi can be found in these [guides](https://github.com/RIOT-Makers/wpan-raspbian/wiki) and the associated [repo](https://github.com/RIOT-Makers/wpan-raspbian).
+
 ## Preparing the Raspberry Pi
 
 ### For debugging, connect a UART adapter to the Pi, see for pinout:
