@@ -54,7 +54,7 @@ Please refer to [this tracker](https://github.com/RIOT-OS/RIOT/issues/1646) to s
 |		| SPI		| yes		| Supported pins hardcoded in `spi.c`: only SERCOM0 (extension header 1) |
 |		| USB		| no		||
 |		| RTT		| yes		||
-|		| RTC		| no		|  |
+|		| RTC		| yes		|  |
 |		| RNG		| no		|  |
 | 		| Timer		| yes	        ||
 
