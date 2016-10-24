@@ -36,8 +36,8 @@ The saml21-xpro is available from various hardware vendors for ~50USD (as of oct
 
 | Device | PIN |
 |:------ |:--- |
-| LED0   | PA19 |
-| SW0 (button) | PA28 | 
+| LED0   | PB10 |
+| SW0 (button) | PA02 | 
 
 
 ## Implementation Status
