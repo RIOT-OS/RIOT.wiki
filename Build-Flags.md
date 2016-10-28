@@ -10,7 +10,7 @@ QUIET=1 CFLAGS="-DSCHEDSTATISTICS -DDEVELHELP" make clean all
 * `CFLAGS=-DDEVELHELP` - enable certain code sections useful for development
 * `CFLAGS=-DSCHED_TEST_STACK` - enable (simple) testing for stack overflows
 * `RIOT_VERSION=foo` - build a tagged version of RIOT
-* `RIOT_VERSION_OVERRIDE` - override the version string - useful for comparing build sizes (available once https://github.com/RIOT-OS/RIOT/pull/3035 is merged)
+* `RIOT_VERSION_OVERRIDE` - override the version string - useful for comparing build sizes
 
 # Make Specific
 * `QUIET=1` / `QUIET=0` - enable/disable hiding of compiler invocations
@@ -21,7 +21,7 @@ QUIET=1 CFLAGS="-DSCHEDSTATISTICS -DDEVELHELP" make clean all
 * `CFLAGS=-DNATIVE_AUTO_EXIT` - terminate the native process after the last RIOT thread has exited.
 
 ## Cortex-M based
-(available once https://github.com/RIOT-OS/RIOT/pull/3119 is merged)
+
 * `TOOLCHAIN=gnu` - build with GNU toolchain (GCC, binutils etc), this is the default
 * `TOOLCHAIN=llvm` - build with LLVM/Clang (some binutils tools are still required)
 
