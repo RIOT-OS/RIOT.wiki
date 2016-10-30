@@ -10,7 +10,7 @@ We use the following tools to organize ourselves:
 - Reviewing and integrating code: GitHub's pull request system
 - Live chat: IRC channel #RIOT-OS on freenode.net
 - Virtual meetings: We do biweekly virtual [meetings](https://github.com/RIOT-OS/RIOT/wiki/Meetings) with remote participation to coordinate development efforts and discuss. **Newcomers are always very welcome to participate.**
-- Hack'n'ACK parties: parts of the RIOT community meet every last Tuesday of a month to review, fix, and merge open Pull Requests. The Hamburg crew meets at [HAW](http://www.openstreetmap.org/way/23391525) and Berlin people meet at [C-Base](http://www.openstreetmap.org/node/260050809). People who are not located in Berlin or in Hamburg can also join remotely/virtually.
+- Hack'n'ACK parties: parts of the RIOT community meet every last Tuesday of a month to review, fix, and merge open Pull Requests. The Hamburg crew meets at [HAW](http://www.openstreetmap.org/way/23391525) and Berlin people meet at the computer science institute of [FU Berlin](http://www.mi.fu-berlin.de/fb/contact/location.html). People who are not located in Berlin or in Hamburg can also join remotely/virtually.
 
 ## Getting started
 The RIOT wiki provides you with a few documents to help you understand how RIOT works.  
