@@ -5,6 +5,12 @@ a new platform. You will get an overview on the controller and board specific
 interfaces that need to be implemented and also some of the common pitfalls and 
 misconceptions will be pointed out.
 
+## General requirements
+Though RIOT supports C++ it needs to be guaranteed for portability that RIOT
+also builds with just a C compiler. Because of that it is required, that your
+port also fulfills this guarantee. This is why your port has to be provided
+in C (and if need be Assembly language) only.
+
 ## Assumptions
 This guide assumes that the port is done in a 'gcc' environment making use of 
 the 'newlib'. In case some other (or none at all) C standard library is used, 
