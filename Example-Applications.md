@@ -8,6 +8,9 @@ This application shows how you can run Arduino sketches on top or RIOT.
 #### [default](https://github.com/RIOT-OS/RIOT/tree/master/examples/default)
 Demonstrates some basic features like the shell, reading sensors, or sending packets directly over the link layer. The scope of this application varies between different boards.
 
+#### [gcoap](https://github.com/RIOT-OS/RIOT/tree/master/examples/gcoap)
+A CoAP client and server implementation for RIOT's GNRC networking stack that provides a single access point for CoAP messaging. It uses [nanocoap](https://github.com/kaspar030/sock/tree/master/nanocoap) for base CoAP structs and functionality. Also see the microcoap_server example below.
+
 #### [gnrc_border_router](https://github.com/RIOT-OS/RIOT/tree/master/examples/gnrc_border_router)
 This example provides 6LoWPAN border router on any node that is equipped with an additional IPv6 capable network interface or a second serial port.
 
