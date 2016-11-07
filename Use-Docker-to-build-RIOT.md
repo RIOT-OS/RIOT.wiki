@@ -23,9 +23,9 @@ If you want to build the default example for the chronos board, try something li
 
 For Windows users the following lines shows the commands to get it work:
 
-```# docker run -i -t -v /c\RIOT\dist:/data/riotbuild riotbuild ./tools/compile_test/compile_test.py
+```# docker run -i -t -v /c\RIOT\dist:/data/riotbuild riotbuild ./tools/compile_test/compile_test.py ```
 
-```# docker run -i -t -v /c\RIOT:/data/riotbuild --env BOARD=native riotbuild make -C examples/hello-world clean all
+```# docker run -i -t -v /c\RIOT:/data/riotbuild --env BOARD=native riotbuild make -C examples/hello-world clean all```
 
 The compile_test.py did not run properly but showed the working docker functionality. The native build run out of the box.
 
