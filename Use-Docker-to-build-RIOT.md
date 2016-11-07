@@ -12,7 +12,7 @@ Then, enter the ```dist```-directory and build the RIOT Docker container:
 ``` dist/ # docker build -t riotbuild .```
 
 This will take a while. If it finishes correctly, you can then use the toolchains contained in the Docker container:
-(from the riot root):
+(**from the riot root**):
 
 ``` # docker run -i -t -u $UID -v $(pwd):/data/riotbuild riotbuild ./dist/tools/compile_test/compile_test.py```
 
@@ -23,9 +23,9 @@ If you want to build the default example for the chronos board, try something li
 
 For Windows users the following lines shows the commands to get it work:
 
-```# docker run -i -t -v /c\RIOT\dist:/data/riotbuild riotbuild ./tools/compile_test/compile_test.py ```
+```# docker run -i -t -v /c\RIOT_ROOT:/data/riotbuild riotbuild ./dist/tools/compile_test/compile_test.py ```
 
-```# docker run -i -t -v /c\RIOT:/data/riotbuild --env BOARD=native riotbuild make -C examples/hello-world clean all```
+```# docker run -i -t -v /c\RIOT_ROOT:/data/riotbuild --env BOARD=native riotbuild make -C examples/hello-world clean all```
 
-The compile_test.py did not run properly but showed the working docker functionality. The native build run out of the box.
+The compile_test.py will take some time and shows the working docker functionality and setup. 
 
