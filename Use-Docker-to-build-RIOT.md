@@ -22,6 +22,7 @@ If you want to build the default example for the chronos board, try something li
 ```# docker run -i -t -u $UID -v /path/to/your/riot/rootdir:/data/riotbuild --env BOARD=chronos riotbuild make -C examples/default clean all```
 
 For Windows users the following lines shows the commands to get it work:
+
 ```# docker run -i -t -v /c\RIOT\dist:/data/riotbuild riotbuild ./tools/compile_test/compile_test.py
 ```# docker run -i -t -v /c\RIOT:/data/riotbuild --env BOARD=native riotbuild make -C examples/hello-world clean all
 
