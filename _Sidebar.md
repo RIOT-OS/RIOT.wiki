@@ -19,7 +19,6 @@
  * [[Board: Nucleo-F334]]
  * [[Board: Nucleo-F303]]
  * [[Board: Nucleo-F091]]
- * [[Board: NZ32-SC151]]
  * [[Board: Mulle]]
  * [[Board: OpenMote]]
  * [[Board: PCA1000x (nRF51822 Development Kit)]]
