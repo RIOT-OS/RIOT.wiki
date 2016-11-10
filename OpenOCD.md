@@ -59,6 +59,15 @@ for FTDI vendor driver use:
   sudo kextunload FTDIUSBSerialDriver.kext
 ```
 
+### OpenOCD always return error even if flashing succeeded
+
+The introduction of [#2897](https://github.com/RIOT-OS/RIOT/pull/2897) 
+always return a failed flashing even if it actually succeeds.
+
+We recommend to install an OpenOCD version higher than `Open On-Chip 
+Debugger 0.9.0-dev-gbdd8312 (2016-01-12-18:06)`, if possible version 0.10
+or higher. A reference to this issue can be found at [#6043](https://github.com/RIOT-OS/RIOT/issues/6043).
+
 ## Transports and board support
 
 To figure out if a board is supported by OpenOCD it's best to a look on the scripts that come with OpenOCD. On Ubuntu/Mint these are put into `/usr/local/share/openocd/scripts/`. 
