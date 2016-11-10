@@ -103,7 +103,7 @@
         <td>
    335	Hauke Petersen<br />
    165	Joakim Nohlgård<br />
-   123	Kaspar Schleiser<START=$(git log --pretty="format:%at %d" | grep 'tag: A' | awk '{print $1}'); END=$(git log --pretty="format:%at %d" | grep 'tag: B' | awk '{print $1}'); echo $(( (END - START) /(60*60*24) ))br />
+   123	Kaspar Schleiser<br />
    118	Oleg Hahm<br />
    112	Martine Lenders<br />
 </td>
@@ -121,6 +121,21 @@
     28	Cenk Gündoğan<br />
     26	Martine Lenders<br />
     23	Oleg Hahm<br />
+</td>
+    </tr>
+<tr>
+        <td>2016.10</td>
+        <td>3548</td>
+        <td>748188 (687453)</td>
+        <td>100 days</td>
+        <td>398</td>
+        <td>1006 files changed, 166500 insertions(+), 26926 deletions(-)</td>
+        <td>
+   103	Martine Lenders<br />
+    24	Matthias Kolja Miehl<br />
+    21	Cenk Gündoğan<br />
+    21	Kaspar Schleiser<br />
+    21	Kees Bakker<br />
 </td>
     </tr>
 </table>
