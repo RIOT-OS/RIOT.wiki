@@ -12,6 +12,7 @@
  * [[Board: IoT LAB M3]]
  * [[Board: LimiFrog-v1]]
  * [[Board: mbed_lpc1768]]
+ * [[Board: micro:bit]]
  * [[Board: MSB-IoT]]
  * [[Board: MSBA2]]
  * [[Board: Nucleo-L1]]
