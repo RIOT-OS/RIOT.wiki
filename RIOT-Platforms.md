@@ -36,6 +36,7 @@ The following table lists the platforms currently supported by RIOT:
 | [mbed_lpc1768](https://github.com/RIOT-OS/RIOT/wiki/Board:-mbed_lpc1768) | embed | LPC1768 | ethernet (on die) | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | partly supported ||
 | [SODAQ-autonomo](https://github.com/RIOT-OS/RIOT/wiki/Board:-sodaq-autonomo) | SODAQ | ATSAMD21J18A | n/a | [ARM-Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Atmel | basic support |[keestux](https://github.com/keestux) |
 | [Arduino Zero](https://github.com/RIOT-OS/RIOT/wiki/Board:-arduino-zero) | Arduino/Genuino | ATSAMD21G18A | n/a | [ARM-Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Atmel | basic support | |
+| [micro:bit](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-micro%3Abit) | BBC | nRF51822 | BLE | [ARM Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Nordic | good support |[Hauke Petersen](https://github.com/haukepetersen)|
 
 Additionally there are a number of platforms for which support is planned or currently in progress:
 
