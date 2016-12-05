@@ -1,4 +1,4 @@
-The `RE-Mote` has two versions, a first prototype A only distributed to beta testers, and its following revision A, commercially available.  The following section focuses on the revision A.
+The `RE-Mote` has three versions, a first prototype A (`remote-pa`) only distributed to beta testers, its following revision A (`remote-reva`), and the latest revision B (`remote-revb`) which are commercially available. The following section focuses on the revision A.
 
 The official RE-Mote wiki page is maintained by Zolertia at:
 
