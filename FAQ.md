@@ -29,7 +29,7 @@ Also, do check out the open [community processes](https://github.com/RIOT-OS/RIO
 #### What should be my first steps to get started?
 
 So we attracted your attention? That's great!  
-The [Quick Start Guide](https://github.com/RIOT-OS/RIOT/wiki/Quick-Start-Guide) might be just what you are looking for.
+The [Starter Guide](https://github.com/RIOT-OS/RIOT/wiki/Creating-your-first-RIOT-project) might be just what you are looking for.
 
 #### I want to contribute. How should I proceed?
 
