@@ -73,3 +73,60 @@ binary that gets flashed on a device, but the intermediate *.a files are not
 deleted. Those can be made available publicly. As they are compiled code,
 releasing them is equivalent (in terms of source code disclosure) to releasing
 a firmware binary. Your code stays private.
+
+## Example
+
+For your application, create a folder containing these files:
+
+./Makefile:
+```
+APPLICATION = my_app
+
+# If no BOARD is found in the environment, use this default:
+BOARD ?= native
+
+# This has to be the absolute path to the RIOT base directory:
+RIOTBASE ?= /path/to/riot
+
+DIRS += src
+USEMODULE += my_proprietary_app
+
+include $(RIOTBASE)/Makefile.include
+```
+
+src/Makefile:
+
+```
+MODULE = my_proprietary_app
+include $(RIOTBASE)/Makefile.base
+```
+
+src/main.c:
+
+```
+#include "stdio.h"
+int main(void) {
+    printf("hello proprietary\n");
+    return 0;
+}
+```
+
+Check out your desired RIOT version to /path/to/riot.
+
+This should build fine as is. Develop your application as usual. Create any proprietary modules in subfolders in src/, adding them to "DIRS" in src/Makefile.
+
+Now, if you comment "DIRS += src", a clean build (make clean all) fails at the linking stage, missing "my_proprietary_app.a".
+Uncomment "DIRS += src", save bin/<board>/my_proprietary_app.a, run "make clean", copy the saved my_proprietary_app.a to "bin/<board>", comment "DIRS += src", compile again ("make all" without clean).
+Now the build should succeed, but now using the precompiled my_proprietary_app.a.
+
+If you have added more modules to src/, those archives would also need to be saved.
+
+If you now publish the Makefile together with my_proprietary_app.a (and probably other archives), everyone can re-compile RIOT, re-link to your compiled proprietary code and generate a new binary.
+
+This way, you're complying to LGPLv2.1, but don't have to provide the source code to your modules.
+
+If you have to make changes to the RIOT tree (specified in RIOTBASE), those changes probably have to be released under LGPLv2.1.
+
+Obviously you cannot copy files from $RIOTBASE into src/, modify them and use your copies.
+Also, if anything from $RIOTBASE includes files from src/, those include files also need to be published under LGPLv2.1.
+
