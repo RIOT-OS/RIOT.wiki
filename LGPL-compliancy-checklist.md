@@ -20,4 +20,6 @@ As above, changes to existing RIOT source code must be released under LGPLv2.1.
 
 Everything else you link must be released either as compiled objects or as source code, allowing users to (re-compile and) re-link your code with a changed version of RIOT.
 
+If RIOT code includes headers that are used when compiling, those need to be published.
+
 If you're using RIOT's build system, publishing the resulting .a files of your application/driver/module is sufficient.
