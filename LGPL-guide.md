@@ -116,12 +116,14 @@ Check out your desired RIOT version to /path/to/riot.
 This should build fine as is. Develop your application as usual. Create any proprietary modules in subfolders in src/, adding them to "DIRS" in src/Makefile.
 
 Now, if you comment "DIRS += src", a clean build (make clean all) fails at the linking stage, missing "my_proprietary_app.a".
-Uncomment "DIRS += src", save bin/<board>/my_proprietary_app.a, run "make clean", copy the saved my_proprietary_app.a to "bin/<board>", comment "DIRS += src", compile again ("make all" without clean).
+Uncomment "DIRS += src", compile ("make all"), save bin/<board>/my_proprietary_app.a somewhere, run "make clean", copy the saved my_proprietary_app.a to "bin/<board>", comment "DIRS += src", compile again ("make all" without clean).
 Now the build should succeed, but now using the precompiled my_proprietary_app.a.
+
+(This seems clumsy, but is also easily scriptable. We'll add more automation soon.)
 
 If you have added more modules to src/, those archives would also need to be saved.
 
-If you now publish the Makefile together with my_proprietary_app.a (and probably other archives), everyone can re-compile RIOT, re-link to your compiled proprietary code and generate a new binary.
+If you now publish the Makefile together with my_proprietary_app.a (and any other archives of your proprietary modules), everyone can compile RIOT, link to your compiled proprietary code and generate a new binary.
 
 This way, you're complying to LGPLv2.1, but don't have to provide the source code to your modules.
 
@@ -129,4 +131,3 @@ If you have to make changes to the RIOT tree (specified in RIOTBASE), those chan
 
 Obviously you cannot copy files from $RIOTBASE into src/, modify them and use your copies.
 Also, if anything from $RIOTBASE includes files from src/, those include files also need to be published under LGPLv2.1.
-
