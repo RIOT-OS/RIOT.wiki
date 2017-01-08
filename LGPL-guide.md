@@ -48,8 +48,10 @@ code is perfect, compiled object code is sufficient.
 
 #### Do I have to release my application code under LGPL?
 
-No, but if you don't, you'll have to publish the compiled object files. See
-"Creating compiled object files" on how to create them.
+No, but if you don't, you'll have to provide users of your
+application access to the compiled object files (see 6a) of LGPLv2.1 
+license).
+See "Creating compiled object files" on how to create them.
 
 #### I have a driver whose source code cannot be released.
 
@@ -62,6 +64,17 @@ without changing how RIOT's code get's compiled, unless you rewrite most of the
 support.  A lot of RIOT hardware abstraction code needs include files that are
 board specific.  If any RIOT file includes any header created by you, those
 headers need to be released under LGPLv2.1.
+
+#### Which applications are likely to require changes to the RIOT sources?
+
+Any application just using RIOT's APIs (like sock for networking, or accessing hardware using periph/*)
+usually doesn't need to change RIOT itself.
+
+It might be necessary, though, to change the peripheral configuration of the RIOT board you're using, which can be found in boards/<board>/include/periph_conf.h. That is necessary e.g., if you'd like to use an UART peripheral as SPI instead of serial. While those changes are only minimal, you'd still need to publish those changes to the users of your application.
+
+Adding a driver usually does not require changes to the RIOT core. Depending on the type of the driver, it might be convenient to re-use code from the core that initializes the driver, although doing that from within your proprietary code is fairly easy.
+
+As seen in the last answer, creating support for a new board almost certainly requires changes to the core RIOT sources.
 
 ## Creating compiled object files
 
