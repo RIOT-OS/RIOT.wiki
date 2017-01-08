@@ -15,6 +15,8 @@ The license requires you to release all changes made to RIOT's codebase to be
 released under the same license. It does not require you to release your
 application code under LGPL.
 
+Note that this guide assumes you want to *distribute* an application or device based on or using RIOT. If your usage of RIOT is purely in-house, you are free to keep all changes to yourself.
+
 ## Mixing licenses
 
 LGPLv2.1 makes it, contrary to the GPL, possible to create combined works
