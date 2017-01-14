@@ -29,7 +29,7 @@ If you are unsure what a label is about or which labels you should apply to a PR
 - `enhancement` this issue/PR is about the extension of existing functionality
 - `major` some "big" or "complicated" thing, possibly API changing
 - `minor` some little thing - does not change the API, should be easy to review/implement
-- `new feature` issue/PR is about a new feature, i.e. functionality that does not exist already
+- `feature request` issue/PR is about a new feature, i.e. functionality that does not exist already
 - `question` a question issue (this is a convenience feature for people who don't like IRC and mailing lists)
 - `duplicate` there exists another issue/PR on the same subject
 
