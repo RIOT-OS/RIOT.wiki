@@ -57,4 +57,4 @@ make BOARD=nucleo-f446 debug
 
 
 ## Supported Toolchains
-For using the ST Nucleo-F334R8 board we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain.
+For using the ST Nucleo-F446RE board we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain.
