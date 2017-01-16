@@ -36,8 +36,8 @@ The Nucleo-F446 is a board from ST's Nucleo family supporting a ARM Cortex-M4 ST
 |:------------- |:------------- |:------------- |:------------- |
 | MCU		| STM32F446RE	| partly	| Energy saving modes not fully utilized |
 | Low-level driver | GPIO	| yes		||
-|		| PWM		| yes (9 pins available)	||
-|		| UART		| 3 UARTs		||
+|		| PWM		| yes (9 pins available)	|  |
+|		| UART		| 3 UARTs		| USART2 via STLink/USB on D0(RX)/D1(TX), USART3 on PC11(RX)/PC10(TX) and USART1 on PA10(RX)/PA9(TX) |
 |		| I2C		| one I2C		||
 |		| SPI		| one SPI		||
 |		| USB		| no		||
