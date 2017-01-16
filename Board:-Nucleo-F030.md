@@ -42,7 +42,7 @@ The Nucleo-F030 is a board from ST's Nucleo family supporting a ARM Cortex-M4 ST
 |		| I2C		| no		||
 |		| SPI		| no		||
 |		| USB		| no		||
-| 		| Timer		| 2 32 bit timers		||
+| 		| Timer		| 3 16 bit timers		||
 
 
 ## Flashing the device
