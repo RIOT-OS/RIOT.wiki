@@ -1,6 +1,6 @@
 ## Overview
 
-The Nucleo-F446 is a board from ST's Nucleo family supporting a ARM Cortex-M4 STM32F446RE microcontroller with 128Kb of RAM and 512Kb or ROM Flash.
+The Nucleo-F446 is a board from ST's Nucleo family supporting a ARM Cortex-M4 STM32F446RE microcontroller with 128Kb of RAM and 512Kb of ROM Flash.
 
 ## Hardware
 
@@ -36,23 +36,23 @@ The Nucleo-F446 is a board from ST's Nucleo family supporting a ARM Cortex-M4 ST
 |:------------- |:------------- |:------------- |:------------- |
 | MCU		| STM32F446RE	| partly	| Energy saving modes not fully utilized |
 | Low-level driver | GPIO	| yes		||
-|		| PWM		| no		||
-|		| UART		| one UART		||
+|		| PWM		| yes (9 pins available)	||
+|		| UART		| 3 UARTs		||
 |		| I2C		| one I2C		||
 |		| SPI		| one SPI		||
 |		| USB		| no		||
-| 		| Timer		| two 32 timers		||
+| 		| Timer		| one 32 bit timer		||
 
 
 ## Flashing the device
 The ST Nucleo-F446RE board includes an on-board ST-LINK V2 programmer. The easiest way to program the board is to use OpenOCD. Once you have installed OpenOCD (look [here](https://github.com/RIOT-OS/RIOT/wiki/OpenOCD) for installation instructions), you can flash the board simply by typing
 
 ```
-make flash
+make BOARD=nucleo-f446 flash
 ```
 and debug via GDB by simply typing
 ```
-make debug
+make BOARD=nucleo-f446 debug
 ```
 
 
