@@ -5,11 +5,13 @@
 * Code shall be [C99](http://www.open-std.org/jtc1/sc22/WG14/www/docs/n1256.pdf) compliant.
 * Avoid dynamic memory allocation (malloc/free, new etc.)! It will break real-time guarantees, increase code complexity, and make it more likely to use more memory than available.
 * Please obey the Linux coding style as described in https://www.kernel.org/doc/Documentation/process/coding-style.rst with the following modifications and additions:
-* Line length: aim for no more than 80 characters per line, the absolute maximum should be 100 characters per line.
-* All line endings shall be set to LF (`\n`). (How to handle line endings in Git: https://help.github.com/articles/dealing-with-line-endings)
-* There must be no trailing whitespace in any line. 
-  * The script `/dist/tools/whitespacecheck/check.sh master || exit` can be used to detect whitespaces at the end of line(s) that would lead to Travis build error(s)
-* Use empty braces for empty while loops waiting for a hardware register instead of semicolon. `while (HW_STATUS != STATUS_OK) {}` is correct, `while (HW_STATUS != STATUS_OK);` is wrong.
+  * Line length: aim for no more than 80 characters per line, the absolute maximum should be 100 characters per line.
+  * All line endings shall be set to LF (`\n`). (How to handle line endings in Git: https://help.github.com/articles/dealing-with-line-endings)
+  * There must be no trailing whitespace in any line.  
+    The script `/dist/tools/whitespacecheck/check.sh master || exit` can be used to detect whitespaces at the end of line(s) that would lead to *Murdock* build error(s).
+  * Use empty braces for empty while loops waiting for a hardware register instead of semicolon.  
+    `while (HW_STATUS != STATUS_OK) {}` is correct,  
+    `while (HW_STATUS != STATUS_OK);` is wrong.
 * You can use [uncrustify](http://uncrustify.sourceforge.net/) with the provided option files: https://github.com/RIOT-OS/RIOT/blob/master/uncrustify-riot.cfg
 
 ## Types
