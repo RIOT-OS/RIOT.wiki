@@ -15,7 +15,7 @@ The Nucleo-F446 is a board from ST's Nucleo family supporting a ARM Cortex-M4 ST
 | Vendor	| ST Microelectronics	|
 | RAM		| 128Kb |
 | Flash		| 512Kb				|
-| Frequency	| up to 180MHz) |
+| Frequency	| up to 180MHz |
 | FPU		| yes				|
 | Timers	| 11 (2x watchdog, 1 SysTick, 12x 16-bit, 2x 32-bit [TIM2])	|
 | ADCs		| 3x 12-bit			|
