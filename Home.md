@@ -35,6 +35,7 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 * [[Coding Conventions]]
 * [[Guidelines for Creating a Good Pull Request]]
 * [[Task Forces]]
+* Here you can find an overview of [[Maintainers]] and their responsible RIOT modules
 
 ### General hints
 * [[Best Practice for RIOT Programming]]
@@ -67,7 +68,6 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 * [Make A Pull Request](https://help.github.com/articles/using-pull-requests)
 * [[Git cheatsheet]]
 * Learn about the [[Labels]] we use in the issue tracker
-* Here you can find an overview of [[Maintainers]] and their responsible RIOT modules
 
 ## Further information
 
