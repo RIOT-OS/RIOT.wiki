@@ -138,6 +138,20 @@
     21	Kees Bakker<br />
 </td>
     </tr>
+    <tr>
+        <td>2017.01</td>
+        <td>3827</td>
+        <td>804486 (762854)</td>
+        <td>92 days</td>
+        <td>607</td>
+        <td>2230 files changed, 220559 insertions(+), 159840 deletions(-)</td>
+        <td>190 Hauke Petersen<br />
+            86 Kaspar Schleiser<br />
+            43 Joakim Nohlgård<br />
+            40 Martine Lenders<br />
+            32 Alexandre Abadie<br />
+</td>
+    </tr>
 </table>
 
 1. `find . -type f -not -regex '\./\.git/.*' | wc -l`
