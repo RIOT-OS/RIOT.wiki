@@ -12,7 +12,7 @@ Each Task Force consists of a small number of RIOT developers and has its own Wi
 
 * [CI Task Force (CITF)](https://github.com/RIOT-OS/RIOT/wiki/CI-Task-Force-%28CITF%29)
 Shepherd(s): [Kaspar Schleiser](https://github.com/kaspar030)
-* [[Over-the-Air Updates (OTATF)]] Shepherd(s): [Ludwig Knüpfer](mailto:ludwig.knuepfer@fu-berlin.de)
+* [[Over-the-Air Updates (OTATF)]] Shepherd(s): [Francisco Acosta](mailto:francisco.acosta@inria.fr) [Ludwig Knüpfer](mailto:ludwig.knuepfer@fu-berlin.de)
 
 ## Dormant Task Forces
 
