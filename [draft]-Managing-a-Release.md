@@ -1,11 +1,11 @@
 This is a short guide that helps you to manage a release in RIOT. 
 
 # Preparation
-A good time to start preparing for the release is the beginning of that month where the release should take place. Keep track of open pull requests and issues, especially of those marked with the Milestone label for the imminent release. This is a good time to clean up the Github repository and get rid of outdated, redundant or already fixed pull requests and issues.
+A good time to start preparing for the release is the beginning of that month where the release should take place. Keep track of open pull requests and issues, especially of those marked with the Milestone label for the imminent release. This is a good time to clean up the GitHub repository and get rid of outdated, redundant or already fixed pull requests and issues.
 
 Get in contact with the maintainers, discuss ongoing development and generate a **short** and realistic list of wanted features which should be published to the maintainers mailing list, on agreement. It is worth it to ask around for planned holidays to estimate an appropriate timetable. You should announce a date for the feature freeze and the estimated release date on all mailing lists.
 
-During the month of release you should keep track of the developement progress, coordinate between pull requests and help to get candidates merged. Shortly before feature freeze you should postpone pull requests that will (obviously) not make it until feature freeze. This MUST NOT be commented. 
+During the month of release you should keep track of the development progress, coordinate between pull requests and help to get candidates merged. Shortly before feature freeze you should postpone pull requests that will (obviously) not make it until feature freeze. This SHOULD NOT be commented. 
 
 # Feature Freeze and Testing
 When feature freeze emerges there should be at most bugfix pull requests open with a label for this release. Ideally but not mandatorily, these were merged before the first release candidate goes out. 
@@ -30,7 +30,7 @@ As there are "always" known issues, and deadlines need to be satisfied, it is po
 # Actual Release
 Once a release candidate passed all tests you are ready to create the release notes. Open an etherpad and list new features, major improvements and features as well as known issues as done in [previous releases](https://github.com/RIOT-OS/RIOT/blob/master/release-notes.txt). Make sure the line length is about 90 characters. You should share this pad with other maintainers and give them some time for review. Alternatively you can open a pull request with your notes and discuss there. But the former has proven well so far.
 
-Now that everything is ready, create the release. This can easily be done via Githubs web interface. In the [RIOT](https://github.com/RIOT-OS/RIOT) repository click on *Releases->Draft a new release*. Assign a tag name of the format `<yyyy.mm>` and select the current release branch. Set title `RIOT-<yyyy-mm> and paste the release notes below. Et voilà, that's the release.
+Now that everything is ready, create the release. This can easily be done via GitHubs web interface. In the [RIOT](https://github.com/RIOT-OS/RIOT) repository click on *Releases->Draft a new release*. Assign a tag name of the format `<yyyy.mm>` and select the current release branch. Set title `RIOT-<yyyy-mm> and paste the release notes below. Et voilà, that's the release.
 
 Now the notes need to go into the [release-notes](https://github.com/RIOT-OS/RIOT/blob/master/release-notes.txt) archive and must be appended on RIOT master as well as on the release branch. Both can be done via pull requests. 
 
