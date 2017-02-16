@@ -36,7 +36,7 @@ The Nucleo-F070 is a board from ST's Nucleo family supporting a ARM Cortex-M4 ST
 |:------------- |:------------- |:------------- |:------------- |
 | MCU		| STM32F070RB	| partly	| Energy saving modes not fully utilized |
 | Low-level driver | GPIO	| yes		||
-|		| PWM		| yes (4 pins available in see [PR #6376](https://github.com/RIOT-OS/RIOT/pull/6376))	|  |
+|		| PWM		| yes (4 pins available)	|  |
 |		| UART		| 3 UARTs		| USART2 via STLink/USB or D0(RX)/D1(TX), USART1 on PA10(RX)/PA09(TX) and USART3 on PC11(RX)/PC10(TX) |
 |		| ADC		| 6 pins		||
 |		| I2C		| no		||

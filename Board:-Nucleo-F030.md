@@ -36,7 +36,7 @@ The Nucleo-F030 is a board from ST's Nucleo family supporting a ARM Cortex-M4 ST
 |:------------- |:------------- |:------------- |:------------- |
 | MCU		| STM32F030R8	| partly	| Energy saving modes not fully utilized |
 | Low-level driver | GPIO	| yes		||
-|		| PWM		| yes (4 pins available in see [PR #6375](https://github.com/RIOT-OS/RIOT/pull/6375))	|  |
+|		| PWM		| yes (4 pins available)  |  |
 |		| UART		| 2 UARTs		| USART2 via STLink/USB or D0(RX)/D1(TX) and USART1 on PA10(RX)/PA09(TX) |
 |		| ADC		| 6 pins		||
 |		| I2C		| no		||
