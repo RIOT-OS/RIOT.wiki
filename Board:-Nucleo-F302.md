@@ -64,8 +64,8 @@ make BOARD=nucleo-f302 debug
 ### Troubleshooting
 
 For some reason the ST Link programmer can be outdated, making it impossible to
-flash or to access the debug UART via UAB. To fix this, please update it
-with ST ST Link firmware update tool following
+flash or to access the debug UART via USB. To fix this, please use
+the ST Link firmware update tool following
 [this documentation](http://www.st.com/en/embedded-software/stsw-link007.html).
 
 ## Supported Toolchains
