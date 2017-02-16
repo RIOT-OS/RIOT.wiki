@@ -22,6 +22,7 @@ The following table lists the platforms currently supported by RIOT:
 | [STM32 Nucleo-F030](https://github.com/RIOT-OS/RIOT/wiki/Board:-Nucleo-F030) |STM | STM32F030R8 | n/a | [ARM Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | LPM missing |[Alexandre Abadie](https://github.com/abadie)|
 | [STM32 Nucleo-F070](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-Nucleo-F070) |STM | STM32F070RB | n/a | [ARM Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | LPM missing |[Alexandre Abadie](https://github.com/aabadie)|
 | [STM32 Nucleo-F091](https://github.com/RIOT-OS/RIOT/wiki/Board:-Nucleo-F091) |STM | STM32F091RC | n/a | [ARM Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | LPM missing |[Hauke Petersen](https://github.com/haukepetersen)|
+| [STM32 Nucleo-F302](https://github.com/RIOT-OS/RIOT/wiki/Board:-nucleo-f302) |STM | STM32F302R8 | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | LPM missing |[Alexandre Abadie](https://github.com/aabadie)|
 | [STM32 Nucleo-F334](https://github.com/RIOT-OS/RIOT/wiki/Board:-nucleo-f334) |STM | STM32F334R8 | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | LPM missing |[Kaspar Schleiser](https://github.com/kaspar030)|
 | [STM32 Nucleo-F401](https://github.com/RIOT-OS/RIOT/wiki/Board:-nucleo-f401) |STM | STM32F401RE | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | LPM missing ||
 | [STM32 Nucleo-F446](https://github.com/RIOT-OS/RIOT/wiki/Board:-nucleo-f446) |STM | STM32F446RE | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | LPM missing ||
@@ -52,6 +53,6 @@ Additionally there are a number of platforms for which support is planned or cur
 ||
 | [XMC2Go](https://github.com/RIOT-OS/RIOT/wiki/Board:-XMC2Go) | Infineon | xmc1100-64 | n/a | [ARM Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Infineon | progress stalled |
 | [Teensy 3.1](http://www.pjrc.com/teensy/teensy31.html) | PJRC | MK20DX256VLH7 | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Freescale | in progress |
-| [mchck](https://github.com/RIOT-OS/RIOT/wiki/Board:-mchck) | mchck | MK20DX32VLF5 | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Freescale | in progress | 
+| [mchck](https://github.com/RIOT-OS/RIOT/wiki/Board:-mchck) | mchck | MK20DX32VLF5 | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Freescale | in progress |
 
 "Supplier" denotes a source for purchasing, "Vendor" is the MCU manufacturer (i.e. the source for data sheets).

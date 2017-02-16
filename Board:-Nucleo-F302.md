@@ -1,6 +1,6 @@
 ## Overview
 
-The [Nucleo-F303](http://www.st.com/en/evaluation-tools/nucleo-f302r8.html) is
+The [Nucleo-F302](http://www.st.com/en/evaluation-tools/nucleo-f302r8.html) is
 a board from ST's Nucleo family supporting a ARM Cortex-M4
 [STM32F302R8](http://www.st.com/en/microcontrollers/stm32f302r8.html)
 microcontroller with 16KB of RAM and 64KB of ROM.
