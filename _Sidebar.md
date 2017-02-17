@@ -22,6 +22,7 @@
  * [[Board: Nucleo-F302]]
  * [[Board: Nucleo-F303]]
  * [[Board: Nucleo-F091]]
+ * [[Board: Nucleo-F072]]
  * [[Board: Nucleo-F070]]
  * [[Board: Nucleo-F030]]
  * [[Board: Mulle]]

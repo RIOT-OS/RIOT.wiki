@@ -1,6 +1,7 @@
 ## Overview
 
-The Nucleo-F091 is a board from ST's Nucleo family supporting a ARM Cortex-M0 STM32F091 microcontroller with 32Kb of RAM and 256Kb of ROM.
+The Nucleo-F091 is a board from ST's Nucleo family supporting a ARM Cortex-M0
+STM32F091 microcontroller with 32Kb of RAM and 256Kb of ROM.
 
 ## Hardware
 

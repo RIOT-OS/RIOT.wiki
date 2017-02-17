@@ -1,6 +1,7 @@
 ## Overview
 
-The Nucleo-F070 is a board from ST's Nucleo family supporting a ARM Cortex-M4 STM32F070RB microcontroller with 16Kb of SRAM and 128Kb of ROM Flash.
+The Nucleo-F070 is a board from ST's Nucleo family supporting a ARM Cortex-M0
+STM32F070RB microcontroller with 16Kb of SRAM and 128Kb of ROM Flash.
 
 ## Hardware
 

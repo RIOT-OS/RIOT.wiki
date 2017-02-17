@@ -1,6 +1,7 @@
 ## Overview
 
-The Nucleo-F030 is a board from ST's Nucleo family supporting a ARM Cortex-M4 STM32F030R8 microcontroller with 8Kb of SRAM and 64Kb of ROM Flash.
+The Nucleo-F030 is a board from ST's Nucleo family supporting a ARM Cortex-M0
+STM32F030R8 microcontroller with 8Kb of SRAM and 64Kb of ROM Flash.
 
 ## Hardware
 
