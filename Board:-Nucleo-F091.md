@@ -61,14 +61,17 @@ please refer to [this](https://docs.google.com/spreadsheets/d/1gnxsux5WpFrn-33Iv
 
 
 ## Flashing the device
-The ST Nucleo-F091 board includes an on-board ST-LINK V2 programmer. The easiest way to program the board is to use OpenOCD. Once you have installed OpenOCD (look [here](https://github.com/RIOT-OS/RIOT/wiki/OpenOCD) for installation instructions), you can flash the board simply by typing
+The ST Nucleo-F091 board includes an on-board ST-LINK V2 programmer. The
+easiest way to program the board is to use OpenOCD. Once you have installed
+OpenOCD (look [here](https://github.com/RIOT-OS/RIOT/wiki/OpenOCD) for
+installation instructions), you can flash the board simply by typing
 
 ```
-make flash
+make BOARD=nucleo-f091 flash
 ```
 and debug via GDB by simply typing
 ```
-make debug
+make BOARD=nucleo-f091 debug
 ```
 
 

@@ -1,5 +1,7 @@
 ## Overview
 
+Not yet available upstream, see [PR 6615](https://github.com/RIOT-OS/RIOT/pull/6615)
+
 The [Nucleo-F302](http://www.st.com/en/evaluation-tools/nucleo-f302r8.html) is
 a board from ST's Nucleo family supporting a ARM Cortex-M4
 [STM32F302R8](http://www.st.com/en/microcontrollers/stm32f302r8.html)
@@ -48,7 +50,7 @@ microcontroller with 16KB of RAM and 64KB of ROM.
 
 ## Flashing the device
 
-The ST Nucleo-F302R8 board includes an on-board ST-LINK V2-1 programmer.
+The ST Nucleo-F302 board includes an on-board ST-LINK V2-1 programmer.
 The easiest way to program the board is to use OpenOCD. Once you have
 installed OpenOCD (look [here](https://github.com/RIOT-OS/RIOT/wiki/OpenOCD)
 for installation instructions), you can flash the board simply by typing

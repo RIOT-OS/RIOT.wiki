@@ -1,14 +1,14 @@
 ## Overview
 
-The Nucleo-F446 is a board from ST's Nucleo family supporting a ARM Cortex-M4 STM32F446RE microcontroller with 128Kb of RAM and 512Kb of ROM Flash.
+The Nucleo-F446 is a board from ST's Nucleo family supporting a ARM Cortex-M4
+STM32F446RE microcontroller with 128Kb of RAM and 512Kb of ROM Flash.
 
 ## Hardware
 
 ![Nucleo64 F446](http://www.open-electronics.org/wp-content/uploads/2015/08/Figura2-500x467.png)
 
-
-
 ### MCU
+
 | MCU 		| STM32F446RE 		|
 |:------------- |:--------------------- |
 | Family	| ARM Cortex-M4 	|
@@ -29,9 +29,8 @@ The Nucleo-F446 is a board from ST's Nucleo family supporting a ARM Cortex-M4 ST
 | Programming Manual | [Programming Manual](http://www.st.com/web/en/resource/technical/document/programming_manual/DM00051352.pdf) |
 | Board Manual	| [Board Manual](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/DM00105823.pdf)|
 
-
-
 ## Implementation Status
+
 | Device	| ID		| Supported	| Comments	|
 |:------------- |:------------- |:------------- |:------------- |
 | MCU		| STM32F446RE	| partly	| Energy saving modes not fully utilized |
@@ -43,9 +42,12 @@ The Nucleo-F446 is a board from ST's Nucleo family supporting a ARM Cortex-M4 ST
 |		| USB		| no		||
 | 		| Timer		| one 32 bit timer		||
 
-
 ## Flashing the device
-The ST Nucleo-F446RE board includes an on-board ST-LINK V2 programmer. The easiest way to program the board is to use OpenOCD. Once you have installed OpenOCD (look [here](https://github.com/RIOT-OS/RIOT/wiki/OpenOCD) for installation instructions), you can flash the board simply by typing
+
+The ST Nucleo-F446RE board includes an on-board ST-LINK V2 programmer. The
+easiest way to program the board is to use OpenOCD. Once you have installed
+OpenOCD (look [here](https://github.com/RIOT-OS/RIOT/wiki/OpenOCD) for
+installation instructions), you can flash the board simply by typing
 
 ```
 make BOARD=nucleo-f446 flash
@@ -55,6 +57,8 @@ and debug via GDB by simply typing
 make BOARD=nucleo-f446 debug
 ```
 
-
 ## Supported Toolchains
-For using the ST Nucleo-F446RE board we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain.
+
+For using the ST Nucleo-F446RE board we strongly recommend the usage of the
+[GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded)
+toolchain.

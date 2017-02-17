@@ -46,7 +46,10 @@ microcontroller with 64Kb of RAM and 512Kb of ROM.
 
 
 ## Flashing the device
-The ST Nucleo-F303RE board includes an on-board ST-LINK V2 programmer. The easiest way to program the board is to use OpenOCD. Once you have installed OpenOCD (look [here](https://github.com/RIOT-OS/RIOT/wiki/OpenOCD) for installation instructions), you can flash the board simply by typing
+The ST Nucleo-F303RE board includes an on-board ST-LINK V2 programmer.
+The easiest way to program the board is to use OpenOCD. Once you have
+installed OpenOCD (look [here](https://github.com/RIOT-OS/RIOT/wiki/OpenOCD)
+for installation instructions), you can flash the board simply by typing.
 
 ```
 make flash
