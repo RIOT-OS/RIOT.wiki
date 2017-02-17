@@ -5,9 +5,7 @@ STM32F303K8 microcontroller with 8Kb of SRAM and 64Kb of ROM Flash.
 
 ## Hardware
 
-[![Nucleo32-F042](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/nucleo32-board.png)](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/nucleo32-board.png)
-
-
+![Nucleo32-F303](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/nucleo32-board.png)
 
 ### MCU
 | MCU 		| STM32F030R8 		|

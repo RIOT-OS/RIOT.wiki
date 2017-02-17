@@ -5,7 +5,7 @@ STM32F042K6 microcontroller with 6Kb of SRAM and 32Kb of ROM Flash.
 
 ## Hardware
 
-[![Nucleo32-F042](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/nucleo32-board.png)](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/nucleo32-board.png)
+![Nucleo32-F042](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/nucleo32-board.png)
 
 ### MCU
 

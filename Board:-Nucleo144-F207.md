@@ -5,7 +5,7 @@ STM32F207ZG microcontroller with 128Kb of SRAM and 1Mb of ROM Flash.
 
 ## Hardware
 
-![Nucleo144 F207](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/nucleo144-board.png)](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/nucleo144-board.png))
+![Nucleo144 F207](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/nucleo144-board.png)
 
 ### MCU
 

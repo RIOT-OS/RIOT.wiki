@@ -7,7 +7,7 @@ STM32F429ZI microcontroller with 128Kb of SRAM and 1Mb of ROM Flash.
 
 ## Hardware
 
-![Nucleo144 F429](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/nucleo144-board.png)](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/nucleo144-board.png))
+![Nucleo144 F429](https://raw.githubusercontent.com/wiki/RIOT-OS/RIOT/images/nucleo144-board.png)
 
 ### MCU
 
