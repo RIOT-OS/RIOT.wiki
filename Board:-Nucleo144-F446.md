@@ -1,5 +1,7 @@
 ## Overview
 
+Not yet available upstream, see [PR 6553](https://github.com/RIOT-OS/RIOT/pull/6553)
+
 The Nucleo144-F446 is a board from ST's Nucleo family supporting a ARM Cortex-M4
 STM32F446ZE microcontroller with 128Kb of SRAM and 512Kb of ROM Flash.
 

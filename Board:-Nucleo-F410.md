@@ -1,6 +1,6 @@
 ## Overview
 
-Not yet available upstream, see [PR 6615](https://github.com/RIOT-OS/RIOT/pull/6615)
+Not yet available upstream, see [PR 6025](https://github.com/RIOT-OS/RIOT/pull/6025)
 
 The Nucleo-F410 is a board from ST's Nucleo family supporting a ARM Cortex-M4
 STM32F410RB microcontroller with 32Kb of SRAM and 128Kb of ROM Flash.
