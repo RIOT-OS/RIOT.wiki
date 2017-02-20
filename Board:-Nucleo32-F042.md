@@ -51,14 +51,14 @@ OpenOCD (look [here](https://github.com/RIOT-OS/RIOT/wiki/OpenOCD) for
 installation instructions), you can flash the board simply by typing
 
 ```
-make BOARD=nucleo32-f303 flash
+make BOARD=nucleo32-f042 flash
 ```
 and debug via GDB by simply typing
 ```
-make BOARD=nucleo32-f303 debug
+make BOARD=nucleo32-f042 debug
 ```
 
 ## Supported Toolchains
 
-For using the ST Nucleo32-F303 board we strongly recommend the usage of the
+For using the ST Nucleo32-F042 board we strongly recommend the usage of the
 [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain.
