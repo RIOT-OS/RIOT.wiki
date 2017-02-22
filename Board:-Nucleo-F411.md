@@ -1,7 +1,5 @@
 ## Overview
 
-Not yet available upstream, see [PR 5709](https://github.com/RIOT-OS/RIOT/pull/5709)
-
 The Nucleo-F411 is a board from ST's Nucleo family supporting a ARM Cortex-M4
 STM32F401RE microcontroller with 128Kb of SRAM and 512Kb of ROM Flash.
 
