@@ -1,7 +1,5 @@
 ## Overview
 
-Not available upstream yet, see [PR 6345](https://github.com/RIOT-OS/RIOT/pull/6345)
-
 The Nucleo32-F031 is a board from ST's Nucleo family supporting a ARM Cortex-M0
 STM32F031K6 microcontroller with 4Kb of SRAM and 32Kb of ROM Flash.
 
