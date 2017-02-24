@@ -1,7 +1,5 @@
 ## Overview
 
-Not yet available upstream, see [PR 6565](https://github.com/RIOT-OS/RIOT/pull/6565)
-
 The Nucleo144-F413 is a board from ST's Nucleo family supporting a ARM Cortex-M4
 STM32F413ZH microcontroller with 320Kb of SRAM and 1.5Mb of ROM Flash.
 
