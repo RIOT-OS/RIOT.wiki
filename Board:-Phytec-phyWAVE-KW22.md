@@ -18,6 +18,8 @@ phyNODE board with equipped phyWAVE-KW2x processor/radio-module.
 ### Details
 The PCB-pieces with the mounted sensors can be separated from the evaluation board to capture sensor values from specific spatial points.
 
+[Pinout reference](https://github.com/PHYTEC-Messtechnik-GmbH/phynode-riot-examples/wiki/Interfaces)
+
 ## Implementation Status
 
 | Device	| ID		| Supported	| Comments	|
