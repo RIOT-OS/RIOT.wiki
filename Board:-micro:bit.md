@@ -1,6 +1,6 @@
 ## Overview
 
-The [micro:bit](https://www.microbit.co.uk/) was designed by the BBC and released in 2015. The boards was distributed to every 11-12 year old children throughout the UK.
+The [micro:bit](https://www.microbit.co.uk/) was designed by the BBC and released in 2015. The boards was distributed to all 11-12 year old children throughout the UK.
 
 The board is based on the Nordic nRF51822 SoC, featuring 16Kb of RAM, 256Kb of ROM, and a 2.4GHz radio, that supports Bluetooth Low Energy (BLE) as well as a Nordic proprietary radio mode.
 
