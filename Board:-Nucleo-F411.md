@@ -1,7 +1,7 @@
 ## Overview
 
 The Nucleo-F411 is a board from ST's Nucleo family supporting a ARM Cortex-M4
-STM32F401RE microcontroller with 128Kb of SRAM and 512Kb of ROM Flash.
+STM32F411RE microcontroller with 128Kb of SRAM and 512Kb of ROM Flash.
 
 ## Hardware
 
