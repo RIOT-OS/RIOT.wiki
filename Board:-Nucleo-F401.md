@@ -62,3 +62,9 @@ make BOARD=nucleo-f401 debug
 For using the ST Nucleo-F401 board we strongly recommend the usage of the
 [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded)
 toolchain.
+
+## Issues with old Hardware Revisions
+
+Some Nucleo 64 Boards come in different hardware revisions, which is located on a sticker at the backside of the board. As discussed in issue [#6721](https://github.com/RIOT-OS/RIOT/issues/6721), there are some issues with the external clock sources in revisions smaller than `C-03`. (This would also be true for all boards with board ID `MB1136`).  
+The revision `C-01` has a different configuration for the high speed external clock (HSE), which is used in RIOT. This could be fixed by reconfiguring some solder bridges as mentioned in the [user manual](http://www.st.com/resource/en/user_manual/dm00105823.pdf), section 6.7.1.  
+The other issue is, that revision `C-01` also has no 32kHz oscillator, so the RTC module of RIOT cannot be used. 
