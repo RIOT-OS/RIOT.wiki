@@ -1,11 +1,11 @@
-##Table of contents
+## Table of contents
 
  * [Overview](Introduction#overview)
  * [Getting the source code](Introduction#getting-the-source-code)
  * [Compiling RIOT](Introduction#compiling-riot)
  * [Selected features](Introduction#selected-features)
 
-##Overview
+## Overview
 
 RIOT is an operating system designed for the particular requirements of Internet
 of Things (IoT) scenarios. These requirements comprise a low memory footprint,
@@ -33,7 +33,7 @@ install the corresponding toolchain for the deployed microcontroller ([ARM
 based platforms](Introduction#platforms-based-on-arm), [TI MSP430 based
 platforms](Introduction#platforms-based-on-ti-msp430)).
 
-###Native RIOT - Run RIOT on your PC!
+### Native RIOT - Run RIOT on your PC!
 
 As a special platform, you will find a CPU and board called `native` in the
 repository. This target allows you to run RIOT as a process on Linux on most
@@ -41,7 +41,7 @@ supported hardware platforms. Just set BOARD to `native` in your
 application's Makefile, call `make`, and execute the resulting elf-file. Further
 documentation about the native port can be found in `cpu/native/README`.
 
-###Structure
+### Structure
 
 The RIOT repository contains the following ten subdirectories:
  * boards
@@ -68,7 +68,7 @@ as well as the implementation of the network stacks which are located in
 `sys/net`. Finally, the subdirectory `tests` contains test applications,
 including also a few expect scripts to automatically validate some of them.
 
-##Getting the source code
+## Getting the source code
 
 You can obtain the latest RIOT code from our
 [Github](https://github.com/RIOT-OS/) account either by downloading the latest
@@ -88,24 +88,24 @@ some important features.
 It also provides you with useful tools like a terminal program and scripts to
 setup a toolchain.
 
-##Compiling RIOT
+## Compiling RIOT
 
 Depending on the hardware you want to use, you need to first install a
 corresponding toolchain.
 
-###Platforms based on ARM
+### Platforms based on ARM
 see: [ARM](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM)
 
-###Platforms based on TI MSP430
+### Platforms based on TI MSP430
 
 Download and install [GCC toolchain for
 MSP430](http://sourceforge.net/projects/mspgcc/) according to the information
 provided on the website.
 
-###For the native port
+### For the native port
 see: [native](https://github.com/RIOT-OS/RIOT/wiki/Family:-native)
 
-###Create an application
+### Create an application
 Once you have set up the toolchain, you can create your own application. Apart from
 the C file(s) containing your source code you need a Makefile. A template
 Makefile is available in the `dist` folder of the [RIOT
@@ -117,9 +117,9 @@ the modules you want to use.
 Unless specified otherwise, make will create an elf-file as well as an Intel
 hex file in the `bin` folder of your application directory.
 
-###Selected features
+### Selected features
 
-####The build system
+#### The build system
 
 RIOT uses GNU make as build system. The simplest way to compile and link an
 application with RIOT, is to set up a Makefile providing at least the
@@ -159,7 +159,7 @@ are used in `boards` and `cpu` to append target specific information to
 variables like `INCLUDES`, setting the include paths. `Makefile.dep` serves to
 define dependencies.
 
-####Including modules
+#### Including modules
 
 By default a RIOT build comprises only the application code, the kernel,
 and platform specific code. In order to use additional modules, such as a
@@ -175,7 +175,7 @@ To contribute a new module to RIOT, your module's Makefile needs to set the
 variable `MODULE` to a unique name. If the module depends on other modules, this
 information needs to be added to RIOT's `Makefile.dep`.
 
-####The main function
+#### The main function
 
 After the board is initialized, RIOT starts two threads: the idle thread and the
 main thread. The idle thread has the lowest priority and will run, whenever no
@@ -185,7 +185,7 @@ that is right in the middle between the lowest and the highest available
 priority - is the first thread that runs and calls the main function. This
 function needs to be defined by the application.
 
-####Choosing the right stack size
+#### Choosing the right stack size
 
 Choosing the right stack size for a new thread is not an easy, but a very crucial task. Since memory is usually a scarce resource in IoT scenarios, one must be careful not to assign too much stack to a single thread. However, if you allocate too little memory for a stack, your application will probably crash. The minimum stack size depends also on some RIOT internal structs and is hardware dependent. In order to help developers finding the right stack size, RIOT defines some typical stack sizes in `cpu-conf.` (which should be provided by the implementation for all supported MCUs). The constants for these stack sizes are
 
@@ -198,7 +198,7 @@ and can be used by including `kernel.h`. ARM based platforms additionally define
 
 `KERNEL_CONF_STACKSIZE_IDLE` is the stack size for the idle thread and probably the smallest sensible stack size. `KERNEL_CONF_STACKSIZE_DEFAULT` is a default size for any typical thread, _not_ using printf. `KERNEL_CONF_STACKSIZE_PRINTF` defines additional stack space needed if the thread needs to call printf (which requires additional memory when using newlib. `KERNEL_CONF_STACKSIZE_MAIN` is the stack size for the main thread and probably a good size for your application. (Note, that on most non-newlib dependent platforms this will probably equal `KERNEL_CONF_STACKSIZE_DEFAULT`.)
 
-####The IPC
+#### The IPC
 
 Like any microkernel system, RIOT has an IPC API that enables data exchange
 between modules or a single module and the kernel. This API is documented in
@@ -211,7 +211,7 @@ the [corresponding function](http://riot-os.org/api/group__core__msg.html),
 but has to provide the memory for this queue itself.
 
 
-####The transceiver module
+#### The transceiver module
 
 The transceiver module is an abstraction layer and multiplexer between the
 network stack and the radio driver. It runs in a single thread with the PID
