@@ -27,11 +27,7 @@ https://github.com/eistec/mulle/wiki/Datasheets contains a list of relevant docu
 
 ## Implementation Status
 
-This port is currently a work in progress, lots of components are not working yet. The `examples/default` basic functionality is working. The branch `mulle` on https://github.com/gebart/RIOT is the current progress. A PR will be opened after it has been cleaned up a bit more.
-
-A tracker for Kinetis devices can be found at [Issue #2188](https://github.com/RIOT-OS/RIOT/issues/2188)
-
-The radio is currently untested in RIOT, but since the RF231 is somewhat supported it should be a minor porting effort to get the RF212B working.
+The Mulle board is supported by mainline RIOT. See the below table for software support status for the different components. 
 
 | Device	| ID		| Supported	| Comments	|
 |:------------- |:------------- |:------------- |:------------- |
@@ -40,15 +36,15 @@ The radio is currently untested in RIOT, but since the RF231 is somewhat support
 |		| PWM		| yes		||
 |		| UART		| yes		||
 |		| I2C		| yes		||
-|		| SPI		| yes		|Master mode works, slave mode untested|
+|		| SPI		| yes		|Master mode works, slave mode unsupported |
 |		| USB		| no		| [PR#3890](https://github.com/RIOT-OS/RIOT/pull/3890) |
 |		| RTT		| yes		||
 |		| RNG		| yes		||
 | 		| timer		| yes		| uses LPTMR module for TIMER_0 (used by xtimer), 32.768 kHz tick rate. PIT for additional timers, F_BUS tick rate (48 MHz default) |
-| 		| LPM/LLWU	| in progress	| [PR#2605](https://github.com/RIOT-OS/RIOT/pull/2605) |
+| 		| PM/LLWU	| in progress	| [PR#2605](https://github.com/RIOT-OS/RIOT/pull/2605) |
 | Radio Chip	| AT86RF212B	| yes		| |
 | Accelerometer	| LIS3DH	| yes		| |
-| Flash	| M25P16	| no		| will port from Contiki |
+| Flash	| M25P16	| in progress	| [PR#6762](https://github.com/RIOT-OS/RIOT/pull/6762 |
 | FRAM	| FM25L04B	| yes		| |
 
 ## Toolchains
@@ -57,7 +53,7 @@ See [ARM Family](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM), and [Eistec 
 
 Working:
 * [gcc-arm-embedded](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM#gcc-arm-embedded-toolchain)
-* Clang 3.4, Clang 3.5 - Install procedure not documented but pretty straightforward (Gentoo: `USE=multitarget`), Makefiles and build system is fully functional with Clang.
+* Clang 3.4 - Clang 4.0 - Install procedure not documented but pretty straightforward, Makefiles and build system is fully functional with Clang.
 
 Not working:
 * Link time optimization (LTO) - Requires the GOLD linker, which currently fails on the K60 ldscripts. Needs refactoring of the ldscripts.
