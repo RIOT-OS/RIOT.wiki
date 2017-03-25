@@ -55,9 +55,6 @@ Working:
 * [gcc-arm-embedded](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM#gcc-arm-embedded-toolchain)
 * Clang 3.4 - Clang 4.0 - Install procedure not documented but pretty straightforward, Makefiles and build system is fully functional with Clang.
 
-Not working:
-* Link time optimization (LTO) - Requires the GOLD linker, which currently fails on the K60 ldscripts. Needs refactoring of the ldscripts.
-
 ### Programming and Debugging
 
 See [Eistec wiki](https://github.com/eistec/mulle/wiki).
