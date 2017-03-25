@@ -44,7 +44,7 @@ The Mulle board is supported by mainline RIOT. See the below table for software 
 | 		| PM/LLWU	| in progress	| [PR#2605](https://github.com/RIOT-OS/RIOT/pull/2605) |
 | Radio Chip	| AT86RF212B	| yes		| |
 | Accelerometer	| LIS3DH	| yes		| |
-| Flash	| M25P16	| in progress	| [PR#6762](https://github.com/RIOT-OS/RIOT/pull/6762 |
+| Flash	| M25P16	| in progress	| [PR#6762](https://github.com/RIOT-OS/RIOT/pull/6762) |
 | FRAM	| FM25L04B	| yes		| |
 
 ## Toolchains
