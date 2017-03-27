@@ -2,7 +2,7 @@
 
 For platforms based on ARM Cortex-M microcontrollers we recommend the gcc-arm-embedded toolchain from [launchpad](https://launchpad.net/gcc-arm-embedded). The toolchain embedded in Ubuntu 16.04 LTS is also supported and tested on the latest RIOT Release.
 
-##Linux/Windows/OS X:
+## Linux/Windows/OS X:
 
 *Download* [gcc-arm-embedded](https://launchpad.net/gcc-arm-embedded)
 
@@ -101,7 +101,7 @@ export PATH=${PATH}:/path/to/arm-none-eabi-gcc
 
 # Data Type Sizes
 
-```
+```c
 sizeof(short): 2
 sizeof(int): 4
 sizeof(long): 4
