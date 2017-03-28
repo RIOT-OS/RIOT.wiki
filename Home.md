@@ -1,11 +1,10 @@
-## News
-The first [RIOT Summit](http://summit.riot-os.org) was a great success!
 
 ## Start the RIOT
 
 * [Introduction to RIOT](https://github.com/RIOT-OS/RIOT/wiki/Introduction)
 * [[Contributing to RIOT]]
 * [Documentation overview](Documentation-101)
+* [Roadmap](https://github.com/RIOT-OS/RIOT/wiki/Roadmap)
 * [Task Forces](https://github.com/RIOT-OS/RIOT/wiki/Task-Forces)
 * [Community Processes](https://github.com/RIOT-OS/RIOT/wiki/RIOT-Community-Processes)
 * [[Meetings]]
