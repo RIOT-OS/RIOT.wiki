@@ -1,7 +1,7 @@
 This page documents a brief description about building RIOT on Windows OS. There is no special build trick for RIOT so default build system settings for arm cross compilers will be described for Windows Operating Systems. 
 
 **1- Installing ARM GCC Toolchain**
-   - Download installer from [here](https://launchpad.net/gcc-arm-embedded/+download) and start the installation.  
+   - Download installer from [here](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads) and start the installation.  
    - Please select a path (Destination Folder) without spaces: e.g. "C:/armgcc"
 
      ![ARM GCC Path](http://i60.tinypic.com/2l9kvhz.jpg)
