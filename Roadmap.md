@@ -23,7 +23,7 @@ The text and items below are tentative, up for discussion, to be updated on the 
 3. Duty Cycling Radio: finalize and merge lwMAC
 4. Traffic adaptive MAC protocol: finalize and merge iQueue
 5. Retransmissions by MAC: finalize and merge `netdev_retrans`
-6. Point-to-Point Protocol (PPP): finalize and merge `gntc_ppp`
+6. Point-to-Point Protocol (PPP): finalize and merge `gnrc_ppp`
 7. Re-integrate and clean-up 802.15.4 TSCH integration
 
 
