@@ -27,7 +27,7 @@ The saml21-xpro is available from various hardware vendors for ~50USD (as of oct
 | SPIs		| max 6 (see UART)					|
 | I2Cs		| max 6 (see UART) 				|
 | Vcc		| 1.8V - 3.6V			|
-| Datasheet 	| [Datasheet](http://www.atmel.com/Images/Atmel-42385-SAM-L21_Datasheet.pdf) |
+| Datasheet 	| [Datasheet](http://www.atmel.com/Images/Atmel-42385-SAM-L21-Datasheet.pdf) |
 | Board Manual	| [Board Manual](http://www.atmel.com/Images/Atmel-42405-SAML21-Xplained-Pro_User-Guide.pdf)|
 
 ### User Interface
@@ -41,8 +41,6 @@ The saml21-xpro is available from various hardware vendors for ~50USD (as of oct
 
 
 ## Implementation Status
-
-Please refer to [this tracker](https://github.com/RIOT-OS/RIOT/issues/1646) to see which projects are work in progress and who is the contact person for this.
 
 | Device	| ID		| Supported	| Comments	|
 |:------------- |:------------- |:------------- |:------------- |
