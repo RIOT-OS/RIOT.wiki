@@ -40,6 +40,7 @@
  * [[Board: PCA1000x (nRF51822 Development Kit)]]
  * [[Board: Phytec phyWAVE-KW22]]
  * [[Board: RFduino]]
+ * [[Board: SAMD21-xpro]]
  * [[Board: SAMR21-xpro]]
  * [[Board: SAML21-xpro]]
  * [[Board: Seeeduino Arch-Pro]]
