@@ -10,7 +10,7 @@ The samd21-xpro is available from various hardware vendors for ~30USD (as of 201
 
 
 ### MCU
-| MCU 		| ATSAML21J18A 		|
+| MCU 		| ATSAMD21J18A 		|
 |:------------- |:--------------------- |
 | Family	| ARM Cortex-M0+ 	|
 | Vendor	| Atmel	|
