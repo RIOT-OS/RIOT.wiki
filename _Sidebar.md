@@ -62,6 +62,8 @@
  * [[Board: WSN430]]
  * [[Board: Zolertia Z1]]
  * [[Board: eZ430-Chronos]]
+* [[Family: MIPS]]
+ * [[Board: PIC32-WiFire]]
 * [[Family: native]]
  * [[Board: native]]
  * [[Family: x86]]
