@@ -1,6 +1,6 @@
 ## MIPS Family toolchain
 
-For platform based on the MIPS architecture the recommended toolchain is "Codescape GNU Tools for MIPS - MTI"
+For platforms based on the MIPS architecture the recommended toolchain is "Codescape GNU Tools for MIPS - MTI"
 
 Linux:
 
