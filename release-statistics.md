@@ -152,6 +152,19 @@
             32 Alexandre Abadie<br />
 </td>
     </tr>
+    <tr>
+        <td>2017.04</td>
+        <td>4255</td>
+        <td>1030698 (982625)</td>
+        <td>91 days</td>
+        <td>562</td>
+        <td>2697 files changed, 716950 insertions(+), 492623 deletions(-)</td>
+        <td>98 Alexandre Abadie<br />
+            73 Joakim Nohlgård<br />
+            67 Hauke Petersen<br />
+            57 Sebastian Meiling<br />
+            45 Martine Lenders<br /></td>
+    </tr>
 </table>
 
 1. `find . -type f -not -regex '\./\.git/.*' | wc -l`
