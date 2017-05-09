@@ -108,6 +108,9 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Lucas Jenß ([https://github.com/x3ro])
 * Alexandre Abadie ([[https://github.com/aabadie]])
 
+#### MQTT-SN (emCute)
+* Hauke Petersen ([[https://github.com/haukepetersen]])
+
 #### TFTP
 * Nick van IJzenoorn ([[https://github.com/DipSwitch]])
 
