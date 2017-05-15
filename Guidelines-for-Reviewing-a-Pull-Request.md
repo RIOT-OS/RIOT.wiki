@@ -1,4 +1,4 @@
-# guidelines for reviewing Pull Requests (__DRAFT__)
+# DRAFT
 
 ## General
 
