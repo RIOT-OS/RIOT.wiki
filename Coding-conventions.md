@@ -107,7 +107,13 @@
 
 ## Includes
 
-* The include of system headers (in <>-brackets) always precede RIOT specific includes (in quotes).
+* The include of system headers (in <>-brackets) always precedes RIOT specific includes (in quotes).
+* Optional headers must only be included if their corresponding module is selected/being build. In other words: always put an `#ifdef MODULE_...` statement around includes of optional headers:
+```c
+#ifdef MODULE_ABC
+#include "abc.h"
+#endif
+```
 
 ## C++ compatibility
 
