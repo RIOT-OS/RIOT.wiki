@@ -115,6 +115,38 @@
 #endif
 ```
 
+## Header Guards
+
+All files are required to have header guards of the form
+
+```c
+#ifndef PATH_TO_FILE_FILENAME_H
+#define PATH_TO_FILE_FILENAME_H
+
+...
+#endif /* PATH_TO_FILE_FILENAME_H */
+```
+
+Rules for generating the guard name:
+
+1. take the file name
+2. if there's ```include/``` in the file's pathname, include the path from there on.
+3. replace "/" and "." with "_"
+4. convert to uppercase letters
+5. if the produced guard starts with "_", prefix "PRIV"
+
+Examples:
+
+- "core/include/msg.h" -> "MSG_H"
+- "sys/include/net/gnrc/pkt.h" -> NET_GNRC_PKT_H
+- "drivers/abcd0815/abcd0815_params.h" -> ABCD0815_PARAMS_H
+- "sys/module/_internal.h" -> PRIV_INTERNAL_H
+
+Note: these rules will be enforced by the CI.
+
+2. 
+   
+
 ## C++ compatibility
 
 * C Header files should be always wrapped for C++ compatibility to prevent issues with name mangling, i.e. mark all the containing functions and definitions as `extern "C"`
