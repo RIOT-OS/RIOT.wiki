@@ -144,9 +144,6 @@ Examples:
 
 Note: these rules will be enforced by the CI.
 
-2. 
-   
-
 ## C++ compatibility
 
 * C Header files should be always wrapped for C++ compatibility to prevent issues with name mangling, i.e. mark all the containing functions and definitions as `extern "C"`
