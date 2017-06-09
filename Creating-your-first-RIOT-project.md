@@ -42,31 +42,32 @@ Your project will be compiled to run as a normal program in your Linux operating
 
 ## main.c
 
+    char line_buf[SHELL_DEFAULT_BUFSIZE];
     shell_run(NULL, line_buf, SHELL_DEFAULT_BUFSIZE);
     
 This is the heart of your ``main.c`` file. If you run your compiled project later on, you'll notice that you will be greeted by an interactive shell. The function call above will start the shell. To extend the default commands with custom ones, you will have to pass a struct with name, description and pointers to your custom functions. ``my_project`` doesn't do this just yet, so let's add a little "Hello World".  
 
 Instead of ``NULL``, we'll have to pass an array of ``shell_command_t``s, each containing the command name, command description and the function that the command should call, as well as an all-null line to terminate the list like so:
 
-	static int hello_world(int argc, char **argv) {
+    static int hello_world(int argc, char **argv) {
         /* Suppress compiler errors */
         (void)argc;
         (void)argv;
         printf("hello world!\n");
         return 0;
-	}
+    }
 
-	const shell_command_t shell_commands[] = {
-    	{"hello", "prints hello world", hello_world},
-    	{ NULL, NULL, NULL }
-	};
+    const shell_command_t shell_commands[] = {
+        {"hello", "prints hello world", hello_world},
+        { NULL, NULL, NULL }
+    };
 	
-	int main(void)
-	{
-		…
-		
-		shell_run(shell_commands, line_buf, SHELL_DEFAULT_BUFSIZE);
-	}
+    int main(void)
+    {
+        …
+        char line_buf[SHELL_DEFAULT_BUFSIZE];
+        shell_run(shell_commands, line_buf, SHELL_DEFAULT_BUFSIZE);
+    }
 
 
 ## setting up the network
