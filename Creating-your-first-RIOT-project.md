@@ -42,14 +42,13 @@ Your project will be compiled to run as a normal program in your Linux operating
 
 ## main.c
 
-    shell_init(&shell, NULL, UART0_BUFSIZE, shell_readc, shell_putchar);
-    shell_run(&shell);
+    shell_run(NULL, line_buf, SHELL_DEFAULT_BUFSIZE);
     
-This is the heart of your ``main.c`` file. If you run your compiled project later on, you'll notice that you will be greeted by an interactive shell. The two function calls above will start the shell. To extend the default commands with custom ones, you will have to pass a struct with name, description and pointers to your custom functions. ``my_project`` doesn't do this just yet, so let's add a little "Hello World".  
+This is the heart of your ``main.c`` file. If you run your compiled project later on, you'll notice that you will be greeted by an interactive shell. The function call above will start the shell. To extend the default commands with custom ones, you will have to pass a struct with name, description and pointers to your custom functions. ``my_project`` doesn't do this just yet, so let's add a little "Hello World".  
 
 Instead of ``NULL``, we'll have to pass an array of ``shell_command_t``s, each containing the command name, command description and the function that the command should call, as well as an all-null line to terminate the list like so:
 
-	int hello_world(int argc, char **argv) {
+	static int hello_world(int argc, char **argv) {
         /* Suppress compiler errors */
         (void)argc;
         (void)argv;
@@ -66,13 +65,8 @@ Instead of ``NULL``, we'll have to pass an array of ``shell_command_t``s, each c
 	{
 		…
 		
-		shell_init(&shell, shell_commands, UART0_BUFSIZE, shell_readc, shell_putchar);
-		shell_run(&shell);
+		shell_run(shell_commands, line_buf, SHELL_DEFAULT_BUFSIZE);
 	}
-
-Since you will most likely run the shell over the default [UART](http://en.wikipedia.org/wiki/UART) of your board, RIOT provides two helpful functions to initialize the shell over this UART without having to implement the `shell_readc` and `shell_putc` yourself. You can use them by putting a `USEMODULE += uart0` in your application Makefile and calling `shell_init` as follows:
-
-    shell_init(&shell, NULL, UART0_BUFSIZE, uart0_readc, uart0_putc);
 
 
 ## setting up the network
