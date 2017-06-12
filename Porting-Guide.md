@@ -16,10 +16,10 @@ This guide assumes that the port is done in a 'gcc' environment making use of
 the 'newlib'. In case some other (or none at all) C standard library is used, 
 the part describing the system calls is to be adapted accordingly.
 
-Things to do first:
+## Things to do first
 * know the name of your board and CPU (e.g. arduino-due/sam3x8e or msba2/lpc2387)
-* **know your silicon** (get all documentation available)
-* check you have the right toolchain
+* **know your silicon** (get all documentation available, e.g. CPU and board datasheet, CPU reference manual)
+* check you have the right toolchain (e.g. `arm-none-eabi-`)
 * get header files for CPU register definitions (you don't want to define them by hand)
 * get the memory mapping, start addresses and sizes of flash and RAM memory
 * how to get your binary on the device
@@ -27,131 +27,35 @@ Things to do first:
 * test steps above by building - flashing - running - interacting with an example
 known to work
 
-## The RIOT architecture
+## Use what's already there
+Next step when porting, find out what code is already present and build on this as much as you can. RIOT tries to keep the code duplication to an absolute minimum, so generalizing a former more specific implementation is often the way to go! As a rule of thumb: when adding the first CPU of a family, a specific implementation for this CPU is just fine. When adding adding a second CPU of this family, some code duplication is tolerable. But when adding a third or more, the existing code should be generalized and shared for the existing and all new CPUs of that family.
 
-### Platform independent
-+ RIOT/core
-+ RIOT/sys
-+ RIOT/drivers
+## Your CPU is already supported
+In the simplest case, your CPU is already fully supported, and all you have to do is to add your new board and its configuration. For this you have to configure mainly two things: the peripheral configuration (done in the boards `boards/xxx/include/periph_conf.h`) and the external device configuration (done by defining used devices in the board`s `board.h` file and by adding boards specific `_params.h` files for on-board devices). The simplest way to do this, is to copy the configuration of another board using the same CPU and adapting it to your needs.
 
-### Platform dependent
-+ RIOT/cpu  
-Containing controller specific code
-+ RIOT/boards  
-Containing board specific code, as pin definitions etc
+## CPU model is supported but specific CPU model is missing
+If it is simply your specific CPU model that is missing adding this is mostly a matter of adding a specific vendor header file and a specific linker script. For example, if say an `stm32f407vg` is alread supported, but you want to add a `stm32f401re`, you simply add put the `401re`s specific vendor header into `cpu/stm32f4/include/vendor/stm32f401re.h` and the corresponding linker script with the memory size and address definitions into `cpu/stm32f4/ldscripts/stm401re.ld`. Next you 'enable' the cpu by conditionally including this new vendor header in the `stm32f4`s generic `cpu_conf.h` header and you are all set. This procedure might differ from one CPU family to another slightly, though. 
 
+## CPU family is missing
+Say you want to add `sam4` based CPU, but only `sam0` and `sam3` are supported as of now. So you need to create a new folder for the new CPU family. When doing this, take a look if there is already some shared code for your new family available that you can base your port on. Examples are `stm32_common` or `nrf5x_common`. In case there is no shared code, you need to write the new port from scratch (but look at existing ports as a guideline) and base it directly on the CPU architecture specific code (e.g. `cortexm_common` or `msp430_common`, ...).
 
-## The core interfaces
+The main things that are implemented on a 'per family' level are
+- CPU clock tree initialization and handling
+- peripheral drivers (e.g. GPIO, UART, timer, SPI, I2C, ...)
+- interrupt vector definitions
 
-### CPU interfaces that have to be implemented
+## CPU architecture is missing
+This is the 'hardest' case, you have to basically implement everything yourself. The first thing is to implement the shared code for the new architecture. 
 
-The interfaces that have to be implemented in the CPU specific code are defined
-in `RIOT/core/include/arch/`. These cover functions that are essential for
-the kernel to work like interrupt handling and thread management but also provides
-interfaces for timers and a generic IO function and power mode management.
+The typical things to do here are:
+- context saving and restoring (implementing the core's `thread` inteface)
+- interrupt handling (the core's `irq` interface)
+- CPU core initialization
 
-List of files:
-```bash
-atomic_arch.h
-irq_arch.h
-lpm_arch.h
-reboot_arch.h
-thread_arch.h
-```
+Once this is done, implement the specific CPU family and model and base it on this code. There is however no generic way to structure the code, as CPU architectures and families can be very different. Simply look at existing code first and ask for help on the `devel` mailing list if unsure.
 
-Implementing these interfaces is mandatory but not limited to these.
-
-For ARM CortexM* MCUs the most interfaces are already implemented and only leave you with
-```bash
-lpm_arch.h
-```
-
-Documentation can be found [here](http://riot-os.org/api/group__core.html)
-
-## Interfaces to the board
-
-Board specific implementations and definition should lie in its own directory
-in `RIOT/boards/$BOARDNAME`. These should cover e.g. GPIO definitions, UART
-configurations and configurations providing CPU frequency and timer resolutions
-needed.  
-Mandatory however are:  
-
-* Definitions of macros to control LEDs on the board:
-```C
-#define LED0_ON        ....
-#define LED0_OFF       ....
-#define LED0_TOGGLE    ....
-#define LED1_ON          ....
-#define LED1_OFF         ....
-#define LED1_TOGGLE      ....
-```
-
-* Definition of the CPU frequency:
-```C
-#define F_CPU   (24000000UL)
-```
-
-* Implementation of `board_init` function which gets call immediately after
-startup code and before kernel initialization.
-```C
-void board_init(void)
-{
-    ....
-}
-```
-
-Also, for each board there has to be a `Makefile.include` providing information
-on the development environment. This covers the toolchain and its flags, the tool
-used to flash the binary and defines the CPU used for this board. Examples can
-be found in [`RIOT/boards/`](https://github.com/RIOT-OS/RIOT/tree/master/boards)
-
-Recommended file structure:
-
-```
-BOARDNAME                               CPUNAME
-     |                                     |
-     +->include                            +->include
-     |     |                               |     |
-     |     +---->board.h                   |     +---->cpu.h
-     |     +---->periph_conf.h             |     +---->cpu-conf.h
-     +->board.c                            |     +---->hwtimer_cpu.h
-     +->Makefile                           |     +---->[cpu-specific-headers]
-     +->Makefile.include                   +->cpu.c
-                                           +->atomic_arch.c
-                                           +->hwtimer_arch.c
-                                           +->io_arch.c
-                                           +->irq_arch.c
-                                           +->lpm_arch.c
-                                           +->reboot_arch.c
-                                           +->thread_arch.c
-                                           +->[syscalls.c]
-                                           +->[startup.c|S]
-                                           +->[linkerscript.ld]
-                                           +->Makefile
-                                           +->Makefile.include
-                                           +->periph
-                                                 |
-                                                 +-->gpio.c
-                                                 +-->timer.c
-                                                 +-->uart.c
-                                                 +-->...
-```
-
-### Low-level Peripheral Driver Interface
-
-Work is in progress to unify interfaces for drivers of peripheral hardware 
-modules. This will increase portability and provides consistent usage of drivers.
-To follow the progress watch [`RIOT/drivers/include/periph/`](https://github.com/RIOT-OS/RIOT/tree/master/drivers/include/periph)
-
-
-## Steps to take
-
-1. Create file and folder structure
-2. write/find `linkerscript.ld` for your CPU
-3. implement CPU initialisation (`cpu.c`)
-4. implement `LED*` macros in `board.h`
-5. implement UART driver
-6. implement timer driver and map to hwtimer (hwtimer will be replaced by xtimer with [#3520](https://github.com/RIOT-OS/RIOT/pull/3525))
-7. implement stack setup and context switching in `thread_arch.c`
-8. implement remaining CPU/core interfaces
-9. Congratulations, you have got a basic port
+## General Tipps
+- before starting to port a new CPU/board, always ask on the mailing list for prior work. In many cases someone has already started to work on this but never got the chance to PR it...
+- try to prevent code duplication when possible
+- go in small steps and always run the code on the target to see it's still working
+- for an initial PR, basic functionality is sufficient (e.g. GPIO, UART, timer drivers only). Once this is merged, it is much easier to add more functionality step-by-step PR-wise
