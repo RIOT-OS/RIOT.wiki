@@ -1,5 +1,12 @@
 # How-to install and use 6LoWPAN on a Raspberry Pi with Linux Kernel rpi-4.1.y
 
+___
+**NOTE: The installation guide on this page is largely outdated!**
+
+[Please take a look at this guide for an updated version.](https://github.com/RIOT-Makers/wpan-raspbian/wiki)
+___
+
+
 Table of Contents
 =================
   * [How-to install and use 6LoWPAN on a Raspberry Pi with Linux Kernel rpi-4.1.y](#how-to-install-and-use-6lowpan-on-a-raspberry-pi-with-linux-kernel-rpi-41y)
