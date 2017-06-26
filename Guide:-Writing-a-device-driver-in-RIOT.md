@@ -11,7 +11,7 @@ This implies, that instead of exposing all thinkable functionality, the drivers 
 
 Third, it should always be possible, to handle more than a single device of one kind. Drivers and their interfaces are thus designed to keep their state information in a parameterized location instead of driver defined global variables.
 
-Fourth, RIOT defines high-level interfaces for certain groups of devices (i.e. netdev2 for network devices, SAUL for sensors and actuators), which enables users to work with a wide variety of devices without having to know anything about the actual device that is mapped.
+Fourth, RIOT defines high-level interfaces for certain groups of devices (i.e. netdev for network devices, SAUL for sensors and actuators), which enables users to work with a wide variety of devices without having to know anything about the actual device that is mapped.
 
 Fifth, during initialization we make sure, that we can communicate with a device. After initialization, we assume that the communication with the device works as expected, thus there is no need to check the communication status in each function of the driver.
 
@@ -141,7 +141,7 @@ For more detailed information on how the signature of the init functions should 
 ### Return values
 As stated above, we check communication a device only once during initialization and expect the communication to be valid from there on. To prevent subsequent miss-use by passing NULL pointers and similar to the subsequent functions, the recommended way is to check parameter using `assert`, e.g.:
 ```c
-int16_t tmpabc_read(tmpabc_t *dev)
+int16_t tmpabc_read(const tmpabc_t *dev)
 {
     assert(dev);
     ....
@@ -165,6 +165,8 @@ enum {
 - [ ] MUST: device parameter struct is defined: `devab_params_t`
 - [ ] MUST: a default parameter configuration file is present, e.g. `RIOT/drivers/devab/include/devab_params.h`
 - [ ] MUST: all error and status return codes are named, e.g. `DEVAB_OK, DEVAB_NOSPI, DEVAB_OVERFLOW, ...`
+- [ ] MUST: use `const devab_t *dev` when the device descriptor can be access read-only
+
 
 
 
@@ -233,10 +235,10 @@ void netabc_setup(netabc_t *dev, const netabc_params_t *params);
 int netabs_init(netabc_t *dev);
 ```
 
-### netdev2
-Device driver for network device SHOULD implement the `netdev2` interface. It is up to the implementer, if the device driver also offers a device specific interface which is then mapped to the `netdev2` interface, or if the device driver can purely interfaced using `netdev2`. While the second option is recommended for efficiency reasons, this is not mandatory.
+### netdev
+Device driver for network device SHOULD implement the `netdev` interface. It is up to the implementer, if the device driver also offers a device specific interface which is then mapped to the `netdev` interface, or if the device driver can purely interfaced using `netdev`. While the second option is recommended for efficiency reasons, this is not mandatory.
 
 ### Additional Network Device Driver Checklist
 - [ ] MUST: a setup function in the style of `int devab_setup(devab_t *dev, const devab_params_t *params);` exists
 - [ ] MUST: an init function in the style of int devnet_init(devnet_t *dev) exists
-- [ ] SHOULD: the driver implements 'netdev2' [if applicable]
+- [ ] SHOULD: the driver implements 'netdev' [if applicable]
