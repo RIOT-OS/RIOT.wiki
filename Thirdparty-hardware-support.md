@@ -1,4 +1,4 @@
-If the hardware dependent code for your platform can (or should) for license (or other) reasons not become part of the official RIOT repository, you can still include external folders into the build process. Therefore, you have to define the two variables `RIOTCPU` and `RIOTBOARD` in your application pointing to the respective directories. For example:
+If the hardware dependent code for your platform can (or should) for license (or other) reasons not become part of the official RIOT repository, you can still include external folders into the build process. To do this, define the two variables `RIOTCPU` and `RIOTBOARD` in your application pointing to the respective directories. For example:
 ```
 RIOTCPU ?= ../../thirdparty_cpu
 RIOTBOARD ?= ../../thirdparty_boards
