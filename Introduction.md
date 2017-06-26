@@ -12,7 +12,7 @@ of Things (IoT) scenarios. These requirements comprise a low memory footprint,
 high energy efficiency, real-time capabilities, a modular and configurable
 communication stack, and support for a wide range of low-power devices. RIOT
 provides a microkernel, utilities like cryptographic libraries, data structures
-(bloom filters, hash tables, priority queues), or a shell, different network
+(bloom filters, hash tables, priority queues), a shell, different network
 stacks, and support for various microcontrollers, radio drivers, sensors, and
 configurations for entire platforms, e.g. TelosB or STM32 Discovery Boards.
 
