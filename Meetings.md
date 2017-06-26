@@ -1,5 +1,5 @@
 ## Virtual meetings
-The biweekly meeting used to happen every odd week on Wednesdays at 14:00 AM CET. They **only** took place if a proposed agenda existed. Otherwise the meeting were skipped. Minutes from past meetings are listed further below. All future biweekly meetings were canceled due to low attendance. A replacement format for the biweekly meeting is in the making.
+The biweekly meeting used to happen every odd week on Wednesdays at 14:00 AM CET. They **only** took place if a proposed agenda existed. Otherwise the meeting was skipped. Minutes from past meetings are listed further below. All future biweekly meetings were canceled due to low attendance. A replacement format for the biweekly meeting is in the making.
 
 * [[Instructions for remote participation]]
 
