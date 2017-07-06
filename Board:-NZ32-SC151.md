@@ -2,7 +2,7 @@ This board provider is [modtronix](www.modtronix.com). They don't supply data sh
 
 ## Hardware
 
-![st-nucleo-l1](http://wiki.modtronix.com/lib/exe/fetch.php?media=products:nz-stm32:nz32-sc151-r1_pinout_diagram_simple_614.jpg)
+![st-nucleo-l1](http://wiki.modtronix.com/lib/exe/fetch.php?media=products:nz-stm32:nz32-sc151-r1_pinout_diagram_782.jpg)
 
 
 ### MCU
