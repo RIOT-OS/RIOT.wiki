@@ -48,10 +48,6 @@ This board doesn't open an UART or serial interface threw the USB automatically,
 
 ## Flashing the device
 
-### Using an FTDI interface
-
-Connect the device to your Micro-USB cable using the only available USB port.
-
 The standard method for flashing RIOT to the nz32-sc151 is using dfu. On linux you must get dfu-util package v.8.0 or newer. You can try:
 
 ```
@@ -69,77 +65,6 @@ sudo make BOARD=nz32-sc151 flash
 
 NOTE: this only works for linux, for windows you can use [ST Microelectronics DFU Bootloader](http://www.st.com/en/development-tools/stsw-stm32080.html) although you will need to build the files independently.
 
-### Using the PGM-NUCLEO programmer
-
-The Modtronix nz32-sc151 also support using the [PGM-NUCLEO](http://wiki.modtronix.com/doku.php?id=products:programmers:pgm-nucleo) programmer and debugger.
-
-For connection to the board a [6-pin cable](http://modtronix.com/cab6p-200.html) is required (and provided by Modtronix). Otherwise the following pins have to be connected:
-
-* SWCLK: Connect this to the SWD clock (SWCLK) pin of the target STM32. It is normally pin PA14 of the CPU
-* SWDIO: Connect this to the SWD data input/output(SWDIO) pin of the target STM32. It is normally pin PA13 of the CPU
-* RST: Connect this to the RESET of target STM32.
-* 0V: Connect this to the ground or 0V signal of the target STM32
-
-In addition to programming, this board can also be connected to a UART of the target STM32 board:
-
-* RX: This is the receive pin of the programmer, connect to UART transmit of target STM32.
-* TX: This is the transmit pin of the programmer, connect to UART receive of target STM32.
-
-As it can be seen by the pin connectivity, the PGN-NUCLEO programmer does not provide power input for the board, so an external power source must be connected prior to flashing the device.
-
-For flashing the board, the [stlink tool](https://github.com/texane/stlink) is required for OSX/Linux (or using the [ST-Link utility](http://www.st.com/en/development-tools/st-link-v2.html) on Windows)
-
-For installing the st-link tool, you can download it from the [list of releases](https://github.com/texane/stlink/releases) or follow the following [instructions for installing from source code](https://github.com/RIOT-OS/RIOT/wiki/ST-LINK-tool).
-
-Assuming that the `st-flash` and `st-util` binaries are on the binary path, compiling and flashing the device requires the following steps
-
-Compile the code for the NZ32 board
-
-```
-make BOARD=nz32-sc151 clean all
-```
-
-Flash the device
-
-```
-st-flash write bin/nz32-sc151/drop-watcher.hex 0x8000000
-```
-
-For seeing the device output it can be performed in the usual way.
-
-```
-make BOARD=nz32-sc151 term
-```
-
-ATTENTION: for OS X, the serial port must be given as well (will be found on /dev/tty* when connecting the programmer), e.g.
-
-```
-make PORT=/dev/tty.usbmodem401313 BOARD=nz32-sc151 term
-```
-
-#### Debugging
-
-The PGM-NUCLEO programmer can also be used as a debugger using the stlink tools.
-
-First, enable debugging server using `st-util`. This should automatically connect to your device and start a GDB-Server listening at port :4242. 
-
-```
-sudo st-util
-```
-
-In another terminal you start the GDB with:
-
-```
-arm-none-eabi-gdb -tui bin/nz32-sc151/drop-watcher.elf
-```
-
-The last step is to connect to the server with the command
-
-```
-(gdb) target extended-remote :4242
-```
-
-
 ## Implementation Status
 
 | Device	| ID		| Supported	| Comments	|
@@ -148,11 +73,12 @@ The last step is to connect to the server with the command
 | Low-level driver | GPIO	| yes		||
 |		| DAC		| yes		||
 |		| UART		| yes	        ||
-|		| I2C		| yes		|Not enabled, can be enabled from `periph_conf.h`|
-|		| SPI		| yes		|two SPIs by now, SPI1 enabled|
-|               | ADC           | yes           | Only 4 enabled PC0, PC1, PC2, PC5 and two internal ADC channels, more can be enabled from `periph_conf.h`|
+|		| I2C		| yes		|I2C1|
+|		| SPI		| yes		||
+|               | ADC           | yes           | Only 5 enabled PC0, PC1, PC2, and two internal ADC channels|
 |		| USB		| no		||
 |		| RTT		| no     	||
+|		| PWM		| yes     	| On PC6, PC7, PC8, PC9|
 |		| RTC		| yes		||
 |		| RNG		| no		||
 | 		| Timer		| yes	        ||
