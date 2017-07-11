@@ -19,6 +19,7 @@ This will take a while. If it finishes correctly, you can then use the toolchain
 The RIOT build system provides support for using the Docker container to build RIOT projects, so you do not need to type the long docker command line every time:
 
 (**from the directory you would normally run make, e.g. examples/default**)
+
 ```$ make BUILD_IN_DOCKER=1```
 
 to always use Docker for building, set BUILD_IN_DOCKER=1 in the environment:
