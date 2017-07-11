@@ -2,30 +2,27 @@
 
 [Docker](https://www.docker.com/) is a platform that allows packaging software into containers that can easily be run on any Linux that has Docker installed.
 
-You can use the included Dockerfile (in dist/Dockerfile) to build a RIOT Docker container and then use that to build your project making use of all toolchains that we've preinstalled in the container.
+You can download a RIOT Docker container from the Docker Hub and then use that to build your project making use of all toolchains that we've preinstalled in the container.
 
 First, install Docker. Probably ```sudo apt-get install docker``` (or equivalent) will be all you need.
 Second, make sure your user can execute Docker containers. You probably have to add yourself to the docker group and relogin.
 
-Then, enter the ```dist```-directory and build the RIOT Docker container:
+Then, download the RIOT Docker container:
 
-``` dist/ # docker build -t riotbuild .```
+``` # docker pull riot/riotbuild```
 
 This will take a while. If it finishes correctly, you can then use the toolchains contained in the Docker container:
 (**from the riot root**):
 
-``` # docker run -i -t -u $UID -v $(pwd):/data/riotbuild riotbuild ./dist/tools/compile_test/compile_test.py```
+```$ docker run --rm -i -t -u $UID -v $(pwd):/data/riotbuild riot/riotbuild ./dist/tools/compile_test/compile_test.py```
 
-The Docker container has it's working directory set to (the container's virtual) ```/data/riotbuild```.
-If you want to build the default example for the chronos board, try something like this:
+The RIOT build system provides support for using the Docker container to build RIOT projects, so you do not need to type the long docker command line every time:
 
-```# docker run -i -t -u $UID -v /path/to/your/riot/rootdir:/data/riotbuild --env BOARD=chronos riotbuild make -C examples/default clean all```
+(**from the directory you would normally run make, e.g. examples/default**)
+```$ make BUILD_IN_DOCKER=1```
 
-For Windows users the following lines shows the commands to get it work:
+to always use Docker for building, set BUILD_IN_DOCKER=1 in the environment:
 
-```# docker run -i -t -v /c\RIOT_ROOT:/data/riotbuild riotbuild ./dist/tools/compile_test/compile_test.py ```
+```$ export BUILD_IN_DOCKER=1``` 
 
-```# docker run -i -t -v /c\RIOT_ROOT:/data/riotbuild --env BOARD=native riotbuild make -C examples/hello-world clean all```
-
-The compile_test.py will take some time and shows the working docker functionality and setup. 
-
+running make without specifying BUILD_IN_DOCKER=1 will still use Docker (because of the environment variable)
