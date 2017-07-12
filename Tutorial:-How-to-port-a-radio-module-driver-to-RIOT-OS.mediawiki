@@ -12,14 +12,14 @@ The intention for this page is just to give RIOT newbies a guide to develop or p
 * Be shure you have all the documents of the '''module''' (which provides you information about connecting the module to the big wide world) and also from the '''silicon''' (chip datasheet, manual, application notes which can provide you information about protocols, timings, register-sets and so on...)
 * You need a working '''toolchain''' and a working '''programming environment / IDE''' (e.g. Eclipse) 
 * You need a '''hardware emulation probe''' which provides you the possibility to program your firmware onto the microcontroller-board and which provides you the possibility to trace through the code....
-* A connection to the microcontroller's serial port will be helpful. Sometimes it is very helpful to direct debug messages inside of the running firmware to a serial port which could then be display on a terminal software on your development computer (workstation/PC). A helpful piece of hardware could be a TTL-USB-UART, which connects the microcontrollers TTL-Serial Port to the PC.
-* A well known working "base-station"/border-router/receiver is needed. Take here a look onto the Wiki Article about the Raspberry-Pi 6LoWPAN bringup
-* And last, but not least you probably need an '''oscilloscope''' for measuring the traffic which is going on between the microcontroller board and the radio module (or should I say - "which should go on between....") 
+* A connection to the microcontroller's serial port will be helpful. Sometimes it is very helpful to direct debug messages from inside of the running firmware to a serial port which could then be display on a terminal software on your development computer (workstation/PC). A helpful piece of hardware could be a TTL-USB-UART, which connects the microcontrollers TTL-Serial Port to the PC.
+* A well known working "base-station"/border-router/receiver is needed. Look at the Wiki Article about the Raspberry-Pi 6LoWPAN bringup
+* Finally, you probably need an '''oscilloscope''' to inspect traffic flowing between the microcontroller board and the radio module.
 
 
 == ''' Hints about "How to Start" ''' ==
-* Take a look into the code of software-drivers which could be used as a blue-print for your own driver. In the case of a **netdev2-radio-driver** this could be the code for the Atmel at86rf2xx family. The datasheet for this piece of silicon would be also helpful to understand what's going in in this driver - if not all parts are described in this tutorial ;-)
-* Stick together your hardware parts (microcontroller-board and radio-module). Most of the radio modules are using an SPI-Interface as the communication pipeline between the microcontroller and the radio-module. But don't forget the other necessary signals (chip-select(s), reset-line, interrupt-line(s), wake/sleep e.g.) and Last but not least the power-supply (VCC, GND).
+* Take a look into the code of software-drivers which could be used as a blue-print for your own driver. In the case of a **netdev2-radio-driver** this could be the code for the Atmel at86rf2xx family. The datasheet for this silicon would be also helpful to understand what's going in in this driver - if not all parts are described in this tutorial ;-)
+* Stick together your hardware parts (microcontroller-board and radio-module). Most of the radio modules use an SPI-Interface as the communication pipeline between the microcontroller and the radio-module. But don't forget the other necessary signals (chip-select(s), reset-line, interrupt-line(s), wake/sleep e.g.) and the power-supply (VCC, GND).
 
   
 == ''' Preview: ''' ==
