@@ -29,14 +29,14 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Ian Martin ([[https://github.com/hexluthor]])
 
 ### Atmel AVR (ATmega)
-* Ludwig Knüpfer ([[https://github.com/LudwigKnuepfer]])
+* ~~Ludwig Knüpfer ([[https://github.com/LudwigKnuepfer]])~~
 * Francisco Acosta ([[https://github.com/kYc0o]])
 
 ### MIPS
 * Neil Jones ([[https://github.com/neiljay]])
 
 ### Native
-* Ludwig Knüpfer ([[https://github.com/LudwigKnuepfer]])
+* ~~Ludwig Knüpfer ([[https://github.com/LudwigKnuepfer]])~~
 
 ### Radio Drivers
 * Thomas Eichinger ([[https://github.com/thomaseichinger]])
@@ -140,7 +140,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Raphael Hiesgen ([[https://github.com/josephnoir]])
 
 ### Build system
-* Ludwig Knüpfer ([[https://github.com/LudwigKnuepfer]])
+* ~~Ludwig Knüpfer ([[https://github.com/LudwigKnuepfer]])~~
 * René Kijewski ([[https://github.com/kijewski]])
 
 ### Testing
