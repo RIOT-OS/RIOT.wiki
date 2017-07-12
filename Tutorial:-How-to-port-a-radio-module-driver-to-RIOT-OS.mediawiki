@@ -24,7 +24,7 @@ The intention for this page is just to give RIOT newbies a guide to develop or p
   
 == ''' Preview: ''' ==
 === Which directories have to be created? ===
-We have to create a directory unter the /drivers path which has the name of the later create driver and under this an include directory
+We have to create a directory under the /drivers path which has the name of the later create driver and under this an include directory
 <pre>
 mkdir ~/RIOT/drivers/<driver-name>
 
@@ -54,7 +54,7 @@ The following file have to be created or copied from another driver
 
 ~/RIOT/drivers/<driver-name>/include/<driver-name>_internal.c
           - in this file, we implement the low-level / hardware-related functions,
-            by meaning all routines which have to do with direct access to the
+            that is, all routines which have to do with direct access to the
             registers of the radio module. 
 
 ~/RIOT/drivers/<driver-name>/include/<driver-name>_netdev.h
@@ -74,7 +74,7 @@ The following file have to be created or copied from another driver
 
 == ''' Let's start ''' ==
 === Altering the boards Makefile.dep ===
-* if you want to invoke the usage of the driver automatically together with a special board you have to add the following the following lines to the dependency-makefile of the board:
+* if you want to invoke the usage of the driver automatically together with a special board you have to add the following lines to the dependency-makefile of the board:
 <pre>
 ifneq (,$(filter netdev_default gnrc_netdev_default,$(USEMODULE)))
    USEMODULE += <driver-name>
@@ -82,9 +82,9 @@ endif
 </pre>
 
 === How to tell RIOT about the hardware connection of the radio module ===
-* Most IEEE802154 radio modules are connected to a microcontroller by the usage of an SPI interface
+* Most IEEE802154 radio modules are connected to a microcontroller using an SPI interface
 * In the board.h file (RIOT/boards/include/board.h) you can tell the system which SPI interface of the microcontroller will be used and also which additional GPIOs are used for the control signals of the radio module
-* One example of the paragraph which defines the connectivity is shown here (example micro-controller is a STM32)
+* An example of the paragraph which defines the connectivity is shown here (example micro-controller is a STM32)
 <pre>
 somewhere in the RIOT/boards/<board-name>/include/board.h file.......
 
@@ -95,9 +95,9 @@ somewhere in the RIOT/boards/<board-name>/include/board.h file.......
                                      .sleep_pin = GPIO_PIN(PORT_B, 9), \
                                      .reset_pin = GPIO_PIN(PORT_B, 8)}
 </pre>
-Note: In this example we see that the module is connected to SPI_1. The chip-select signal is connected to Port_B/12 port pin, the interrupt is connected to Port_A/15 port pin, the sleep signal is connected to Port_B/9 pin and last but not least the reset-input of the radio module is driven by the Port_B/8 port pin.
+Note: In this example we see that the module is connected to SPI_1. The chip-select signal is connected to Port_B/12 port pin, the interrupt is connected to Port_A/15 port pin, the sleep signal is connected to Port_B/9 pin, and the reset-input of the radio module is driven by the Port_B/8 port pin.
 
-ATTENTION: Configuration for ALTERNATIVE microcontroller SPI-PIN-Configurations (e.g. due to the use of the microcontrollers pin-multiplexers) have to be configured otherwise. 
+ATTENTION: Configuration for ALTERNATIVE microcontroller SPI-PIN-Configurations (e.g. due to the use of the microcontroller's pin-multiplexers) have to be configured otherwise. 
 
 === Access to the radio module registers ===
 
@@ -114,12 +114,12 @@ The file
 provides the addresses of the registers inside of the address-map/register-map.
 
 ==== Check if the register access is working on the microcontroller side ====
-One of the first things which have be checked is if the SPI interface to the microcontroller. 
+One of the first things to check is the SPI interface to the microcontroller: 
 <pre>
 are all pins soldered correctly?
 is the SPI interface configured correctly? (protocol, speed etc.)
 </pre>
-Note 1: It might be a good idea to write a shell command to print out all the register values of the radio module. With this command all changes of register values could be monitored and you can review if the register values after changes are set up correctly (write access check).  
+Note 1: It might be a good idea to write a shell command to print out all the register values of the radio module. With this command, all changes of register values could be monitored and you can review if the register values after changes are set up correctly (write access check).  
 
 Note 2: Some radio modules provide a vendor identification register which could be used to identify the radio chip.
 
