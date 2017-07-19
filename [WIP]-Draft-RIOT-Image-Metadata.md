@@ -1,5 +1,5 @@
-# Draft etadata format on RIOT images
-A RIOT image is appended with metadata in this format:
+
+A RIOT image is appended with metadata in the format below:
 
 ```c
 typedef struct firmware_metadata {
@@ -18,28 +18,30 @@ typedef struct firmware_metadata {
 
 Where:
 
-`uint32_t magic_number`                Represents a magic number to identify the
+- `uint32_t magic_number`                Represents a magic number to identify the
                                        metadata, it is always "RIOT".
-`uint32_t appid;`                      An application ID to identify the 
+
+- `uint32_t appid;`                      An application ID to identify the 
                                        application type and the platform. It is
                                        "unique" for the given application.
-`uint32_t version`                     The version of the application encoded
+
+- `uint32_t version`                     The version of the application encoded
                                        in a 32bit integer. It increases as the
                                        application is updated.
-`uint32_t size`                        Size of **only** the application image,
+
+- `uint32_t size`                        Size of **only** the application image,
                                        without this metadata.
-`uint32_t start_addr`                  The address where the application should
+
+- `uint32_t start_addr`                  The address where the application should
                                        be installed.
-`uint32_t chksum`                      A checksum for the metadata struct
+
+- `uint32_t chksum`                      A checksum for the metadata struct
                                        (integrity check).
-`uint8_t hash[SHA256_DIGEST_LENGTH]`   The hash values using SHA-256 algorithm
+
+- `uint8_t hash[SHA256_DIGEST_LENGTH]`   The hash values using SHA-256 algorithm
                                        over the whole firmware image.
-`uint8_t sig[FIRMWARE_SIG_LEN]`        The signature over the hash values.
+
+- `uint8_t sig[FIRMWARE_SIG_LEN]`        The signature over the hash values.
                                        It only supports Ed25519 for now.
 
-Some new fields can be added to ensure security and trust, e.g. a new field
-for checkusm (or even hash) of the metadata itself.
-
-The current apporach hashes and signs the whole image, metadata included, which
-implicitly adds this security, but it's perhaps better to have it in a separated
-field.
+The current apporach hashes and signs the whole image, metadata included.
