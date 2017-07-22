@@ -28,6 +28,7 @@ The nRF52832 is a SoC with a 32-bit ARM® Cortex™-M4F CPU with 512kB Flash and
 | Reference Manual | [Reference Manual](http://infocenter.nordicsemi.com/index.jsp?topic=%2Fcom.nordic.infocenter.nrf52%2Fdita%2Fnrf52%2Fnrf52_series.html&cp=1) |
 
 ##Pin layout
+
 |MCU pin|Board pin|Function|
 |:-----------|:-----------|:----------|
 |P0.0| n.c. | |
