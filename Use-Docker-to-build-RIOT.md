@@ -32,4 +32,6 @@ running make without specifying BUILD_IN_DOCKER=1 will still use Docker (because
 
 Depending on your operating system, you might need to add yourself to the docker group:
 
-```sudo usermod -a -G docker `whoami````
+```
+sudo usermod -a -G docker `whoami`
+```
