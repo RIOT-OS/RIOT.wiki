@@ -70,6 +70,7 @@
  * [[Board: native]]
  * [[Family: x86]]
  * [[Board: Intel Galileo]]
+* [[Family: SmartFusion2]]
 
 ## Further Information
 
