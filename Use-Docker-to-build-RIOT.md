@@ -27,3 +27,9 @@ to always use Docker for building, set BUILD_IN_DOCKER=1 in the environment:
 ```$ export BUILD_IN_DOCKER=1``` 
 
 running make without specifying BUILD_IN_DOCKER=1 will still use Docker (because of the environment variable)
+
+## Troubleshooting
+
+Depending on your operating system, you might need to add yourself to the docker group:
+
+```sudo usermod -a -G docker `whoami````
