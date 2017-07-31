@@ -72,6 +72,7 @@
  * [[Board: Intel Galileo]]
 * [[Family: SmartFusion2]]
 
+
 ## Further Information
 
  * [[FAQ]]
