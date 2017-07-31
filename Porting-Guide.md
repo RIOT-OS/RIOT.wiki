@@ -54,7 +54,7 @@ The typical things to do here are:
 
 Once this is done, implement the specific CPU family and model and base it on this code. There is however no generic way to structure the code, as CPU architectures and families can be very different. Simply look at existing code first and ask for help on the `devel` mailing list if unsure.
 
-## General Tipps
+## General Tips
 - before starting to port a new CPU/board, always ask on the mailing list for prior work. In many cases someone has already started to work on this but never got the chance to PR it...
 - try to prevent code duplication when possible
 - go in small steps and always run the code on the target to see it's still working
