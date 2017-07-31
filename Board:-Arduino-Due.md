@@ -42,7 +42,7 @@ Flashing RIOT on the Arduino Due is quite straight forward, just connect your Ar
 
 This should take care of everything!
 
-RIOTs Makefile carries out a two step process for flashing the Arduino Due:
+RIOT's Makefile carries out a two step process for flashing the Arduino Due:
 
 1. the (serial) programming port is programmed to run at 1200bps. This will trigger the on-board ATMega to reset the SAM3X and boot it to the internal serial flash bootloader
 
