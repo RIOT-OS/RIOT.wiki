@@ -1,0 +1,1 @@
+SmartFusion2 is System-on-Chip (SoC) that integrates an FPGA with a Microcontroller Subsystem (MSS). The MSS includes an ARM Cortex M3, eNVM, and eSRAM.
