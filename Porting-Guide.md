@@ -13,7 +13,7 @@ in C (and if need be, Assembly language) only.
 ## Assumptions
 This guide assumes that the port is done in a 'gcc' environment making use of 
 the 'newlib'. In case some other (or none at all) C standard library is used, 
-the part describing the system calls is to be adapted accordingly.
+the part describing the system calls should be adapted accordingly.
 
 ## Things to do first
 * know the name of your board and CPU (e.g. arduino-due/sam3x8e or msba2/lpc2387)
