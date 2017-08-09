@@ -1,6 +1,6 @@
 ## Using gdb
 
-Some boards provide a JTAG interface, which makes it feasible to perform live debugging via gdb. These platforms usually provide an additional target in the Makefile system called `debug`, so that simply calling `make debug` should start a debugging session. Sometime this starts only a remote target to be used with gdb as explained, for example, here for the [IoT-LAB_M3](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-IoT-LAB_M3#debugging).
+Some boards provide a JTAG interface, which makes it feasible to perform live debugging via gdb. These platforms usually provide an additional target in the Makefile system called `debug`, so that simply calling `make debug` should start a debugging session. Sometime this starts only a remote target to be used with gdb as explained, for example, here for the [[IoT-LAB_M3|Board: IoT-LAB-M3#debugging]].
 
 ### debugging a RIOT application which spawns a shell with gdb
 If you have a RIOT application which uses the shell for interactive input, and still want to use the gdb debugger to step through something caused by that interaction, you can do so using the ``program`` parameter. Let's go through this step by step, using the ``default`` app that can be found in ``RIOT/examples/default``:
