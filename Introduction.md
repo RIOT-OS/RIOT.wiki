@@ -29,7 +29,7 @@ application. This Makefile template shows you how to compile and link your appli
 against RIOT ([Compiling RIOT](Introduction#compiling-riot)).
 
 If you want to use RIOT directly with your embedded platform, you need to
-install the corresponding toolchain for the deployed microcontroller ([ARM
+install the corresponding toolchain for the deployed microcontroller (microcontroller examples include [ARM
 based platforms](Introduction#platforms-based-on-arm), [TI MSP430 based
 platforms](Introduction#platforms-based-on-ti-msp430)).
 
