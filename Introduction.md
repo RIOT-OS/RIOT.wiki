@@ -33,7 +33,7 @@ install the corresponding toolchain for the deployed microcontroller (microcontr
 based platforms](Introduction#platforms-based-on-arm), [TI MSP430 based
 platforms](Introduction#platforms-based-on-ti-msp430)).
 
-### Native RIOT - Run RIOT on your PC!
+### Native RIOT - Run RIOT on your Linux PC!
 
 As a special platform, you will find a CPU and board called `native` in the
 repository. This target allows you to run RIOT as a process on Linux on most
