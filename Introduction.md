@@ -111,7 +111,7 @@ see: [native](https://github.com/RIOT-OS/RIOT/wiki/Family:-native)
 
 #### The build system
 
-RIOT uses GNU make as build system. The simplest way to compile and link an
+RIOT uses [GNU Make](https://www.gnu.org/software/make) as build system. The simplest way to compile and link an
 application with RIOT, is to set up a Makefile providing at least the
 following variables:
  * APPLICATION
