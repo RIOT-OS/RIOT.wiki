@@ -123,13 +123,14 @@ folder. `APPLICATION` should contain the (unique) name of your application, `BOA
 specifies the platform the application should be built for by default, and
 `RIOTBASE` specifies the path to your copy of the RIOT repository (note, that
 you may want to use `$(CURDIR)` here, to give a relative path). You can use Make's
-`?=` operator in order to allow overwriting variables from the command line. For
+`?=` operator in order to allow overriding variables from the command line. For
 example, you can easily specify the target platform, using the sample Makefile,
 by invoking make like this: 
 
 ```
 make BOARD=telosb 
 ```
+In this example, the `Makefile.include`'s BOARD variable is overridden to indicate the target is a telosb board.
 
 Besides typical targets like `clean`, `all`, or `doc`, RIOT provides the special
 targets `flash` and `term` to invoke the configured flashing and terminal tools
