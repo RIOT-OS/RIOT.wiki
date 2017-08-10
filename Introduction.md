@@ -105,18 +105,6 @@ provided on the website.
 ### For the native port
 see: [native](https://github.com/RIOT-OS/RIOT/wiki/Family:-native)
 
-### Create an application
-Once you have set up the toolchain, you can create your own application. Apart from
-the C file(s) containing your source code you need a Makefile. A template
-Makefile is available in the `dist` folder of the [RIOT
-repository](https://github.com/RIOT-OS/RIOT).
-
-Within your application's Makefile, you can define the target hardware as well as
-the modules you want to use.
-
-Unless specified otherwise, make will create an elf-file as well as an Intel
-hex file in the `bin` folder of your application directory.
-
 ### Selected features
 
 #### The build system
@@ -222,4 +210,16 @@ whenever a packet for a particular radio transceiver is received. The
 notification message contains a pointer to the packet struct. After processing
 the packet, the registered thread needs to decrease this struct's member
 `processing` which acts as a semaphore for the packet's memory buffer.
+
+## Create a RIOT application
+Once you have set up the toolchain, you can create your own application. Apart from
+the C file(s) containing your source code you need a Makefile. A template
+Makefile is available in the `dist` folder of the [RIOT
+repository](https://github.com/RIOT-OS/RIOT).
+
+Within your application's Makefile, you can define the target hardware as well as
+the modules you want to use.
+
+Unless specified otherwise, make will create an elf-file as well as an Intel
+hex file in the `bin` folder of your application directory.
 
