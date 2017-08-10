@@ -27,6 +27,47 @@ This page should be a starting point for a discussion on: "What's the next prima
 
 # candidates for RIOT
 
+## [ARTIK 030 Module](https://developer.artik.io/downloads/1101cbd8-2ddf-404f-ac79-26488417c8cb/download)
+   * [US$7.30 per module @ Digikey](https://www.digikey.com/product-detail/en/samsung-semiconductor-inc/ARTIK-030-AV1R/1683-1007-ND/6231214?WT.z_slp_buy=samsung_artik)
+### MCU Features
+   * ARM Cortex-M4 @ 40 MHz
+   * Silicon Labs [EFR32MG1 SoC](https://www.silabs.com/documents/public/data-sheets/efr32mg1-datasheet.pdf)
+   * Low Active Mode Current: 63 μA/MHz
+   * 256 kB flash, 32 kB SRAM
+   * Advanced hardware cryptography engine with support for AES-128/256, ECC, SHA-1, SHA-256, and a Random Number Generator
+   * 8 Channel DMA Controller
+### Digital Peripherals
+   * 2 × USART (UART, SPI, IrDA, I²S)
+   * Low Energy UART
+   • I²C peripheral interface (address recognition down to EM3)
+   * Timers: RTCC, Low Energy Timer, Pulse Counter
+   * 12-channel [Peripheral Reflex System (PRS)](https://www.silabs.com/documents/public/application-notes/an0025-efm32-prs.pdf)
+   * Up to 25 GPIO with interrupts
+### Analog Peripherals
+   * ADC (12-bit, 1 Msps, 326 μA)
+   * Current-mode Digital to Analog Converter (IDAC)
+   * 2 × Analog Comparator (ACMP)
+### Low Power Modes
+   * Energy Mode 2 (Deep Sleep) Current: 2.5 μA
+(Full RAM retention and RTCC running from LXFO)
+   * Ultra-fast wake up: 3 μS down to EM3
+   * Wide Supply Voltage range of 1.85 to 3.8 V
+Radio Features
+   * 2.4 GHz with integrated balun
+   * IEEE 802.15.4
+   * Data Rate / Modulation: 250 kbps DSSS-OQPSK
+   * +10 dBm Programmable TX Power
+   * -99 dBm RX Sensitivity
+   * 9.8 mA RX current
+   * 8.2 mA TX current (at +0 dBm)
+   * Support for wireless mesh networking (ZigBee/Thread)
+   * Integrated PA (up to +10 dBm TX power)
+   * Packet Trace Interface (PTI) for non-intrusive packet trace with Simplicity Studio development tools
+   * Antenna interface: integrated high-performance chip antennaor u.FL variant for external antenna
+### Misc. Features
+   * Support for SoC and Network Co-Processor (NCP) architectures with SPI/UART host support
+   * Serial and Over-The-Air (OTA) bootloaders
+
 ## STM32L053 Nucleo
    * ARM M0+ Core
    * STM32L053R8T6 CPU from ST-Microelectronics
