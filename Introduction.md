@@ -93,16 +93,18 @@ setup a toolchain.
 Depending on the hardware you want to use, you need to first install a
 corresponding toolchain.
 
-### Platforms based on ARM
+### Toolchain examples
+
+#### Platforms based on ARM
 see: [ARM](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM)
 
-### Platforms based on TI MSP430
+#### Platforms based on TI MSP430
 
 Download and install [GCC toolchain for
 MSP430](http://sourceforge.net/projects/mspgcc/) according to the information
 provided on the website.
 
-### For the native port
+#### For the native port
 see: [native](https://github.com/RIOT-OS/RIOT/wiki/Family:-native)
 
 ### Selected features
