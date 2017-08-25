@@ -57,10 +57,10 @@ Pushing the reset button will always reset the board and restart your applicatio
 
 **3 user controllable LEDs:**
 
-| NAME	| LED_RED	| LED_YELLOW	| LED_GREEN	| 
-| -----	| -----	| -----	| -----	| -----	| -----	| -----	| -----	| -----	|
-| Color	| red	| yellow | green |
-| Pin	| PB8	| PB14	| PB15	|
+| NAME  | LED_RED   | LED_YELLOW | LED_GREEN | 
+| ----- | --------- | ---------- | --------- |
+| Color | red       | yellow     | green     |
+| Pin   | PB8       | PB14       | PB15      |
 The LEDs can be controlled inside your RIOT application by using the LED macros provided [here](https://github.com/RIOT-OS/RIOT/blob/master/boards/msbiot/include/board.h).
 
 There is also a yellow charge LED on the board indicating the charging process of the battery.
