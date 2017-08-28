@@ -92,7 +92,7 @@ Now to influence the default configuration parameters, we have these options:
 ```bash
 CFLAGS="-DTMPABC_PARAM_ADDR=0x23" make all
 ```
-1. We can override selected parameters from the board configuration (`board.h`):
+2. We can override selected parameters from the board configuration (`board.h`):
 ```c
 ...
 /**
@@ -104,7 +104,7 @@ CFLAGS="-DTMPABC_PARAM_ADDR=0x23" make all
 /** @} */
 ...
 ```
-1. We can define more than a single device in the board configuration (`board.h`):
+3. We can define more than a single device in the board configuration (`board.h`):
 ```c
 ...
 /**
@@ -122,7 +122,7 @@ CFLAGS="-DTMPABC_PARAM_ADDR=0x23" make all
 /** @} */
 ...
 ```
-1. And finally, we can simply override the `tmpabc_params.h` file as described above.
+4. And finally, we can simply override the `tmpabc_params.h` file as described above.
 
 
 ### Initialization
