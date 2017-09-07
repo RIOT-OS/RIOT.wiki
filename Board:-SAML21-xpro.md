@@ -54,6 +54,7 @@ The saml21-xpro is available from various hardware vendors for ~50USD (as of oct
 |		| RTC		| yes		|  |
 |		| RNG		| no		|  |
 | 		| Timer		| yes	        ||
+|               | ADC           | yes           ||
 
 
 
