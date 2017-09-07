@@ -46,10 +46,10 @@ The saml21-xpro is available from various hardware vendors for ~50USD (as of oct
 |:------------- |:------------- |:------------- |:------------- |
 | MCU		| saml21	| partly	| PLL clock not implemented |
 | Low-level driver | GPIO	| yes		||
-|		| PWM		| unknown	||
-|		| UART		| unknown       ||
-|		| I2C		| unknown		| |
-|		| SPI		| yes		| Supported pins hardcoded in `spi.c`: only SERCOM0 (extension header 1) |
+|		| PWM		| no	        ||
+|		| UART		| yes           ||
+|		| I2C		| yes		||
+|		| SPI		| yes		||
 |		| USB		| no		||
 |		| RTT		| yes		||
 |		| RTC		| yes		|  |
