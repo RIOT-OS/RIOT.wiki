@@ -4,8 +4,7 @@ The `SAML21 Xplained Pro` is an ultra-low power evaluation board by Atmel featur
 
 The saml21-xpro is available from various hardware vendors for ~50USD (as of oct. 2015).
 
-*Please note:*  ATMEL's most recent SAML21s are the `B` variant, or `ATSAML21J18B`.  Because the driver changes are mostly small, throughout this reference the device will continue to be referred to as the `ATSAML21J18[A/B]` indiscriminately; however at the time of this writing the **official OpenOCD (v0.9) does not support flashing the B-variant devices**.  For the workaround, please refer to the [section on Flashing](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-SAML21-xpro#flashing-the-device) below.
-
+*Please note:*  ATMEL's most recent SAML21s are the `B` variant, or `ATSAML21J18B`.  Because the driver changes are mostly small, throughout this reference the device will continue to be referred to as the `ATSAML21J18[A/B]` indiscriminately;
 
 ## Hardware
 
