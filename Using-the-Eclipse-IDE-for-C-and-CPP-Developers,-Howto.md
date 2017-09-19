@@ -12,7 +12,7 @@ Before we start it is assumed that:
 
 ###### Please note, for this tutorial: 
 * we use the **`hello-world`** example
-* we use the [Linaro Toolchain Binaries](https://launchpad.net/gcc-arm-embedded) GCC in version 4.8 for ARM cross compillation
+* we use the [GNU ARM Embedded Toolchain Binaries](https://launchpad.net/gcc-arm-embedded) GCC in version 4.8 for ARM cross compillation
 
 ### 1. Setup the eclipse IDE for RIOT development
 1. We start the eclipse IDE and switch to the workbench
@@ -174,7 +174,7 @@ Path askpass /usr/bin/ssh-askpass
 1. We can enable the checkbox **`Disable auto build`** to avoid compiling each time we run 
 1. We fill **C/C++ Application:** with **`/usr/bin/sudo`**
 1. Then we can execute the next command as sudo user and so in the **Arguments** tab, we fill **`Program arguments`** with 
-   * **`-A ${workspace_loc:/RIOT}/dist/tools/pyterm/pyterm.py /dev/ttyUSB1`** 
+   * **`-A ${workspace_loc:/RIOT}/dist/tools/pyterm/pyterm -p /dev/ttyUSB1`** 
    * Please note that the serial number of **`ttyUSB*`** depends on your configuration 
 1. We **Apply** the changes and **Close** the window
 
