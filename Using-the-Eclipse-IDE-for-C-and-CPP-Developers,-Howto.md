@@ -1,12 +1,12 @@
 This brief howto is meant as a quick guidance to start developing using RIOT-OS and eclipse.
 It should give at least a hint how to start developing with eclipse.
-Right now this howto is focused on the **`native`**, the **`msba2`** board and the **`stm32f4discovery`** board.
+Right now this howto is focused on the **`native`** and the **`stm32f4discovery`** board.
 
 ## Prerequisites
 Before we start it is assumed that:
  
 * the OS used for development is equipped with a working and somehow current GCC toolchain (**`native`**)
-* the OS used for development is equipped with the recommended or somehow current gcc-arm-none-eabi cross toolchain (**`msba2`** or **`stm32f4discovery`**)
+* the OS used for development is equipped with the recommended or somehow current `gcc-arm-none-eabi` cross toolchain (**`stm32f4discovery`**)
 * the RIOT GIT-repository have been cloned, (head over to the [quick started guide](https://github.com/RIOT-OS/RIOT/wiki/Quick-Start-Guide) if you're uncertain how to obtain the RIOT source)
 * and the [Eclipse IDE](http://www.eclipse.org/downloads/) for C/C++ Developers is installed/available
 
@@ -20,14 +20,14 @@ Before we start it is assumed that:
 1. The **Toolchain and indexer Settings** window shows up asking for the directory containing the source and the Makefile
 1.  we select the main directory of RIOT and choose:
   * for **`native`** the **Linux GCC**
-  * for **`msba2`** or **`stm32f4discovery`** **\<none\>**
+  * for **`stm32f4discovery`** **\<none\>**
 1. finally we click on **Finish**
 
 ### 2. Preparing variables
 1. We select the RIOT project in the **Project explorer** and click the **Project→Properties** menu
 1. There we select **Build Variables** and click on **Add...** opening the **Define a New Variable** window
 1. Using a speaking **Variable Name:**, e.g. **`RIOT_PROJECT`**, we set the **Value:** to **`examples/hello-world`** 
-1. We create another variable, **`RIOT_BOARD`**, with **`msba2`** **OR** **`stm32f4discovery`** **OR** **`native`** as value (i.e. the actual used board for development)
+1. We create another variable, **`RIOT_BOARD`**, with **`stm32f4discovery`** **OR** **`native`** as value (i.e. the actual used board for development)
 1. We **Apply** the changes and click **OK**
 
 ### 3. Preparing ARM cross compilation
@@ -54,7 +54,7 @@ Before we start it is assumed that:
 1. In the presented **Properties for RIOT** window select **C/C++ Build** 
 1. we uncheck **Use default build command**,
 1. and add the previously specified **`RIOT_BOARD`** variable to our build 
-  * e.g. **`${cross_make}  BOARD=${RIOT_BOARD}`** (for **`msba2`** or **`stm32f4discovery`** and further ARM boards)
+  * e.g. **`${cross_make}  BOARD=${RIOT_BOARD}`** (for **`stm32f4discovery`** and further ARM boards)
   * e.g. **`make  BOARD=${RIOT_BOARD}`** (for **`native`**)
 1. Then we add the project path to the **Build Location** using the **`RIOT_PROJECT`** variable 
   * e.g. **`${workspace_loc:/RIOT}/${RIOT_PROJECT}`**
@@ -91,62 +91,7 @@ After setting the project properties we hit **Project→Build All** to build the
 
 _Repeat the setup for **Debug Configurations** if not applied automatically by Eclipse, to enable debugging._
 
-### 7.1 Setting flashing/communicating parameters for our specific project (msba2)
-Flashing and connecting with the **`msba2`** requires to build the **`./RIOT/boards/msba2-common/tools`**.
-So we fire up a terminal, switch to the **`./tools`** folder and execute **`make`** compiling two executables in **`./tools/bin`**
-
-1. **`lpc2k_pgm`** used to flash the built codeimage
-1. **`pseudoterm`** used to communicate with the board
-
-We change to **`./RIOT/boards/msba2-common/tools/bin`** and create two shell scripts:
-
-* we type **`touch flash.sh && chmod a+x flash.sh`** 
-* and **`touch terminal.sh && chmod a+x terminal.sh`**
-
-Using a text editor we open the **`flash.sh`** file and add:
-``` sh
-#!/bin/bash
-TOOLPARAMETER="lpc2k_pgm $1 $2"
-TOOLDIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
-xterm -e "sudo $TOOLDIR/$TOOLPARAMETER"
-```
-Then we open the **`terminal.sh`** file and add:
-``` sh
-#!/bin/bash
-TOOLPARAMETER="pseudoterm $1"
-TOOLDIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
-xterm -e "sudo $TOOLDIR/$TOOLPARAMETER"
-```
-Now back to eclipse, we click on **Run→External Tools→External Tools Configurations...**
-###### Flashing:
-
-1. In the new window we create a new configuration for flashing using a speaking **Name:** (e.g. `flash_msba2`)
-1. We click on **Browse File System...** for the **Location:** and select the **`flash.sh`** script
-1. Then we add the device path to the **Arguments:**, e.g. **`/dev/ttyUSB0`**
-  * _it is assumed here that the **`msba2`** board is connected and recognized as **`/dev/ttyUSB0`**_
-1. and also the path to the codeimage
-  * e.g. **`${workspace_loc:/RIOT}/examples/hello-world/bin/msba2/hello-world.hex`**
-1. We **Apply** the changes and **Close** the window
-
-###### Communicating:
-1. we create a further configuration for communication using a speaking **Name:** (e.g. `terminal_msba2`)
-1. We click on **Browse File System...** for the **Location:** and select the **`terminal.sh`** script
-1. Then we add the device path to the **Arguments:**
-  * e.g. **`/dev/ttyUSB0`**
-1. We **Apply** the changes and **Close** the window
-
-Now we go to **Run→External Tools→Organize Favorites...**, select our created configurations and hit **OK**
-
-**Run→External Tools→flash_msba2** will open an xterm starting the flash process using its **Arguments:**
-
-1. as device path, e.g. **`/dev/ttyUSB0`** 
-1. as the codeimage to flash, e.g. **`${workspace_loc:/RIOT}/examples/hello-world/bin/msba2/hello-world.hex`** 
-
-**Run→External Tools→terminal_msba2** will open an xterm connecting the **`msba2`** using its **Arguments:**
-
-1. as device path, e.g. **`/dev/ttyUSB0`** 
-
-### 7.2. Setting Run/Debug tools for our specific project (stm32f4discovery)
+### 7 Setting Run/Debug tools for our specific project (stm32f4discovery)
 We create two external tools in order to flash and to initialize the debugger on the board. If they are launched too many times it can sometimes generate conflicts, so we create two tools to clean them. 
 
 #####Notes: 
@@ -229,17 +174,11 @@ Now we can:
   * setup the **C/C++ application:** path (cf. [6](#6-setting-rundebug-parameters-for-our-specific-project-native))
   * **Run** the compiled code
   * **Debug** the compiled code
-1. specific to **`msba2`**:
-  * setup the **Arguments:** for flashing and communication
-    * e.g. **`/dev/ttyUSB0`** for the connected device (cf. [Flashing: 6.1](#flashing) and [Communicating: 6.1](#communicating))
-    * e.g. **`${workspace_loc:/RIOT}/examples/hello-world/bin/msba2/hello-world.hex`**
-  * flash the codeimage on the **`msba2`** using **Run→External Tools→flash_msba2**
-  * communicate with the **`msba2`** using **Run→External Tools→terminal_msba2**
 1. specific to **`stm32f4discovery`**:  
   * **Run**
     * flash the codeimage on the **`stm32f4discovery`** using **Run→External Tools→STM32-Flash**
     * **Run** the compiled code
-    * stop running using **Run→External Tools→Stop STM32** (You can also click on the red square but note that it can generate conflicts)
+    * stop running using **Run→External Tools→Stop STM32** (You can also click on the red square, but note that it can generate conflicts)
   * **Debug**
     * flash the codeimage on the **`stm32f4discovery`** using **Run→External Tools→STM32-Flash**
     * to avoid some conflicts, we advise to stop the past initialization of some debuggers using **Run→External Tools→Clean STM32-Debug**
