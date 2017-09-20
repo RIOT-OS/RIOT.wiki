@@ -15,6 +15,7 @@ bootstrap Salt.
 - set up a VPN between the Hub and all nodes
 - manage users and their SSH keys
 - provide all nodes with a global IPv6 address
+- optionally provide nodes with IPv6 subnets
 
 # How to use
 
