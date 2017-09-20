@@ -25,47 +25,23 @@ bootstrap Salt.
 In order to get access, send a preferred username together with an ssh public key to
 kaspar@schleiser.de.
 
-If you don't trust the admins of pihub, it is advisable to create a new keypair
-just for accessing the pifleet:
-
-    # ssh-keygen -f ~/.ssh/id_rsa_pifleet
-
-Then send the resulting public keyfile ("~/.ssh/id_rsa_pifleet.pub") to the pihub admins.
-T
-Make the new key known to your ssh agent (maybe add this to your .profile?):
-
-    # ssh-add ~/.ssh/id_rsa_pifleet.pub
-
 In order to reduce typing, add the following to your ".ssh/config":
 
     Host pihub
     HostName pihub.riot-labs.de
     Port 33333
-    IdentityFile ~/.ssh/id_rsa_pifleet
-    IdentitiesOnly yes
-    ForwardAgent yes
-
-You can then log into the pihub via ssh on port 33333:
-
-    # ssh -A -p 33333 pihub.riot-labs.de
-
-or, if you've added the ssh config snipped, just do:
-
-    # ssh pihub
+    Host pi-*
+    ProxyJump pihub
 
 ## Play with the fleet
 
-Once you are logged into pihub, you can get a list of nodes:
+Get a list of nodes:
 
-    # ls /tmp/nodes
+    # ssh pihub ls /tmp/nodes
 
 Try accessing one (hostname was active at time of writing this):
 
-    # ssh pi-ca6dfad9
-
-This should also work in one go, e.g. ("-t" important):
-
-    # ssh -t pihub ssh pi-ca6dfad9
+    # ssh pi-d5d933f9
 
 # Add nodes
 
