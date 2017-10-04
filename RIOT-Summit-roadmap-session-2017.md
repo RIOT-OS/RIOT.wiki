@@ -24,7 +24,14 @@ Meeting Details
 * Robert Hartung
 * Kai Beckmann
 * Matthias Miehl
-* 
+* Francisco Javier Acosta Padilla
+* Gaetan Harter
+* Kai Beckmann
+* Frederic Saint-Marcel
+* Michel Rottleuthner
+* Jose Ignacio Alamos
+* Paul Vollebregt
+* Oleg Hahm
 
 ### Protocol
 * Oleg
