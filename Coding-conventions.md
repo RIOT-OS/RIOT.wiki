@@ -222,4 +222,7 @@ An examplary doxygen documentation in a header file can look like this.
 
 ## Continuous Integration
 * If the CI tests fail due to errors these errors need to be addressed.
-* If the CI tests fail due to warnings/errors emitted by cppcheck you should try to fix the error. If the error is definitely a false positive there is the possibility to suppress this warning/error. You can do so by adding `/* cppcheck-suppress <category of error/warning> */` in the line **before** the line causing the error/warning. If you need to suppress a warning/error it is **mandatory** to give a rationale why it is a false positive and ideally why the code can't be fixed otherwise.
+* If the CI tests fail due to warnings/errors emitted by cppcheck you should try to fix the error. If the error is definitely a false positive there is the possibility to suppress this warning/error. You MUST do so by adding a comment, including a rationale why it is a false positive and why the code can't be fixed otherwise, in the following format:
+
+        /* cppcheck-suppress <category of error/warning>
+         * (reason: cppcheck is being really silly. this is certainly not a null-pointer dereference */
