@@ -83,7 +83,8 @@
     /* write: */
     void camel_case_named_function(int camel_case_named_var);
 ```
-* When implementing a standard names used in that standard for constants or variables should be used (and prefixed according to these coding convention) or at least be referenced in the Doxygen documentation of the corresponding constant or variable.
+* When implementing constants or variables that are defined in third party documents such as RFCs, add a prefix to those names based on the RIOT coding conventions. If you use a name in the RIOT code that is different
+from the one in the third party document, you must add a reference to the original name of the constant or variable in the Doxygen documentation.
  
 ## Indentation and braces
 
