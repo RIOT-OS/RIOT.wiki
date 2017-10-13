@@ -83,7 +83,7 @@
     /* write: */
     void camel_case_named_function(int camel_case_named_var);
 ```
-* When implementing a standard names used in that standard for constants or variables should be used (and prefixed according to these coding convention) or at least be referenced in the Doxygen documentation
+* When implementing a standard names used in that standard for constants or variables should be used (and prefixed according to these coding convention) or at least be referenced in the Doxygen documentation of the corresponding constant or variable.
  
 ## Indentation and braces
 
