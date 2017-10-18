@@ -48,7 +48,6 @@ Before we start it is assumed that:
     * e.g. `/home/user/Development/toolchains/gcc-arm-none-eabi-4_8-2014q1/bin`
   1. Then we **Apply** the changes and click **OK**
 
-
 ### 4. Setup our environment
 1. We select the RIOT project in the **Project explorer** and click the **Project→Properties** menu
 1. In the presented **Properties for RIOT** window select **C/C++ Build** 
@@ -91,8 +90,20 @@ After setting the project properties we hit **Project→Build All** to build the
 
 _Repeat the setup for **Debug Configurations** if not applied automatically by Eclipse, to enable debugging._
 
-### 7 Setting Run/Debug tools for our specific project (stm32f4discovery)
+### 7. Code Convention
+To aviod a lot of editing it is advisable to load the Linux Kernel Code convention which are provided [here](https://gist.github.com/txomon/8397487)
+And also read this [this](https://github.com/RIOT-OS/RIOT/wiki/Coding-conventions) post. 
+
+1. Download the file and set it via **Project→Properties→C/C++ General→Formatter** 
+1. Check **Enable projekt specific settings**
+1. Press the **Import** Button and load the downloaded file. 
+1. Press *OK*
+
+This should help to get eclipse help you formatting the code as supposed.
+
+### 8. Setting Run/Debug tools for our specific project (stm32f4discovery)
 We create two external tools in order to flash and to initialize the debugger on the board. If they are launched too many times it can sometimes generate conflicts, so we create two tools to clean them. 
+
 
 #####Notes: 
 Some tools need you to be sudo user so Eclipse asks you for your password. To handle this, we need to create/update this file: **`/etc/sudo.conf`**
@@ -162,6 +173,7 @@ Path askpass /usr/bin/ssh-askpass
 1. We can also disable the checkbox **`Build before launch`** in the **Build** tab
 1. We **Apply** the changes and **Close** the window 
 
+
 #### 8. Final words
 Now we can:
 
@@ -184,5 +196,6 @@ Now we can:
     * to avoid some conflicts, we advise to stop the past initialization of some debuggers using **Run→External Tools→Clean STM32-Debug**
     * initialize the debugger using **Run→External Tools→Init STM32-Debug**
     * **Debug** the compiled code using **Run→Debug History→STM32-Debug** (sometimes we need to launch it a few  times to make it run)
+
 
 ##### This howto ends here for now. I hope it was somehow helpful. So, Happy RIOT-ing!
