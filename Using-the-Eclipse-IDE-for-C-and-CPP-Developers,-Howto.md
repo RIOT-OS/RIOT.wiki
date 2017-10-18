@@ -91,8 +91,10 @@ After setting the project properties we hit **Project→Build All** to build the
 _Repeat the setup for **Debug Configurations** if not applied automatically by Eclipse, to enable debugging._
 
 ### 7. Code Convention
-To aviod a lot of editing it is advisable to load the Linux Kernel Code convention which are provided [here](https://gist.github.com/txomon/8397487)
-And also read this [this](https://github.com/RIOT-OS/RIOT/wiki/Coding-conventions) post. 
+To aviod a lot of editing it is advisable to adjust the Formatter setting.
+First read this [this](https://github.com/RIOT-OS/RIOT/wiki/Coding-conventions) post abd change the configuration to match.
+
+A basic configuration setting is provided [here](https://github.com/Josar/RandomStuff/tree/master/Riot-OS-Code-Convention-Eclipse). **No guarantee for correctness.**
 
 1. Download the file and set it via **Project→Properties→C/C++ General→Formatter** 
 1. Check **Enable projekt specific settings**
