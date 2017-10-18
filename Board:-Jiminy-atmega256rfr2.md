@@ -14,24 +14,24 @@ A first shield for temperature, humidity and soil moisture measurement is also d
 
 If there is demand for devices please contact the author of this page for more details. 
 
-|Jimini Core Board| Plant Sensor |
-|:------------- |:--------------------- |
-| ![](https://github.com/Josar/RIOT/blob/jimminy-atmegarfr2/boards/jiminy-mega256rfr2/jimini-core-board.jpg)| ![](https://github.com/Josar/RIOT/blob/jimminy-atmegarfr2/boards/jiminy-mega256rfr2/plant-sensor.jpg)|
+| Jimini Core Board | Plant Sensor | 
+| --- | --- |
+| <img src="https://github.com/Josar/RIOT/blob/jimminy-atmegarfr2/boards/jiminy-mega256rfr2/jimini-core-board.jpg" height="500"> | <img src="https://github.com/Josar/RIOT/blob/jimminy-atmegarfr2/boards/jiminy-mega256rfr2/plant-sensor.jpg" height="700"> | 
 
 # Hardware
 
 ## Board
 The jiminy board has following ICs and features.  
 
-| Features | Details |  Datasheet|
-|:------------- |:--------------------- |:-------------|
-| USB2Serial| ATmega16U2, High-performance, low-power AVR 8-Bit Advanced RISC Architecture | [Link](http://www.microchip.com/wwwproducts/en/ATmega16u2)|
-|MCU |ATmega256, AVR 8-Bit Advanced RISC Architecture |[Link](www.atmel.com/Images/Atmel-8393-MCU_Wireless-ATmega256RFR2-ATmega128RFR2-ATmega64RFR2_Datasheet.pdf)|
+| Features | Details |  Datasheet |
+|:------------- |:--------------------- |:------------- |
+| USB2Serial| ATmega16U2, High-performance, low-power AVR 8-Bit Advanced RISC Architecture | [Link](http://www.microchip.com/wwwproducts/en/ATmega16u2) |
+| MCU | ATmega256, AVR 8-Bit Advanced RISC Architecture |[Link](www.atmel.com/Images/Atmel-8393-MCU_Wireless-ATmega256RFR2-ATmega128RFR2-ATmega64RFR2_Datasheet.pdf) |
 | Transceiver | High performance RF-CMOS 2.4 GHz radio transceiver targeted for IEEE802.15.4, ZigBee, IPv6 / 6LoWPAN, RF4CE, SP100, WirelessHART and ISM applications | above |
-|Li-ion Charger and Power Path| bq24298 , 3A Single Cell USB Charger With Power Path Management|[Link](www.ti.com/lit/ds/symlink/bq24298.pdf)|
-|Fuel Gauge| LC709203F, Fuel Gauge for a single lithium ion battery which provides accurate RSOC information even under unstable conditions (e.g. changes of battery temperature, loading, aging and self-discharge) |[Link](www.onsemi.com/pub/Collateral/LC709203F-D.PDF)|
-|AC Converter | TPS6274x, Output voltage selectable within a range from 1.8V to 3.3V in 100mV steps, output currents up to 300mA| [Link](www.ti.com/lit/ds/symlink/tps62740.pdf)|
-|RGB LED| Cree LED, hardware PWM controlled  |[Link](www.cree.com/led-components/media/documents/CLVBAFKA.pdf)|
+| Li-ion Charger and Power Path | bq24298 , 3A Single Cell USB Charger With Power Path Management|[Link](www.ti.com/lit/ds/symlink/bq24298.pdf) |
+| Fuel Gauge| LC709203F, Fuel Gauge for a single lithium ion battery which provides accurate RSOC information even under unstable conditions (e.g. changes of battery temperature, loading, aging and self-discharge) |[Link](www.onsemi.com/pub/Collateral/LC709203F-D.PDF) |
+| AC Converter | TPS6274x, Output voltage selectable within a range from 1.8V to 3.3V in 100mV steps, output currents up to 300mA | [Link](www.ti.com/lit/ds/symlink/tps62740.pdf) |
+| RGB LED | Cree LED, hardware PWM controlled  |[Link](www.cree.com/led-components/media/documents/CLVBAFKA.pdf) |
 
 ## MCU Details
 | MCU 		| ATmega256RFR2         |
@@ -42,18 +42,18 @@ The jiminy board has following ICs and features.
 | SRAM		| 32Kb 	                |
 | Flash		| 256Kb                 |
 | EEPROM        | 8K                    |
-| Core Frequency | 8MHz (16MHz no power save mode)         |
+| Core Frequency | 8MHz (16MHz no power save mode) |
 | Oscillators   | 32.768 kHz & 16 MHz   |
-| Timers	| 6 ( 2x8bit & 4x16bit )|
-|Analog Comparator|   1    |
-| ADCs		| 1x 15 channel 6 to 12-bit|
+| Timers	| 6 ( 2x8bit & 4x16bit ) |
+|Analog Comparator |   1    |
+| ADCs		| 1x 15 channel 6 to 12-bit |
 | USARTs        | 2 			|
 | SPIs		| 3 (1 SPI & 2 USART SPI) |
 | I2Cs		| 1 (called TWI)	|
 | Vcc		| 1.8V - 3.6V		|
-| Datasheet / Reference Manual	| [Datasheet and Reference Manual](www.atmel.com/Images/Atmel-8393-MCU_Wireless-ATmega256RFR2-ATmega128RFR2-ATmega64RFR2_Datasheet.pdf) |
-| Board Manual	| |
-| Pins          | |
+| Datasheet / Reference Manual | [Datasheet and Reference Manual](www.atmel.com/Images/Atmel-8393-MCU_Wireless-ATmega256RFR2-ATmega128RFR2-ATmega64RFR2_Datasheet.pdf) |
+| Board Manual	|  |
+| Pins          |  |
 
 
 
@@ -61,44 +61,45 @@ The jiminy board has following ICs and features.
 Is an ongoing process ...
 
 ## Jimini Core
-| Driver| Status | Comment |
+| Driver | Status | Comment |
 |:------------- |:--------------------- |:--------------------- |
-| GPIO (LED)|OK | |
-| Timers| OK| |
-| UART | OK| |
-|TWI, I2C|OK| |
-| PWM| OK| only PWM_left implemented yet|
-| Comparator | OK| |
+| GPIO (LED) | OK | |
+| Timers | OK | |
+| UART | OK | |
+| TWI, I2C | OK | |
+| PWM | OK | only PWM_left implemented yet |
+| Comparator | OK | |
 
 
 | Module | Status | Comment |
 |:------------- |:--------------------- |:--------------------- |
-| Stdio| OK| Output to USB Bridge, used as Terminal|
-| xTimer| OK | |
-| PWM LED| OK |
-| RTC| OK |
-| Power Path| OK | |
+| Stdio| OK | Output to USB Bridge, used as Terminal |
+| xTimer | OK | |
+| PWM LED | OK |
+| RTC| OK | |
+| Power Path | OK | |
 | Fuel Gauge| OK | |
 | RF core | Work in progress | |
 
 | CoAP | Status | Comment |
 |:------------- |:--------------------- |:--------------------- |
-|Device|||
-|LED|||
-|Battery|ok|only RSOC so far|
+|Device|  |  |
+|LED|  |  |
+| Battery | ok | only RSOC so far |
 
 ## Jimini Plant Sensor Shield
 
 | Module | Status | Comment |
 |:------------- |:--------------------- |:--------------------- |
 | SHT21 | OK | |
-| Soil moisture| OK | |
+| Soil moisture | OK | |
+
 
 | CoAP | Status | Comment |
 |:------------- |:--------------------- |:--------------------- |
-| Temperature|ok| |
-| Humidity|ok| |
-| Soil moisture|ok|when reqeusted the first time the returned value is wrong, after that the correct value is returned|
+| Temperature | ok |  |
+| Humidity | ok |  |
+| Soil moisture | ok | when reqeusted the first time the returned value is wrong, after that the correct value is returned |
 
 # Flashing RIOT
 Flashing RIOT on the Jiminy is quite straight forward, just connect your Jiminy using the USB port to your host computer and type:
