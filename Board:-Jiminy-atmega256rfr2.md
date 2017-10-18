@@ -14,9 +14,10 @@ A first shield for temperature, humidity and soil moisture measurement is also d
 
 If there is demand for devices please contact the author of this page for more details. 
 
-| Jimini Core Board | Plant Sensor | 
-| --- | --- |
-| <img src="https://github.com/Josar/RIOT/blob/jimminy-atmegarfr2/boards/jiminy-mega256rfr2/jimini-core-board.jpg" height="500"> | <img src="https://github.com/Josar/RIOT/blob/jimminy-atmegarfr2/boards/jiminy-mega256rfr2/plant-sensor.jpg" height="700"> | 
+<p align="center">
+<img src="https://github.com/Josar/RIOT/blob/jimminy-atmegarfr2/boards/jiminy-mega256rfr2/jimini-core-board.jpg" height="500"> 
+<img src="https://github.com/Josar/RIOT/blob/jimminy-atmegarfr2/boards/jiminy-mega256rfr2/plant-sensor.jpg" height="700"> 
+</p>
 
 # Hardware
 
