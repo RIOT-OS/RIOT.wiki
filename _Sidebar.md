@@ -58,7 +58,7 @@
   - [[Board: Arduino Mega2560]]
   - [[Board: Arduino Uno]]
   - [[Board: Arduino Duemilanove]]
-  - [[Board: Jiminy-atmega256rfr2]]
+  - [[Board: Jiminy atmega256rfr2]]
 * [[Family: MSP430]]
   - [[Board: MSB-430H]]
   - [[Board: TelosB]]
