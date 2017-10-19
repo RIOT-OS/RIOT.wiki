@@ -15,7 +15,7 @@ A first shield for temperature, humidity and soil moisture measurement is also d
 If there is demand for devices please contact the author of this page for more details. 
 
 <p align="center">
-
+<img src="https://github.com/Josar/RIOT/blob/jimminy-atmegarfr2/boards/jiminy-mega256rfr2/jimini-core-board.jpg" align="top" width="125" hspace="70"> 
 <img src="https://github.com/Josar/RIOT/blob/jimminy-atmegarfr2/boards/jiminy-mega256rfr2/plant-sensor.jpg" align="top" width="150"> 
 </p>
 
