@@ -1,4 +1,10 @@
- # Overview
+<table>
+    <tr>
+        <td width="1500">Foo</td>
+    </tr>
+</table> 
+
+# Overview
 The Jiminy board is a development of the [Chair of Integrated Analog Circuits and RF Systems](http://www.ias.rwth-aachen.de/cms/~gair/IAS/?lidx=1) (IAS) of the [RWTH Aachen University](https://www.rwth-aachen.de/) and is derived from the [Pinoccio.io](https://github.com/Pinoccio/hardware-pinoccio) project. We started the project by porting Riot OS to the Pinoccio board. As there where severe limitations we designed a modified board.
 
 It is Arduino like and features USB programming. The Bootloader is a fork of the Arduino Bootloader with added functionality for internal clock calibration and automatic baud rate detection.
@@ -15,8 +21,8 @@ A first shield for temperature, humidity and soil moisture measurement is also d
 If there is demand for devices please contact the author of this page for more details. 
 
 <p align="center">
-<img src="https://github.com/Josar/RIOT/blob/jimminy-atmegarfr2/boards/jiminy-mega256rfr2/jimini-core-board.jpg" height="500"> 
-<img src="https://github.com/Josar/RIOT/blob/jimminy-atmegarfr2/boards/jiminy-mega256rfr2/plant-sensor.jpg" height="700"> 
+<img src="https://github.com/Josar/RIOT/blob/jimminy-atmegarfr2/boards/jiminy-mega256rfr2/jimini-core-board.jpg" align="top" width="125" hspace="70"> 
+<img src="https://github.com/Josar/RIOT/blob/jimminy-atmegarfr2/boards/jiminy-mega256rfr2/plant-sensor.jpg" align="top" width="150"> 
 </p>
 
 # Hardware
