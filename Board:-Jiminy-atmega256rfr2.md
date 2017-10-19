@@ -1,9 +1,3 @@
-<table>
-    <tr>
-        <td width="1500">Foo</td>
-    </tr>
-</table> 
-
 # Overview
 The Jiminy board is a development of the [Chair of Integrated Analog Circuits and RF Systems](http://www.ias.rwth-aachen.de/cms/~gair/IAS/?lidx=1) (IAS) of the [RWTH Aachen University](https://www.rwth-aachen.de/) and is derived from the [Pinoccio.io](https://github.com/Pinoccio/hardware-pinoccio) project. We started the project by porting Riot OS to the Pinoccio board. As there where severe limitations we designed a modified board.
 
