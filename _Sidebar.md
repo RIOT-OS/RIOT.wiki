@@ -69,7 +69,7 @@
   - [[Board: PIC32-WiFire]]
 * [[Family: native]]
   - [[Board: native]]
-  - [[Family: x86]]
+* [[Family: x86]]
   - [[Board: Intel Galileo]]
 * [[Family: SmartFusion2]]
 
