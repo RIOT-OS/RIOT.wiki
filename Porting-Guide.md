@@ -58,3 +58,4 @@ Once this is done, implement the specific CPU family and model and base it on th
 - try to prevent code duplication when possible
 - go in small steps and always run the code on the target to see it's still working
 - for an initial PR, basic functionality is sufficient (e.g. GPIO, UART, timer drivers only). Once this is merged, it is much easier to add more functionality step-by-step PR-wise
+- Have a closer Look to the general [development procedures](https://github.com/RIOT-OS/RIOT/wiki/Development-procedures) for more information.
