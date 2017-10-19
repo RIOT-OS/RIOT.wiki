@@ -6,7 +6,7 @@ The following table lists the platforms currently supported by RIOT:
 |-------|----------|-----------|-------|--------|--------|--------|----------|
 | [native](https://github.com/RIOT-OS/RIOT/wiki/Board:-native) | RIOT | Linux/OSX on x86 | Ethernet/tap | [native](https://github.com/RIOT-OS/RIOT/wiki/Family:-native) | n/a | full support |[Ludwig Ortmann](https://github.com/LudwigOrtmann)|
 | [IoT-LAB M3 node (FIT)](https://github.com/RIOT-OS/RIOT/wiki/Board:-IoT-LAB_M3) | HiKoB | STM32F103RE | Atmel AT86RF231 | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | partly supported ||
-| [Samr21-xpro](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-Samr21-xpro) | Atmel / various | ATSAMR21G18A | Atmel AT86RF233 | [ARM-Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Atmel | full support |[bapclenet](https://github.com/bapclenet)|
+| [Samr21-xpro](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-Samr21-xpro) | Atmel / various | ATSAMR21G18A | Atmel AT86RF233 | [ARM Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Atmel | full support |[bapclenet](https://github.com/bapclenet)|
 | [arduino-due](https://github.com/RIOT-OS/RIOT/wiki/Board:-Arduino-Due) | Arduino | SAM3X8E | n/a | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Atmel | full support |[Peter Kietzmann](https://github.com/PeterKietzmann)|
 | HiKoB Fox | HiKoB | STM32F103RE | Atmel AT86RF231 | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | full support ||
 | [UDOO](https://github.com/RIOT-OS/RIOT/wiki/Board:-UDOO) | UDOO | SAM3X8E | n/a | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Atmel | basic support ||
