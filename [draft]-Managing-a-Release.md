@@ -17,6 +17,8 @@ Generate the release branch and git tags in the following way:
 - Checkout a new branch: `git checkout -b <yyyy.mm-branch>` where the date should be the date of the **current* release
 - Push this branch to remote: `git push origin <yyyy.mm-branch>:<yyyy.mm-branch>`
 (Please note that you need a [PubKey](https://github.com/settings/keys) assigned to your account and obviously you need to be a [RIOT maintainer](https://github.com/orgs/RIOT-OS/teams/maintainers))
+- Configure the branch protection of that branch on GitHub at https://github.com/RIOT-OS/RIOT/settings/branches/yyyy.mm-branch (replace `yyyy.mm` with proper release); the following configuration should suffice (not the push rights for Maintainers so you can push the final release commit later!):
+![RIOT release branch configuration](release-branch-config.png)
 - Next, create a (lightweight) tag for the first release candidate: `git tag <yyyy.mm-RC1>`
 - And push this tag via `git push origin <yyyy.mm-RC1>`
 
