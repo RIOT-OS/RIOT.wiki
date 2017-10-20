@@ -1,5 +1,7 @@
 # Power Management
 
+Information is based on #7726
+
 ## Background
 At the microcontroller (MCU) level there are several ways to reduce power usage. Some methods for reducing power consumption are:
 * Slow down the clocks, especially the main clock for the core (CPU and main logic) of the device.
@@ -23,9 +25,14 @@ Therefore the new power management api was born. A specific implementation calle
 
 ## pm api
 
+The pm api provides three functions: `pm_set_lowest`, `pm_off` and `pm_reboot`. As the name suggests, `pm_off` powers down the node and stops all further operation. `pm_reboot` initiates a reboot.
+Finally, `pm_set_lowest` is responsible for choosing the minimal applicable power level.
 
+The implementation is not using any weak definitions. Furthermore, we use defines to determine if the cpu provides their own implementations using `#define PROVIDES_PM_...`
 
 ## pm_layered api
+
+The pm_layered module superseeds the default pm api, by introducing up to 4 different power modes that can be blocked or unblocked. It is up to the developer to choose the right number of these modes, as there might be more than 4 levels.
 
 # Architecture
 
@@ -35,9 +42,7 @@ The interface consists of three functions defined in `drivers/include/periph/pm.
 
 ## Implementation
 
-The idea of the pm architecture is that the actual CPU selects / defines the power management (pm). The detection is based on FEATURES_PROVIDED and uses periph_pm to detect if the CPU defines pm accordingly.
-A fallback module is available at drivers/pm_fallback/ which will automatically be selected through `makefiles/features.inc.mk` if periph_pm is not defined.
+pm_layered shares the same idea of pm, to function as a fallback and defines in the form of `PROVIDES_PM_???`.
+CPUs and Families can define specific implementations.
 
-The next step is that a CPU completely defines the pm interface. None of the CPUs is actually doing this at the moment. However, the reality is more complex and CPU (models) often share common code. Therefore RIOT supports to select different submodules (also called pseudomodules) to re-use already available code. For this the work, the include-chain of Makefile.features has to be functioning! If no Makefile.features is present in $(RIOTCPU)/$(CPU)/, then the fallback will selected automatically.
-
-A good example is the stm32_common and cortexm_common platform. The stm32_common CPU is providing pm_set and therefore is using pm_layered. `cpu/stm32_common/Makefile.features` checks therefore if periph_pm is not set and then is using its own pm_layered implementation by default. However, due do the pm architecture, pm_off and pm_reboot are selected from `cpu/cortexm_common`.
+A good example is the stm32_common and cortexm_common platform. The stm32_common CPU is providing pm_set and therefore is using pm_layered.
