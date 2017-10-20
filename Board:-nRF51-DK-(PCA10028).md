@@ -1,3 +1,8 @@
+## Current status:
+This board is not supported. For more information see
+
+https://github.com/RIOT-OS/RIOT/pull/4728
+
 ## Overview:
 The nRF51422 is a multi-protocol SoC ideally suited for Bluetooth® low energy and 2.4GHz ultra low-power wireless applications from Nordic Semiconductor. The nRF51422 is built around a 32-bit ARM® Cortex™ M0 CPU with 256kB flash + 32kB RAM. The embedded 2.4GHz transceiver supports Bluetooth low energy as well as 2.4GHz operation. The kit is hardware compatible with the Arduino Uno Revision 3 standard, making it possible to use 3rd-party shields that are compatible to this standard with the kit
 
