@@ -69,9 +69,59 @@ Work ongoing for:
  * Lora
  * TSCH
 
+A paradigm change event handling is on its way.
+
+There is a desire for a error reporting mechanism towards the upper layers of the network stack.
+
 ## Network stack - upper layers
+
+Short summary of the BLE breakout session.
+
+It was agreed that the sock API should be extended to support (D)TLS.
+
 ##  Software update
+
+This is currently work in progress concerning a standard compliant solution.
+
 ## Security
+
+The issue of the PRNG was discussed (once again).
+
+It was assessed that we need to make progress here.
+Some sort of a small mini conference was proposed.
+
+We should try to pull more security people in the discussion.
+
+Proper MPU support is important in this regard.
+
+More static code analysis (like address sanitizers or Coverity) should be integrated into the CI setup.
+
+It was proposed to work on a dedicated RIOT security document.
+
 ## Build System
+
+Can we fix the current GNU make based build system?
+Yes, we can!
+
 ## Testing
+
+Exercises and tutorial applications should be added to testing, but should be built against a certain RIOT version.
+
+Is the "ready for CI flag" obsolete?
+No, it has also security implications.
+Maybe PRs without the flag could be run at a low priority?
+
 ## AOB
+
+The question was raised whether to try to revive the task force idea, but concluded that we assigned deputies to the various road map areas instead.
+
+People agreed that a periodic developer call (once every two weeks) would be nice.
+Potentially, with a Jabber scriber instead of direct remote participation via conferencing software.
+Paco proposed to adopt the MCUboot meeting structure and to take the lead as a moderator.
+The meeting should not take longer than 15 to 30 minutes max.
+In general there is a desire to involve the community more.
+
+There is a strong desire to
+ * get the STM32 drivers merged
+ * unblock the I2C situation.
+We need to find a general solution to deal with long-blocking PRs/RFCs.
