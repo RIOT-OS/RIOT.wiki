@@ -56,11 +56,11 @@ Agreement made to take the discussion to the mailing list (@kaspar030).
 
 ## Power management
 
-The current concept is broken.
-Two revisions of a new concept were made by Robert.
+The current concept is alright, but it's implementation needs work.
+Two approaches to fix it were made by Robert.
 UART is identified as one problem, because it is used in diverging contexts.
 The issue of timers is a topic on its own.
-It was proposed to integrate a timer GPIO timer selection into the periph API.
+It was proposed to integrate a timer GPIO timer selection into the periph API. (don't unterstand this - Kaspar)
 
 ## Network stack - lower layers
 
@@ -77,7 +77,7 @@ There is a desire for a error reporting mechanism towards the upper layers of th
 
 Short summary of the BLE breakout session.
 
-It was agreed that the sock API should be extended to support (D)TLS.
+It was agreed that the sock API should be extended to make it easier to implement nested protocols (e.g., (D)TLS which is stacked on top of UDP).
 
 ##  Software update
 
@@ -100,8 +100,7 @@ It was proposed to work on a dedicated RIOT security document.
 
 ## Build System
 
-Can we fix the current GNU make based build system?
-Yes, we can!
+Can we fix the current GNU make based build system? Maybe. The most pressing shortcomings have been fixed lately, thus there's a lot less pressure now.
 
 ## Testing
 
@@ -109,7 +108,7 @@ Exercises and tutorial applications should be added to testing, but should be bu
 
 Is the "ready for CI flag" obsolete?
 No, it has also security implications.
-Maybe PRs without the flag could be run at a low priority?
+Maybe PRs without the flag could be run at a low priority? Maybe static tests could always be run, but on (security wise safe) Travis?
 
 ## AOB
 
