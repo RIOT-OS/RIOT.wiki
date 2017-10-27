@@ -165,6 +165,19 @@
             57 Sebastian Meiling<br />
             45 Martine Lenders<br /></td>
     </tr>
+    <tr>
+        <td>2017.07</td>
+        <td>4527</td>
+        <td>1173714 (1125030)</td>
+        <td>56 days</td>
+        <td>442</td>
+        <td>1395 files changed, 211720 insertions(+), 65729 deletions(-)</td>
+        <td>66 Hauke Petersen<br />
+            54 Kaspar Schleiser<br />
+            52 Sebastian Meiling<br />
+            51 Alexandre Abadie<br />
+            38 Martine Lenders<br /></td>
+    </tr>
 </table>
 
 1. `find . -type f -not -regex '\./\.git/.*' | wc -l`
