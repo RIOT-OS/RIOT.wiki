@@ -7,11 +7,10 @@ The text and items below are tentative, up for discussion, to be updated on the 
 (contact/steering: [Martine](https://github.com/miri64))
 
 1. fix lingering NDP issues
-2. finalize and merge sock API (still missing: emb6), remove conn API
-3. ICN stack support clean-up
-4. discuss mid- and long-term plans for network stack maintenance & development (GNRC vs other supported stacks)
-5. support for CoAP blockwise transfer, observe
-6. revisit network time synchronization 
+2. ICN stack support clean-up
+3. discuss mid- and long-term plans for network stack maintenance & development (GNRC vs other supported stacks)
+4. support for CoAP blockwise transfer, observe
+5. revisit network time synchronization 
 
 
 
