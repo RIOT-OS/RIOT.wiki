@@ -3,7 +3,7 @@ We use "labels" in the issue tracker to help classify pull requests and issues. 
 # Explanations
 If you are unsure what a label is about or which labels you should apply to a PR or issue, look no further! 
 
-### Techonology Related
+### Technology Related
 - ports:
   - `arm` has to do with the ARM family of boards and processors
   - `avr` has to do with the AVR family of boards and processors
@@ -34,7 +34,7 @@ If you are unsure what a label is about or which labels you should apply to a PR
 - `duplicate` there exists another issue/PR on the same subject
 
 ### Process Related
-- `NEEDS SQUASHING` the commits in this PR should be sqashed prior to merging
+- `NEEDS SQUASHING` the commits in this PR should be squashed prior to merging
 - `Newbie-Task-Candidate` a good task if you're new to RIOT - not too complicated, might give you an insight
 - `Request for Comments` a draft PR or brain storming issue - should encourage others to provide input
 - `WIP` (Work In Progress) unfinished PR - might be interesting to look into if you need the feature/issue it implements/fixes
