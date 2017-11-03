@@ -72,6 +72,7 @@
 * [[Family: x86]]
   - [[Board: Intel Galileo]]
 * [[Family: SmartFusion2]]
+* [[Family: RISCV]]
 
 
 ## Further Information
