@@ -105,7 +105,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 #### CoAP
 * Lotte Steenbrink ([[https://github.com/lotterleben]])
-* Lucas Jenß ([https://github.com/x3ro])
+* Lucas Jenß ([[https://github.com/x3ro]])
 * Alexandre Abadie ([[https://github.com/aabadie]])
 
 #### MQTT-SN (emCute)
@@ -145,4 +145,4 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 ### Testing
 * Martine Lenders ([[https://github.com/miri64]])
-* Lucas Jenß ([https://github.com/x3ro])
+* Lucas Jenß ([[https://github.com/x3ro]])
