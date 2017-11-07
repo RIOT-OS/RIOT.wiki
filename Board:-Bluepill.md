@@ -1,0 +1,101 @@
+## Overview
+
+The bluepill is an STM32F103 based board which can be bought for around
+2€ on sides like AliExpress, eBay and others. Although the STM32F130C8
+MCU nominally has 64 KB flash, most [actually have 124 KB
+flash][Flashsize].
+
+## Where to buy
+
+The board is sold under different names. On some sites it is called
+`bluepill` or `blue pill` on others you might find it by searching for
+`stm32f103c8` or `stm32f103c8t6`.
+
+Try [eBay][eBay] or [AliExpress][AliExpress].
+
+## Hardware
+
+![][imgTop]
+
+### MCU
+
+| MCU       | STM32F103C8            |
+|:----------|:-----------------------|
+| Family    | ARM Cortex-M3          |
+| Vendor    | STMicroelectronics     |
+| RAM       | 20 KB                  |
+| Flash     | 64 KB / 128 KB         |
+| Frequency | up to 72 MHz           |
+| Timer     | 3x 16-Bit              |
+| ADC       | 2x 12-bit, 10 channels |
+| UART      | 3                      |
+| SPI       | 2                      |
+| I2C       | 2                      |
+| CAN       | 1                      |
+| Vcc       | 2.0 to 3.6 V           |
+| Datasheet | [Datasheet][Datasheet] |
+
+
+### Additional Flash
+
+To make use of the entire 128 KB flash, compile your application with:
+
+    $ make BOARD=bluepill CPU_MODEL=stm32f103cb
+
+This sets the `CPU_MODEL` make variable to `stm32f103cb`, the default
+value is `stm32f103c8`. These two CPU models basically only have one
+major difference, the latter has 128 KB flash while the former has 64
+KB.
+
+If you want to flash a binary compiled this way you either need to
+figure out how to adjust the OpenOCD configuration to make it use 128 KB
+flash or use this [stlink fork][caboStlink] which has a
+[patch][caboPatch] to make use of the entire 128 KB flash using:
+
+    $ C8T6HACK=1 st-flash write /dev/sgX $pathToHexFile 0x8000000
+
+## Flashing
+
+To program and debug the board you need a SWD capable debugger. The
+easies way is using [OpenOCD][OpenOCD] If you have OpenOCD installed,
+you can flash the device with:
+
+    $ make BOARD=bluepill flash
+
+## Implementation Status
+
+| ID    | Supported |
+|:----- |:--------- |
+| GPIO  | yes       |
+| PWM   | yes       |
+| UART  | yes       |
+| ADC   | yes       |
+| I2C   | no        |
+| SPI   | yes       |
+| USB   | no        |
+| Timer | yes       |
+| CAN   | no        |
+
+## Known Issues
+
+### USB connector
+
+The Micro-USB port is sometimes not soldered properly. Also, it is
+usually equipped with an incorrect resistor. [This can be fixed multiple
+ways][USB].
+
+## Further reading
+
+* http://wiki.stm32duino.com/index.php?title=Blue_Pill
+* http://wiki.stm32duino.com/index.php?title=Maple_Mini#Clones
+* http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32-mainstream-mcus/stm32f1-series/stm32f103/stm32f103c8.html
+
+[Datasheet]: http://www.st.com/content/ccc/resource/technical/document/datasheet/33/d4/6f/1d/df/0b/4c/6d/CD00161566.pdf/files/CD00161566.pdf/jcr:content/translations/en.CD00161566.pdf
+[Flashsize]: http://wiki.stm32duino.com/index.php?title=Blue_Pill#128_KB_flash_on_C8_version
+[eBay]: https://www.ebay.com/sch/i.html?_nkw=stm32f103c8
+[AliExpress]: https://www.aliexpress.com/wholesale?SearchText=STM32F103C8T6
+[OpenOCD]: https://github.com/RIOT-OS/RIOT/wiki/OpenOCD
+[USB]: http://wiki.stm32duino.com/index.php?title=Blue_Pill#Hardware_installation
+[imgTop]: http://wiki.stm32duino.com/images/thumb/1/19/STM32_Blue_Pill_top.jpg/800px-STM32_Blue_Pill_top.jpg
+[caboStlink]: https://github.com/cabo/stlink
+[caboPatch]: https://github.com/cabo/stlink/commit/e2ff1710ca6caeb55b5b99f7bd8a29181ccf533d
