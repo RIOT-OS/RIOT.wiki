@@ -2,13 +2,13 @@
 
 The bluepill is an STM32F103 based board which can be bought for around
 2€ on sides like AliExpress, eBay and others. Although the STM32F130C8
-MCU nominally has 64 KB flash, most [actually have 124 KB
+MCU nominally has 64 KB flash, most [actually have 128 KB
 flash][Flashsize].
 
 ## Where to buy
 
 The board is sold under different names. On some sites it is called
-`bluepill` or `blue pill` on others you might find it by searching for
+`bluepill` or `blue pill`. On others you might find it by searching for
 `stm32f103c8` or `stm32f103c8t6`.
 
 Try [eBay][eBay] or [AliExpress][AliExpress].
@@ -57,7 +57,7 @@ flash or use this [stlink fork][caboStlink] which has a
 ## Flashing
 
 To program and debug the board you need a SWD capable debugger. The
-easies way is using [OpenOCD][OpenOCD] If you have OpenOCD installed,
+easiest way is using [OpenOCD][OpenOCD]. If you have OpenOCD installed,
 you can flash the device with:
 
     $ make BOARD=bluepill flash
