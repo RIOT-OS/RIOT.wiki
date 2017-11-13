@@ -1,9 +1,19 @@
-## Virtual meetings
-The biweekly meeting used to happen every odd week on Wednesdays at 14:00 AM CET. They **only** took place if a proposed agenda existed. Otherwise the meeting was skipped. Minutes from past meetings are listed further below. All future biweekly meetings were canceled due to low attendance. A replacement format for the biweekly meeting is in the making.
+# Virtual meetings
+Developer meetings currently take place the last Monday of each month at 17:00 PM CET. Minutes from past meetings are listed further below. 
+In addition, monthly RIOT Hack&ACK (H&A) evening sessions take place the last Tuesday of each month, starting at 17:00 PM CET. 
+Developers can H&A join either remotely, or physically (see below). 
 
-* [[Instructions for remote participation]]
+Meetings are announced on the devel@riot-os.org mailing list, with [[instructions for remote participation]].
 
-### Minutes from previous meetings
+# Face-to-face meetings
+The community as a whole gathers yearly at the [RIOT Summit](http://summit.riot-os.org).
+Monthly f2f meetings happen in various locations (for instance Berlin, Hamburg and Paris) at the occasion of local RIOT Hack&Ack.
+Other meetings happen sporadically on-demand, focusing on a particular topic (e.g. Task Force meetings).
+
+# Minutes from previous meetings (list is not up-to-date)
+
+## Minutes from previous virtual meetings 
+
 * [[Virtual Meeting on October 19, 2016]]
 * [Virtual Meeting on October 5, 2016](http://www.yourpart.eu/p/riot-2016-10-05-virtual-meeting)
 * [Virtual Meeting on June 15, 2016](http://www.yourpart.eu/p/riot-2016-05-17-virtual-meeting)
@@ -28,8 +38,12 @@ The biweekly meeting used to happen every odd week on Wednesdays at 14:00 AM CET
 
 
 
-## Face-to-face developer meetings
+## Minutes from previous face-to-face meetings (not up-to-date)
+
 * [[Application Layer API Meeting on August 17, 2016]]
+* [[Minutes from Network Stack Task Force meeting @ FU Berlin on April 30th, 2015 | minutes-network-stack-task-force-april-2015]]
+* [[Minutes from the Over the Air (OTA) Update Task Force @ KIWI.KI Berlin February 13, 2015 | minutes-OTA-meetup-13.2.2015]]
+* [[Minutes from the Network Stack Task Force meeting @ FU Berlin on February 5-6, 2015 | minutes-network-task-force-feb-2015]]
 * [@Agora on July 14, 2014](http://riot.pad.spline.de/2)
 * [@Agora on July 09, 2014](http://riot.pad.spline.de/1)
 * [[@FU Berlin on June 03, 2014|Minutes from face-to-face meeting @ FU Berlin on June 03, 2014]]
@@ -39,19 +53,3 @@ The biweekly meeting used to happen every odd week on Wednesdays at 14:00 AM CET
 * [[Minutes from face-to-face meeting @ FU Berlin on August 29, 2013]]
 * [[Minutes from the RIOT meeting @ IETF 87]]
 
-
-
-
-
-
-
-
-
-## Network Stack Task Force
-
-* [[Minutes from face-to-face meeting @ FU Berlin on April 30th, 2015 | minutes-network-stack-task-force-april-2015]]
-* [[Minutes from face-to-face meeting @ FU Berlin on February 5-6, 2015 | minutes-network-task-force-feb-2015]]
-
-
-## Over the Air (OTA) Update Task Force
-* [[Minutes from face-to-face meeting @ KIWI.KI Berlin February 13, 2015 | minutes-OTA-meetup-13.2.2015]]
