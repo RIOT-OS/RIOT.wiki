@@ -2,6 +2,7 @@
  * Martine Lenders (FU Berlin)
  * Cenk Gündoğan (HAW Hamburg)
  * Peter Kietzmann (HAW Hamburg)
+ * Sebastian Meiling (HAW Hamburg)
  * Bas Stottelaar (Altran Nederland)
  * Alexandre Abadie (Inria)
  * Koen Zandberg
