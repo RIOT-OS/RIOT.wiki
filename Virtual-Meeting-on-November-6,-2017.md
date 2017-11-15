@@ -11,11 +11,11 @@
    - Francisco Acosta
 
 ## Proposed Agenda
- 1. [Introduce Github projects for RIOT](#introduce-github-projects)
- 2. [Sort bugs-issues](#sort-bug-issues)
+ 1. [Introduce Github projects for RIOT](#introduce-github-projects-for-riot)
+ 2. [Sort bugs-issues](#sort-bugs-issues)
  3. [Assign people to issues](#assign-people-to-issues)
- 4. [Move the cards in the project accordingly](#move-project-cards)
- 5. [Maintainers Wiki update](#maintainers-wiki)
+ 4. [Move the cards in the project accordingly](#move-the-cards-in-the-project-accordingly)
+ 5. [Maintainers Wiki update](#maintainers-wiki-update)
 
 # Introduce Github projects for RIOT
  * A brief introduction to the [current projects](https://github.com/RIOT-OS/RIOT/projects) was made, on which we discussed the current roadmap and assign some people to the current issues addressing it.
