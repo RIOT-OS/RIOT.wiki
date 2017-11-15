@@ -14,6 +14,7 @@ Other meetings happen sporadically on-demand, focusing on a particular topic (e.
 
 ## Minutes from previous virtual meetings 
 
+* [[Virtual Meeting on November 6, 2017]]
 * [[Virtual Meeting on October 19, 2016]]
 * [Virtual Meeting on October 5, 2016](http://www.yourpart.eu/p/riot-2016-10-05-virtual-meeting)
 * [Virtual Meeting on June 15, 2016](http://www.yourpart.eu/p/riot-2016-05-17-virtual-meeting)
