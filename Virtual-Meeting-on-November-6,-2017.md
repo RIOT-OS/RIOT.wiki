@@ -1,6 +1,7 @@
 ## Attendees
  * Martine Lenders (FU Berlin)
- * Cenk Gundogan (HAW Hamburg)
+ * Cenk Gündoğan (HAW Hamburg)
+ * Peter Kietzmann (HAW Hamburg)
  * Bas Stottelaar (Altran Nederland)
  * Alexandre Abadie (Inria)
  * Koen Zandberg
