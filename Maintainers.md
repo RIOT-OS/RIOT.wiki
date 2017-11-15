@@ -15,12 +15,15 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Thomas Eichinger ([[https://github.com/thomaseichinger]])
 * Nick van IJzenoorn ([[https://github.com/DipSwitch]])
 
+#### Atmel SAMr21
+* Baptiste Clenet ([[https://github.com/biboc]])
+
+#### Silicon Labs EFM32
+* Bas Stottelaar ([[https://github.com/basilfx]])
+
 #### Freescale Kinetis
 * Joakim Nohlgård ([[https://github.com/gebart]])
-* Johann Fischer (https://github.com/jfischer-phytec-iot)
-
-#### Atmel SAMr21
-* Baptiste Clenet (https://github.com/biboc)
+* Johann Fischer ([[https://github.com/jfischer-phytec-iot]])
 
 #### STM32
 * Nick van IJzenoorn ([[https://github.com/DipSwitch]])
@@ -55,6 +58,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Peter Kietzmann ([[https://github.com/PeterKietzmann]])
 * Francisco Acosta ([[https://github.com/kYc0o]])
 * Alexandre Abadie ([[https://github.com/aabadie]])
+* Bas Stottelaar ([[https://github.com/basilfx]])
 
 #### USB Drivers for Kinetis and SAM[R,D]21
 * Johann Fischer (https://github.com/jfischer-phytec-iot)
@@ -126,6 +130,9 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 #### MAC
 * Shuguo Zhuo ([[https://github.com/zhuoshuguo]])
+
+#### U8g2 pkg
+* Bas Stottelaar ([[https://github.com/basilfx]])
 
 ### USB Device Stack
 * Johann Fischer (https://github.com/jfischer-phytec-iot)
