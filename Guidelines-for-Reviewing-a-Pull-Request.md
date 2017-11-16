@@ -23,4 +23,4 @@ Even if the CI's output is OK, we don't necessarily want the PR's change, for nu
 - license
 - general architecture
 
-The main lesson to learn is that we're not working to get the CI to pass, but to build the most awesome OS. The CI is just one of many tools. It can do a lot of dumb, static checking, but it is still us as developers who have to make the higher-level checking.
+The main lesson to learn is that we're not working to get the CI to pass, but to build the most awesome OS. The CI is just one of many tools. It can do a lot of dumb, static checking, but it is still us as developers who have to do the higher-level checking.
