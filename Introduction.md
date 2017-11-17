@@ -51,6 +51,7 @@ The RIOT repository contains the following ten subdirectories:
  * doc
  * drivers
  * examples
+ * makefiles
  * pkg
  * sys
  * tests
@@ -62,7 +63,8 @@ handling code. The folder `dist` contains a template for an application's Makefi
 and external utilities like the terminal program `pyterm` or a script to build
 your own toolchain for ARM microcontrollers. Not very surprisingly you will find
 the (doxygen) documentation in `doc` and peripheral driver code in `drivers`.
-The `examples` folder provides some exemplary applications, `pkg` includes
+The `examples` folder provides some exemplary applications, `makefiles` contain 
+support files for the Makefile-based RIOT build system, `pkg` includes
 Makefiles to integrate external libraries into RIOT, and `sys` system libraries
 as well as the implementation of the network stacks which are located in
 `sys/net`. Finally, the subdirectory `tests` contains test applications,
