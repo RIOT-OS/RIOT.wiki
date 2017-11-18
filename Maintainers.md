@@ -17,6 +17,8 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 #### Atmel SAMr21
 * Baptiste Clenet ([[https://github.com/biboc]])
+#### Atmel SAML21
+* Dylan Laduranty ([[https://github.com/dylad]])
 
 #### Silicon Labs EFM32
 * Bas Stottelaar ([[https://github.com/basilfx]])
