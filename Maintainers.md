@@ -21,7 +21,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 #### Silicon Labs EFM32
 * Bas Stottelaar ([[https://github.com/basilfx]])
 
-#### Freescale Kinetis
+#### NXP Kinetis
 * Joakim Nohlgård ([[https://github.com/gebart]])
 * Johann Fischer ([[https://github.com/jfischer-phytec-iot]])
 
@@ -52,6 +52,9 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 #### NXP KW2xD and CR20A
 * Johann Fischer (https://github.com/jfischer-phytec-iot)
+
+#### NXP KW41Z
+* Joakim Nohlgård ([[https://github.com/gebart]])
 
 ### Other Drivers
 * Hauke Petersen ([[https://github.com/haukepetersen]])
