@@ -58,12 +58,12 @@ For now you have a 'bare' working system. To make it usable, some basic and usef
 ### 6. Install ARM cross toolchain
 
 GCC ARM Embedded (Launchpad) toolchain for ARM Cortex-Mx: 
-- add repository: `sudo add-apt-repository ppa:terry.guo/gcc-arm-embedded`
+- add repository: `sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa`
 - apt update: `sudo apt-get update`
 - install: `sudo apt-get install gcc-arm-none-eabi`
 
 CodeSourcery 2013.11 toolchain for ARM7:
-- goto `sudo add-apt-repository ppa:terry.guo/gcc-arm-embedded` and download the linux intaller for the codesourcery 2013.11 arm-none-eabi-gcc
+- goto `sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa` and download the linux intaller for the codesourcery 2013.11 arm-none-eabi-gcc
 - execute binary and follow instructions of graphical installer
 
 MSP430 toolchain, install following packages:
