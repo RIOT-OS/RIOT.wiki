@@ -1,5 +1,5 @@
-If you believe someone is violating the code of conduct we ask that you report
-it to the us by emailing <riot@riot-os.org>.
+If you believe someone is violating the [code of conduct][CoC] we ask that you
+report it to the us by emailing <riot@riot-os.org>.
 
 **All reports will be kept confidential.** In some cases we may determine that a
 public statement will need to be made. If that's the case, the identities of all
@@ -75,3 +75,5 @@ guarantee we'll act on it.
 Any of the parties directly involved or affected can request reconsideration of
 the core maintainers decision. To make such a request, contact one of TODO with
 your request and motivation and they will review the case.
+
+[CoC]: https://github.com/RIOT-OS/RIOT/pull/8116
