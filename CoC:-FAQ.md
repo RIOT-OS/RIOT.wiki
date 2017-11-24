@@ -1,7 +1,4 @@
-Django Code of Conduct - FAQ
-============================
-
-This FAQ attempts to address common questions and concerns around the Django
+This FAQ attempts to address common questions and concerns around the RIOT
 community's future [Code of Conduct][CoC]. If you still have questions after
 reading it, please feel free to [contact us][CoC-mail].
 
