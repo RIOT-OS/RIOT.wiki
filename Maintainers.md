@@ -71,7 +71,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 ## Kernel and system libraries
 ### Kernel (core)
 * Kaspar Schleiser ([[https://github.com/kaspar030]])
-* René Kijewski ([[https://github.com/kijewski]])
+* ~~René Kijewski ([[https://github.com/kijewski]])~~
 
 ### xtimer
 * Kaspar Schleiser ([[https://github.com/kaspar030]])
@@ -143,7 +143,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Johann Fischer (https://github.com/jfischer-phytec-iot)
 
 ### POSIX Layer
-* René Kijewski ([[https://github.com/kijewski]])
+* ~~René Kijewski ([[https://github.com/kijewski]])~~
 * Martin Landsmann ([[https://github.com/BytesGalore]])
 * Martine Lenders ([[https://github.com/miri64]]) (networking)
 
@@ -153,7 +153,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 ### Build system
 * ~~Ludwig Knüpfer ([[https://github.com/LudwigKnuepfer]])~~
-* René Kijewski ([[https://github.com/kijewski]])
+* ~~René Kijewski ([[https://github.com/kijewski]])~~
 
 ### Testing
 * Martine Lenders ([[https://github.com/miri64]])
