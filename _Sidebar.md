@@ -70,8 +70,6 @@
   - [[Board: PIC32-Clicker]]
 * [[Family: native]]
   - [[Board: native]]
-* [[Family: x86]]
-  - [[Board: Intel Galileo]]
 * [[Family: SmartFusion2]]
 * [[Family: RISCV]]
 
