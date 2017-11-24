@@ -67,6 +67,7 @@
   - [[Board: eZ430-Chronos]]
 * [[Family: MIPS]]
   - [[Board: PIC32-WiFire]]
+  - [[Board: PIC32-Clicker]]
 * [[Family: native]]
   - [[Board: native]]
 * [[Family: x86]]
