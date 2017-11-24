@@ -5,7 +5,7 @@ nativenet module uses TAP devices (https://www.kernel.org/doc/Documentation/netw
 
 The easiest way is to use the shell script ```RIOT/dist/tools/tapsetup/tapsetup -c 2``` which sets up a bridge for *two* tap devices to communicate over (say tap0 and tap1).
 
-Under Ubuntu or Debian, if the script fails because it does not find ```brctl``` install the bridge utils, for example using apt-get ```sudo apt-get install bridge-utils ```
+Under Ubuntu or Debian, if the script fails because it does not find the ```ip``` command install the iproute2 package, for example using apt ```sudo apt install iproute2```
 
 Once this is in place, run one RIOT instance using tap0 and another using tap1. For example, example/default/ open a terminal and run ```make term PORT=tap0 ```. Then open a second terminal and run ```make term PORT=tap1 ```. In each RIOT shell, set node address using the ```addr``` shell command. Then you can send messages between the two RIOT instances using the ```txtsnd``` shell command (and you can view available shell commands as usual, by typing ```help```).
 
