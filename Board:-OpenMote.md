@@ -26,7 +26,15 @@ The [OpenMote](http://www.openmote.com/) is slim board that comes with a TI SoC 
 
 ##  Flashing and Debugging
 
-Currently RIOT supports flashing the OpenMote using a Segger JLink JTAG adapter. To be able to flash the board you need to install Seggers JLinkExe tool. Once you have this in place, you can simply flash by calling
+Currently RIOT supports flashing the OpenMote using a Segger JLink JTAG adapter or via USB, using the bootloader on the board. 
+
+### Flashing via USB
+
+To flash via USB, connect the "ON/SLEEP" pin to ground, and reset the board into the bootloader by pressing the reset button ("BUT1"). Then call "make flash" from your application directory.
+
+### Flashing via JTAG
+
+To be able to flash the board you need to install Seggers JLinkExe tool. Once you have this in place, you can simply flash by calling
 
 `make flash`
 
