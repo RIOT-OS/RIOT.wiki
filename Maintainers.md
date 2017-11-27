@@ -29,6 +29,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 #### STM32
 * Nick van IJzenoorn ([[https://github.com/DipSwitch]])
+* Vincent Dupont ([[https://github.com/vincent-d]])
 
 #### Texas Instruments CC2538
 * Ian Martin ([[https://github.com/hexluthor]])
