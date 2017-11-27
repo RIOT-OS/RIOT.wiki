@@ -23,6 +23,7 @@ The [OpenMote](http://www.openmote.com/) is slim board that comes with a TI SoC 
 | Datasheet 	| [Datasheet](http://www.ti.com/lit/gpn/cc2538) (pdf file) |
 | Reference Manual | [Reference Manual](http://www.ti.com/lit/pdf/swru319) |
 
+The OpenMote can be used with an "OpenBase" which provides an RJ-45, 2 x USB mini ports, a JTAG header,  and two pin headers which provide access to the microprocessor pins. For example, the pins labelled DOUT/DIN provide access to the UART Tx/Rx respectively. This UART is connected to the "USB_FTDI" port via an FTDI FT232RQ UART/USB driver chip.
 
 ##  Flashing and Debugging
 
