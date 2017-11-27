@@ -64,5 +64,8 @@ general channels then nobody's stopping you. We respect your right to establish
 whatever codes of conduct you want in the spaces that belong to you. Please
 honor this Code of Conduct in our spaces.
 
+#### References
+This FAQ was adapted from the [Django Code of Conduct FAQ](https://www.djangoproject.com/conduct/faq/)
+
 [CoC-mail]: mailto:riot@riot-os.org
 [CoC]: https://github.com/RIOT-OS/RIOT/pull/8116
