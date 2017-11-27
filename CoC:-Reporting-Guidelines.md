@@ -76,4 +76,7 @@ Any of the parties directly involved or affected can request reconsideration of
 the core maintainers decision. To make such a request, contact one of TODO with
 your request and motivation and they will review the case.
 
+#### Reference
+These reporting guidelines were adapted from the [Django reporting guidelines](https://www.djangoproject.com/conduct/reporting/)
+
 [CoC]: https://github.com/RIOT-OS/RIOT/pull/8116
