@@ -34,7 +34,7 @@ To flash via USB, connect the "ON/SLEEP" pin to ground, and reset the board into
 
 ### Flashing via JTAG
 
-To be able to flash the board you need to install Seggers JLinkExe tool. Once you have this in place, you can simply flash by calling
+To be able to flash the board via JTAG you need to install Seggers JLinkExe tool. Once you have this in place, you can simply flash by calling
 
 `make flash`
 
