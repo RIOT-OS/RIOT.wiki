@@ -76,6 +76,10 @@ you can flash the device with:
 | Timer | yes       |
 | CAN   | no        |
 
+## Connecting via Serial
+
+The default UART port used is UART2, which uses pins A2 (TX) and A3 (RX).
+
 ## Known Issues
 
 ### USB connector
