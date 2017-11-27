@@ -5,13 +5,6 @@ The bluepill is an STM32F103 based board which can be bought for around
 MCU nominally has 64 KB flash, most [actually have 128 KB
 flash][Flashsize].
 
-## Where to buy
-
-The board is sold under different names. On some sites it is called
-`bluepill` or `blue pill`. On others you might find it by searching for
-`stm32f103c8` or `stm32f103c8t6`.
-
-Try [eBay][eBay] or [AliExpress][AliExpress].
 
 ## Hardware
 
@@ -36,6 +29,29 @@ Try [eBay][eBay] or [AliExpress][AliExpress].
 | Datasheet | [Datasheet][Datasheet] |
 
 
+## Implementation Status
+
+| ID    | Supported |
+|:----- |:--------- |
+| GPIO  | yes       |
+| PWM   | yes       |
+| UART  | yes       |
+| ADC   | yes       |
+| I2C   | no        |
+| SPI   | yes       |
+| USB   | no        |
+| Timer | yes       |
+| CAN   | no        |
+
+
+## Flashing
+
+To program and debug the board you need a SWD capable debugger. The
+easiest way is using [OpenOCD][OpenOCD]. If you have OpenOCD installed,
+you can flash the device with:
+
+    $ make BOARD=bluepill flash
+
 ### Additional Flash
 
 To make use of the entire 128 KB flash, compile your application with:
@@ -54,31 +70,11 @@ flash or use this [stlink fork][caboStlink] which has a
 
     $ C8T6HACK=1 st-flash write /dev/sgX $pathToHexFile 0x8000000
 
-## Flashing
-
-To program and debug the board you need a SWD capable debugger. The
-easiest way is using [OpenOCD][OpenOCD]. If you have OpenOCD installed,
-you can flash the device with:
-
-    $ make BOARD=bluepill flash
-
-## Implementation Status
-
-| ID    | Supported |
-|:----- |:--------- |
-| GPIO  | yes       |
-| PWM   | yes       |
-| UART  | yes       |
-| ADC   | yes       |
-| I2C   | no        |
-| SPI   | yes       |
-| USB   | no        |
-| Timer | yes       |
-| CAN   | no        |
 
 ## Connecting via Serial
 
 The default UART port used is UART2, which uses pins A2 (TX) and A3 (RX).
+
 
 ## Known Issues
 
@@ -87,6 +83,16 @@ The default UART port used is UART2, which uses pins A2 (TX) and A3 (RX).
 The Micro-USB port is sometimes not soldered properly. Also, it is
 usually equipped with an incorrect resistor. [This can be fixed multiple
 ways][USB].
+
+
+## Where to buy
+
+The board is sold under different names. On some sites it is called
+`bluepill` or `blue pill`. On others you might find it by searching for
+`stm32f103c8` or `stm32f103c8t6`.
+
+Try [eBay][eBay] or [AliExpress][AliExpress].
+
 
 ## Further reading
 
