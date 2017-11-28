@@ -31,8 +31,9 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Nick van IJzenoorn ([[https://github.com/DipSwitch]])
 * Vincent Dupont ([[https://github.com/vincent-d]])
 
-#### Texas Instruments CC2538
+#### Texas Instruments CC2538/26x0
 * Ian Martin ([[https://github.com/hexluthor]])
+* Sebastian Meiling ([[https://github.com/smlng]])
 
 ### Atmel AVR (ATmega)
 * ~~Ludwig Knüpfer ([[https://github.com/LudwigKnuepfer]])~~
@@ -65,6 +66,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Francisco Acosta ([[https://github.com/kYc0o]])
 * Alexandre Abadie ([[https://github.com/aabadie]])
 * Bas Stottelaar ([[https://github.com/basilfx]])
+* Sebastian Meiling ([[https://github.com/smlng]])
 
 #### USB Drivers for Kinetis and SAM[R,D]21
 * Johann Fischer (https://github.com/jfischer-phytec-iot)
@@ -105,6 +107,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 #### Transport Layer
 * Oleg Hahm ([[https://github.com/OlegHahm]])
 * Cenk Gündoğan ([[https://github.com/cgundogan]])
+* Sebastian Meiling ([[https://github.com/smlng]])
 
 #### RPL
 * Cenk Gündoğan ([[https://github.com/cgundogan]])
@@ -117,6 +120,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Lotte Steenbrink ([[https://github.com/lotterleben]])
 * Lucas Jenß ([[https://github.com/x3ro]])
 * Alexandre Abadie ([[https://github.com/aabadie]])
+* Sebastian Meiling ([[https://github.com/smlng]])
 
 #### MQTT-SN (emCute)
 * Hauke Petersen ([[https://github.com/haukepetersen]])
@@ -159,3 +163,4 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 ### Testing
 * Martine Lenders ([[https://github.com/miri64]])
 * Lucas Jenß ([[https://github.com/x3ro]])
+* Sebastian Meiling ([[https://github.com/smlng]])
