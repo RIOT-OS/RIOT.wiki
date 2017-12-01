@@ -75,6 +75,9 @@ flash or use this [stlink fork][caboStlink] which has a
 
 The default UART port used is UART2, which uses pins A2 (TX) and A3 (RX).
 
+## Using PWM
+
+PWM is available at pins A8 to A11. 
 
 ## Known Issues
 
@@ -83,6 +86,10 @@ The default UART port used is UART2, which uses pins A2 (TX) and A3 (RX).
 The Micro-USB port is sometimes not soldered properly. Also, it is
 usually equipped with an incorrect resistor. [This can be fixed multiple
 ways][USB].
+
+### Flashing abortion
+
+Some boards have problems to flash on the first try. It may help, to press the reset-button, start the flashing and release it while doing so.
 
 
 ## Where to buy
