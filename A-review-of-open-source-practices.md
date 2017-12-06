@@ -8,13 +8,13 @@ The material presented below summarizes a range of material on the subject. This
 
 - [Broad reviews](https://github.com/RIOT-OS/RIOT/wiki/A-review-of-open-source-practices/_edit#broad-reviews)
   - [Understanding the Impressions, Motivations, and Barriers of One Time Code Contributors to FLOSS Projects: A Survey (Lee, Carver, Bosu, 2017)](#understanding-the-impressions-motivations-and-barriers-of-one-time-code-contributors-to-floss-projects-a-survey-lee-carver-bosu-2017)
+  - [Defining Open Source Software Project Success - Kevin Crowston, Hala Annabi and James Howison (2003)](#defining-open-source-software-project-success---kevin-crowston-hala-annabi-and-james-howison-2003)
+  - [​Free/Libre Open-Source Software Development: What We Know and What We Do Not Know - Crowston, Wei, Howison, Wiggins (2012)](#freelibre-open-source-software-development-what-we-know-and-what-we-do-not-know---crowston-wei-howison-wiggins-2012)
+  - [The Cathedral and the Bazaar: Musings on Linux and Open Source by an Accidental Revolutionary (Eric S Raymond)](#the-cathedral-and-the-bazaar-musings-on-linux-and-open-source-by-an-accidental-revolutionary-eric-s-raymond)
+  - [Internet Success: A Study of Open-Source Software Commons, (Schweik and English) (2009)](#internet-success-a-study-of-open-source-software-commons-schweik-and-english-2009)
+  - [Two Case Studies of Open Source Software Development: Apache and Mozilla - AUDRIS MOCKUS](#two-case-studies-of-open-source-software-development-apache-and-mozilla---audris-mockus)
 - [Case Studies](https://github.com/RIOT-OS/RIOT/wiki/_new#case-studies)
-- [Case Studies](https://github.com/RIOT-OS/RIOT/wiki/_new#case-studies)
-- [Case Studies](https://github.com/RIOT-OS/RIOT/wiki/_new#case-studies)
-- [Case Studies](https://github.com/RIOT-OS/RIOT/wiki/_new#case-studies)
-- [Case Studies](https://github.com/RIOT-OS/RIOT/wiki/_new#case-studies)
-- [Case Studies](https://github.com/RIOT-OS/RIOT/wiki/_new#case-studies)
-- [Case Studies](https://github.com/RIOT-OS/RIOT/wiki/_new#case-studies)
+  - [Node.js foundation's base contribution policy](#nodejs-foundations-base-contribution-policy-httpsmediumcomthe-node-js-collectionhealthy-open-source-967fa8be7951)
 - [Case Studies](https://github.com/RIOT-OS/RIOT/wiki/_new#case-studies)
 - [Case Studies](https://github.com/RIOT-OS/RIOT/wiki/_new#case-studies)
 - [Case Studies](https://github.com/RIOT-OS/RIOT/wiki/_new#case-studies)
@@ -229,7 +229,9 @@ H7: “OSS developments exhibit very rapid responses to customer problems.”
 
 These are summaries of some of the key organizational points from some prominent open source project. Generally, they have been chosen as projects which share some similarities with RIOT, or have certain operational processes which could be helpful with RIOT.
 
-## ​Node.js foundation's base contribution policy [https://medium.com/the-node-js-collection/healthy-open-source-967fa8be7951](https://medium.com/the-node-js-collection/healthy-open-source-967fa8be7951)
+## Node.js
+
+[​Node.js foundation's base contribution policy](https://medium.com/the-node-js-collection/healthy-open-source-967fa8be7951)
 
   - They had a similar problem a few years ago – loads of overhead for committers
   - People can log issues with questions and feedback regarding the policy
@@ -251,7 +253,7 @@ These are summaries of some of the key organizational points from some prominent
   - Building skills into the project to keep it healthy.
   - "People don't need to know about every part of the project to be involved in making decisions – they will want to defer hard decisions to people they know have more experience."
 
-### ​ Criticisms/corrections to Node.js policy – Ayo
+### ​Criticisms/corrections to Node.js policy – Ayo
 
 [https://github.com/ayojs/ayo/issues/2](https://github.com/ayojs/ayo/issues/2)
 
@@ -342,7 +344,9 @@ These are summaries of some of the key organizational points from some prominent
 - "Shepherds"
   - These drive consensus process.
 
-## ​TinyOS - [https://sing.stanford.edu/pubs/tinyos-retrospective-osdi2012.pdf](https://sing.stanford.edu/pubs/tinyos-retrospective-osdi2012.pdf)
+## ​TinyOS 
+
+[Experiences from a Decade of TinyOS Development - Philip Levis](https://sing.stanford.edu/pubs/tinyos-retrospective-osdi2012.pdf)
 
   - fine-grained components are good for experimentation but add unnecessary and painful complexity to stable software that expects reuse (e.g., a kernel).
   - the natural tendency to support longstanding, dedicated users and evolve a system to better meet their needs undermines system adoption
@@ -599,10 +603,12 @@ The ones that were investigated are summarized below.
 
 
 ## [http://blog.testdouble.com/posts/2014-12-02-the-social-coding-contract.html](http://blog.testdouble.com/posts/2014-12-02-the-social-coding-contract.html)
-  - Worth watching
+ 
+"Convenience and ego drive most open source adoption, but these shortsighted motivations raise long-term problems we need to clearly identify if we can ever hope to solve them. This presentation is just a first step in that direction."
 
 ## [https://github.com/Moya/contributors](https://github.com/Moya/contributors)
-  - Gives a template for contributor guidelines
+ 
+Gives a template for contributor guidelines
 
 
 ## [https://blog.jessfraz.com/post/the-art-of-closing/](https://blog.jessfraz.com/post/the-art-of-closing/)
@@ -617,7 +623,9 @@ The ones that were investigated are summarized below.
 
   - Eg the IETF rough consensus model. The "sense of the group" is determined by a chairperson. Eg humming rather than handraising.
 
-## [http://opensourceforu.com/2017/07/open-source-development-google-will-norris-interview/](http://opensourceforu.com/2017/07/open-source-development-google-will-norris-interview/) - open source at Google
+## [http://opensourceforu.com/2017/07/open-source-development-google-will-norris-interview/](http://opensourceforu.com/2017/07/open-source-development-google-will-norris-interview/) 
+
+Inside look into open source at Google
   - Projects are developed completely in the open with little internal-only discussion and planning
   - Google products go through Dogfooding trials – eat your own dog food, I guess
   - Google has published their policies and documentation. Might be interesting
@@ -625,7 +633,9 @@ The ones that were investigated are summarized below.
   - Create an environment where people feel willing to participate. Also, be prepared to handle conflict. Grace can be extended when people mess up, and don't be afraid to pull out the weeds when they're choking the flowers.
 
 
-## [https://about.sourcegraph.com/blog/how-to-make-your-open-source-project-thrive-with-andrey-petrov/#.mk31f8fgf](https://about.sourcegraph.com/blog/how-to-make-your-open-source-project-thrive-with-andrey-petrov/#.mk31f8fgf) – wrote urllib3
+## [https://about.sourcegraph.com/blog/how-to-make-your-open-source-project-thrive-with-andrey-petrov/#.mk31f8fgf](https://about.sourcegraph.com/blog/how-to-make-your-open-source-project-thrive-with-andrey-petrov/#.mk31f8fgf)
+
+Guy who wrote urllib3
 
   - Define what success looks like
     - Have a great README, which answers these questions: who else uses it, for what, and where can I get more help
@@ -648,7 +658,7 @@ The ones that were investigated are summarized below.
       - reach out to people to contribute and companies who may benefit from our work
       - Promote project through blog posts and social media / wider activity
 
-## ​ [https://medium.com/ios-os-x-development/maint](https://medium.com/ios-os-x-development/maint) [aining-a-growing-open-source-project-1d385ca84c5](https://medium.com/ios-os-x-development/maintaining-a-growing-open-source-project-1d385ca84c5)
+## ​ [https://medium.com/ios-os-x-development/maintaining-a-growing-open-source-project-1d385ca84c5](https://medium.com/ios-os-x-development/maintaining-a-growing-open-source-project-1d385ca84c5)
 
 This guy did a framework for iOS development.
 
