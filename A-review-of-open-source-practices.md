@@ -562,7 +562,7 @@ The ones that were investigated are summarized below.
   - Could measure the time it takes to move between stages in the contribution process. Avg time an issue remains open, whether issues get closed by PRs, whether stale issues get closed, avg time to merge a PR.
 - Use metrics to learn about people – helps focus attention on the type of behaviour that will help the project thrive
 
-## ​ [http://words.steveklabnik.com/how-to-be-an-open-source-gardener](http://words.steveklabnik.com/how-to-be-an-open-source-gardener)
+## ​ [How to be an open source gardener - Issue triage](http://words.steveklabnik.com/how-to-be-an-open-source-gardener)
 
 - Issue triage
   - Issue triage is like a garden – you need someone to pull weeds, and do it often and regularly.
@@ -572,7 +572,7 @@ The ones that were investigated are summarized below.
   - Have a grace period before marking an issue as stale (NB: you can re-open issues later)
   -  [https://www.codetriage.com/](https://www.codetriage.com/) to monitor open source projects with loads of issues
 
-## ​ [https://krausefx.com/blog/scaling-open-source-communities](https://krausefx.com/blog/scaling-open-source-communities)
+## ​ [Scaling open source communities](https://krausefx.com/blog/scaling-open-source-communities)
 
 ​This is really for very large projects, we're not really here yet
 
@@ -602,16 +602,15 @@ The ones that were investigated are summarized below.
   - Scaling open source projects is hard
 
 
-## [http://blog.testdouble.com/posts/2014-12-02-the-social-coding-contract.html](http://blog.testdouble.com/posts/2014-12-02-the-social-coding-contract.html)
+## [The Social Coding Contract presentation, RubyConf 2014](http://blog.testdouble.com/posts/2014-12-02-the-social-coding-contract.html)
  
 "Convenience and ego drive most open source adoption, but these shortsighted motivations raise long-term problems we need to clearly identify if we can ever hope to solve them. This presentation is just a first step in that direction."
 
-## [https://github.com/Moya/contributors](https://github.com/Moya/contributors)
+## [Moya's Contributing.md Template for Liberal Contribution projects](https://github.com/Moya/contributors)
  
 Gives a template for contributor guidelines
 
-
-## [https://blog.jessfraz.com/post/the-art-of-closing/](https://blog.jessfraz.com/post/the-art-of-closing/)
+## [The art of PR closing](https://blog.jessfraz.com/post/the-art-of-closing/)
   - Gives a few different ways to close a PR (gracefully)
     - Ego stroke and just close
     - Close early when you know it's not right
@@ -619,11 +618,11 @@ Gives a template for contributor guidelines
     - Maintainer adds something, if the contributor disappeared or if it's just easier than the committer doing it themselves. Keep the original commits so the right people get credit.
 
 
-## [https://en.wikipedia.org/wiki/Consensus\_decision-making](https://en.wikipedia.org/wiki/Consensus_decision-making)
+## [Consensus decision making - Wikipedia](https://en.wikipedia.org/wiki/Consensus_decision-making)
 
   - Eg the IETF rough consensus model. The "sense of the group" is determined by a chairperson. Eg humming rather than handraising.
 
-## [http://opensourceforu.com/2017/07/open-source-development-google-will-norris-interview/](http://opensourceforu.com/2017/07/open-source-development-google-will-norris-interview/) 
+## [Open source development at Google](http://opensourceforu.com/2017/07/open-source-development-google-will-norris-interview/) 
 
 Inside look into open source at Google
   - Projects are developed completely in the open with little internal-only discussion and planning
@@ -633,7 +632,7 @@ Inside look into open source at Google
   - Create an environment where people feel willing to participate. Also, be prepared to handle conflict. Grace can be extended when people mess up, and don't be afraid to pull out the weeds when they're choking the flowers.
 
 
-## [https://about.sourcegraph.com/blog/how-to-make-your-open-source-project-thrive-with-andrey-petrov/#.mk31f8fgf](https://about.sourcegraph.com/blog/how-to-make-your-open-source-project-thrive-with-andrey-petrov/#.mk31f8fgf)
+## [How to make your open source project thrive - Andrey Petrov (urllib3)](https://about.sourcegraph.com/blog/how-to-make-your-open-source-project-thrive-with-andrey-petrov/#.mk31f8fgf)
 
 Guy who wrote urllib3
 
@@ -658,7 +657,7 @@ Guy who wrote urllib3
       - reach out to people to contribute and companies who may benefit from our work
       - Promote project through blog posts and social media / wider activity
 
-## ​ [https://medium.com/ios-os-x-development/maintaining-a-growing-open-source-project-1d385ca84c5](https://medium.com/ios-os-x-development/maintaining-a-growing-open-source-project-1d385ca84c5)
+## ​ [Maintaining a growing open source project](https://medium.com/ios-os-x-development/maintaining-a-growing-open-source-project-1d385ca84c5)
 
 This guy did a framework for iOS development.
 
@@ -687,7 +686,7 @@ Tips and things he did:
 - Periodically spend a few hours reviewing all the issues and closing inactive ones
 - Publish milestones to give more visibility on priority and timeframes for for planned future work
 
-## [https://medium.com/ios-os-x-development/how-i-got-1000-%EF%B8%8F-on-my-github-project-654d3d394ca6](https://medium.com/ios-os-x-development/how-i-got-1000-%EF%B8%8F-on-my-github-project-654d3d394ca6)
+## [How I got 1000 stars on my github project](https://medium.com/ios-os-x-development/how-i-got-1000-%EF%B8%8F-on-my-github-project-654d3d394ca6)
 
 Same guy, different post.
 
@@ -737,7 +736,7 @@ Some other tips:
 - Use code linting
 -
 
-## [https://blog.cwrichardkim.com/how-to-get-hundreds-of-stars-on-your-github-project-](https://blog.cwrichardkim.com/how-to-get-hundreds-of-stars-on-your-github-project-345b065e20a2) [345b065e20a2](https://blog.cwrichardkim.com/how-to-get-hundreds-of-stars-on-your-github-project-345b065e20a2)
+## [How to get hundreds of stars on your github project](https://blog.cwrichardkim.com/how-to-get-hundreds-of-stars-on-your-github-project-345b065e20a2)
 
 He has a 'secret recipe' of how to get a trending repo, says he's succeeded a bunch of times with different repos by following this:
 
