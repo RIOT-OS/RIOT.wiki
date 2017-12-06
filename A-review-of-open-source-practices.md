@@ -6,8 +6,8 @@ The material presented below summarizes a range of material on the subject. This
 
 # Contents
 
-- [Broad reviews](https://github.com/RIOT-OS/RIOT/wiki/_new#Broad-reviews)
-- [Case Studies](https://github.com/RIOT-OS/RIOT/wiki/_new#case-studies)
+- [Broad reviews](https://github.com/RIOT-OS/RIOT/wiki/A-review-of-open-source-practices/_edit#broad-reviews)
+  - [Understanding the Impressions, Motivations, and Barriers of One Time Code Contributors to FLOSS Projects: A Survey (Lee, Carver, Bosu, 2017)](#understanding-the-impressions-motivations-and-barriers-of-one-time-code-contributors-to-floss-projects-a-survey-lee-carver-bosu-2017)
 - [Case Studies](https://github.com/RIOT-OS/RIOT/wiki/_new#case-studies)
 - [Case Studies](https://github.com/RIOT-OS/RIOT/wiki/_new#case-studies)
 - [Case Studies](https://github.com/RIOT-OS/RIOT/wiki/_new#case-studies)
