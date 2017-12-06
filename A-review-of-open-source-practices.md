@@ -14,11 +14,32 @@ The material presented below summarizes a range of material on the subject. This
   - [Internet Success: A Study of Open-Source Software Commons, (Schweik and English) (2009)](#internet-success-a-study-of-open-source-software-commons-schweik-and-english-2009)
   - [Two Case Studies of Open Source Software Development: Apache and Mozilla - AUDRIS MOCKUS](#two-case-studies-of-open-source-software-development-apache-and-mozilla---audris-mockus)
 - [Case Studies](https://github.com/RIOT-OS/RIOT/wiki/_new#case-studies)
-  - [Node.js foundation's base contribution policy](#nodejs-foundations-base-contribution-policy-httpsmediumcomthe-node-js-collectionhealthy-open-source-967fa8be7951)
-- [Case Studies](https://github.com/RIOT-OS/RIOT/wiki/_new#case-studies)
-- [Case Studies](https://github.com/RIOT-OS/RIOT/wiki/_new#case-studies)
-- [Case Studies](https://github.com/RIOT-OS/RIOT/wiki/_new#case-studies)
-- [Case Studies](https://github.com/RIOT-OS/RIOT/wiki/_new#case-studies)
+  - [Node.js](#nodejs)
+    - [Criticisms/corrections to Node.js policy – Ayo](#criticismscorrections-to-nodejs-policy--ayo)
+  - [Rust](#rust)
+  - [​TinyOS](#tinyos)
+  - [Apache](#apache)
+  - [FreeBSD](#freebsd)
+  - [IETF](#ietf)
+- [Guides](#guides)
+  - [Github open source guides](#github-open-source-guides)
+    - [​Finding users for your project](#finding-users-for-your-project)
+    - [Building welcoming communities](#building-welcoming-communities)
+    - [Best practice for maintainers](#best-practice-for-maintainers)
+    - [Leadership and governance – formal rules for making decisions](#leadership-and-governance--formal-rules-for-making-decisions)
+    - [Open source metrics](#open-source-metrics)
+  - [Samsung presentation on open source projects](#samsung-presentation-on-open-source-projects)
+  - [How to be an open source gardener - Issue triage](#-how-to-be-an-open-source-gardener---issue-triage)
+  - [Scaling open source communities](#scaling-open-source-communities)
+  - [The Social Coding Contract presentation, RubyConf 2014](#the-social-coding-contract-presentation-rubyconf-2014)
+  - [Moya's Contributing.md Template for Liberal Contribution projects](#moyas-contributingmd-template-for-liberal-contribution-projects)
+  - [The art of PR closing](#the-art-of-pr-closing)
+  - [Consensus decision making - Wikipedia](#consensus-decision-making---wikipedia)
+  - [Open source development at Google](#open-source-development-at-google)
+  - [How to make your open source project thrive - Andrey Petrov (urllib3)](#how-to-make-your-open-source-project-thrive---andrey-petrov-urllib3)
+  - [Maintaining a growing open source project](#maintaining-a-growing-open-source-project)
+  - [How I got 1000 stars on my github project](#how-i-got-1000-stars-on-my-github-project)
+  - [How to get hundreds of stars on your github project](#how-to-get-hundreds-of-stars-on-your-github-project)
 
 
 # Broad reviews
@@ -414,15 +435,6 @@ These are summaries of some of the key organizational points from some prominent
 
 These are summaries of internet guides. Most significantly, there are summaries of some of the Github Open Source Guides, which are concise and very useful overviews with many links and other launchpads into further research. There are also blog posts and links which were high in Google rankings or backlinks from other useful pages. Your mileage may vary depending on how much these ideas resonate or whether you feel the background is similar to RIOT or the author has valid expertise; however, they might be seen as an ideas pool from which we can draw.
 
-## ​ [Samsung presentation on open source projects](https://www.slideshare.net/SamsungOSG/anatomy-ofanossproject2)
-
-Mostly overgeneralised IMO but some interesting points:
-
-- Project checkup periodically to make sure project elements are balanced and functioning well. Breaks project elements into:
-  - Brain – governance and processes that guide development
-  - Heart – community and transparent communication
-  - Blood – consistent, strong contributions
-  - Skeleton – infrastructure, eg github and websites
 
 ## [​Github open source guides](https://opensource.guide/)
 
@@ -562,6 +574,16 @@ The ones that were investigated are summarized below.
   - Could measure the time it takes to move between stages in the contribution process. Avg time an issue remains open, whether issues get closed by PRs, whether stale issues get closed, avg time to merge a PR.
 - Use metrics to learn about people – helps focus attention on the type of behaviour that will help the project thrive
 
+## ​[Samsung presentation on open source projects](https://www.slideshare.net/SamsungOSG/anatomy-ofanossproject2)
+
+Mostly overgeneralised IMO but some interesting points:
+
+- Project checkup periodically to make sure project elements are balanced and functioning well. Breaks project elements into:
+  - Brain – governance and processes that guide development
+  - Heart – community and transparent communication
+  - Blood – consistent, strong contributions
+  - Skeleton – infrastructure, eg github and websites
+
 ## ​ [How to be an open source gardener - Issue triage](http://words.steveklabnik.com/how-to-be-an-open-source-gardener)
 
 - Issue triage
@@ -572,7 +594,7 @@ The ones that were investigated are summarized below.
   - Have a grace period before marking an issue as stale (NB: you can re-open issues later)
   -  [https://www.codetriage.com/](https://www.codetriage.com/) to monitor open source projects with loads of issues
 
-## ​ [Scaling open source communities](https://krausefx.com/blog/scaling-open-source-communities)
+## ​[Scaling open source communities](https://krausefx.com/blog/scaling-open-source-communities)
 
 ​This is really for very large projects, we're not really here yet
 
@@ -657,7 +679,7 @@ Guy who wrote urllib3
       - reach out to people to contribute and companies who may benefit from our work
       - Promote project through blog posts and social media / wider activity
 
-## ​ [Maintaining a growing open source project](https://medium.com/ios-os-x-development/maintaining-a-growing-open-source-project-1d385ca84c5)
+## ​[Maintaining a growing open source project](https://medium.com/ios-os-x-development/maintaining-a-growing-open-source-project-1d385ca84c5)
 
 This guy did a framework for iOS development.
 
