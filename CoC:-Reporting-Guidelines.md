@@ -70,12 +70,6 @@ let them know what action (if any) we'll be taking. We'll take into account
 feedback from the reporter on the appropriateness of our response, but we don't
 guarantee we'll act on it.
 
-### Reconsideration
-
-Any of the parties directly involved or affected can request reconsideration of
-the core maintainers decision. To make such a request, contact one of TODO with
-your request and motivation and they will review the case.
-
 #### Reference
 These reporting guidelines were adapted from the [Django reporting guidelines](https://www.djangoproject.com/conduct/reporting/)
 
