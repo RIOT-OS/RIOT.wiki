@@ -1,5 +1,5 @@
 If you believe someone is violating the [code of conduct][CoC] we ask that you
-report it to us by emailing <riot@riot-os.org>.
+report it to us by emailing <conduct@riot-os.org>.
 
 **All reports will be kept confidential.** In some cases we may determine that a
 public statement will need to be made. If that's the case, the identities of all
