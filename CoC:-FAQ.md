@@ -40,7 +40,7 @@ participate within them.
 
 Our intent is that anyone in the community can stand up for this code, and
 direct people who're unaware to this document. If that doesn't work, or if you
-need more help, you can contact <riot@riot-os.org>. For more details please see
+need more help, you can contact <conduct@riot-os.org>. For more details please see
 our [[Reporting Guidelines|CoC: Reporting Guidelines]].
 
 ### Why do we need a Code of Conduct? Everyone knows not to be a jerk.
