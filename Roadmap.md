@@ -6,11 +6,10 @@ The text and items below are tentative, up for discussion, to be updated on the 
 # Network Stack High layers 
 (contact/steering: [Martine](https://github.com/miri64))
 
-1. fix lingering NDP issues
-2. ICN stack support clean-up
-3. discuss mid- and long-term plans for network stack maintenance & development (GNRC vs other supported stacks)
-4. support for CoAP blockwise transfer, observe
-5. revisit network time synchronization 
+1. ICN stack support clean-up
+2. discuss mid- and long-term plans for network stack maintenance & development (GNRC vs other supported stacks)
+3. support for CoAP blockwise transfer, observe
+4. revisit network time synchronization 
 
 
 
