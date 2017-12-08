@@ -72,6 +72,9 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 ## Further information
 
 * [[FAQ]]
+* [Code of Conduct](https://github.com/RIOT-OS/RIOT/blob/master/CODE_OF_CONDUCT.md)
+    - [[CoC: FAQ]]
+    - [[CoC: Reporting Guidelines]]
 * [[Meetings]]
 * [[RIOT-Platforms]]
 * [[Example Applications]]
