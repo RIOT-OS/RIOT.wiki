@@ -68,4 +68,4 @@ honor this Code of Conduct in our spaces.
 This FAQ was adapted from the [Django Code of Conduct FAQ](https://www.djangoproject.com/conduct/faq/)
 
 [CoC-mail]: mailto:riot@riot-os.org
-[CoC]: https://github.com/RIOT-OS/RIOT/pull/8116
+[CoC]: https://github.com/RIOT-OS/RIOT/blob/master/CODE_OF_CONDUCT.md
