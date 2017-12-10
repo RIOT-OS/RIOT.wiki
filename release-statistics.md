@@ -166,6 +166,19 @@
             45 Martine Lenders<br /></td>
     </tr>
     <tr>
+        <td>2017.07</td>
+        <td>4527</td>
+        <td>1173657 (1107533)</td>
+        <td>73 days</td>
+        <td>439</td>
+        <td>1407 files changed, 210678 insertions(+), 64528 deletions(-)</td>
+        <td>66	Hauke Petersen<br/>
+            54	Kaspar Schleiser<br/>
+            51	Alexandre Abadie<br/>
+            51	Sebastian Meiling<br/>
+            37	Martine Lenders<br/></td>
+    </tr>
+    <tr>
         <td>2017.10</td>
         <td>4843</td>
         <td>1330828 (1279930)</td>
