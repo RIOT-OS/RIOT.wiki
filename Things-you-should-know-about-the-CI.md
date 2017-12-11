@@ -27,7 +27,7 @@ The corresponding status Webpage is taken from [here](https://github.com/RIOT-OS
 
 0b. start an autossh-session to murdock master
     
-    `$ autossh -M0 -f -C -N murdock`
+    $ autossh -M0 -f -C -N murdock
 
 1. get list of murdock workers:
 
