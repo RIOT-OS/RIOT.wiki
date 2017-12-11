@@ -27,18 +27,18 @@ The corresponding status Webpage is taken from [here](https://github.com/RIOT-OS
 
 1. get list of murdock workers:
 
-    $ dwqm control -l
+    `$ dwqm control -l`
 
 2. pick one, shut it down (it will restart and pull the newest docker
    image)
 
-    $ dwqm control -s <name-of-one-worker>
+    `$ dwqm control -s <name-of-one-worker>`
 
 3. trigger a build, check if <name-of-one-worker> still builds correctly
 
 4. restart all workers
 
-    $ for worker in $(dwqm control -l); do dwqm control -s $worker; done
+    `$ dwqm control -s $(dwqm control -l)`
 
 5. cross fingers
 
