@@ -22,8 +22,12 @@ The corresponding status Webpage is taken from [here](https://github.com/RIOT-OS
 ## Common Procedures
 
 ### Update the Docker-Container on all workers
-0a. get your ssh key into murdock master
+
+0a. get your ssh key into murdock master (contact ci@riot-labs.de)
+
 0b. start an autossh-session to murdock master
+    
+    `$ autossh -M0 -f -C -N murdock`
 
 1. get list of murdock workers:
 
