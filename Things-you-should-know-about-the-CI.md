@@ -12,7 +12,7 @@ CI is currently administered by
 * Sebastian Meilling @smlng
 * Kaspar Schleiser @kaspar030
 
-If there are questions, they can be reached via mail to ci@riot-os.org.
+If there are questions, the CI team can be reached via mail to ci@riot-os.org.
 
 ## Setup
 
