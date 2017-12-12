@@ -228,3 +228,47 @@ An examplary doxygen documentation in a header file can look like this.
 
         /* cppcheck-suppress <category of error/warning>
          * (reason: cppcheck is being really silly. this is certainly not a null-pointer dereference */
+
+## Python coding convention
+
+* Code shall be compliant with Python 3.5 minimum because this is the default Python 3 version in Ubuntu 16.04 (used as the reference system for CI)
+* Code shall report no error when running the [Flake8](http://flake8.pycqa.org/en/latest/) tool, e.g:
+  * for style checks described in [PEP8](https://www.python.org/dev/peps/pep-0008/),
+  * for lint checks provided by [Pyflakes](https://pypi.python.org/pypi/pyflakes),
+  * for complexity checks provided by the [McCabe project](https://pypi.python.org/pypi/mccabe)
+* A line length of maximum of 120 is allowed instead of the pep8 79: this increases tests readability as they can expects long line of output.
+* Only runnable scripts shall start with `#!/usr/bin/env python3`
+* Runnable scripts shall use the following scheme:
+```python
+#!/usr/bin/env python3
+
+# Copyright (C) <your copyright>
+#
+# This file is subject to the terms and conditions of the GNU Lesser
+# General Public License v2.1. See the file LICENSE in the top level
+# directory for more details.
+
+# put the module imports first
+# see https://www.python.org/dev/peps/pep-0008/#imports
+# for more details
+import module1
+import module2
+
+# Optional global variables
+GLOBAL_VARIABLE = "I'm global"
+
+
+# local functions, if required
+def local_func():
+    # Put your local function code here
+
+
+# The main function
+def main_func():
+    # Put your main code here
+
+
+if __name__ == "__main__":
+    # Call the main function from here:
+    main_func()
+```
