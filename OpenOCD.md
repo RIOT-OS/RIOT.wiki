@@ -13,7 +13,7 @@ The following steps are for building and installing OpenOCD under Linux Mint 17.
 ### Linux Mint
 
 1. Install prerequisites  
-`sudo apt-get install build-essential pkg-config autoconf automake libtool libusb-dev libusb-1.0-0-dev libhidapi-dev`
+`sudo apt-get install build-essential pkg-config autoconf automake libtool libusb-dev libusb-1.0-0-dev libhidapi-dev libftdi-dev`
 2. Clone the OpenOCD git repository  
 `git clone git://git.code.sf.net/p/openocd/code openocd`
 3. Switch into the directory  
