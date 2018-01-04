@@ -58,6 +58,7 @@
 * [[Family: ATmega]]
   - [[Board: Arduino Mega2560]]
   - [[Board: Arduino Uno]]
+  - [[Board: Arduino Nano]]
   - [[Board: Arduino Duemilanove]]
   - [[Board: Jiminy atmega256rfr2]]
 * [[Family: MSP430]]
