@@ -1,10 +1,6 @@
 ## Overview
 
-The Arduino Nano is based on Atmel's AVR architecture and sports an ATmega328p MCU.
-
-Support for this board is still under construction/review:
-* Pull Request adding board suppert: https://github.com/RIOT-OS/RIOT/pull/7540
-* Pull Request (based on https://github.com/RIOT-OS/RIOT/pull/7540) also adding C++ support: https://github.com/RIOT-OS/RIOT/pull/8321
+The Arduino Uno is one of the cheapest board to start and discover with electronics and embedded coding. It is based on Atmel's AVR architecture and sports an ATmega328p MCU. It is like many Arduinos extensible by using shields.
 
 ### MCU
 | MCU 		| ATmega328p		|
@@ -21,12 +17,12 @@ Support for this board is still under construction/review:
 | I2Cs		| 1 (called TWI)	|
 | Vcc		| 5.0V			|
 | Datasheet / Reference Manual	| [Datasheet and Reference Manual](http://www.atmel.com/images/atmel-8271-8-bit-avr-microcontroller-atmega48a-48pa-88a-88pa-168a-168pa-328-328p_datasheet_complete.pdf) |
-| Board Manual	| [Board Manual](https://store.arduino.cc/arduino-nano)|
+| Board Manual	| [Board Manual](https://www.arduino.cc/en/Main/ArduinoBoardUno)|
 
 ## Flashing the device
-Flashing RIOT on the Arduino Nano is quite straight forward, just connect your Arduino Uno using the programming port to your host computer and type:
+Flashing RIOT on the Arduino Uno is quite straight forward, just connect your Arduino Uno using the programming port to your host computer and type:
 
-`make BOARD=arduino-nano flash`
+`make BOARD=arduino-uno flash`
 
 This should take care of everything!
 
