@@ -4,7 +4,7 @@ The Arduino Nano is based on Atmel's AVR architecture and sports an ATmega328p M
 
 Support for this board is still under construction/review:
 
-Pull Request adding board suppert: https://github.com/RIOT-OS/RIOT/pull/7540
+Pull Request adding board support: https://github.com/RIOT-OS/RIOT/pull/7540
 Pull Request (based on https://github.com/RIOT-OS/RIOT/pull/7540) also adding C++ support: https://github.com/RIOT-OS/RIOT/pull/8321
 
 ### MCU
