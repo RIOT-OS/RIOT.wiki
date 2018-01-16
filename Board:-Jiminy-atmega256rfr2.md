@@ -105,7 +105,7 @@ Is an ongoing process ...
 # Flashing RIOT
 Flashing RIOT on the Jiminy is quite straight forward, just connect your Jiminy using the USB port to your host computer and type:
 
-`make flash BOARD=jiminy-atmega256rfr2`
+`make flash BOARD=jiminy-mega256rfr2`
 
 This should take care of everything!
 
