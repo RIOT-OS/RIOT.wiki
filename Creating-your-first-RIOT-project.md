@@ -20,7 +20,7 @@ From this directory, you will compile everything you need, including the RIOT OS
 
 Let's take a look at the contents of our new my_project directory:
 
-##The Makefile
+## The Makefile
 We'll only go through the lines that could be relevant to you.
 
 	APPLICATION = default
