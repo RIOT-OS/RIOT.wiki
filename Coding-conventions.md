@@ -12,6 +12,7 @@
   * Use empty braces for empty while loops waiting for a hardware register instead of semicolon.  
     `while (HW_STATUS != STATUS_OK) {}` is correct,  
     `while (HW_STATUS != STATUS_OK);` is wrong.
+  * Our policy regarding `typedef`s is [completely different](https://www.kernel.org/doc/html/latest/process/coding-style.html#typedefs) (see below) (BTW: Do we have any reason to do so?)
 * You can use [uncrustify](http://uncrustify.sourceforge.net/) with the provided option files: https://github.com/RIOT-OS/RIOT/blob/master/uncrustify-riot.cfg
 
 ## Types
