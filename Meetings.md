@@ -10,7 +10,7 @@ The community as a whole gathers yearly at the [RIOT Summit](http://summit.riot-
 Monthly f2f meetings happen in various locations (for instance Berlin, Hamburg and Paris) at the occasion of local RIOT Hack&Ack.
 Other meetings happen sporadically on-demand, focusing on a particular topic (e.g. Task Force meetings).
 
-# Minutes from previous meetings (list is not up-to-date)
+# Minutes from previous meetings
 
 ## Minutes from previous virtual meetings 
 
