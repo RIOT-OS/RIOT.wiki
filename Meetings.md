@@ -14,6 +14,7 @@ Other meetings happen sporadically on-demand, focusing on a particular topic (e.
 
 ## Minutes from previous virtual meetings 
 
+* [[Virtual Meeting on January 29th 2018]] (http://piratepad.net/dev-meeting-29012018)
 * [[Virtual Meeting on November 28th 2017]] (http://piratepad.net/riot-meeting-27112017)
 * [[Virtual Meeting on November 6th 2017]]
 * [[Virtual Meeting on October 19, 2016]]
