@@ -2,7 +2,7 @@
 
 1. Release bugs (see https://github.com/RIOT-OS/RIOT/projects/16) 
 2. Coding review guidelines (see PR #7087) 
-3. Documentation efforts (see https://github.com/RIOT-OS/RIOT/projects/17 ))
+3. Documentation efforts (see https://github.com/RIOT-OS/RIOT/projects/17)
 
 
 # Attendants
