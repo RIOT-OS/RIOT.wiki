@@ -17,8 +17,9 @@ Generate the release branch and git tags in the following way:
 - Checkout a new branch: `git checkout -b <yyyy.mm-branch>` where the date should be the date of the **current* release
 - Push this branch to remote: `git push origin <yyyy.mm-branch>:<yyyy.mm-branch>`
 (Please note that you need a [PubKey](https://github.com/settings/keys) assigned to your account and obviously you need to be a [RIOT maintainer](https://github.com/orgs/RIOT-OS/teams/maintainers))
-- Configure the branch protection of that branch on GitHub at https://github.com/RIOT-OS/RIOT/settings/branches/yyyy.mm-branch (replace `yyyy.mm` with proper release); the following configuration should suffice (not the push rights for Maintainers so you can push the final release commit later!):
+- Configure the branch protection of that branch on GitHub at https://github.com/RIOT-OS/RIOT/settings/branches/yyyy.mm-branch (replace `yyyy.mm` with proper release); the following configuration should suffice (note the push rights for Maintainers so you can push the final release commit later!):
 ![RIOT release branch configuration](release-branch-config.png)
+  Note also: even if other status checks or CI servers are activated, only Murdock needs to be activated for required checking
 - Next, create a (lightweight) tag for the first release candidate: `git tag <yyyy.mm-RC1>`
 - And push this tag via `git push origin <yyyy.mm-RC1>`
 
@@ -34,11 +35,11 @@ Once a release candidate passed all tests you are ready to create the release no
 
 Then tag this release as you did for the release candidate, except that you should sign it (`git tag -s yyyy.mm`). Only tag it `yyyy.mm` this time. Additionally, to assure our users that the release wasn't messed with by third parties it also needs to be [signed with GPG](https://git-scm.com/book/tr/v2/Git-Tools-Signing-Your-Work). For the signature to be visible in GitHub it is advised that you also [upload your GPG public key to GitHub](https://help.github.com/articles/adding-a-new-gpg-key-to-your-github-account/).
 
-Now that everything is ready, create the release. This can easily be done via GitHubs web interface. In the [RIOT](https://github.com/RIOT-OS/RIOT) repository click on *Releases->Draft a new release*. Assign the tag you previously created and signed, set title `RIOT-<yyyy-mm> and paste the release notes below. Et voilà, that's the release.
-
 Now the notes need to go into the [release-notes](https://github.com/RIOT-OS/RIOT/blob/master/release-notes.txt) archive and must be appended on RIOT master as well as on the release branch. Both can be done via pull requests. 
 
 We maintain a Release statistic where you should add numbers from the previously created release. To get these numbers in a formatted way, simply execute [`./dist/tools/release-stats/release-stats.sh <old><new>`](https://github.com/RIOT-OS/RIOT/blob/master/dist/tools/release-stats/release-stats.sh) and copy paste the outcome to the table on our [Release statistics](https://github.com/RIOT-OS/RIOT/wiki/release-statistics) wiki page.
+
+Now that everything is ready, create the release. This can easily be done via GitHubs web interface. In the [RIOT](https://github.com/RIOT-OS/RIOT) repository click on *Releases->Draft a new release*. Assign the tag you previously created and signed, set title `RIOT-<yyyy-mm> and paste the release notes below. Et voilà, that's the release.
 
 Finally, inform all RIOTers about the release via mail on all lists.
 
