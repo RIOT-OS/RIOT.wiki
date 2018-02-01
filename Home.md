@@ -10,11 +10,11 @@
 * [[Meetings]]
 * [Initial Setup and Tutorials](https://github.com/RIOT-OS/Tutorials)
 * [[Creating your first RIOT project]]
-* meet other RIOT developers in #riot-os on freenode.net
+* meet other RIOT developers in riot-os on freenode.net
 
-Don'# t hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if you encounter any type of problem with RIOT, including missing documentation!
+Don' t hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if you encounter any type of problem with RIOT, including missing documentation!
 
-**## Tutorials and Howtos**
+** Tutorials and Howtos**
 
 *** [Tutorial: Using and Developing with RIOT](http://www.codeproject.com/Articles/840499/RIOT-Tutorial)**
 *** [[Tutorial: RIOT and Multi Hop Routing with RPL]]**
@@ -33,7 +33,7 @@ Don'# t hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if
 * [[Development Procedures]]
 * [[Coding Conventions]]
 * [[Guidelines for Creating1. 1.  a Good Pull Request]]
-1. 1. * [[Guidelines for Reviewing a Pull Request]]
+* [[Guidelines for Reviewing a Pull Request]]
 * [[Task Forces]]
 * Here you can find an overview of [[Maintainers]] and their responsible RIOT modules
 
