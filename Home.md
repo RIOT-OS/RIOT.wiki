@@ -10,18 +10,18 @@
 * [[Meetings]]
 * [Initial Setup and Tutorials](https://github.com/RIOT-OS/Tutorials)
 * [[Creating your first RIOT project]]
-* meet other RIOT developers in riot-os on freenode.net
+* meet other RIOT developers in #riot-os on freenode.net
 
-Don' t hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if you encounter any type of problem with RIOT, including missing documentation!
+Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if you encounter any type of problem with RIOT, including missing documentation!
 
-** Tutorials and Howtos**
+## Tutorials and Howtos
 
-*** [Tutorial: Using and Developing with RIOT](http://www.codeproject.com/Articles/840499/RIOT-Tutorial)**
-*** [[Tutorial: RIOT and Multi Hop Routing with RPL]]**
-*** [Howto: Setting up a RIOT 6LoWPAN Border Router (6LBR)](https://github.com/RIOT-OS/RIOT/blob/master/examples/gnrc_border_router/README.md)**
-*** [[Testing 6LoWPAN on Ethernet based devices]]**
-*** [Working with RIOT in the FIT IoT-Lab](https://github.com/iot-lab/iot-lab/wiki/Riot-support)**
-*** [Setting up IPv6 over** BLE using nRF52 Series and RIOT](https://devzone.nordicsemi.com/blogs/981/setting-up-ipv6-over-ble-using-nrf52-series-and-ri/)
+* [Tutorial: Using and Developing with RIOT](http://www.codeproject.com/Articles/840499/RIOT-Tutorial)
+* [[Tutorial: RIOT and Multi Hop Routing with RPL]]
+* [Howto: Setting up a RIOT 6LoWPAN Border Router (6LBR)](https://github.com/RIOT-OS/RIOT/blob/master/examples/gnrc_border_router/README.md)
+* [[Testing 6LoWPAN on Ethernet based devices]]
+* [Working with RIOT in the FIT IoT-Lab](https://github.com/iot-lab/iot-lab/wiki/Riot-support)
+* [Setting up IPv6 over BLE using nRF52 Series and RIOT](https://devzone.nordicsemi.com/blogs/981/setting-up-ipv6-over-ble-using-nrf52-series-and-ri/)
 * [[How to install 6LoWPAN Linux Kernel on Raspberry Pi]]
 * [[How to: Slip border router with Raspberry Pi and samr21 xpro]]
 * [[RIOT and Cooja]]
@@ -32,7 +32,7 @@ Don' t hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if 
 
 * [[Development Procedures]]
 * [[Coding Conventions]]
-* [[Guidelines for Creating1. 1.  a Good Pull Request]]
+* [[Guidelines for Creating a Good Pull Request]]
 * [[Guidelines for Reviewing a Pull Request]]
 * [[Task Forces]]
 * Here you can find an overview of [[Maintainers]] and their responsible RIOT modules
