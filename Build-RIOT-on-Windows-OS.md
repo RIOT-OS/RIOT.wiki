@@ -35,7 +35,7 @@ This page documents a brief description about building RIOT on Windows OS. There
 
    ![MINGW Updates](http://i62.tinypic.com/x56qtj.jpg)
 
-     Install also following items in MINTTY by "**mingw-get install**" command: **msys-wget**, **msys-zlib**, **msys-unzip**
+  - Install also following items in MINTTY by "**mingw-get install**" command: **msys-wget**, **msys-zlib**, **msys-unzip**, **msys-mktemp**
 
    ![MINGW Tools](http://i61.tinypic.com/dnewdw.jpg)
 
