@@ -56,6 +56,7 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 * [[Build RIOT on Windows OS]]
 * [[Using the Eclipse IDE for C and CPP|Using the Eclipse IDE for C and CPP Developers, Howto]]
 * [[Howto: Create a VirtualBox Image for RIOT development]]
+* [[Visual Studio Code]]
 
 ### Other features of RIOT
 * [[External Libraries]]
