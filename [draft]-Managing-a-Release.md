@@ -1,4 +1,4 @@
-This is a short guide that helps you to manage a release in RIOT. 
+This is a short guide that helps you to manage a release in RIOT. Note that you also can use the [`riot-release-manager`] tool](https://github.com/RIOT-OS/RIOT-release-manager) to do most of what is described here.
 
 # Preparation
 A good time to start preparing for the release is the beginning of that month where the release should take place. Keep track of open pull requests and issues, especially of those marked with the Milestone label for the imminent release. This is a good time to clean up the GitHub repository and get rid of outdated, redundant or already fixed pull requests and issues.
@@ -10,7 +10,11 @@ During the month of release you should keep track of the development progress, c
 # Feature Freeze and Testing
 When feature freeze emerges there should be at most bugfix pull requests open with a label for this release. Ideally but not mandatorily, these were merged before the first release candidate goes out. 
 
-Generate the release branch and git tags in the following way:
+```bash
+riot-release-manager feature-freeze yyyy.mm
+```
+
+If you decide to go manual, generate the release branch and git tags in the following way:
 - Clone the RIOT repository via ssh: `git clone git@github.com:RIOT-OS/RIOT.git`
 - Create a annotated tag that acts as starting point for the next release and a reference point for the `RIOT_VERSION` macro in master: `git tag -m "Development branch towards yyyy.mm release" <yyyy.mm-devel>` where the date should be the date of the **next** release
 - And push this tag via `git push origin <yyyy.mm-devel>`
@@ -25,9 +29,13 @@ Generate the release branch and git tags in the following way:
 
 In the RIOT [Release Specs](https://github.com/RIOT-OS/Release-Specs/issues) repository create a new issue containing checkboxes for all release tests (have a look at closed issues from previous releases). A pointer to the release candidate and the issue for tracking testing efforts should be sent to the mailing lists with a request for help.
 
-In case there are bugfixes that should go into the release, these need to be ported back by also providing a pull request against the release branch (created above). In that case, a new release candidate needs to be tagged, a new issue needs to be created in the [Release Specs repository](https://github.com/RIOT-OS/Release-Specs/issues) and testing starts from the beginning (as described above). The release candidate is ready to release once all tests passed.
+In case there are bugfixes that should go into the release, these need to be ported back by also providing a pull request against the release branch (created above). In that case, a new release candidate needs to be tagged, a new issue needs to be created in the [Release Specs repository](https://github.com/RIOT-OS/Release-Specs/issues) and testing starts from the beginning (as described above). The release candidate is ready to release once all tests passed. This can be done with the release manager tool as well:
 
-As there are "always" known issues, and deadlines need to be satisfied, it is possible to abstain from backporting and re-testing iteratively, and list the issue as know in the release notes (see below).
+```bash
+riot-release-manager rc yyyy.mm
+```
+
+As there are "always" known issues, and deadlines need to be satisfied, it is possible to abstain from backporting and re-testing iteratively, and list the issue as known in the release notes (see below).
 
 
 # Actual Release
@@ -37,7 +45,13 @@ Now the notes need to go into the [release-notes](https://github.com/RIOT-OS/RIO
 
 We maintain a Release statistic where you should add numbers from the previously created release. To get these numbers in a formatted way, simply execute [`./dist/tools/release-stats/release-stats.sh <old><new>`](https://github.com/RIOT-OS/RIOT/blob/master/dist/tools/release-stats/release-stats.sh) and copy paste the outcome to the table on our [Release statistics](https://github.com/RIOT-OS/RIOT/wiki/release-statistics) wiki page.
 
-Then tag this release as you did for the release candidate, except that you should sign it (`git tag -s yyyy.mm`). Only tag it `yyyy.mm` this time. Additionally, to assure our users that the release wasn't messed with by third parties it also needs to be [signed with GPG](https://git-scm.com/book/tr/v2/Git-Tools-Signing-Your-Work). For the signature to be visible in GitHub it is advised that you also [upload your GPG public key to GitHub](https://help.github.com/articles/adding-a-new-gpg-key-to-your-github-account/).
+Then run the command
+
+```bash
+riot-release-manager release yyyy.mm
+```
+
+If you want to release manually, tag this release as you did for the release candidate, except that you should sign it (`git tag -s yyyy.mm`). Only tag it `yyyy.mm` this time. Additionally, to assure our users that the release wasn't messed with by third parties it also needs to be [signed with GPG](https://git-scm.com/book/tr/v2/Git-Tools-Signing-Your-Work). For the signature to be visible in GitHub it is advised that you also [upload your GPG public key to GitHub](https://help.github.com/articles/adding-a-new-gpg-key-to-your-github-account/).
 
 Now that everything is ready, create the release. This can easily be done via GitHubs web interface. In the [RIOT](https://github.com/RIOT-OS/RIOT) repository click on *Releases->Draft a new release*. Assign the tag you previously created and signed, set title `RIOT-<yyyy-mm> and paste the release notes below. Et voilà, that's the release.
 
