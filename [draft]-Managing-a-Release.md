@@ -1,4 +1,4 @@
-This is a short guide that helps you to manage a release in RIOT. Note that you also can use the [`riot-release-manager`] tool](https://github.com/RIOT-OS/RIOT-release-manager) to do most of what is described here.
+This is a short guide that helps you to manage a release in RIOT. Note that you also can use the [`riot-release-manager` tool](https://github.com/RIOT-OS/RIOT-release-manager) to do most of what is described here.
 
 # Preparation
 A good time to start preparing for the release is the beginning of that month where the release should take place. Keep track of open pull requests and issues, especially of those marked with the Milestone label for the imminent release. This is a good time to clean up the GitHub repository and get rid of outdated, redundant or already fixed pull requests and issues.
