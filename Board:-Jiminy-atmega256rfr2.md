@@ -20,7 +20,7 @@ If there is demand for devices please contact the author of this page for more d
 </p>
 
 # Hardware
-# Pinout 
+## Pinout 
 <p align="center">
   <img width="600"" src="https://github.com/Josar/RIOT/blob/master/boards/jiminy-mega256rfr2/Pinout.svg">
 </p>
