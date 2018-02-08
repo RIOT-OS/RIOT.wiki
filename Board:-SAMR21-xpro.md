@@ -24,8 +24,8 @@ The samr21-xpro is available from various hardware vendors for ~40EUR (as of sep
 | SPIs		| max 5 (see UART)					|
 | I2Cs		| max 5 (see UART) 				|
 | Vcc		| 1.8V - 3.6V			|
-| Datasheet 	| [Datasheet](http://www.atmel.com/Images/Atmel-42223-SAM-R21_Datasheet.pdf) |
-| Board Manual	| [Board Manual](http://www.atmel.com/Images/Atmel-42243-SAMR21-Xplained-Pro_User-Guide.pdf)|
+| Datasheet 	| [Datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/SAM-R21_Datasheet.pdf) |
+| Board Manual	| [Board Manual](http://ww1.microchip.com/downloads/en/devicedoc/atmel-42243-samr21-xplained-pro_user-guide.pdf)|
 
 ### User Interface
 
@@ -48,7 +48,7 @@ The SAMR21 SoC includes an on-chip AT86RF233 radio. It is internally connected v
 |:------------- |:--------------------- |
 | Type		| 2.4GHz IEEE802.15.4 radio |
 | Vendor	| Atmel	|
-| Datasheet	| [Datasheet](http://www.atmel.com/images/atmel-8351-mcu_wireless-at86rf233_datasheet.pdf) |
+| Datasheet	| [Datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8351-MCU_Wireless-AT86RF233_Datasheet.pdf) |
 | Connected to	| SPI_0			|
 | Pin Config:	||
 | Device	| SERCOM4			|
