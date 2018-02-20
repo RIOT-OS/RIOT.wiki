@@ -37,6 +37,7 @@ Here a list a proposed topics that people can work on during the Hackathon:
 4. OpenWSN integration
   * Goal: Finalize the OpenWSN integration started in #8570. EVA research team and Tengfei are working at Inria Paris research center
   * Contact: To be defined
+  * Participants:
 
 5. LoRaWAN improvements
   * Goal: Implement missing features (link_check, etc), make implementation fully thread-safe
