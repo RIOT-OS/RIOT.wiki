@@ -8,8 +8,7 @@ Paris is a good place for this, since it's quite central and we plan to use meet
 
 How to use this wiki page ?
 
-1. Please start by filling the following poll: https://doodle.com/poll/vk37qxq536zahgnk
-   We will use it to decide days for the Hackathon
+1. To decide the days for the Hackathon, please start by filling the following poll: https://doodle.com/poll/vk37qxq536zahgnk
 2. Put your name in the [people section](#People) of this page, eventually list some hardware that you could bring or       will need
 3. If you plan to come and want to work on a certain topic, please add it in the [topics section](#Topics) or add your name under below it if it's already present
 
