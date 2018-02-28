@@ -121,6 +121,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Lucas Jenß ([[https://github.com/x3ro]])
 * Alexandre Abadie ([[https://github.com/aabadie]])
 * Sebastian Meiling ([[https://github.com/smlng]])
+* Ken Bannister ([[https://github.com/kb2ma]])
 
 #### MQTT-SN (emCute)
 * Hauke Petersen ([[https://github.com/haukepetersen]])
