@@ -19,32 +19,27 @@ Alexandre Abadie: can bring a bunch of STM32 Nucleo, I2C sensors, LSN05, LoRa ga
 #### Topics
 
 Here a list a proposed topics that people can work on during the Hackathon:
-1. Power Management
-  * Goal: Improve power management in RIOT
-  * Contact: Hauke Petersen
-  * Participants:
-
-2. I2C refactoring
+1. I2C refactoring
   * Goal: finalize the I2C refactoring initiated some times ago
   * Contact: Dylan Laduranty
   * Participants: Alexandre Abadie
 
-3. USB device
+2. USB device
   * Goal: Having serial over USB, which will be useful with some boards using a preflashed bootloader (Arduino MKRs, Sodaq ExpLoRer, etc)
   * Contact: Loïc Dauphin
   * Participants: A. Abadie
 
-4. OpenWSN integration
+3. OpenWSN integration
   * Goal: Finalize the OpenWSN integration started in #8570. EVA research team and Tengfei are working at Inria Paris research center
   * Contact: To be defined
   * Participants:
 
-5. LoRaWAN improvements
+4. LoRaWAN improvements
   * Goal: Implement missing features (link_check, etc), make implementation fully thread-safe
   * Contact: A. Abadie
   * Participants
 
-6. Add new hardware support, drivers
+5. Add new hardware support, drivers
   * Hardware in scope: [LoRa sensor Node](http://www.dragino.com/products/lora/item/128-lsn50.html), (list to complete)
   * Contact: A. Abadie
   * Participants
