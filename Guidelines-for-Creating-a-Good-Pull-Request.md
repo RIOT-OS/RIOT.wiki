@@ -74,7 +74,8 @@ When changes have to be applied while a PR. Adding a change to a specific commit
 ```php
 // Interacive rebase last five commits
 git rebase -i HEAD~5
-// Follow the instructions displayed. Choose e to edit code or r to just reword the commit message.
+// Follow the instructions displayed. 
+// Choose e to edit code or r to just reword the commit message.
 // Change the code and amend it to previous commit
 git add <Changes>
 git commit --amend
