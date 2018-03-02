@@ -14,4 +14,4 @@ In the simplest case a module just needs to provide a Makefile that does nothing
 
 ### Makefile.vars
 
-All RIOT specific variables used in the Make build system are listed and briefly explained in [Makefile.vars](https://github.com/RIOT-OS/RIOT/blob/master/Makefile.vars).
+All RIOT specific variables used in the Make build system are listed and briefly explained in [Makefile.vars](https://github.com/RIOT-OS/RIOT/blob/master/makefiles/vars.inc.mk).
