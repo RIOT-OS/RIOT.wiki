@@ -9,7 +9,7 @@ Use uncrustify to get most of the code compliant to the convention.
 
 * Split your Pull Request (PR) up into logical pieces. E.g. formatting changes or
   accompanying tests should go into separate commits. 
-Be aware that each commit massage is only allowed to have 50 character!
+Be aware that each commit title is only allowed to have 50 characters. A longer commit message may be written in the commit message body. 
 A commit list could look like this.
 
 ```
