@@ -1,4 +1,4 @@
-## Before you commit
+## Before you publish
 
 * Make sure you have followed the [code convention](https://github.com/RIOT-OS/RIOT/wiki/Coding-conventions) and the [coding convention for CPP](https://github.com/RIOT-OS/RIOT/wiki/Coding-Conventions-Cplusplus).
 Use uncrustify to get most of the code compliant to the convention.
