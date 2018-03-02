@@ -7,9 +7,10 @@ Use uncrustify to get most of the code compliant to the convention.
   goal. If the reviewer has difficulties to understand your approach, try to
   improve the documentation.
 
-* Split your PR up into logical pieces. E.g. formatting changes or
-  accompanying tests should go into separate commits. A commit list could look like this.
+* Split your Pull Request (PR) up into logical pieces. E.g. formatting changes or
+  accompanying tests should go into separate commits. 
 Be aware that each commit massage is only allowed to have 50 character!
+A commit list could look like this.
 
 ```
 cpu/common/<CpuName>: changes for <CpuName>
@@ -47,12 +48,12 @@ git rebase master <BranchName>
 git push <RemoteName> +<LocalBranchName>:<RemoteBranchName> 
 ```
 
-## Creating the Pull Request
+## Creating the Pull Request (PR)
 
 * Keep pull requests as small as possible. The smaller a PR, the more likely
   it gets reviewed in short time.
 
-* The title and initial description of a pull request (PR) should describe its
+* The title and initial description of a PR should describe its
   basic idea and what goal is intended to be achieved in a brief and
   comprehensible manner. 
 
