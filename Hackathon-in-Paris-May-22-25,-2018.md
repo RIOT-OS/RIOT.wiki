@@ -14,10 +14,14 @@ How to use this wiki page ?
 
 #### People
 
-Alexandre Abadie: can bring a bunch of STM32 Nucleo, I2C sensors, LSN05, LoRa gateway, etc
+Alexandre Abadie: can bring a bunch of STM32 Nucleo, I2C sensors, LSN05, LoRa gateway, etc.
+
 Dylan Laduranty
+
 Loïc Dauphin 
+
 Emmanuel Baccelli
+
 Raul Fuentes
 
 
