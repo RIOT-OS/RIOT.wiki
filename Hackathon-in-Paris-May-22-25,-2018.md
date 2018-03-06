@@ -2,7 +2,7 @@
 
 The goal of this wiki page is to prepare the upcoming hackathon in Paris.
 
-This hackathon targets primarily local RIOTers (but is not limited to locals!). This hackathon is meant as an occasion to meet one another, and to work together sprint-styoe on RIOT, during a few days in a row. 
+This hackathon targets primarily local RIOTers (but is not limited to locals!). This hackathon is meant as an occasion to meet one another, and to work together sprint-style on RIOT, during a few days in a row. 
 
 In terms of venue, we plan to use meeting room(s) at [Inria Paris research center](https://www.inria.fr/en/centre/paris/overview/how-to-reach-us).
 
@@ -19,6 +19,7 @@ How to use this wiki page ?
 * Loïc Dauphin 
 * Emmanuel Baccelli
 * Raul Fuentes
+* Cédric Adjih
 
 
 #### Topics
@@ -40,7 +41,7 @@ Here a list a proposed topics that people can work on during the Hackathon:
   * Participants:
 
 4. LoRaWAN improvements
-  * Goal: Implement missing features (link_check, etc), make implementation fully thread-safe
+  * Goal: Implement missing features (link_check, etc), make implementation fully thread-safe (might need some refactoring)
   * Contact: A. Abadie
   * Participants
 
