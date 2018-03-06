@@ -1,20 +1,25 @@
 ### Hackathon in Paris
 
-The goal of this wiki page is to prepare the future "Hackathon in Paris".
+The goal of this wiki page is to prepare the upcoming hackathon in Paris.
 
-This Hackathon will be a good occasion for Parisians (or more widely French) contributors to meet themselves and work on RIOT together during a few days (4 or 5 days). It will also be very appreciated if foreign and other experienced contributors could join as well.
+This hackathon targets primarily local RIOTers (but is not limited to locals!). This hackathon is meant as an occasion to meet one another, and to work together sprint-styoe on RIOT, during a few days in a row. 
 
-Paris is a good place for this, since it's quite central and we plan to use meeting room(s) at [Inria Paris research center](https://www.inria.fr/en/centre/paris/overview/how-to-reach-us).
+In terms of venue, we plan to use meeting room(s) at [Inria Paris research center](https://www.inria.fr/en/centre/paris/overview/how-to-reach-us).
 
 How to use this wiki page ?
 
-1. To decide the days for the Hackathon, please start by filling the following poll: https://doodle.com/poll/vk37qxq536zahgnk
-2. Put your name in the [people section](#People) of this page, eventually list some hardware that you could bring or       will need
-3. If you plan to come and want to work on a certain topic, please add it in the [topics section](#Topics) or add your name in the 'Participants' if it's already present
+1. Put your name in the [people section](#People) of this page,
+2. If applicable, list some hardware that you could bring or that you will need
+3. If you plan to work on a certain topic, please add it in the [topics section](#Topics) or add your name in the 'Participants' if the topic is already listed 
 
 #### People
 
 Alexandre Abadie: can bring a bunch of STM32 Nucleo, I2C sensors, LSN05, LoRa gateway, etc
+Dylan Laduranty
+Loïc Dauphin 
+Emmanuel Baccelli
+Raul Fuentes
+
 
 #### Topics
 
