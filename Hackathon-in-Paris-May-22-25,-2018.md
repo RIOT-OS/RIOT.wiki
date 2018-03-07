@@ -20,6 +20,7 @@ How to use this wiki page ?
 * Emmanuel Baccelli
 * Raul Fuentes
 * Cédric Adjih
+* Francisco Acosta
 
 
 #### Topics
@@ -33,7 +34,7 @@ Here a list a proposed topics that people can work on during the Hackathon:
 2. USB device
   * Goal: Having serial over USB, which will be useful with some boards using a preflashed bootloader (Arduino MKRs, Sodaq ExpLoRer, etc)
   * Contact: Loïc Dauphin
-  * Participants: A. Abadie
+  * Participants: A. Abadie, F. Acosta
 
 3. OpenWSN integration
   * Goal: Finalize the OpenWSN integration started in #8570. EVA research team and Tengfei are working at Inria Paris research center
