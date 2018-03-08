@@ -52,3 +52,7 @@ Here a list a proposed topics that people can work on during the Hackathon:
   * Contact: A. Abadie
   * Participants
 
+6. Porting [Apache NimBLE](https://github.com/apache/mynewt-nimble) to RIOT
+  * Goal: Get the Apache NimBLE Bluetooth Low Energy stack running RIOT (as a package)
+  * Contact: H. Petersen
+  * Paricipants: tbd
