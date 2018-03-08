@@ -14,14 +14,15 @@ How to use this wiki page ?
 
 #### People
 
-* Alexandre Abadie: can bring a bunch of STM32 Nucleo, I2C sensors, LSN05, LoRa gateway, etc.
-* Dylan Laduranty
-* Loïc Dauphin 
-* Emmanuel Baccelli
-* Raul Fuentes
-* Cédric Adjih
-* Francisco Acosta
-
+* Alexandre Abadie (Inria): can bring a bunch of STM32 Nucleo, I2C sensors, LSN05, LoRa gateway, etc.
+* Dylan Laduranty (Mesotic)
+* Loïc Dauphin (Inria)
+* Arnaud Samama (Thalès)
+* Clement Souyri (Thalès)
+* Emmanuel Baccelli (Inria)
+* Raul Fuentes (Inria)
+* Cédric Adjih (Inria)
+* Francisco Acosta (Inria)
 
 #### Topics
 
@@ -50,3 +51,4 @@ Here a list a proposed topics that people can work on during the Hackathon:
   * Hardware in scope: [LoRa sensor Node](http://www.dragino.com/products/lora/item/128-lsn50.html), (list to complete)
   * Contact: A. Abadie
   * Participants
+
