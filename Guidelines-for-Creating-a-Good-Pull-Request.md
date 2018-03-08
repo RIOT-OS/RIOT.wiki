@@ -25,8 +25,7 @@ tests/* : blacklisting for <BoardName>
 ```php
 // Reset branch commit log to the first commit to your branch
 // clean last three commits.
-// NOT commited changes will be lost!
-git reset --hard HEAD~3
+git reset --soft HEAD~3
 // Add specific folders for commit
 git add cpu/common/<CpuName>
 // Commit with message
