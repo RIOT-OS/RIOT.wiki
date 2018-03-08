@@ -23,6 +23,7 @@ How to use this wiki page ?
 * Raul Fuentes (Inria)
 * Cédric Adjih (Inria)
 * Francisco Acosta (Inria)
+* Hauke Petersen (Freie Universität Berlin)
 
 #### Topics
 
