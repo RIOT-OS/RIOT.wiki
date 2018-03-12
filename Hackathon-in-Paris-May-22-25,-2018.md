@@ -1,4 +1,4 @@
-### Hackathon in Paris
+### Hackathon RIOT@Paris
 
 The goal of this wiki page is to prepare the upcoming hackathon in Paris.
 
