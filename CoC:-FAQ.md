@@ -6,7 +6,7 @@ reading it, please feel free to [contact us][CoC-mail].
 
 ### Why have you adopted a Code of Conduct?
 
-We think the RIOT community is awesome. If you're familiar with the RIOT
+If you're familiar with the RIOT
 community, you'll probably notice that the Code basically matches what we
 already do. Think of this as documentation: we're taking implicit expectations
 about behavior and making them explicit.
