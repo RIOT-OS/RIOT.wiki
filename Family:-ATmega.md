@@ -1,9 +1,6 @@
 ## Atmel AVR Toolchain
 
-For platforms based on the AVR architecture from Atmel we recommend the current version (3.4.x) of the Atmel AVR Toolchain  from Atmel:
-
-* [for Windows](http://www.atmel.com/tools/ATMELAVRTOOLCHAINFORWINDOWS.aspx)
-* [for Linux] (http://www.atmel.com/tools/ATMELAVRTOOLCHAINFORLINUX.aspx)
+For platforms based on the AVR architecture from Atmel we recommend the current version (3.4.x) of the Atmel AVR Toolchain from Atmel. Download them from [here](https://www.microchip.com/avr-support/avr-and-arm-toolchains-(c-compilers)).
 
 ## Custom Toolchain via crossdev (Gentoo only)
 
