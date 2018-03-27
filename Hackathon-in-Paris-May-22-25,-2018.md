@@ -20,7 +20,7 @@ How to use this wiki page ?
 * Arnaud Samama (Thalès)
 * Clement Souyri (Thalès)
 * Emmanuel Baccelli (Inria)
-* Raul Fuentes (Inria)
+* Raul Fuentes (Inria): A couple of SAMR21-XPRO boards
 * Cédric Adjih (Inria)
 * Francisco Acosta (Inria)
 * Hauke Petersen (Freie Universität Berlin)
