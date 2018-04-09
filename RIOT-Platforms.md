@@ -62,7 +62,6 @@ Additionally there are a number of platforms for which support is planned or cur
 
 | Board | Supplier | MCU (cpu) | Radio | Family | Vendor | Status |
 |-------|----------|-----------|-------|--------|--------|--------|
-| [galileo](https://github.com/RIOT-OS/RIOT/wiki/Board:-Intel-Galileo) | intel | quark | IEEE 802.3 | x86 | Intel | on ice |
 | betty | various suppliers | LPC2220 | cc1100 | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | planned |
 ||
 | f4vil | FU Berlin | STM32F415RG | ? | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | in progress |
@@ -71,5 +70,15 @@ Additionally there are a number of platforms for which support is planned or cur
 | [Teensy 3.1](http://www.pjrc.com/teensy/teensy31.html) | PJRC | MK20DX256VLH7 | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Freescale | in progress |
 | [mchck](https://github.com/RIOT-OS/RIOT/wiki/Board:-mchck) | mchck | MK20DX32VLF5 | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Freescale | in progress |
 | [HiFive1](https://github.com/RIOT-OS/RIOT/wiki/Board:-HiFive1) | SiFive | FE-310 (RISC V) | n/a | [RISC V](https://github.com/RIOT-OS/RIOT/wiki/Family:-RISCV) | SiFive | mostly working |
+
+## Deprecated 
+
+The following is a list of boards whose integration process or support were removed from RIOT.
+
+| Board | Supplier | MCU (cpu) | Radio | Family | Vendor | Status |
+|-------|----------|-----------|-------|--------|--------|--------|
+| [galileo](https://github.com/RIOT-OS/RIOT/wiki/Board:-Intel-Galileo) | Intel | quark | IEEE 802.3 | x86 | Intel | Board officially discontinued  |
+
+---
 
 "Supplier" denotes a source for purchasing, "Vendor" is the MCU manufacturer (i.e. the source for data sheets).
