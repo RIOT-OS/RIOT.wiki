@@ -24,6 +24,7 @@ How to use this wiki page ?
 * Cédric Adjih (Inria)
 * Francisco Acosta (Inria)
 * Hauke Petersen (Freie Universität Berlin)
+* Andrzej Kaczmarek (CodeCoup)
 
 #### Topics
 
@@ -56,4 +57,4 @@ Here a list a proposed topics that people can work on during the Hackathon:
 6. Porting [Apache NimBLE](https://github.com/apache/mynewt-nimble) to RIOT
   * Goal: Get the Apache NimBLE Bluetooth Low Energy stack running in RIOT (as a package)
   * Contact: H. Petersen
-  * Paricipants: tbd
+  * Paricipants: A. Kaczmarek
