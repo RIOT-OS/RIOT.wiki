@@ -35,3 +35,4 @@ Depending on your operating system, you might need to add yourself to the docker
 ```
 sudo usermod -a -G docker `whoami`
 ```
+On some Ubuntu versions a make with BUILD_IN_DOCKER=1 cant resolve the host name of for example github.com. To fix this add the file /etc/docker/daemon.json with the address of your DNS Server.
