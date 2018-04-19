@@ -58,3 +58,7 @@ Here a list a proposed topics that people can work on during the Hackathon:
   * Goal: Get the Apache NimBLE Bluetooth Low Energy stack running in RIOT (as a package)
   * Contact: H. Petersen
   * Paricipants: A. Kaczmarek
+
+7. Secure socks/coap using DTLS
+  * Goal: Finalize use of DTLS with sock and add CoAPs to RIOT
+  * Contact: R. Fuentes
