@@ -50,6 +50,49 @@ To flash using a Segger JLink JTAG adapter you need to install Segger's JLinkExe
 
 
 # Mac OSX **El Capitan** users
+
+## With the integrated driver
+If you're using the bundled FTDI driver (a.k.a. com.apple.driver.AppleUSBFTDI) you need to add a new key in the kext configuration:
+
+```console
+$ sudo nano /System/Library/Extensions/AppleUSBFTDI.kext/Contents/Info.plist
+``` 
+
+Just after `<key>TI XDS100v2 Serial</key>` add the following:
+
+```xml
+                <key>TI XDS100v3 Serial</key>
+                <dict>
+                        <key>CFBundleIdentifier</key>
+                        <string>com.apple.driver.AppleUSBFTDI</string>
+                        <key>IOClass</key>
+                        <string>AppleUSBFTDI</string>
+                        <key>IOProviderClass</key>
+                        <string>IOUSBHostInterface</string>
+                        <key>InputBuffers</key>
+                        <integer>8</integer>
+                        <key>OutputBuffers</key>
+                        <integer>16</integer>
+                        <key>bConfigurationValue</key>
+                        <integer>1</integer>
+                        <key>bInterfaceNumber</key>
+                        <integer>1</integer>
+                        <key>idProduct</key>
+                        <integer>42705</integer>
+                        <key>idVendor</key>
+                        <integer>1027</integer>
+                </dict>
+```
+
+Then reload the driver:
+
+```console
+$ sudo kextunload -b com.apple.driver.AppleUSBFTDI
+$ sudo kextload -b com.apple.driver.AppleUSBFTDI
+```
+
+## With the FTDI driver
+
 Be prevented that you'll need to disable Apple's System Integrity Protection to allow FTDI unsigned drivers to be loaded on your Mac.
 
 To do this, reboot in recovery mode, by pressing simultaneously `cmd + R` while booting.
