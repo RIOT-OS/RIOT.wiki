@@ -73,7 +73,7 @@ Sets the packet to use provisional mode for options. As mentioned, gcoap_req_ini
 
 This step is new. Presently, use of gcoap_finish() is troublesome because it specifies the content format option *after* the payload has been written. So, we deprecate use of gcoap_finish() in favor of gcoap_opt_finish_format(). Currently use is optional, but after some time we can require it because it simplifies some of the gcoap/nanocoap implementation. It also allows the user to know exactly how many bytes are available for the payload.
 
-This function sets the packet format and calls coap_opt_finish(). Use COAP_FORMAT_NONE if no format and COAP_FORMAT_NO_PAYLOAD if no payload. If no payload, adjusts payload length to remove payload marker. Returns the size of the PDU so far, including header and options.
+This function sets the packet format and calls coap_opt_finish(). Use COAP_FORMAT_NONE if no format and COAP_FORMAT_NO_PAYLOAD if no payload. Returns the size of the PDU so far, including header and options.
 
 **4. User writes payload if necessary**
 
