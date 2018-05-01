@@ -4,7 +4,7 @@ Specifics:
 * Add coap_pkt_init()
 * Add coap_opt_add_\[string|buf|uint\]()
 * Allow storage of options in final form or in provisional form, identified by a new bitmask-style 'flags' attribute in coap_pkt_t.
-* Add coap_opt_finish() to convert provisional form to final form.
+* Add coap_opt_finish() to finalize header+options, including conversion of provisional form to final form if necessary.
 * Adapt gcoap API to deprecate gcoap_finish() and add gcoap_opt_finish_format().
 
 # API Outline
@@ -16,7 +16,6 @@ Use as defined presently. Required for coap_pkt_init() below.
 **coap_pkt_init(pkt, buf, len, hdr)**
 
 * Initializes coap_pkt_t. Copies hdr to pkt if pointers are not equal.
-* Sets the payload marker (0xFF), even though it may not be used.
 * Initializes payload pointer and payload_len. These will be maintained while adding options so the packet/buffer always are ready to accept the payload. User can query pkt.payload_len to know maximum length available for payload.
 * Defaults the packet to use 'final' mode for adding options (see below).
 
@@ -42,12 +41,11 @@ Provisional means the options are added in any order as a place to store them. T
 * Writes option data to buf at payload pointer (actually, pointer minus 1 for payload marker). If in provisional mode, option delta always set to zero.
 * Advances payload ptr and decrements payload_len.
 * Adds element to coap_optpos_t and increments options_len.
-* Sets the payload marker (OxFF).
 
 
-**coap_opt_finish(pkt)**
+**coap_opt_finish(pkt, expect_payload)**
 
-Only called if options added in provisional mode.
+Returns length of header+options. If options added in provisional mode:
 
 * Sorts and rewrites options as described in steps below.
 * Allocates a buffer on the stack to hold sorted options.
@@ -55,9 +53,10 @@ Only called if options added in provisional mode.
 * Reads options in stack buffer, and updates packet options array. Maybe reuse/refactor coap_parse() for this purpose.
 * If pkt.flags:1 value is true, move bytes (memmove) in buffer from payload ptr to adjusted location based on bytes written to stack buffer. Truncate bytes to move if necessary.
 * Copies stack buffer to packet buffer. 
-* Updates payload ptr and payload_len, and sets the payload marker.
+* Updates payload ptr and payload_len.
 * Sets packet flag for final mode.
 
+Finally, if 'expect_payload' is true, writes payload marker and decrements payload_len.
 
 # How gcoap uses the API
 gcoap uses this basic API, and adds additional function calls to make simple messaging easy for the user. gcoap always adds options in provisional mode. For example, gcoap_req_init() includes the request path, as this will be defined with each request. Since CoAP saves the path as an option, gcoap_req_init() stores it by calling coap_opt_add_string().
