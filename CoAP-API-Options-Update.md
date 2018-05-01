@@ -70,14 +70,18 @@ Sets the packet to use provisional mode for options. As mentioned, gcoap_req_ini
 
 **2. User adds other options as required**
 
-**3. User calls gcoap_opt_finish_format(pkt, content_format)**
+**3. gcoap_opt_finish_format(pkt, content_format)**
 
-This step is new. Without it, use of gcoap_finish() is troublesome because it specifies the content format option *after* the payload has been written. Currently use is optional, but after some time we can require it because it simplifies some of the gcoap/nanocoap implementation. It also allows the user to know exactly how many bytes are available for the payload.
+This step is new. Presently, use of gcoap_finish() is troublesome because it specifies the content format option *after* the payload has been written. So, we deprecate use of gcoap_finish() in favor of gcoap_opt_finish_format(). Currently use is optional, but after some time we can require it because it simplifies some of the gcoap/nanocoap implementation. It also allows the user to know exactly how many bytes are available for the payload.
 
-This function sets the packet format and calls coap_opt_finish(). Use COAP_FORMAT_NONE if no format and COAP_FORMAT_NO_PAYLOAD if no payload. If no payload, adjusts payload length to remove payload marker.
+This function sets the packet format and calls coap_opt_finish(). Use COAP_FORMAT_NONE if no format and COAP_FORMAT_NO_PAYLOAD if no payload. If no payload, adjusts payload length to remove payload marker. Returns the size of the PDU so far, including header and options.
 
 **4. User writes payload if necessary**
 
-**5. gcoap_finish()**
+Length available for the payload is the original buffer less the value returned by gcoap_opt_finish_format().
 
-If option format still is provisional, first calls gcoap_opt_finish_format() to finalize. Then sets pkt.payload_len as it does currently. As with gcoap_opt_finish_format(), after some time we can reject a packet with options still in provisional mode.
+**5. gcoap_finish()** (deprecated)
+
+If option format still is provisional, first calls gcoap_opt_finish_format() to finalize. Then sets pkt.payload_len as it does currently. As with gcoap_opt_finish_format(), after some time we can reject a packet with options still in provisional mode. Still returns size of PDU.
+
+It will be OK to remove this function. The only functionality remaining is to set pkt.payload_len and return the size of the PDU. However, we don't need to set payload_len because we don't need the pkt any longer. The user knows the length of the payload because they just set it, and they know the length of header+options from gcoap_opt_finish_format().
