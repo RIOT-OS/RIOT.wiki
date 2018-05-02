@@ -13,10 +13,10 @@ Specifics:
 Use as defined presently. Required for coap_pkt_init() below.
 
 
-**coap_pkt_init(pkt, buf, len, hdr)**
+**coap_pkt_init(pkt, buf, len, header_len)**
 
-* Initializes coap_pkt_t. Copies hdr to pkt if pointers are not equal.
-* Initializes payload pointer and payload_len. These will be maintained while adding options so the packet/buffer always are ready to accept the payload. User can query pkt.payload_len to know maximum length available for payload.
+* Initializes coap_pkt_t. Assumes hdr* = buf*.
+* Initializes payload pointer and payload_len. These will be maintained while adding options as the location of the next option. User can query pkt.payload_len to know maximum length available for payload.
 * Defaults the packet to use 'final' mode for adding options (see below).
 
 **coap_pkt_set_flags(uint16_t)**<br>
