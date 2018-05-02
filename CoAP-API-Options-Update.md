@@ -38,7 +38,7 @@ Two modes of operation -- final or provisional, depending on flag in coap_pkt_t.
 Final means the options are added in order, in their final positions in the packet.
 Provisional means the options are added in any order as a place to store them. The options will be sorted into final mode later.
 
-* Writes option data to buf at payload pointer (actually, pointer minus 1 for payload marker). If in provisional mode, option delta always set to zero.
+* Writes option data to buf at payload pointer. If in provisional mode, option delta always set to zero.
 * Advances payload ptr and decrements payload_len.
 * Adds element to coap_optpos_t and increments options_len.
 
