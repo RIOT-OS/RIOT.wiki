@@ -25,6 +25,7 @@ How to use this wiki page ?
 * Francisco Acosta (Inria)
 * Hauke Petersen (Freie Universität Berlin)
 * Andrzej Kaczmarek (CodeCoup)
+* Vincent Dupont (OTA keys)
 
 #### Topics
 
@@ -62,3 +63,7 @@ Here a list a proposed topics that people can work on during the Hackathon:
 7. Secure socks/coap using DTLS
   * Goal: Finalize use of DTLS with sock and add CoAPs to RIOT
   * Contact: R. Fuentes
+
+8. Add modem support
+  * Goal: Add basic modem support to RIOT
+  * Contact: V. Dupont
