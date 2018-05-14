@@ -1,11 +1,12 @@
 Below are proposed changes to the nanocoap and gcoap APIs, primarily to support specification of CoAP options. At the highest level these changes add a nanocoap API to use coap_pkt_t to build a packet/PDU. They also adapt the gcoap API to use this new nanocoap API. The gcoap API now can be seen basically as convenience/sugar on top of the nanocoap API.
 
 Specifics:
+* Add COAP_OPTIONS_SORT macro to toggle inclusion of sort routine code. If defined, affects processing as described in the API outline below.
 * Add coap_pkt_init()
-* Add coap_opt_add_\[string|buf|uint\]()
-* Allow storage of options in final form or in provisional form, identified by a new bitmask-style 'flags' attribute in coap_pkt_t.
-* Add coap_opt_finish() to finalize header+options, including conversion of provisional form to final form if necessary.
-* Adapt gcoap API to deprecate gcoap_finish() and add gcoap_opt_finish_format().
+* Add coap_opt_add_\[string|buf|uint\]().
+* Add coap_opt_sort() to sort options. The user is responsible for calling this function if necessary.
+* Add coap_opt_finish() to finalize header+options.
+* Adapt gcoap API to deprecate gcoap_finish() and add gcoap_opt_finish_format(), which internally calls coap_opt_sort() and coap_opt_finish(). gcoap always adds option in provisional mode.
 
 # API Outline
 **coap_build_hdr(hdr, type, token, token_len, code, msgid)**
@@ -17,20 +18,6 @@ Use as defined presently. Required for coap_pkt_init() below.
 
 * Initializes coap_pkt_t. Assumes hdr* = buf*.
 * Initializes payload pointer and payload_len. These will be maintained while adding options as the location of the next option. User can query pkt.payload_len to know maximum length available for payload.
-* Defaults the packet to use 'final' mode for adding options (see below).
-
-**coap_pkt_set_flags(uint16_t)**<br>
-**coap_pkt_get_flags()**
-
-Add coap_pkt_t.flags, type uint16_t. Formatted with bitmasked values.
-
-* Bit 0: Provisional/Final mode flag
-   * COAP_PKT_FLAGS_OPT_FINAL = 0
-   * COAP_PKT_FLAGS_OPT_PROVISIONAL = 1
-* Bit 1: Move payload in coap_opt_finish() -- to support deprecated gcoap API
-   * COAP_PKT_FLAGS_OPT_STATIC_PAYLOAD = 0
-   * COAP_PKT_FLAGS_OPT_MOVE_PAYLOAD = 1
-* Bits 2-7: Reserved
 
 **coap_opt_add_[string|buf|uint](pkt, ...)**
 
