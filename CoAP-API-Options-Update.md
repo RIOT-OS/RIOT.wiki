@@ -1,7 +1,7 @@
 Below are proposed changes to the nanocoap and gcoap APIs, primarily to support specification of CoAP options. At the highest level these changes add a nanocoap API to use coap_pkt_t to build a packet/PDU. They also adapt the gcoap API to use this new nanocoap API. The gcoap API now can be seen basically as convenience/sugar on top of the nanocoap API.
 
 Specifics:
-* Add COAP_OPTIONS_SORT macro to toggle inclusion of sort routine code. If defined, affects processing as described in the API outline below.
+* Add COAP_OPTIONS_SORT macro to toggle inclusion of option sorting code. If defined, affects processing as described in the API outline below.
 * Add coap_pkt_init()
 * Add coap_opt_add_\[string|buf|uint\]().
 * Add coap_opt_sort() to sort options. The user is responsible for calling this function if necessary.
