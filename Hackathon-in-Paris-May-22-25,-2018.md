@@ -27,6 +27,8 @@ How to use this wiki page ?
 * Andrzej Kaczmarek (CodeCoup)
 * Vincent Dupont (OTA keys)
 * Laurent Navet: can bring a couple of atmega328p based arduino boards.
+* Parikshit Hegde (Nokia)
+* Akshit Kumar (Nokia)
 
 #### Topics
 
