@@ -2,11 +2,10 @@ Below are proposed changes to the nanocoap and gcoap APIs, primarily to support 
 
 Specifics:
 * Add COAP_OPTIONS_SORT macro to toggle inclusion of option sorting code. Defaults to not included.
-* Add coap_pkt_init()
-* Add coap_opt_add_\[string|buf|uint\]().
-* Add coap_opt_sort() to sort options if COAP_OPTIONS_SORT defined.
-* Add coap_opt_finish() to finalize header+options.
-* Adapt gcoap API to deprecate gcoap_finish() and add gcoap_opt_finish_format(), which internally calls coap_opt_sort() and coap_opt_finish(). gcoap usually sorts options.
+* Add `coap_pkt_init()`
+* Add `coap_opt_add_\[string|buf|uint\]()`.
+* Add `coap_opt_finish()` to finalize header+options, including optional sort of options.
+* Adapt gcoap API to deprecate `gcoap_finish()` and add `gcoap_opt_finish_format()`, which internally calls `coap_opt_finish()`. gcoap usually sorts options.
 
 # API Outline
 **coap_build_hdr(hdr, type, token, token_len, code, msgid)**
@@ -26,9 +25,17 @@ Use as defined presently. Required for coap_pkt_init() below.
 * Advances payload ptr and decrements payload_len.
 * Adds element to coap_optpos_t and increments options_len.
 
-**coap_opt_sort(pkt)**
+**coap_opt_finish(pkt, flags)**
 
-Sorts options. Only useful if options are not in order or otherwise not in final form for a message.  The user is responsible for calling this function if necessary. This responsibility means that the user may enter options in order and avoid the overhead of this function if they wish. It also means nanocoap itself does not need to track if a packet must be sorted. We considered addition of a 'flags' attribute to coap_pkt_t for this purpose.
+'flags' is a bitwise parameter. Returns length of header+options.
+
+* COAP_OPT_FINISH_NONE    = 0 -- No flags
+* COAP_OPT_FINISH_PAYLOAD = 1 -- Expect a payload; writes payload marker and decrements payload_len.
+* COAP_OPT_FINISH_SORT    = 2 -- Sort options; see below
+
+***Option sorting***
+
+Only useful if options are not in order or otherwise not in final form for a message. The availability of this flag means that the user may enter options in order and avoid the overhead of this function if they wish. It also means nanocoap itself does not need to track if a packet must be sorted.
 
 * Allocates a buffer on the stack to hold sorted options.
 * Reads each option, in option number order, and copies to stack buffer with coap_put_option().
@@ -36,9 +43,6 @@ Sorts options. Only useful if options are not in order or otherwise not in final
 * Replaces existing options in packet buffer with stack buffer contents.
 * Updates payload ptr and payload_len.
 
-**coap_opt_finish(pkt, expect_payload)**
-
-If 'expect_payload' is true, writes payload marker and decrements payload_len. Returns length of header+options.
 
 # How gcoap uses the API
 gcoap uses this basic API, and adds additional function calls to make simple messaging easy for the user. For example, gcoap_req_init() includes the request path, as this will be defined with each request. Since CoAP saves the path as an option, gcoap_req_init() stores it by calling coap_opt_add_string(). gcoap usually sorts options.
@@ -57,14 +61,14 @@ As mentioned, gcoap_req_init() sets Uri-Path option. gcoap_obs_init() sets Obser
 
 This step is new, and will replace gcoap_finish(). Presently, use of gcoap_finish() is troublesome because it specifies the Content-Format option *after* the payload has been written. So, we deprecate use of gcoap_finish() in favor of gcoap_opt_finish_format(). Currently use is optional, but after some time we can require it because it simplifies the implementation. It also allows the user to know exactly how many bytes are available for the payload.
 
-This function sets the packet format and calls coap_opt_sort() and coap_opt_finish(). Use COAP_FORMAT_NONE if no format and COAP_FORMAT_NO_PAYLOAD if no payload. Returns the size of the PDU so far, including header and options.
+This function sets the Content-Format option and calls coap_opt_finish(). Use COAP_FORMAT_NONE if no format and COAP_FORMAT_NO_PAYLOAD if no payload. Usually requests to sort options. Returns the size of the PDU so far, including header and options.
 
 **4. User writes payload if necessary**
 
 Length available for the payload is the original buffer less the value returned by gcoap_opt_finish_format().
 
-**5. gcoap_finish()** (deprecated)
+**5. gcoap_finish(pkt, payload_len, content_format)** (deprecated)
 
-If no payload or Content-Format option is COAP_FORMAT_NONE, removes the Content-Format option. Then calls coap_opt_sort(). Then sets pkt.payload_len as it does currently. Returns size of PDU.
+If no payload or content_format is COAP_FORMAT_NONE, removes the Content-Format option. Otherwise, updates the value of the option. Then calls coap_opt_finish(). Usually sorts options. Then sets pkt.payload_len as it does currently. Returns size of PDU.
 
 It will be OK to remove this function. The only functionality remaining is to set pkt.payload_len and return the size of the PDU. However, we don't need to set payload_len because we don't need the pkt any longer. The user knows the length of the payload because they just set it, and they know the length of header+options from gcoap_opt_finish_format().
