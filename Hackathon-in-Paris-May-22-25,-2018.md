@@ -26,6 +26,7 @@ How to use this wiki page ?
 * Hauke Petersen (Freie Universität Berlin)
 * Andrzej Kaczmarek (CodeCoup)
 * Vincent Dupont (OTA keys)
+* Laurent Navet: can bring a couple of atmega328p based arduino boards.
 
 #### Topics
 
@@ -33,7 +34,7 @@ Here a list a proposed topics that people can work on during the Hackathon:
 1. I2C refactoring
   * Goal: finalize the I2C refactoring initiated some times ago
   * Contact: Dylan Laduranty
-  * Participants: Alexandre Abadie
+  * Participants: Alexandre Abadie, Laurent Navet
 
 2. USB device
   * Goal: Having serial over USB, which will be useful with some boards using a preflashed bootloader (Arduino MKRs, Sodaq ExpLoRer, etc)
