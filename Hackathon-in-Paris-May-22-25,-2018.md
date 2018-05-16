@@ -71,3 +71,6 @@ Here a list a proposed topics that people can work on during the Hackathon:
 8. Add modem support
   * Goal: Add basic modem support to RIOT
   * Contact: V. Dupont
+
+9. Improve Atmega boards support
+  * Goal: Fix some remaining bugs, help merge PR, improvements
