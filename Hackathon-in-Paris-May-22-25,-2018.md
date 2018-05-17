@@ -66,7 +66,7 @@ Here a list a proposed topics that people can work on during the Hackathon:
   * Participants
 
 5. Add new hardware support, drivers
-  * Hardware in scope: [LoRa sensor Node](http://www.dragino.com/products/lora/item/128-lsn50.html), (list to complete)
+  * Hardware in scope: [LoRa sensor Node](http://www.dragino.com/products/lora/item/128-lsn50.html), STM32 LPUART, (list to complete)
   * Contact: A. Abadie
   * Participants
 
