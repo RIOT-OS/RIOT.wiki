@@ -4,7 +4,13 @@ The goal of this wiki page is to prepare the upcoming hackathon in Paris.
 
 This hackathon targets primarily local RIOTers (but is not limited to locals!). This hackathon is meant as an occasion to meet one another, and to work together sprint-style on RIOT, during a few days in a row. 
 
-In terms of venue, we plan to use meeting room(s) at [Inria Paris research center](https://www.inria.fr/en/centre/paris/overview/how-to-reach-us).
+#### Venue
+
+The hackathon will take place at [Inria Paris research center](https://www.inria.fr/en/centre/paris/overview/how-to-reach-us) in **meeting Rooms Gilles Kahn 1 and Gilles Kahn 2**.
+
+**Important note:** you must present yourself at the reception with an identity card, so don't forget to bring one.
+
+The hackathon days will start at regular work hours: you can arrive at 8.30am and leave at 7.30pm (yes, we will work hard !).
 
 How to use this wiki page ?
 
