@@ -61,7 +61,7 @@ Here a list a proposed topics that people can work on during the Hackathon:
   * Participants:
 
 4. LoRaWAN improvements
-  * Goal: Implement missing features (link_check, etc), make implementation fully thread-safe (might need some refactoring)
+  * Goal: Provide and adaption to netif, fix timing issues
   * Contact: A. Abadie
   * Participants
 
