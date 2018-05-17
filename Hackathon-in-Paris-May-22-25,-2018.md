@@ -12,7 +12,7 @@ How to use this wiki page ?
 2. If applicable, list some hardware that you could bring or that you will need
 3. If you plan to work on a certain topic, please add it in the [topics section](#Topics) or add your name in the 'Participants' if the topic is already listed 
 
-#### People
+#### People on-site
 
 * Alexandre Abadie (Inria): can bring a bunch of STM32 Nucleo, I2C sensors, LSN05, LoRa gateway, etc.
 * Dylan Laduranty (Mesotic)
@@ -22,7 +22,6 @@ How to use this wiki page ?
 * Emmanuel Baccelli (Inria)
 * Raul Fuentes (Inria): A couple of SAMR21-XPRO boards
 * Cédric Adjih (Inria)
-* Francisco Acosta (Inria)
 * Hauke Petersen (Freie Universität Berlin)
 * Andrzej Kaczmarek (CodeCoup)
 * Vincent Dupont (OTA keys)
@@ -30,6 +29,10 @@ How to use this wiki page ?
 * Parikshit Hegde (Nokia)
 * Akshit Kumar (Nokia)
 * Oumaima Attia (TSP): NDN
+
+Remote participation:
+
+* Francisco Acosta (Inria)
 
 #### Topics
 
