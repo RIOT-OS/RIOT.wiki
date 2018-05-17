@@ -35,7 +35,7 @@ Use as defined presently. Required for coap_pkt_init() below.
 
 ***Option sorting***
 
-Only useful if options are not in order or otherwise not in final form for a message. The availability of this flag means that the user may enter options in order and avoid the overhead of this function if they wish. It also means nanocoap itself does not need to track if a packet must be sorted.
+The COAP_OPT_FINISH_SORT flag for coap_opt_finish() allows the user to trigger sorting of the Options in the pkt. Useful if options were not entered in option number order or otherwise not in final form for a message. The user decides when to include this flag. nanocoap itself does not need to track if a packet must be sorted.
 
 * Allocates a buffer on the stack to hold sorted options.
 * Reads each option, in option number order, and copies to stack buffer with coap_put_option().
