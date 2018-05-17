@@ -21,7 +21,7 @@ Use as defined presently. Required for coap_pkt_init() below.
 **coap_opt_add_[string|buf|uint](pkt, ...)**
 
 * Writes option data to buf at payload pointer. 
-* If option number is less than previous, action depends on status of COAP_OPTIONS_SORT. If active, sets delta to 0. If not active, returns a negative value.
+* If option number is less than previous, action depends on status of COAP_OPTIONS_SORT. If active, sets delta to 0. If not active, presently triggers and assert. Alternatively, it could return a negative value.
 * Advances payload ptr and decrements payload_len.
 * Adds element to coap_optpos_t and increments options_len.
 
