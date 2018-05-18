@@ -23,7 +23,7 @@ How to use this wiki page ?
 #### People on-site
 
 * Alexandre Abadie (Inria): can bring a bunch of STM32 Nucleo, I2C sensors, LSN05, LoRa gateway, etc.
-* Dylan Laduranty (Mesotic)
+* Dylan Laduranty (Mesotic): can bring 2 SAML21-XPRO, I2C sensors, one STM32L4 and STM32F429-DISCO, SX1272 modules, GSM shield, NRF52DK...
 * Loïc Dauphin (Inria)
 * Arnaud Samama (Thalès)
 * Clement Souyri (Thalès)
