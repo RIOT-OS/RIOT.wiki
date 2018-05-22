@@ -2,7 +2,7 @@
 
 ## General
 
-* Code shall be [C99](http://www.open-std.org/jtc1/sc22/WG14/www/docs/n1256.pdf) compliant (nevertheless comments should be C-style comments, see [Comments](#comments) section)
+* Code shall be [C99](http://www.open-std.org/jtc1/sc22/WG14/www/docs/n1256.pdf) compliant.
 * Avoid dynamic memory allocation (malloc/free, new, etc.)! It will break real-time guarantees, increase code complexity, and make it more likely to use more memory than available.
 * Please obey the Linux coding style as described in https://www.kernel.org/doc/Documentation/process/coding-style.rst with the following modifications and additions:
   * Line length: aim for no more than 80 characters per line, the absolute maximum should be 100 characters per line.
@@ -13,6 +13,7 @@
     `while (HW_STATUS != STATUS_OK) {}` is correct,  
     `while (HW_STATUS != STATUS_OK);` is wrong.
   * Our policy regarding `typedef`s is [completely different](https://www.kernel.org/doc/html/latest/process/coding-style.html#typedefs) (see below) (BTW: Do we have any reason to do so?)
+  * Comments should be C-style comments (see below)
 * You can use [uncrustify](http://uncrustify.sourceforge.net/) with the provided option files: https://github.com/RIOT-OS/RIOT/blob/master/uncrustify-riot.cfg
 
 ## Types
