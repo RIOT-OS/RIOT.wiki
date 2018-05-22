@@ -2,7 +2,7 @@
 
 ## General
 
-* Code shall be [C99](http://www.open-std.org/jtc1/sc22/WG14/www/docs/n1256.pdf) compliant.
+* Code shall be [C99](http://www.open-std.org/jtc1/sc22/WG14/www/docs/n1256.pdf) compliant (nevertheless comments should be C-style comments, see [Comments section](https://github.com/RIOT-OS/RIOT/wiki/Coding-conventions/#comments)).
 * Avoid dynamic memory allocation (malloc/free, new, etc.)! It will break real-time guarantees, increase code complexity, and make it more likely to use more memory than available.
 * Please obey the Linux coding style as described in https://www.kernel.org/doc/Documentation/process/coding-style.rst with the following modifications and additions:
   * Line length: aim for no more than 80 characters per line, the absolute maximum should be 100 characters per line.
@@ -173,6 +173,17 @@ int timeout = 7 * 1000000;
 write
 ```
 int timeout = TIMEOUT_INTERVAL * USEC_PER_SEC;
+```
+## Comments
+* All comments should be written as C-style comments.
+
+E.g:
+```
+/* This is a C-style comment */
+```
+Wrong:
+```
+// C++ comment here
 ```
 
 ## Documentation
