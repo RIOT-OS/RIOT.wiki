@@ -1,6 +1,6 @@
 ## Overview
 
-The Nucleo-F446 is a board from ST's Nucleo family supporting a ARM Cortex-M4
+The Nucleo-F446RE is a board from ST's Nucleo family supporting a ARM Cortex-M4
 STM32F446RE microcontroller with 128Kb of RAM and 512Kb of ROM Flash.
 
 ## Hardware
@@ -50,11 +50,11 @@ OpenOCD (look [here](https://github.com/RIOT-OS/RIOT/wiki/OpenOCD) for
 installation instructions), you can flash the board simply by typing
 
 ```
-make BOARD=nucleo-f446 flash
+make BOARD=nucleo-f446re flash
 ```
 and debug via GDB by simply typing
 ```
-make BOARD=nucleo-f446 debug
+make BOARD=nucleo-f446re debug
 ```
 
 ## Supported Toolchains
@@ -62,3 +62,6 @@ make BOARD=nucleo-f446 debug
 For using the ST Nucleo-F446RE board we strongly recommend the usage of the
 [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded)
 toolchain.
+
+## Caveats
+SPI pin and LED0 share lines so LED0 is not initialized be default. If you want to use it, you need to add `CFLAGS += -DAUTO_INIT_LED0` to your `Makefile` and disable conflicting radio modules. 
