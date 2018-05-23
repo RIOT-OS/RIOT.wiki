@@ -21,7 +21,7 @@
   - [[Board: Nucleo144-F413]]
   - [[Board: Nucleo144-F207]]
   - [[Board: Nucleo-L1]]
-  - [[Board: Nucleo-F446]]
+  - [[Board: Nucleo-F446RE]]
   - [[Board: Nucleo-F411]]
   - [[Board: Nucleo-F410]]
   - [[Board: Nucleo-F401]]
