@@ -18,7 +18,7 @@ Code contributions are very welcome. In order to streamline and harmonize code q
 
 Among contributors, some have maintainer status, which consists in rights (merge rights) and duties (code review duties). 
 
-Maintainers can propose to give maintainer status to contributors that have been noticed as particularly active in some domain of RIOT. The decision to grant this status is then taken via consensus among maintainers. If there is consensus on granting the status to a particular contributor, a maintainer will contact personally this contributor to propose the status, which the contributor can the accept (or turn down).
+Maintainers can propose to give maintainer status to contributors that have been noticed as particularly active in some domain of RIOT. The decision to grant this status is then taken via consensus among maintainers. If there is consensus on granting the status to a particular contributor, a maintainer will contact personally this contributor to propose the status, which the contributor can then accept (or turn down).
 
 We are constantly looking for more maintainers. So if you are up for that, please start (or continue) contributing code and reviews!
 
