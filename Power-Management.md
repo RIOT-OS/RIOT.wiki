@@ -1,8 +1,17 @@
 # Power Management
 
-Information is based on #7726
+
 
 ## Background
+
+It is crucial to first understand both the source(s) of energy consumption, and the influence software can have on these. A device’s total energy consumption is the sum of the power consumed by 
+- (i) the CPU, 
+- (ii) devices connected through peripherals, and 
+- (iii) various other passive components external to the CPU. 
+
+While (iii) is heavily influenced by a board’s hardware design, both (i) and (ii) are influenced by software.
+On one hand, the power management system in RIOT automatically sets the CPU in the deepest possible sleep mode when idle, which decreases energy consumption due to (i). On the other hand, user applications or other system modules are expected to deal with (ii) by managing the state of peripherals. For example, a network transceiver is managed by a MAC layer protocol module, while a sensor is managed by a sensing application.
+
 At the microcontroller (MCU) level there are several ways to reduce power usage. Some methods for reducing power consumption are:
 * Slow down the clocks, especially the main clock for the core (CPU and main logic) of the device.
 * Reduce the supply voltage to the core of the device.
@@ -32,7 +41,24 @@ The implementation is not using any weak definitions. Furthermore, we use define
 
 ## pm_layered api
 
-The pm_layered module superseeds the default pm api, by introducing up to 4 different power modes that can be blocked or unblocked. It is up to the developer to choose the right number of these modes, as there might be more than 4 levels.
+When used, the `pm_layered` module superseeds the default `pm` api, by introducing up to 4 different power modes that can be blocked or unblocked. It is up to the developer to choose the right number of these modes, as there might be more than 4 levels.
+
+The core design element in the CPU’s power management system in RIOT is the so-called idle thread. 
+This thread is created during system startup and is scheduled when no other thread needs to run, i.e. when the CPU is idle. 
+`pm_layered` is built around a single function, which triggers the CPU to go into the lowest possible power state (sleep mode). 
+Calling this function is the only task the idle thread performs. 
+This mechanism works transparently for user applications and other system modules, as follows.
+`pm_layered` implements the default mechanism which determines the lowest possible power state. 
+This module is shared by various CPU implementations. 
+The `pm_layered` module uses a simple consensus mechanism (code-named Cascade), distributed between CPU peripherals and user threads. 
+Cascade is based on a strict hierarchy of power mode levels, that are defined on a per-CPU basis. 
+A lower power level means less power consumption. 
+The hierarchy is such that, if power level N is blocked, all power levels M ≤ N are implicitly also blocked, thus preventing the CPU to switch to any power level M ≤ N. 
+When using the pm_layered module, peripheral drivers or application code can each independently (un)block power modes that are (in)appropriate to run on. 
+For example, a UART driver can block all deep sleep CPU states, as these would prevent the UART peripheral to work correctly. 
+The UART driver would keep the deep sleep power state blocked while the UART peripheral is enabled, and unblock the power state once the peripheral is disabled. 
+Independently, when scheduled, the idle thread switches the CPU to the lowest power mode currently unblocked in `pm_layered`.
+
 
 # Architecture
 
