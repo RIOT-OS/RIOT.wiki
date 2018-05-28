@@ -1,8 +1,8 @@
 Agenda
 
 1. Next release goals.
-1.1 Testing the RIOT
-1.2  Experimental contributions
+  - 1.1 Testing the RIOT
+  - 1.2  Experimental contributions
 2. Koen e-mail (https://lists.riot-os.org/pipermail/devel/2018-February/005627.html )
 3. Retake the points of previous meeting?
 
