@@ -44,9 +44,9 @@ While there is basic support in RIOT, there are still some parts missing:
 
 ## Debugging (WIP)
 The ATmega2560 MCU supports JTAG debugging. To use the JTAG debugging on the Arduino Mega 2560 an external JTAG debugger is required. There are several options for this MCU/board:
- * [AVR JTAGICE mkII](http://www.atmel.com/tools/avrjtagicemkii.aspx)
- * [JTAGICE3](http://www.atmel.com/tools/jtagice3.aspx)
- * [AVR Dragon](http://www.atmel.com/tools/avrdragon.aspx)
+ * [AVR JTAGICE mkII](http://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=ATJTAGICE2)
+ * [JTAGICE3](https://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=ATJTAGICE3)
+ * [AVR Dragon](https://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=ATAVRDRAGON)
 
 There may be other options as well, but I can't comment on how well they work. I tested debugging RIOT on the Arduino Mega 2560 using an AVR Dragon.
 
