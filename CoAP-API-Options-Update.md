@@ -3,7 +3,7 @@ Below are proposed changes to the nanocoap and gcoap APIs, primarily to support 
 Specifics:
 * Add COAP_OPTIONS_SORT macro to toggle inclusion of option sorting code. Defaults to not included.
 * Add `coap_pkt_init()`
-* Add `coap_opt_add_\[string|buf|uint\]()`.
+* Add `coap_opt_add_[string|buf|uint]()`.
 * Add `coap_opt_finish()` to finalize header+options, including optional sort of options.
 * Adapt gcoap API to deprecate `gcoap_finish()` and add `gcoap_opt_finish_format()`, which internally calls `coap_opt_finish()`. gcoap usually sorts options.
 
