@@ -49,6 +49,20 @@ The HiFive1 is a RISC-V based, open-source CPU, Arduino compatible development k
 * Open Mintty window and cd to /_drive_/_path_/RIOT/examples/default
 * Build the application:  make BOARD=hifive1
 
+## Flashing and Debugging RIOT with GNU MCU Eclipse IDE on Windows
 
+On Windows, the command line option for flashing a RIOT image doesn't quite work because of issues with handling the path name to the ELF file.  Instead, the Eclipse IDE with the GNU MCU extensions offers an alternative mechanism for downloading, flashing and debugging RIOT ELF files.
+
+* Install the GNU MCU Eclipse IDE:  https://github.com/gnu-mcu-eclipse/org.eclipse.epp.packages/releases/
+* Be sure to point to the RISC-V GCC and OpenOCD locations from the above setup steps as part of the Eclipse install
+* Add RIOT source tree to Freedom Studio via File->New->Makefile Project with Existing Code
+* Make project name RIOT and give path to \RIOT folder; select the RISC-V Cross GCC toolchain for the indexer
+* Under Run->Debug Configurations, duplicate one of the HiFive1 debugging configurations like led_fade Debug, name the config RIOT Debug
+* Edit the RIOT Debug configuration as follows
+* * Main tab: set the project to RIOT and the C/C++ app to be the full path to the RIOT app .elf file (C:\RIOT\examples\default\bin\hifive1\default.elf)   Select "Disable auto build" because builds of RIOT can only be done from the Mintty shell
+* * Debugger tab: the OpenOCD Config option will need a full path to the HiFive1 cfg file (eg.  -f C:\OpenOCD\scripts\board\sifive-hifive1.cfg)
+* * Startup tab: For Load Symbols and Load Executable, set the Use file option and give the full path to the application .elf file.  Set breakpoint at: _start  (the entry point to the .elf file in start.S)
+* Apply the configuration, then press Debug.  The .elf file will be flashed to the HiFive1 board and Eclipse will kick into the GDB debugger
+* To debug other RIOT applications, update the full paths to the app's .elf file in the RIOT Debug configuration
 
 
