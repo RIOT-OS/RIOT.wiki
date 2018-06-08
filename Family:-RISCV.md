@@ -9,3 +9,10 @@ This toolchain is required for building RIOT for RISC V devices since it contain
 For debugging and image flashing, the "GNU MCU Eclipse OpenOCD" is needed
 
 https://github.com/gnu-mcu-eclipse/openocd/releases
+
+Additionally, you can use the "GNU MCU Eclipse IDE for C/C++ Developers"
+
+https://github.com/gnu-mcu-eclipse/org.eclipse.epp.packages/releases/
+
+The IDE can be used for debugging of RIOT applications.  See the HiFive1 board for setup details
+
