@@ -37,3 +37,18 @@ The HiFive1 is a RISC-V based, open-source CPU, Arduino compatible development k
 
 [Freedom FE310 Datasheet](https://www.sifive.com/documentation/chips/freedom-e310-g000-datasheet/)
 
+## Setup and Build instructions for HiFive1 RIOT Build on Windows
+
+* Follow steps for RIOT builds on Windows: https://github.com/RIOT-OS/RIOT/wiki/Build-RIOT-on-Windows-OS
+* Download latest RISC-V GCC tools for Windows: https://github.com/gnu-mcu-eclipse/riscv-none-gcc/releases
+* Download latest RISC-V OpenOCD tools for Windows: https://github.com/gnu-mcu-eclipse/openocd/releases/
+* Place RISC-V GCC tools in riscvgcc\ folder
+* Place OpenOCD tools in openocd\ folder
+* Add to PATH environment variable the full directory paths to riscvgcc\bin and openocd\bin
+* Clone RIOT repository to a local folder
+* Open Mintty window and cd to /_drive_/_path_/RIOT/examples/default
+* Build the application:  make BOARD=hifive1
+
+
+
+
