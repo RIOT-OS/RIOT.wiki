@@ -74,7 +74,7 @@
   - [[Board: native]]
 * [[Family: SmartFusion2]]
 * [[Family: RISCV]]
-
+  - [[Board: HiFive1]]
 
 ## Further Information
 
