@@ -1,3 +1,4 @@
+# Under review: https://github.com/RIOT-OS/RIOT/pull/9323
 The CC1352R launchpad is a minimalistic board with builtin debugger. Peripherals include two LEDs, one button and a radio unit that is capable of communicating IEEE802.15.4, BLE and sub-1Ghz networks.
 
  - [Official homepage](http://www.ti.com/tool/LAUNCHXL-CC1352R1) 
