@@ -7,7 +7,7 @@ Use `BOARD=cc1352-launchpad` for building RIOT for this platform.
 
 ## Components
 
-| MCU 		| CC2650f128 		|
+| MCU 		| CC1352r1 		|
 |:------------- |:--------------------- |
 | Family	| ARM Cortex-M4f 	|
 | Vendor	| Texas Instruments	|
