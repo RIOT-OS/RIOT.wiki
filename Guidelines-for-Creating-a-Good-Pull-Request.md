@@ -9,7 +9,7 @@ Use uncrustify to get most of the code compliant to the convention.
 
 * Split your Pull Request (PR) up into logical pieces. E.g. formatting changes or
   accompanying tests should go into separate commits. 
-Be aware that each commit title is only allowed to have 50 characters. A longer commit message may be written in the commit message body. 
+Be aware that each commit title is only allowed to have 72 characters at maximum, but actually try to stay below below 50, as this is Git best practice. A longer commit message may be written in the commit message body. 
 A commit list could look like this.
 
 ```
