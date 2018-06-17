@@ -47,6 +47,7 @@
   - [[Board: SAML21-xpro]]
   - [[Board: Seeeduino Arch-Pro]]
   - [[Board: SODAQ Autonomo]]
+  - [[Board: SODAQ ExpLoRer]]
   - [[Board: Spark Core]]
   - [[Board: SparkFun SAMD21 Mini]]
   - [[Board: STM32F0discovery]]
