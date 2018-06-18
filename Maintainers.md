@@ -173,6 +173,6 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 ### Testing
 * Martine Lenders ([[https://github.com/miri64]])
-* Lucas Jenß ([[https://github.com/x3ro]])
+* Kevin Weiss ([[https://github.com/MrKevinWeiss]])
 * Sebastian Meiling ([[https://github.com/smlng]])
 * Daniel Petry ([[https://github.com/danpetry]])
