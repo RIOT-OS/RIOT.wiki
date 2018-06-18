@@ -170,6 +170,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 ### Build system
 * ~~Ludwig Knüpfer ([[https://github.com/LudwigKnuepfer]])~~
 * ~~René Kijewski ([[https://github.com/kijewski]])~~
+* Gaëtan Harter ([[https://github.com/cladmi]])
 
 ### Testing
 * Martine Lenders ([[https://github.com/miri64]])
