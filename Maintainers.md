@@ -38,6 +38,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 ### Atmel AVR (ATmega)
 * ~~Ludwig Knüpfer ([[https://github.com/LudwigKnuepfer]])~~
 * Francisco Acosta ([[https://github.com/kYc0o]])
+* Matthew Blue ([[https://github.com/ZetaR60]])
 
 ### MIPS
 * Neil Jones ([[https://github.com/neiljay]])
