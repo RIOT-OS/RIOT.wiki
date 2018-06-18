@@ -67,6 +67,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Alexandre Abadie ([[https://github.com/aabadie]])
 * Bas Stottelaar ([[https://github.com/basilfx]])
 * Sebastian Meiling ([[https://github.com/smlng]])
+* Daniel Petry ([[https://github.com/danpetry]])
 
 #### USB Drivers for Kinetis and SAM[R,D]21
 * Johann Fischer (https://github.com/jfischer-phytec-iot)
@@ -174,3 +175,4 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Martine Lenders ([[https://github.com/miri64]])
 * Lucas Jenß ([[https://github.com/x3ro]])
 * Sebastian Meiling ([[https://github.com/smlng]])
+* Daniel Petry ([[https://github.com/danpetry]])
