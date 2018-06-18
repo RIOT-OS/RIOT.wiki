@@ -82,16 +82,21 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 ### Network Stack
 #### netdev2
 * Kaspar Schleiser ([[https://github.com/kaspar030]])
+* Peter Kietzmann ([[https://github.com/PeterKietzmann]])
 
 #### GNRC (general)
 * Martine Lenders ([[https://github.com/miri64]])
 * Hauke Petersen ([[https://github.com/haukepetersen]])
+* Peter Kietzmann ([[https://github.com/PeterKietzmann]])
+* Cenk Gündoğan ([[https://github.com/cgundogan]])
 
 #### 6LoWPAN
 * Martine Lenders ([[https://github.com/miri64]])
+* Cenk Gündoğan ([[https://github.com/cgundogan]])
 
 #### IPv6
 * Martine Lenders ([[https://github.com/miri64]])
+* Cenk Gündoğan ([[https://github.com/cgundogan]])
 
 #### UDP
 * Martine Lenders ([[https://github.com/miri64]])
@@ -99,10 +104,12 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 #### CCNlite
 * Oleg Hahm ([[https://github.com/OlegHahm]])
-* Kaspar Schleiser ([[https://github.com/kaspar030]])
+* Cenk Gündoğan ([[https://github.com/cgundogan]])
+* Peter Kietzmann ([[https://github.com/PeterKietzmann]])
 
 #### OpenWSN
 * Thomas Eichinger ([[https://github.com/thomaseichinger]])
+* Peter Kietzmann ([[https://github.com/PeterKietzmann]])
 
 #### Transport Layer
 * Oleg Hahm ([[https://github.com/OlegHahm]])
@@ -141,6 +148,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 #### MAC
 * Shuguo Zhuo ([[https://github.com/zhuoshuguo]])
+* Peter Kietzmann ([[https://github.com/PeterKietzmann]])
 
 #### U8g2 pkg
 * Bas Stottelaar ([[https://github.com/basilfx]])
@@ -152,6 +160,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * ~~René Kijewski ([[https://github.com/kijewski]])~~
 * Martin Landsmann ([[https://github.com/BytesGalore]])
 * Martine Lenders ([[https://github.com/miri64]]) (networking)
+* Peter Kietzmann ([[https://github.com/PeterKietzmann]])
 
 ### C++ support
 * Martin Landsmann ([[https://github.com/BytesGalore]])
