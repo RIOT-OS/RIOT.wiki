@@ -158,6 +158,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Bas Stottelaar ([[https://github.com/basilfx]])
 
 ### USB Device Stack
+* Loic Dauphin ([[https://github.com/astralien3000]])
 * Alexandre Abadie ([[https://github.com/aabadie]])
 
 ### POSIX Layer
