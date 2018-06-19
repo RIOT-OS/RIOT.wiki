@@ -25,7 +25,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 #### NXP Kinetis
 * Joakim Nohlgård ([[https://github.com/gebart]])
-* Johann Fischer ([[https://github.com/jfischer-phytec-iot]])
+* ~~Johann Fischer ([[https://github.com/jfischer-phytec-iot]])~~
 
 #### STM32
 * Nick van IJzenoorn ([[https://github.com/DipSwitch]])
@@ -71,12 +71,14 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Sebastian Meiling ([[https://github.com/smlng]])
 * Daniel Petry ([[https://github.com/danpetry]])
 * Kevin Weiss ([[https://github.com/MrKevinWeiss]])
+* Juan I Carrano ([[https://github.com/jcarrano]])
 
 #### USB Drivers for Kinetis and SAM[R,D]21
 
 ## Kernel and system libraries
 ### Kernel (core)
 * Kaspar Schleiser ([[https://github.com/kaspar030]])
+* Daniel Petry ([[https://github.com/danpetry]])
 * ~~René Kijewski ([[https://github.com/kijewski]])~~
 
 ### xtimer
@@ -171,6 +173,10 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 ### C++ support
 * Martin Landsmann ([[https://github.com/BytesGalore]])
 * Raphael Hiesgen ([[https://github.com/josephnoir]])
+
+### LUA support
+* Juan I Carrano ([[https://github.com/jcarrano]])
+* Daniel Petry ([[https://github.com/danpetry]])
 
 ## Tools
 ### Build system
