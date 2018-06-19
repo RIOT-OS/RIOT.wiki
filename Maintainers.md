@@ -128,7 +128,6 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 #### CoAP
 * Lotte Steenbrink ([[https://github.com/lotterleben]])
 * Lucas Jenß ([[https://github.com/x3ro]])
-* Alexandre Abadie ([[https://github.com/aabadie]])
 * Sebastian Meiling ([[https://github.com/smlng]])
 * Ken Bannister ([[https://github.com/kb2ma]])
 
@@ -151,6 +150,9 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 #### MAC
 * Shuguo Zhuo ([[https://github.com/zhuoshuguo]])
 * Peter Kietzmann ([[https://github.com/PeterKietzmann]])
+
+#### LoRaWAN
+* Alexandre Abadie ([[https://github.com/aabadie]])
 
 #### U8g2 pkg
 * Bas Stottelaar ([[https://github.com/basilfx]])
