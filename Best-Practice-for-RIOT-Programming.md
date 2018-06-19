@@ -11,12 +11,68 @@
  * Minimize stack usage with `DEVELHELP` and `CREATE_STACKTEST`.
  * Use threads to increase flexibility, modularity, and robustness by leveraging IPC.
  * Use unsigned or signed integer (`unsigned`, `int`, `size_t` or `ssize_t`) for loop variables wherever possible, but keep in mind that on some platforms an `int` has a width of only 16-bit. In general, you should avoid types like `uint8_t` for loop iterators as they will probably make it more expensive on some platforms.
+ * Join and factor out parts of the code with existing code in RIOT, where it makes sense.
+ * Check all `size/length` parameters when passing memory, e.g. using `sizeof(x)` or `strlen(x)` as appropriate. Make sure you don't use the wrong one with a pointer.
+ * Make sure all code paths can be reached. Make sure there are no always `true/false` conditions.
+ * Make sure all critical sections (`lock/unlock`, `acquire/release`, ...) are always closed on every code path.
+ * Make sure return values are consistent with our API documentation.
+ * Use `assert()` statements to check parameters rather than returning an error code at run-time, to keep the code size down.
+ * Use the `DEBUG(...)` macro rather than `log_x(...)`
+ * Declare all internal module variables and functions `static`
+ * Make sure variables are reduced in scope as much as possible
+ * Use an appropriate signedness in your variables
+ * Make sure the variables are big enough to prevent overflow. Be aware that the code may run on platforms with different sizes of variables. For example, `int/unsigned` is only 16-bit on msp430 and avr8. If in doubt, use portable types.
+ * Reduce the number of function calls as far as possible without duplicating code.
+ * Use good judgement when using `static inline` functions and macros. If they are used in multiple places, is the increase in performance worth the penalty in code size?
+ * Use memory judiciously in general. For example:
+```c
+typedef enum {
+    A,
+    B,
+    ...
+} foo_t;
+
+int bar(foo_t v)
+{
+    int abc;
+    ...
+
+    switch(v) {
+        case A:
+            abc = 23;
+            break;
+        case B:
+            abc = 42;
+            break;
+        ...
+    }
+    ...
+}
+
+/* VS */
+
+typedef enum {
+    A = 23,
+    B = 42,
+    ...
+} foo_t;
+
+int bar(foo_t v) {
+    int abc = v;
+    ...
+}
+```
 
 ### Don'ts
  * Don't use too many threads. Try not to use more than one thread per module. Don't create threads for one-time tasks.
  * Don't use the POSIX wrapper if implementing something from scratch.
  * Don't allocate big chunks of memory (for instance the IPC message queue) on the stack, but use rather static memory for that.
+ * Don't over-provision memory.
+ * Don't pass stack memory between different contexts unless you can prove conclusively that it won't be a problem.
  * Don't use enums for flags, because flags have a width in memory that is in most cases smaller than `sizeof(enum)` (most bitfields are 16 bits max, on most of our newer platforms, `sizeof(enum)` is however 32 bits). This results in every assignment needed to be cast to either `uint8_t` or `uint16_t`. With macros you don't need to cast since they are typeless. Making the enum packed makes its width unpredictable in terms of alignment issues, when used in struct.
+ * Don't duplicate code from elsewhere in the RIOT code base, unless there is a very good reason to do so.
+ * Don't duplicate code within your own code, unless there is a very good reason to do so. Use internal functions to this end.
+ * Don't mix up logical and bitwise operations (`!` vs `~`, or `&&` vs `&`)
 
 ## Methodology: emulator first, target IoT hardware last!
 
