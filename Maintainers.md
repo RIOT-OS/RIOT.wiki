@@ -72,6 +72,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Daniel Petry ([[https://github.com/danpetry]])
 * Kevin Weiss ([[https://github.com/MrKevinWeiss]])
 * Juan I Carrano ([[https://github.com/jcarrano]])
+* Michel Rottleuthner ([[https://github.com/MichelRottleuthner]])
 
 #### USB Drivers for Kinetis and SAM[R,D]21
 
@@ -79,10 +80,18 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 ### Kernel (core)
 * Kaspar Schleiser ([[https://github.com/kaspar030]])
 * Daniel Petry ([[https://github.com/danpetry]])
+* Joakim Nohlgård ([[https://github.com/gebart]])
 * ~~René Kijewski ([[https://github.com/kijewski]])~~
 
 ### xtimer
 * Kaspar Schleiser ([[https://github.com/kaspar030]])
+
+### Power Management
+* Michel Rottleuthner ([[https://github.com/MichelRottleuthner]])
+
+### File Systems
+* Michel Rottleuthner ([[https://github.com/MichelRottleuthner]])
+* Joakim Nohlgård ([[https://github.com/gebart]])
 
 ### Network Stack
 #### netdev
@@ -191,6 +200,8 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Sebastian Meiling ([[https://github.com/smlng]])
 * Daniel Petry ([[https://github.com/danpetry]])
 * Alexandre Abadie ([[https://github.com/aabadie]])
+* Michel Rottleuthner ([[https://github.com/MichelRottleuthner]])
+* Gaëtan Harter ([[https://github.com/cladmi]])
 
 ## Documentation
 * Alexandre Abadie ([[https://github.com/aabadie]])
