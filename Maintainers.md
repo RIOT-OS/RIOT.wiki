@@ -30,6 +30,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 #### STM32
 * Nick van IJzenoorn ([[https://github.com/DipSwitch]])
 * Vincent Dupont ([[https://github.com/vincent-d]])
+* Alexandre Abadie ([[https://github.com/aabadie]])
 
 #### Texas Instruments CC2538/26x0
 * Ian Martin ([[https://github.com/hexluthor]])
@@ -50,13 +51,13 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Thomas Eichinger ([[https://github.com/thomaseichinger]])
 * Hauke Petersen ([[https://github.com/haukepetersen]])
 * Francisco Acosta ([[https://github.com/kYc0o]])
+* Alexandre Abadie ([[https://github.com/aabadie]]) (mainly LoRa)
 
 #### Atmel AT86RF2xx
 * Daniel Krebs ([[https://github.com/daniel-k]])
 * Joakim Nohlgård ([[https://github.com/gebart]])
 
 #### NXP KW2xD and CR20A
-* Johann Fischer (https://github.com/jfischer-phytec-iot)
 
 #### NXP KW41Z
 * Joakim Nohlgård ([[https://github.com/gebart]])
@@ -71,7 +72,6 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Daniel Petry ([[https://github.com/danpetry]])
 
 #### USB Drivers for Kinetis and SAM[R,D]21
-* Johann Fischer (https://github.com/jfischer-phytec-iot)
 
 ## Kernel and system libraries
 ### Kernel (core)
@@ -82,7 +82,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Kaspar Schleiser ([[https://github.com/kaspar030]])
 
 ### Network Stack
-#### netdev2
+#### netdev
 * Kaspar Schleiser ([[https://github.com/kaspar030]])
 * Peter Kietzmann ([[https://github.com/PeterKietzmann]])
 
@@ -138,7 +138,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 #### TFTP
 * Nick van IJzenoorn ([[https://github.com/DipSwitch]])
 
-#### conn
+#### sock
 * Kaspar Schleiser ([[https://github.com/kaspar030]])
 * Martine Lenders ([[https://github.com/miri64]])
 
@@ -156,7 +156,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Bas Stottelaar ([[https://github.com/basilfx]])
 
 ### USB Device Stack
-* Johann Fischer (https://github.com/jfischer-phytec-iot)
+* Alexandre Abadie ([[https://github.com/aabadie]])
 
 ### POSIX Layer
 * ~~René Kijewski ([[https://github.com/kijewski]])~~
@@ -178,3 +178,4 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Kevin Weiss ([[https://github.com/MrKevinWeiss]])
 * Sebastian Meiling ([[https://github.com/smlng]])
 * Daniel Petry ([[https://github.com/danpetry]])
+* Alexandre Abadie ([[https://github.com/aabadie]])
