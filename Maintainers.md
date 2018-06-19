@@ -168,6 +168,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Martin Landsmann ([[https://github.com/BytesGalore]])
 * Raphael Hiesgen ([[https://github.com/josephnoir]])
 
+## Tools
 ### Build system
 * ~~Ludwig Knüpfer ([[https://github.com/LudwigKnuepfer]])~~
 * ~~René Kijewski ([[https://github.com/kijewski]])~~
@@ -178,4 +179,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Kevin Weiss ([[https://github.com/MrKevinWeiss]])
 * Sebastian Meiling ([[https://github.com/smlng]])
 * Daniel Petry ([[https://github.com/danpetry]])
+* Alexandre Abadie ([[https://github.com/aabadie]])
+
+## Documentation
 * Alexandre Abadie ([[https://github.com/aabadie]])
