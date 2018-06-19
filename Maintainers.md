@@ -58,6 +58,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Joakim Nohlgård ([[https://github.com/gebart]])
 
 #### NXP KW2xD and CR20A
+* Johann Fischer (https://github.com/jfischer-phytec-iot)
 
 #### NXP KW41Z
 * Joakim Nohlgård ([[https://github.com/gebart]])
@@ -72,6 +73,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Daniel Petry ([[https://github.com/danpetry]])
 
 #### USB Drivers for Kinetis and SAM[R,D]21
+* Johann Fischer (https://github.com/jfischer-phytec-iot)
 
 ## Kernel and system libraries
 ### Kernel (core)
@@ -158,6 +160,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Bas Stottelaar ([[https://github.com/basilfx]])
 
 ### USB Device Stack
+* Johann Fischer (https://github.com/jfischer-phytec-iot)
 * Loic Dauphin ([[https://github.com/astralien3000]])
 * Alexandre Abadie ([[https://github.com/aabadie]])
 
