@@ -43,7 +43,7 @@ Currently the MSBA2 boards only work properly™ with a CodeSourcery toolchain.
 
 ##### lpc2k_pgm
 
-In order to flash the MSBA2 board you also need the `lpc2k_pgm` tool. You can build it by navigating to the `boards/msba2-common/tools` directory and then running `make`. The tool will be created inside the `bin/` sub-directory and has to be copied to a directory inside the `$PATH`. 
+In order to flash the MSBA2 board you also need the `lpc2k_pgm` tool. You can build it by navigating to the `boards/common/msba2/tools` directory and then running `make`. The tool will be created inside the `bin/` sub-directory and has to be copied to a directory inside the `$PATH`. 
 
 ##### flashing/debugging
 
