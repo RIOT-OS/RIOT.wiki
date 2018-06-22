@@ -20,6 +20,9 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 #### Atmel SAML21
 * Dylan Laduranty ([[https://github.com/dylad]])
 
+#### Hamilton
+* Hyung-Sin Kim ([[https://github.com/Hyungsin]])
+
 #### Silicon Labs EFM32
 * Bas Stottelaar ([[https://github.com/basilfx]])
 
@@ -56,6 +59,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 #### Atmel AT86RF2xx
 * Daniel Krebs ([[https://github.com/daniel-k]])
 * Joakim Nohlgård ([[https://github.com/gebart]])
+* Hyung-Sin Kim ([[https://github.com/Hyungsin]])
 
 #### NXP KW2xD and CR20A
 
@@ -120,6 +124,9 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Oleg Hahm ([[https://github.com/OlegHahm]])
 * Cenk Gündoğan ([[https://github.com/cgundogan]])
 * Peter Kietzmann ([[https://github.com/PeterKietzmann]])
+
+#### OpenThread
+* Hyung-Sin Kim ([[https://github.com/Hyungsin]])
 
 #### OpenWSN
 * Thomas Eichinger ([[https://github.com/thomaseichinger]])
