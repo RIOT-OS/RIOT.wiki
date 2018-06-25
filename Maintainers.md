@@ -66,6 +66,9 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 #### NXP KW41Z
 * Joakim Nohlgård ([[https://github.com/gebart]])
 
+#### MRF24J40
+* Koen Zandberg ([[https://github.com/bergzand]])
+
 ### Other Drivers
 * Hauke Petersen ([[https://github.com/haukepetersen]])
 * Peter Kietzmann ([[https://github.com/PeterKietzmann]])
@@ -148,6 +151,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Lotte Steenbrink ([[https://github.com/lotterleben]])
 * Sebastian Meiling ([[https://github.com/smlng]])
 * Ken Bannister ([[https://github.com/kb2ma]])
+* Koen Zandberg ([[https://github.com/bergzand]])
 
 #### MQTT-SN (emCute)
 * Hauke Petersen ([[https://github.com/haukepetersen]])
