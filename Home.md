@@ -33,7 +33,7 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 * [[Development Procedures]]
 * [[Coding Conventions]]
 * [[Guidelines for Creating a Good Pull Request]]
-* [[Guidelines for Reviewing a Pull Request]]
+* [Maintainer guidelines](https://github.com/RIOT-OS/RIOT/blob/master/MAINTAINING.md)
 * [[Task Forces]]
 * Here you can find an overview of [[Maintainers]] and their responsible RIOT modules
 
