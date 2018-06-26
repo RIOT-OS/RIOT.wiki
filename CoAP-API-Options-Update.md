@@ -5,7 +5,7 @@ Specifics:
 * Add `coap_pkt_init()`
 * Add `coap_opt_add_[string|buf|uint]()`.
 * Add `coap_opt_finish()` to finalize header+options, including optional sort of options.
-* Adapt gcoap API to deprecate `gcoap_finish()` and add `gcoap_opt_finish_format()`, which internally calls `coap_opt_finish()`. gcoap usually sorts options.
+* Adapt gcoap API to deprecate `gcoap_finish()` and add `gcoap_opt_finish_format()`, which internally calls `coap_opt_finish()`.
 
 # API Outline
 **coap_build_hdr(hdr, type, token, token_len, code, msgid)**
