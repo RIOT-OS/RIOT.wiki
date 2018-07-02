@@ -217,3 +217,4 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 ## Documentation
 * Alexandre Abadie ([[https://github.com/aabadie]])
 * José Alamos ([[https://github.com/jia200x]])
+* Daniel Petry ([[https://github.com/danpetry]])
