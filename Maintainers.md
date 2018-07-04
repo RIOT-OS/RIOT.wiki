@@ -95,6 +95,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 ### Power Management
 * Michel Rottleuthner ([[https://github.com/MichelRottleuthner]])
+* Kaspar Schleiser ([[https://github.com/kaspar030]])
 
 ### File Systems
 * Michel Rottleuthner ([[https://github.com/MichelRottleuthner]])
@@ -204,6 +205,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * ~~René Kijewski ([[https://github.com/kijewski]])~~
 * Gaëtan Harter ([[https://github.com/cladmi]])
 * José Alamos ([[https://github.com/jia200x]])
+* Kaspar Schleiser ([[https://github.com/kaspar030]])
 
 ### Testing
 * Martine Lenders ([[https://github.com/miri64]])
@@ -218,3 +220,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Alexandre Abadie ([[https://github.com/aabadie]])
 * José Alamos ([[https://github.com/jia200x]])
 * Daniel Petry ([[https://github.com/danpetry]])
+
+## CI
+
+* Kaspar Schleiser ([[https://github.com/kaspar030]])
