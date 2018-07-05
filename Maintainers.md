@@ -131,6 +131,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 #### OpenThread
 * Hyung-Sin Kim ([[https://github.com/Hyungsin]])
+* José Alamos ([[https://github.com/jia200x]])
 
 #### OpenWSN
 * Thomas Eichinger ([[https://github.com/thomaseichinger]])
