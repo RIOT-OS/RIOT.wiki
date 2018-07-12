@@ -5,15 +5,15 @@ The Arduino Uno is one of the cheapest board to start and discover with electron
 ### MCU
 | MCU 		| ATmega328p		|
 |:------------- |:--------------------- |
-| Family	| AVR/ATmega 	|
-| Vendor	| Atmel	|
-| RAM		| 2Kb 	|
+| Family	| AVR/ATmega		|
+| Vendor	| Atmel			|
+| RAM		| 2Kb			|
 | Flash		| 32Kb			|
-| Frequency	| 16MHz |
+| Frequency	| 16MHz			|
 | Timers	| 3 (2x 8bit, 1x 16bit)	|
-| ADCs		| 6 analog input pins |
-| UARTs		| 1 				|
-| SPIs		| 1	|
+| ADCs		| 6 analog input pins	|
+| UARTs		| 1			|
+| SPIs		| 1			|
 | I2Cs		| 1 (called TWI)	|
 | Vcc		| 5.0V			|
 | Datasheet / Reference Manual	| [Datasheet and Reference Manual](http://www.atmel.com/images/atmel-8271-8-bit-avr-microcontroller-atmega48a-48pa-88a-88pa-168a-168pa-328-328p_datasheet_complete.pdf) |
@@ -28,5 +28,5 @@ This should take care of everything!
 
 We use the open `avrdude` tool to write the new code into the ATmega328p's flash
 
-##Caution
+## Caution
 Don't expect having a working network stack due to very limited resources.
