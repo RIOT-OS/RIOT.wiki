@@ -76,3 +76,12 @@ The idea behind the arg is to give user the ability to add flexibility to the AP
 All those values can be OR’ed within the function’s call.
 i.e : `i2c_write_byte(dev, addr, data, I2C_ADDR10 | I2C_REG16);`
 If the driver you are using cannot support one of the flag you are using, the function call will return `-EOPNOTSUPP`. See your I2C CPU driver for more information.
+
+## Miscellaneous :
+
+*     all STMs CPUs provide I2C and the driver is unified (well, there's 2 versions of it)
+*     STM32F3 I2C driver has been fixed (it's broken in master)
+*     all boards use the new config style (array of structs), instead of defines
+*     an I2C config was added to some nucleo/st disco boards provide (e.g: b-l475e-iot01a, nucleo-f722ze, ...)
+*     nrf52xxdk I2C pin change to match Arduino pinout
+
