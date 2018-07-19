@@ -18,6 +18,7 @@ If you are unsure what a label is about or which labels you should apply to a PR
   - `pkg` is anything in the /pkg directory
 - `C++` concerning the c++ support in RIOT
 - `make` the build system is concerned
+- `toolchain` concerning compilation / libc / linking
 - `osx` only concerns MAC OS X users (tends to be a complicated platform)
 - `windows` only concerns Windows users
 
