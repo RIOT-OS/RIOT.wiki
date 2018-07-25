@@ -6,7 +6,8 @@ NOTE: In case you are wondering if flashing RIOT on your Arduino Mega2560 will o
 
 ## Hardware
 
-![Arduino Mega2560](http://userpage.zedat.fu-berlin.de/~hvbruinehsen/IMG_20140923_100817.jpg)
+
+![Arduino Mega2560](https://upload.wikimedia.org/wikipedia/commons/8/80/Arduino_MEGA_2560_R3%2C_front_side.jpg)
 
 ### MCU
 | MCU 		| ATmega2560		|
