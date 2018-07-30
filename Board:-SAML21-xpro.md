@@ -8,7 +8,7 @@ The saml21-xpro is available from various hardware vendors for ~50USD (as of oct
 
 ## Hardware
 
-![saml21-xpro image](http://www.atmel.com/Images/SAM_L21_Xplained_Pro_Angle.png)
+![saml21-xpro image](https://www.microchip.com/_ImagedCopy/ATSAML21-XPRO-B_angle.jpg)
 
 
 ### MCU
