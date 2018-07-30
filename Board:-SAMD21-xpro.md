@@ -6,7 +6,7 @@ The samd21-xpro is available from various hardware vendors for ~30USD (as of 201
 
 ## Hardware
 
-![samd21-xpro image](http://www.atmel.com/Images/SAM_D21_Xplained_Pro_Angle.png)
+![samd21-xpro image](http://www.microchip.com/_ImagedCopy/ATSAMD21-XPRO_angle.jpg)
 
 
 ### MCU
@@ -87,4 +87,3 @@ Although this refers to setting up the SAMR21, this guide is still very helpful 
 For using the samd21-xpro board we strongly recommend the usage of the [GNU Tools for ARM Embedded Processors](https://launchpad.net/gcc-arm-embedded) toolchain.
 
 ## Known Issues / Problems
-
