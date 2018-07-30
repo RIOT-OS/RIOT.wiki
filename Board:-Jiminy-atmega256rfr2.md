@@ -1,5 +1,5 @@
 # Overview
-The Jiminy board is a development of the [Chair of Integrated Analog Circuits and RF Systems](http://www.ias.rwth-aachen.de/cms/~gair/IAS/?lidx=1) (IAS) of the [RWTH Aachen University](https://www.rwth-aachen.de/). We started the project by porting Riot OS to the [Pinoccio.io](https://github.com/Pinoccio/hardware-pinoccio) board. As there where severe limitations we designed the jiminy board which has the the ATmega256rfr2 MCU as common feature.
+The Jiminy board is a development of the [Chair of Integrated Analog Circuits and RF Systems](http://www.ias.rwth-aachen.de/cms/~gair/IAS/?lidx=1) (IAS) of the [RWTH Aachen University](https://www.rwth-aachen.de/). We started the project by porting Riot OS to the [Pinoccio.io](https://github.com/Pinoccio/hardware-pinoccio) board. As there where severe limitations we designed the Jiminy board which has the the [ATmega256rfr2 ](www.atmel.com/Images/Atmel-8393-MCU_Wireless-ATmega256RFR2-ATmega128RFR2-ATmega64RFR2_Datasheet.pdf) MCU as common feature.
 
 It is Arduino like and features USB programming. The Bootloader is a fork of the Arduino Bootloader with added functionality for internal clock calibration and automatic baud rate detection.
 
