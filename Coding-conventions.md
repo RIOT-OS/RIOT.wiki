@@ -234,6 +234,17 @@ An examplary doxygen documentation in a header file can look like this.
 
 Some solutions to correctly handle compilation warnings.
 
+### -Wformat
+
+Solution for string formatting errors:
+
+* When printing a `size_t`
+  * use `%u` and cast the variable to `(unsigned)` because `newlib-nano` does not support `%zu` [example](https://github.com/RIOT-OS/RIOT/blob/e19f6463c09fc22c76c5b855799054cf27a697f1/tests/sizeof_tcb/main.c#L34)
+* When printing an `unsigned char/uint8_t`
+  * Use `%u` because `newlib-nano` does not support `%hu/PRIu8` [example](https://github.com/RIOT-OS/RIOT/pull/4851)
+* When printing an `uint32_t`
+  * Use `PRIu32` print format [example](https://github.com/RIOT-OS/RIOT/blob/4c74db4e7a6cf1e3be1edb3c10cdba14ba032513/drivers/sx127x/sx127x_getset.c#L126)
+
 ### -Wformat-nonliteral
 
 For a `printf` style function with the following error: `error: format string is not a string literal`.
