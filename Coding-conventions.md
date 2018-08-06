@@ -244,6 +244,8 @@ Solution for string formatting errors:
   * Use `%u` because `newlib-nano` does not support `%hu/PRIu8` [example](https://github.com/RIOT-OS/RIOT/pull/4851)
 * When printing an `uint32_t`
   * Use `PRIu32` print format [example](https://github.com/RIOT-OS/RIOT/blob/4c74db4e7a6cf1e3be1edb3c10cdba14ba032513/drivers/sx127x/sx127x_getset.c#L126)
+* When printing `64bit` variables
+  * It is not correctly supported by `newlib-nano` as [said here](https://github.com/RIOT-OS/RIOT/issues/1891). It is recommended to use `fmt` module for these.
 
 ### -Wformat-nonliteral
 
@@ -253,9 +255,6 @@ For a `printf` style function with the following error: `error: format string is
   * Use `__attribute__((__format__ (__printf__, 3, 4)))`, where here `3` is the number of the argument with the format and `4` the format arguments, starting from 1. See [example](https://github.com/miri64/RIOT/blob/d6cdf4d06f2aeed05dcf86a5437254e2403e147b/pkg/openthread/contrib/platform_logging.c#L31-L32)
 * Function using `va_list`:
   * Use `__attribute__((__format__ (__printf__, 1, 0)))`, where here `1` is the number of the argument with the format and `0` as there is no variable numbers of arguments. See [example](https://github.com/miri64/RIOT/blob/ad133da2096c44e001ee65071cb36db60a54e215/cpu/native/syscalls.c#L268-L271)
-
-
-
 
 
 ## Git
