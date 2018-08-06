@@ -245,7 +245,7 @@ Solution for string formatting errors:
 * When printing an `uint32_t`
   * Use `PRIu32` print format [example](https://github.com/RIOT-OS/RIOT/blob/4c74db4e7a6cf1e3be1edb3c10cdba14ba032513/drivers/sx127x/sx127x_getset.c#L126)
 * When printing `64bit` variables
-  * It is not correctly supported by `newlib-nano` as [said here](https://github.com/RIOT-OS/RIOT/issues/1891). It is recommended to use `fmt` module for these.
+  * It is not correctly supported by `newlib-nano` as [said here](https://github.com/RIOT-OS/RIOT/issues/1891). It is recommended to use `fmt` module for these. [Example](https://github.com/RIOT-OS/RIOT/blob/e19f6463c09fc22c76c5b855799054cf27a697f1/tests/posix_semaphore/main.c#L277)
 
 ### -Wformat-nonliteral
 
