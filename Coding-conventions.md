@@ -230,6 +230,23 @@ An examplary doxygen documentation in a header file can look like this.
      int set_foobar(int state, int *old_state);
 ```
 
+## Common compilation warnings
+
+Some solutions to correctly handle compilation warnings.
+
+### -Wformat-nonliteral
+
+For a `printf` style function with the following error: `error: format string is not a string literal`.
+
+* Function using a variable number of arguments:
+  * Use `__attribute__((__format__ (__printf__, 3, 4)))`, where here `3` is the number of the argument with the format and `4` the format arguments, starting from 1. See [example](https://github.com/miri64/RIOT/blob/d6cdf4d06f2aeed05dcf86a5437254e2403e147b/pkg/openthread/contrib/platform_logging.c#L31-L32)
+* Function using `va_list`:
+  * Use `__attribute__((__format__ (__printf__, 1, 0)))`, where here `1` is the number of the argument with the format and `0` as there is no variable numbers of arguments. See [example](https://github.com/miri64/RIOT/blob/ad133da2096c44e001ee65071cb36db60a54e215/cpu/native/syscalls.c#L268-L271)
+
+
+
+
+
 ## Git
 
 * Make one commit per change.
