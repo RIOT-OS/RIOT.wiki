@@ -1,3 +1,5 @@
+**WARNING: This entry will be deprecated.** All content has been moved to [doc.riot-os.org](http://doc.riot-os.org/group__boards.html)
+ 
 ## Overview
 
 The Airfy Beacon is utilizing a Nordics NRF51822QFAA SoC.

@@ -1,3 +1,5 @@
+**WARNING: This entry will be deprecated.** All content has been moved to [doc.riot-os.org](http://doc.riot-os.org/group__boards.html)
+ 
 ## Overview
 
 The `SODAQ Autonomo` is a board by SODAQ featuring a ATSAMD21J18A. The SAMD21 is a ARM Cortex-M0+ micro-controller.  It has 256Kb of flash memory and 32Kb of RAM.

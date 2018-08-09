@@ -1,3 +1,5 @@
+**WARNING: This entry will be deprecated.** All content has been moved to [doc.riot-os.org](http://doc.riot-os.org/group__boards.html)
+ 
 # Overview
 The HiFive1 is a RISC-V based, open-source CPU, Arduino compatible development kit.  This board features the Freedom 310 CPU from SiFive, the first commercially available RISC-V System on Chip.
 

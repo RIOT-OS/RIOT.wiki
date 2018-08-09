@@ -1,3 +1,5 @@
+**WARNING: This entry will be deprecated.** All content has been moved to [doc.riot-os.org](http://doc.riot-os.org/group__boards.html)
+ 
 ## Overview:
 There are some nameless simple development Boards with an nRF52832 available. These boards providing access to most SoC ports. There are two buttons (RST, KEY), two LED’s (Pin 30, 31), a voltage regulator and a current messurment shunt on board. A serial connection and flashing must be provided by external Hardware.
 

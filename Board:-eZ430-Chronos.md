@@ -1,3 +1,5 @@
+**WARNING: This entry will be deprecated.** All content has been moved to [doc.riot-os.org](http://doc.riot-os.org/group__boards.html)
+ 
 # Hardware
 
 ![TI eZ430-Chronos running RIOT](http://riot-os.org/images/hardware-watch-riot.png)

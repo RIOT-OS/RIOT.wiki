@@ -1,3 +1,5 @@
+**WARNING: This entry will be deprecated.** All content has been moved to [doc.riot-os.org](http://doc.riot-os.org/group__boards.html)
+ 
 ## Overview
 
 The SparkFun SAMD21 Mini Breakout is a board by SparkFun featuring a ATSAMD21G18A. The SAMD21 is a ARM Cortex-M0+ micro-controller.  It has 256Kb of flash memory and 32Kb of RAM.

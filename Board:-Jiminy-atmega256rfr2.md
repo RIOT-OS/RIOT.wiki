@@ -1,3 +1,5 @@
+**WARNING: This entry will be deprecated.** All content has been moved to [doc.riot-os.org](http://doc.riot-os.org/group__boards.html)
+ 
 # Overview
 The Jiminy board is a development of the [Chair of Integrated Analog Circuits and RF Systems](http://www.ias.rwth-aachen.de/cms/~gair/IAS/?lidx=1) (IAS) of the [RWTH Aachen University](https://www.rwth-aachen.de/). We started the project by porting Riot OS to the [Pinoccio.io](https://github.com/Pinoccio/hardware-pinoccio) board. As there where severe limitations we designed the Jiminy board which has the the [ATmega256rfr2 ](www.atmel.com/Images/Atmel-8393-MCU_Wireless-ATmega256RFR2-ATmega128RFR2-ATmega64RFR2_Datasheet.pdf) MCU as common feature.
 

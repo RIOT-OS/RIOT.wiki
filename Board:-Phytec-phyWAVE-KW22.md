@@ -1,3 +1,5 @@
+**WARNING: This entry will be deprecated.** All content has been moved to [doc.riot-os.org](http://doc.riot-os.org/group__boards.html)
+ 
 ## Manufacturer
 Designed and produced by PHYTEC Messtechnik GmbH, D-55129 Mainz.  
 [Homepage](http://www.phytec.de) | Ordering information via mail at contact@phytec.de

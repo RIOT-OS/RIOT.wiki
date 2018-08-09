@@ -1,3 +1,5 @@
+**WARNING: This entry will be deprecated.** All content has been moved to [doc.riot-os.org](http://doc.riot-os.org/group__boards.html)
+ 
 ## Overview
 
 ![Arduino UNO](https://upload.wikimedia.org/wikipedia/commons/5/59/Arduino_uno.png)

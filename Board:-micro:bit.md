@@ -1,3 +1,5 @@
+**WARNING: This entry will be deprecated.** All content has been moved to [doc.riot-os.org](http://doc.riot-os.org/group__boards.html)
+ 
 ## Overview
 
 The [micro:bit](https://www.microbit.co.uk/) was designed by the BBC and released in 2015. The boards was distributed to all 11-12 year old children throughout the UK.

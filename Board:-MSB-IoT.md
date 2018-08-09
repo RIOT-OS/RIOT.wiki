@@ -1,3 +1,5 @@
+**WARNING: This entry will be deprecated.** All content has been moved to [doc.riot-os.org](http://doc.riot-os.org/group__boards.html)
+ 
 # Overview
 
 The MSB-IoT was developed at FU Berlin and is based on a STM32F415RG MCU.

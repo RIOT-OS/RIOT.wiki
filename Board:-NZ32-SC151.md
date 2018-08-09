@@ -1,3 +1,5 @@
+**WARNING: This entry will be deprecated.** All content has been moved to [doc.riot-os.org](http://doc.riot-os.org/group__boards.html)
+ 
 This board provider is [modtronix](www.modtronix.com). They don't supply data sheet's but there wiki can be found [HERE](http://wiki.modtronix.com/doku.php?id=products:nz-stm32:nz32-sc151). The schematic for there board can be found [HERE](http://modtronix.com/prod/nz32/nz32-sc151/nz32-sc151-r1.pdf).
 
 ## Hardware

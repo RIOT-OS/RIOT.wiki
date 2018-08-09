@@ -1,3 +1,5 @@
+**WARNING: This entry will be deprecated.** All content has been moved to [doc.riot-os.org](http://doc.riot-os.org/group__boards.html)
+ 
 The `RE-Mote` has three versions, a first prototype A (`remote-pa`) only distributed to beta testers, its following revision A (`remote-reva`), and the latest revision B (`remote-revb`) which are commercially available. The following section focuses on the revision A.
 
 The official RE-Mote wiki page is maintained by Zolertia at:

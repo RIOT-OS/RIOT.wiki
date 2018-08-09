@@ -1,3 +1,5 @@
+**WARNING: This entry will be deprecated.** All content has been moved to [doc.riot-os.org](http://doc.riot-os.org/group__boards.html)
+ 
 ## Hardware
 
 ![ScatterWeb MSB-430H](http://riot-os.org/images/msb-430h_2.png)

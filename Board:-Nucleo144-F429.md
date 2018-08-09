@@ -1,3 +1,5 @@
+**WARNING: This entry will be deprecated.** All content has been moved to [doc.riot-os.org](http://doc.riot-os.org/group__boards.html)
+ 
 ## Overview
 
 Not yet available upstream, see [PR 6594](https://github.com/RIOT-OS/RIOT/pull/6594)

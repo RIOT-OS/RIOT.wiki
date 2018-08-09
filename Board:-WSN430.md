@@ -1,3 +1,5 @@
+**WARNING: This entry will be deprecated.** All content has been moved to [doc.riot-os.org](http://doc.riot-os.org/group__boards.html)
+ 
 ## Hardware
 
 ![WSN430](https://openwsn.atlassian.net/wiki/download/attachments/688171/wsn430-face.jpg?version=1&modificationDate=1378912962245&api=v2)

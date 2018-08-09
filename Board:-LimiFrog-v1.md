@@ -1,3 +1,5 @@
+**WARNING: This entry will be deprecated.** All content has been moved to [doc.riot-os.org](http://doc.riot-os.org/group__boards.html)
+ 
 ## Overview
 LimiFrog-v1 arose from the La BlueFrog board. LimiFrog-v1 contains the first hardware revision of that kickstarter project. LimiFrog-v2 is already there and the RIOT support will follow. [LimiFrog](http://www.limifrog.io/home-en-kickstarter/) features a variety of sensors as well as an OLED Display and a BLE (Bluetooth Low-Energy) module.
 

@@ -1,3 +1,5 @@
+**WARNING: This entry will be deprecated.** All content has been moved to [doc.riot-os.org](http://doc.riot-os.org/group__boards.html)
+ 
 ## Overview
 
 The Nucleo-F303 is a board from ST's Nucleo family supporting a ARM Cortex-M4 STM32F303RE
