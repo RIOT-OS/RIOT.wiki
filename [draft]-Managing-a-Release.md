@@ -43,6 +43,10 @@ Once a release candidate passed all tests you are ready to create the release no
 
 Now the notes need to go into the [release-notes](https://github.com/RIOT-OS/RIOT/blob/master/release-notes.txt) archive and must be appended on RIOT master as well as on the release branch. Both can be done via pull requests. 
 
+Create a `VERSION` file in the base of the repository with the release version with the following content and do a PR on the release branch.
+
+    RIOT_VERSION = YYYY.MM
+
 We maintain a Release statistic where you should add numbers from the previously created release. To get these numbers in a formatted way, simply execute [`./dist/tools/release-stats/release-stats.sh <old><new>`](https://github.com/RIOT-OS/RIOT/blob/master/dist/tools/release-stats/release-stats.sh) and copy paste the outcome to the table on our [Release statistics](https://github.com/RIOT-OS/RIOT/wiki/release-statistics) wiki page.
 
 Then run the command
