@@ -16,13 +16,10 @@ The text and items below are tentative, up for discussion, to be updated on the 
 # Network Stack Low layers 
 (contact/steering: [Peter](https://github.com/PeterKietzmann))
 
-1. BLE link-layer support (below HCI, port from MyNewt?) towards fully open source support of 6LoWPAN over BLE
-2. LoRa & LoRaWAN driver and MAC layer integration
-3. Duty Cycling Radio: finalize and merge lwMAC
-4. Traffic adaptive MAC protocol: finalize and merge iQueue
-5. Retransmissions by MAC: finalize and merge `netdev_retrans`
-6. Point-to-Point Protocol (PPP): finalize and merge `gnrc_ppp`
-7. Re-integrate and clean-up 802.15.4 TSCH integration
+1. Towards fully open source support of 6LoWPAN over BLE
+2. Re-integrate and clean-up 802.15.4 TSCH integration
+3. Retransmissions by MAC: finalize and merge `netdev_retrans`
+4. Point-to-Point Protocol (PPP): finalize and merge `gnrc_ppp`
 
 
 
@@ -52,18 +49,11 @@ The text and items below are tentative, up for discussion, to be updated on the 
 
 
 # Software Updates 
-(contact/steering: [Paco](https://github.com/kYc0o))
+(contact/steering: [Paco](https://github.com/kYc0o) and [Emmanuel](https://github.com/emmanuelsearch))
 
-1. Prototype of firmware swapping, assuming the internal flash can contain 2 images and the bootloader, demoed on IoT-Lab_M3
-2. Firmware loading through serial using ethos, when no image is flashed on the node.
-    - A firmware server can be started with the address and the firmware to flash.
-3. Firmware update through UDP.
-    - A module is included on any updatable firmware, able to deal with firmware requests.
-    - The node asks for a new firmware and the server answers with the correct image.
-4. Interpreted language support (js and python) with dynamically updatable scripts
-5. Prototype for secure bootloading enhancements (authentification, integrity, confidentiality, bootstrap of keys)
-6. Firmware distribution enhancements (firmware metadata refinements, automatic discovery/push/pull from server or nearby node caching newer firmware) 
-7. Partial firmware update (Dynamic linking and loading of ELF files).
+1. Prototype of secure firmware udpate using SUIT specifications.
+2. Interpreted language support (js and python) with dynamically updatable scripts
+3. Partial firmware update (Dynamic linking and loading of ELF files).
 
 
 
@@ -71,9 +61,8 @@ The text and items below are tentative, up for discussion, to be updated on the 
 (contact/steering: [Emmanuel](https://github.com/emmanuelsearch))
 
 0. ~~publish roadmap~~ done
-1. merge RDMs in doxygen
-2. develop a way to differentiate more clearly support levels in the documentation "initial support" from "basic support" and "full support"
-3. revamp RIOT website
+1. develop a way to differentiate more clearly support levels in the documentation "initial support" from "basic support" and "full support"
+2. revamp RIOT website
 
 
 
@@ -83,10 +72,8 @@ The text and items below are tentative, up for discussion, to be updated on the 
 1. Improved MIPS support
 2. radio support for TI SensorTag
 3. radio support for Silab Thunderboard
-4. improve x86/Quark support (e.g. Arduino 101) via QMSI 
-5. Radio support for Arduino MKR1000 
-6. ST Nucleo support
-7. LoRa drivers
+4. ESP32 support
+
 
 
 # Testing
