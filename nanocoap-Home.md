@@ -1,0 +1,26 @@
+nanocoap is a native implementation of [[CoAP for RIOT|CoAP-Home]].
+
+## Feature Status
+
+| Feature | Description |
+| ------- | ---------- |
+| Confirmable message type | Partially implemented, including piggybacked ACKs. |
+| [Block extension](https://tools.ietf.org/html/rfc7959) | Block2 support in open [#8932](https://github.com/RIOT-OS/RIOT/pull/8932). Block1 support already integrated. |
+| [Observe extension](https://tools.ietf.org/html/rfc7641) | Not implemented |
+
+See all open 'nanocoap' [PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%93&q=is%3Apr+sort%3Aupdated-desc+nanocoap+is%3Aopen+) and [Issues](https://github.com/RIOT-OS/RIOT/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+nanocoap). See all CoAP-tagged [PRs](https://github.com/RIOT-OS/RIOT/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc+label%3ACoAP) and [Issues](https://github.com/RIOT-OS/RIOT/issues?q=is%3Aissue+is%3Aopen+label%3ACoAP).
+
+## Learning More
+See the online [API documentation](http://doc.riot-os.org/group__net__nanocoap.html). Also, see the _nanocoap_server_ example.
+
+## Roadmap
+See [#9309](https://github.com/RIOT-OS/RIOT/issues/9309) for combined gcoap and nanocoap roadmap. Below are other features we have in mind.
+
+## Milestones
+| Release | Description |
+| ------- | ----------- |
+| pending | Get/Put specific string options based on generic string option functions ([#8920](https://github.com/RIOT-OS/RIOT/pull/8920)). |
+| 2018.07 | Generalize `nanocoap_get()` to `nanocoap_request()` ([#9086](https://github.com/RIOT-OS/RIOT/pull/9086)). |
+| 2018.07 | Use coap_pkt_t to create message, and use this to provide a simpler API for options ([#9085](https://github.com/RIOT-OS/RIOT/pull/9085)). |
+| 2018.04 | Added Block1 support ([#8788](https://github.com/RIOT-OS/RIOT/pull/8788)). |
+| 2018.01 | Integrate as RIOT module ([#8123](https://github.com/RIOT-OS/RIOT/pull/8123)). Historically was an external package. |
