@@ -1,4 +1,4 @@
-gcoap uses [nanocoap](https://github.com/kaspar030/sock/tree/master/nanocoap) for base CoAP structs and functionality. In general, gcoap provides a higher-level interface to CoAP than nanocoap. The main differences are gcoap's single CoAP messaging hub approach and also a consistent, simple API for client requests and server responses.
+gcoap uses [nanocoap](https://github.com/RIOT-OS/RIOT/wiki/nanocoap-Home) for base CoAP structs and functionality. In general, gcoap provides a higher-level interface to CoAP than nanocoap. The main differences are gcoap's single CoAP messaging hub approach and also a consistent, simple API for client requests and server responses.
 
 ## Single CoAP messaging hub
 
