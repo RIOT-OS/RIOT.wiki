@@ -25,7 +25,7 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 * [[How to install 6LoWPAN Linux Kernel on Raspberry Pi]]
 * [[How to: Slip border router with Raspberry Pi and samr21 xpro]]
 * [[RIOT and Cooja]]
-
+* [[Standards Based Application Development]]
 ## Developer guide
 
 ### Organizational
