@@ -57,7 +57,7 @@ As mentioned, gcoap_req_init() sets Uri-Path option. gcoap_obs_init() sets Obser
 
 **2. User adds other options as required**
 
-**3. gcoap_opt_finish_format(pkt, content_format, flags)**
+**3. gcoap_opt_finish_format(pkt, flags, content_format)**
 
 This step is new, and will replace gcoap_finish(). Presently, use of gcoap_finish() is troublesome because it specifies the Content-Format option *after* the payload has been written. This means the payload likely must be moved. So, we deprecate use of gcoap_finish() in favor of gcoap_opt_finish_format(). Currently use is optional, but after some time we can require it because it simplifies the implementation. It also allows the user to know exactly how many bytes are available for the payload.
 
