@@ -242,3 +242,7 @@ Device driver for network device SHOULD implement the `netdev` interface. It is 
 - [ ] MUST: a setup function in the style of `int devab_setup(devab_t *dev, const devab_params_t *params);` exists
 - [ ] MUST: an init function in the style of int devnet_init(devnet_t *dev) exists
 - [ ] SHOULD: the driver implements 'netdev' [if applicable]
+
+# TODO
+
+Add some information about how to handle multiple threads, when to use mutexes, and how to deal with interrupts?  And especially patterns for being nice from other threads and power consumption point of view...
