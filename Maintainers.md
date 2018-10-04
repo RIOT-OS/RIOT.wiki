@@ -3,6 +3,10 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 **Note:** A developer might maintain more than one module and an issue might affect more than one module.
 
 ## Hardware Modules
+
+### ESP8266 
+* Gunar Schorcht ([[https://github.com/gschorcht]])
+
 ### MSP430
 * Oleg Hahm ([[https://github.com/OlegHahm]])
 
