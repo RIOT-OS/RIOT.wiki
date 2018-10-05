@@ -96,6 +96,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 ### xtimer
 * Kaspar Schleiser ([[https://github.com/kaspar030]])
+* Joakim Nohlgård (https://github.com/gebart)
 
 ### Power Management
 * Michel Rottleuthner ([[https://github.com/MichelRottleuthner]])
