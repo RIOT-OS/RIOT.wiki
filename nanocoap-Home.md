@@ -11,7 +11,7 @@ nanocoap is a native implementation of [[CoAP for RIOT|CoAP-Home]].
 See all open 'nanocoap' [PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%93&q=is%3Apr+sort%3Aupdated-desc+nanocoap+is%3Aopen+) and [Issues](https://github.com/RIOT-OS/RIOT/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+nanocoap). See all CoAP-tagged [PRs](https://github.com/RIOT-OS/RIOT/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc+label%3ACoAP) and [Issues](https://github.com/RIOT-OS/RIOT/issues?q=is%3Aissue+is%3Aopen+label%3ACoAP).
 
 ## Learning More
-See the online API documentation for [nanocoap itself](http://doc.riot-os.org/group__net__nanocoap.html), as well as generic [CoAP definitions](http://doc.riot-os.org/group__net__coap.html). Also, see the _nanocoap_server_ example.
+See the online API documentation for [nanocoap itself](http://doc.riot-os.org/group__net__nanocoap.html), as well as generic [CoAP definitions](http://doc.riot-os.org/group__net__coap.html). Also, see the [examples/nanocoap_server](https://github.com/RIOT-OS/RIOT/tree/master/examples/nanocoap_server) app.
 
 ## Roadmap
 See [#9309](https://github.com/RIOT-OS/RIOT/issues/9309) for combined gcoap and nanocoap roadmap. Below are other features we have in mind.
