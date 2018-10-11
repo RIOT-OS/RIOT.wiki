@@ -14,7 +14,7 @@ See all open 'gcoap' [PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%93&
 ## Learning More
 See the online API documentation for [gcoap itself](http://doc.riot-os.org/group__net__gcoap.html), as well as generic [CoAP definitions](http://doc.riot-os.org/group__net__coap.html). Also see a [[feature comparison|gcoap-Features]] with nanocoap. 
 
-See the [examples/gcoap](https://github.com/RIOT-OS/RIOT/tree/master/examples/gcoap) command line messaging example, as well as a demonstration [data collection app](https://github.com/kb2ma/RIOT/wiki/Data-Collection-Overview).
+See the [examples/gcoap](https://github.com/RIOT-OS/RIOT/tree/master/examples/gcoap) command line messaging app, [examples/rdcli_simple](https://github.com/RIOT-OS/RIOT/tree/master/examples/rdcli_simple) resource directory app, and  a demonstration [data collection app](https://github.com/kb2ma/RIOT/wiki/Data-Collection-Overview).
 
 ## Roadmap
 See [#9309](https://github.com/RIOT-OS/RIOT/issues/9309) for combined gcoap and nanocoap roadmap. Below are other features we have in mind.
