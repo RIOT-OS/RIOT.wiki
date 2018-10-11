@@ -11,3 +11,5 @@ RIOT follows a labeling system roughly inspired by the [labeling system of the R
 * **Reviewed** labels mark the current state of the review of a PR. See the [section on partial reviews in our maintainer guidelines](https://github.com/RIOT-OS/RIOT/blob/master/MAINTAINING.md#partial-review) for further details.
 * **State** labels mark the working condition or progression state of an issue or PR.
 * **Type** labels mark the type of issue or PR. Ideally an issue or PR has just one type.
+
+All Labels and their description can be found on [Github RIOT Labels page](https://github.com/RIOT-OS/RIOT/labels)
