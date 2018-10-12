@@ -1,20 +1,29 @@
 gcoap is a native implementation of [[CoAP for RIOT|CoAP-Home]]. It uses [[nanocoap|nanocoap-Home]] for base  functionality.
 
+gcoap runs in its own thread. Client messages are processed asynchronously: a response is received via a callback from the gcoap thread. The gcoap thread also acts as a CoAP server that executes callbacks for application defined resources.
+
 ## Feature Status
 
 | Feature | Description |
 | ------- | ---------- |
-| Confirmable message type | Partially implemented, including piggybacked ACKs. See [#7192](https://github.com/RIOT-OS/RIOT/pull/7192) for details and roadmap. |
-| [Observe extension](https://tools.ietf.org/html/rfc7641) | Implemented server for non-confirmable message type. Open PR [#7548](https://github.com/RIOT-OS/RIOT/pull/7548) for confirmable message type. |
+| Confirmable message type | Supports piggybacked ACKs; see [#7192](https://github.com/RIOT-OS/RIOT/pull/7192) for details and roadmap |
+| [Observe extension](https://tools.ietf.org/html/rfc7641) | Implemented server for non-confirmable message type; [#7548](https://github.com/RIOT-OS/RIOT/pull/7548) for confirmable message type |
 | Generic Option support | Allows the user to add options manually using a new nanocoap API. In progress in [#9156](https://github.com/RIOT-OS/RIOT/pull/9156). See [API Options](https://github.com/RIOT-OS/RIOT/wiki/CoAP-API-Options-Update) for details. |
-| [Block extension](https://tools.ietf.org/html/rfc7959) | Not implemented, but should be able to reuse/build-on nanocoap implementation. |
-
-See all open 'gcoap' [PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%93&q=is%3Apr+sort%3Aupdated-desc+gcoap+is%3Aopen+) and [Issues](https://github.com/RIOT-OS/RIOT/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+gcoap). See all CoAP-tagged [PRs](https://github.com/RIOT-OS/RIOT/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc+label%3ACoAP) and [Issues](https://github.com/RIOT-OS/RIOT/issues?q=is%3Aissue+is%3Aopen+label%3ACoAP).
+| [Block extension](https://tools.ietf.org/html/rfc7959) | Not implemented, but should be able to reuse/build-on nanocoap implementation |
 
 ## Learning More
 See the online API documentation for [gcoap itself](http://doc.riot-os.org/group__net__gcoap.html), as well as generic [CoAP definitions](http://doc.riot-os.org/group__net__coap.html). Also see a [[feature comparison|gcoap-Features]] with nanocoap. 
 
 See the [examples/gcoap](https://github.com/RIOT-OS/RIOT/tree/master/examples/gcoap) command line messaging app, [examples/rdcli_simple](https://github.com/RIOT-OS/RIOT/tree/master/examples/rdcli_simple) resource directory app, and  a demonstration [data collection app](https://github.com/kb2ma/RIOT/wiki/Data-Collection-Overview).
+
+## Open PRs
+
+| Feature | Description |
+| ------- | ---------- |
+| Generic Option support [#9156](https://github.com/RIOT-OS/RIOT/pull/9156) | Awaiting fixups for comments  |
+| Context parameter for request [#9857](https://github.com/RIOT-OS/RIOT/pull/9857) | Awaiting response to fixups  |
+
+See all open 'gcoap' [PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%93&q=is%3Apr+sort%3Aupdated-desc+gcoap+is%3Aopen+) and [Issues](https://github.com/RIOT-OS/RIOT/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+gcoap). See all CoAP-tagged [PRs](https://github.com/RIOT-OS/RIOT/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc+label%3ACoAP) and [Issues](https://github.com/RIOT-OS/RIOT/issues?q=is%3Aissue+is%3Aopen+label%3ACoAP).
 
 ## Roadmap
 See [#9309](https://github.com/RIOT-OS/RIOT/issues/9309) for combined gcoap and nanocoap roadmap. Below are other features we have in mind.
