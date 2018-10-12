@@ -1,4 +1,4 @@
-gcoap is a native implementation of [[CoAP for RIOT|CoAP-Home]]. It uses [[nanocoap|nanocoap-Home]] for base CoAP structs and functionality.
+gcoap is a native implementation of [[CoAP for RIOT|CoAP-Home]]. It uses [[nanocoap|nanocoap-Home]] for base  functionality.
 
 ## Feature Status
 
