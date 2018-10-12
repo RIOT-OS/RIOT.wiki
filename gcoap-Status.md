@@ -14,7 +14,11 @@ gcoap runs in its own thread. Client messages are processed asynchronously: a re
 ## Learning More
 See the online API documentation for [gcoap itself](http://doc.riot-os.org/group__net__gcoap.html), as well as generic [CoAP definitions](http://doc.riot-os.org/group__net__coap.html). Also see a [[feature comparison|gcoap-Features]] with nanocoap. 
 
-See the [examples/gcoap](https://github.com/RIOT-OS/RIOT/tree/master/examples/gcoap) command line messaging app, [examples/rdcli_simple](https://github.com/RIOT-OS/RIOT/tree/master/examples/rdcli_simple) resource directory app, and  a demonstration [data collection app](https://github.com/kb2ma/RIOT/wiki/Data-Collection-Overview).
+### Examples
+* [examples/gcoap](https://github.com/RIOT-OS/RIOT/tree/master/examples/gcoap) command line messaging app
+* [examples/rdcli_simple](https://github.com/RIOT-OS/RIOT/tree/master/examples/rdcli_simple) resource directory client app
+* [examples/rdcli](https://github.com/RIOT-OS/RIOT/tree/master/examples/rdcli) full resource directory client app
+* [data collection](https://github.com/kb2ma/RIOT/wiki/Data-Collection-Overview) demo app.
 
 ## Open PRs
 
