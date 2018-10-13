@@ -4,7 +4,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 ## Hardware Modules
 
-### ESP8266 
+### ESP32, ESP8266 
 * Gunar Schorcht ([[https://github.com/gschorcht]])
 
 ### MSP430
