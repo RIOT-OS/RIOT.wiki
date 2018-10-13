@@ -15,10 +15,14 @@ gcoap runs in its own thread. Client messages are processed asynchronously: a re
 See the online API documentation for [gcoap itself](http://doc.riot-os.org/group__net__gcoap.html), as well as generic [CoAP definitions](http://doc.riot-os.org/group__net__coap.html). Also see a [[feature comparison|gcoap-Features]] with nanocoap. 
 
 ### Examples
-* [examples/gcoap](https://github.com/RIOT-OS/RIOT/tree/master/examples/gcoap) command line messaging app
-* [examples/rdcli_simple](https://github.com/RIOT-OS/RIOT/tree/master/examples/rdcli_simple) resource directory client app
-* [examples/rdcli](https://github.com/RIOT-OS/RIOT/tree/master/examples/rdcli) full resource directory client app
-* [data collection](https://github.com/kb2ma/RIOT/wiki/Data-Collection-Overview) demo app.
+
+| App | Description |
+| --- | ---------- |
+| [examples/gcoap](https://github.com/RIOT-OS/RIOT/tree/master/examples/gcoap) | Generic command line message client, also server |
+| [examples/rdcli_simple](https://github.com/RIOT-OS/RIOT/tree/master/examples/rdcli_simple) | Resource directory client |
+| [examples/rdcli](https://github.com/RIOT-OS/RIOT/tree/master/examples/rdcli) | Rull resource directory client |
+| [applications: coap-chat](https://github.com/RIOT-OS/applications/tree/master/coap-chat) | Command line chat demo |
+| [kb2ma: data collection](https://github.com/kb2ma/RIOT/wiki/Data-Collection-Overview) | Uses Observe extension to push data read via SAUL API  |
 
 ## Open PRs
 
