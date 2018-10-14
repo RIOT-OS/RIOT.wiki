@@ -5,7 +5,7 @@ nanocoap is a native implementation of [[CoAP for RIOT|CoAP-Home]]. Client messa
 | Feature | Description |
 | ------- | ---------- |
 | Confirmable message type | Supports piggybacked ACKs |
-| [Block extension](https://tools.ietf.org/html/rfc7959) | Provides Block1 server and Block2 client (in pending 2018.10 relesae)|
+| [Block extension](https://tools.ietf.org/html/rfc7959) | Provides Block1 server and Block2 client (in pending 2018.10 release)|
 | [Observe extension](https://tools.ietf.org/html/rfc7641) | Not implemented |
 
 ## Learning More
