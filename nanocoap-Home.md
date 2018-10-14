@@ -18,7 +18,7 @@ See the online API documentation for [nanocoap itself](http://doc.riot-os.org/gr
 | Module documentation [#10036](https://github.com/RIOT-OS/RIOT/pull/10036) | Code complete; awaiting response to a comment |
 | Fix NON response [#10087](https://github.com/RIOT-OS/RIOT/pull/10087) | Comments addressed; awaiting approval |
 | Remove COAP_CT_xxx macros [#10108](https://github.com/RIOT-OS/RIOT/pull/10108) | In progress; discuss use of @deprecated documentation tag for these macros  |
-| Block2 client support [#8932](https://github.com/RIOT-OS/RIOT/pull/8932) | Awaiting fixups/responses on hopefully last round of comments; issue with build size |
+| Block2 client support [#8932](https://github.com/RIOT-OS/RIOT/pull/8932) | Preparing to merge |
 
 
 See all open 'nanocoap' [PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%93&q=is%3Apr+sort%3Aupdated-desc+nanocoap+is%3Aopen+) and [Issues](https://github.com/RIOT-OS/RIOT/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+nanocoap). See all CoAP-tagged [PRs](https://github.com/RIOT-OS/RIOT/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc+label%3ACoAP) and [Issues](https://github.com/RIOT-OS/RIOT/issues?q=is%3Aissue+is%3Aopen+label%3ACoAP).
