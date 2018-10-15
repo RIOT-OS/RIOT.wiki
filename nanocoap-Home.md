@@ -9,15 +9,13 @@ nanocoap is a native implementation of [[CoAP for RIOT|CoAP-Home]]. Client messa
 | [Observe extension](https://tools.ietf.org/html/rfc7641) | Not implemented |
 
 ## Learning More
-See the online API documentation for [nanocoap itself](http://doc.riot-os.org/group__net__nanocoap.html), as well as generic [CoAP definitions](http://doc.riot-os.org/group__net__coap.html). Also see more detailed API documentation in open [#10036](https://github.com/RIOT-OS/RIOT/pull/10036). Also, see the [examples/nanocoap_server](https://github.com/RIOT-OS/RIOT/tree/master/examples/nanocoap_server) app.
+See the online API documentation for [nanocoap itself](http://doc.riot-os.org/group__net__nanocoap.html), as well as generic [CoAP definitions](http://doc.riot-os.org/group__net__coap.html). Also, see the [examples/nanocoap_server](https://github.com/RIOT-OS/RIOT/tree/master/examples/nanocoap_server) app.
 
 ## Open PRs
 
 | Topic | Status |
 | ----- | ------ |
-| Module documentation [#10036](https://github.com/RIOT-OS/RIOT/pull/10036) | Code complete; awaiting response to a comment |
 | Fix NON response [#10087](https://github.com/RIOT-OS/RIOT/pull/10087) | Comments addressed; awaiting approval |
-| Remove COAP_CT_xxx macros [#10108](https://github.com/RIOT-OS/RIOT/pull/10108) | In progress; discuss use of @deprecated documentation tag for these macros  |
 
 
 See all open 'nanocoap' [PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%93&q=is%3Apr+sort%3Aupdated-desc+nanocoap+is%3Aopen+) and [Issues](https://github.com/RIOT-OS/RIOT/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+nanocoap). See all CoAP-tagged [PRs](https://github.com/RIOT-OS/RIOT/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc+label%3ACoAP) and [Issues](https://github.com/RIOT-OS/RIOT/issues?q=is%3Aissue+is%3Aopen+label%3ACoAP).
