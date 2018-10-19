@@ -1,15 +1,11 @@
 ## MIPS Family toolchain
 
-For platforms based on the MIPS architecture the recommended toolchain is "Codescape GNU Tools for MIPS - MTI"
+For platforms based on the MIPS architecture the recommended toolchain is "Codescape GNU Tools for MIPS - MTI".
 
-Linux:
+The latest version can be downloaded from https://www.mips.com/develop/tools/codescape-mips-sdk/.
 
-https://community.imgtec.com/?do-download=linux-x86-mti-bare-metal-2016-05-03
-https://community.imgtec.com/?do-download=linux-x64-mti-bare-metal-2016-05-03
-
-Windows: (Warning MIPS builds of RIOT are not tested on Windows)
-
-https://community.imgtec.com/?do-download=windows-x86-mti-bare-metal-2016-05-03
-https://community.imgtec.com/?do-download=windows-x64-mti-bare-metal-2016-05-03
+1. Select **Codescape GNU Toolchain**
+2. Select the **download** tab in the codescape download page
+3. Download the **MTI Bare Metal Toolchain** depending on your OS.
 
 This toolchain is required for building RIOT for PIC32 devices too, the Microchip XC32 Compiler is not supported. 
