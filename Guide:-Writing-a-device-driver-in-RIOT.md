@@ -13,7 +13,7 @@ Third, it should always be possible, to handle more than a single device of one 
 
 Fourth, RIOT defines high-level interfaces for certain groups of devices (i.e. netdev for network devices, SAUL for sensors and actuators), which enables users to work with a wide variety of devices without having to know anything about the actual device that is mapped.
 
-Fifth, during initialization we make sure, that we can communicate with a device. After initialization, we assume that the communication with the device works as expected, thus there is no need to check the communication status in each function of the driver.
+Fifth, during initialization we make sure, that we can communicate with a device. Other functions should check the dev pointer is not void, and should also handle error return values from the lower layer peripheral driver implementations, where there are some.
 
 Sixth, device drivers SHOULD be implemented independent of any CPU/board code. To achieve this, the driver implementations should be strictly be based on platform independent interfaces as the peripheral drivers, xtimer, etc.
 
@@ -139,7 +139,7 @@ For more detailed information on how the signature of the init functions should 
 
 
 ### Return values
-As stated above, we check communication a device only once during initialization and expect the communication to be valid from there on. To prevent subsequent miss-use by passing NULL pointers and similar to the subsequent functions, the recommended way is to check parameter using `assert`, e.g.:
+As stated above, we check communication of a device during initialization, and handle error return values from the lower layers, where they exist. To prevent subsequent miss-use by passing NULL pointers and similar to the subsequent functions, the recommended way is to check parameter using `assert`, e.g.:
 ```c
 int16_t tmpabc_read(const tmpabc_t *dev)
 {
@@ -147,10 +147,8 @@ int16_t tmpabc_read(const tmpabc_t *dev)
     ....
     return value;
 }
-```
-Here in this case we expect the return value to always be a valid temperature value - if anything else that could go wrong is caught by the assert. This saves a lot of conditional code, which would be only concerned with figuring out which return value might be the right one...
-
-Whenever status/error return values are however used in a driver, they should be named, meaning that the driver MUST define an enum assigning names to the actual used value, e.g.
+```  
+Whenever status/error return values are implemented by you in your driver, they should be named, meaning that the driver MUST define an enum assigning names to the actual used value, e.g.
 ```c
 enum {
     TMPABC_OK    = 0,       /**< all went as expected */
