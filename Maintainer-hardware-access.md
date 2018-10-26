@@ -195,7 +195,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | l3g4200d                       |  |
 | lc709203f                      |  |
 | lis2dh12                       |  |
-| lis3dh                         |  |
+| lis3dh                         | mulle |
 | lis3mdl                        |  |
 | lpd8808                        |  |
 | lps331ap                       |  |
