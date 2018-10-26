@@ -116,7 +116,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | ruuvitag                       |  |
 | samd21-xpro                    |  |
 | saml21-xpro                    |  |
-| samr21-xpro                    | @gebart, @aabadie |
+| samr21-xpro                    | IoT-LAB, @gebart, @aabadie |
 | samr30-xpro                    | IoT-LAB, @aabadie |
 | seeeduino_arch-pro             |  |
 | sensebox_samd21                |  |
@@ -158,34 +158,32 @@ If a device is available on a dev board, put the board name in the Owners column
 | adt7310                        | @gebart |
 | adxl345                        |  |
 | apa102                         |  |
-| at                             |  |
-| at30tse75x                     |  |
+| at30tse75x                     | IoT-LAB (samr21-xpro), @aabadie |
 | at86rf2xx                      | samr21-xpro (rf233), mulle (rf212b), iotlab-m3 (rf2xx) |
-| ata8520e                       |  |
+| ata8520e                       | @aabadie |
 | bh1750fvi                      |  |
-| bmp180                         |  |
+| bmp180                         | @aabadie |
 | bmx055                         |  |
-| bmx280                         |  |
+| bmx280                         | @aabadie |
 | can_trx                        |  |
 | cc110x                         |  |
 | cc2420                         |  |
 | dht                            |  |
 | ds18                           |  |
 | ds1307                         |  |
-| dsp0401                        |  |
+| dsp0401                        | @aabadie |
 | dynamixel                      |  |
 | enc28j60                       |  |
 | encx24j600                     |  |
-| ethos                          |  |
 | feetech                        |  |
 | fxos8700                       | frdm-k22f, frdm-k64f, frdm-kw41z, |
 | grove_ledbar                   |  |
 | hd44780                        |  |
 | hdc1000                        |  |
 | hih6130                        |  |
-| hts221                         |  |
+| hts221                         | IoT-LAB (st-lrwan1, st-ionode, nrf52dk, etc), @aabadie |
 | ina220                         | @gebart |
-| io1_xplained                   |  |
+| io1_xplained                   | IoT-LAB, @aabadie |
 | isl29020                       |  |
 | isl29125                       |  |
 | jc42                           |  |
@@ -198,13 +196,13 @@ If a device is available on a dev board, put the board name in the Owners column
 | lis3mdl                        |  |
 | lpd8808                        |  |
 | lps331ap                       |  |
-| lsm6dsl                        |  |
+| lsm6dsl                        | IoT-LAB (st-lrwan1, st-ionode, nrf52dk, etc), @aabadie |
 | lsm303dlhc                     |  |
 | mag3110                        |  |
 | mma8x5x                        |  |
 | mma7660                        |  |
 | mpl3115a2                      |  |
-| mpu9150                        |  |
+| mpu9150                        | @aabadie |
 | mq3                            |  |
 | mrf24j40                       |  |
 | mtd                            |  |
@@ -213,36 +211,33 @@ If a device is available on a dev board, put the board name in the Owners column
 | my9221                         |  |
 | netdev_eth                     |  |
 | netdev_ieee802154              |  |
-| netdev_layer                   |  |
 | nrf24l01p                      |  |
 | nvram                          |  |
 | nvram_spi                      | mulle |
 | pcd8544                        |  |
-| periph_common                  |  |
 | pir                            |  |
 | pn532                          |  |
 | pulse_counter                  |  |
 | rgbled                         |  |
-| rn2xx3                         |  |
+| rn2xx3                         | @aabadie |
 | saul                           |  |
 | sdcard_spi                     |  |
 | servo                          | @gebart |
 | sht1x                          |  |
-| si70xx                         |  |
-| si114x                         |  |
+| si70xx                         | @aabadie |
+| si114x                         | @aabadie |
 | slipdev                        |  |
-| soft_spi                       |  |
 | srf02                          |  |
-| srf04                          |  |
+| srf04                          | @aabadie |
 | srf08                          |  |
-| sx127x                         |  |
+| sx127x                         | @aabadie |
 | tcs37727                       |  |
 | tja1042                        |  |
 | tmp006                         |  |
-| tsl2561                        |  |
+| tsl2561                        | @aabadie |
 | tsl4531x                       |  |
 | uart_half_duplex               |  |
-| vcnl40x0                       |  |
-| veml6070                       |  |
+| vcnl40x0                       | @aabadie |
+| veml6070                       | @aabadie |
 | w5100                          |  |
-| xbee                           |  |
+| xbee                           | IoT-LAB (arduino-zero), @aabadie |
