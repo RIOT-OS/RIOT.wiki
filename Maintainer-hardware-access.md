@@ -15,15 +15,15 @@ If a device is available on a dev board, put the board name in the Owners column
 | airfy-beacon                   |  |
 | arduino-due                    |  |
 | arduino-duemilanove            |  |
-| arduino-mega2560               |  |
-| arduino-mkr1000                |  |
-| arduino-mkrfox1200             |  |
-| arduino-mkrzero                |  |
+| arduino-mega2560               | @aabadie |
+| arduino-mkr1000                | @aabadie |
+| arduino-mkrfox1200             | @aabadie |
+| arduino-mkrzero                | @aabadie |
 | arduino-uno                    |  |
-| arduino-zero                   |  |
+| arduino-zero                   | IoT-LAB, @aabadie |
 | avsextrem                      |  |
-| b-l072z-lrwan1                 |  |
-| b-l475e-iot01a                 |  |
+| b-l072z-lrwan1                 | IoT-LAB, @aabadie |
+| b-l475e-iot01a                 | IoT-LAB, @aabadie |
 | blackpill                      |  |
 | bluepill                       |  |
 | calliope-mini                  |  |
