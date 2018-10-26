@@ -45,7 +45,16 @@ If a device is available on a dev board, put the board name in the Owners column
 | firefly                        | IoT-LAB |
 | fox                            |  |
 | frdm-k22f                      | @gebart |
+| frdm-k28f                      | @gebart |
 | frdm-k64f                      | @gebart |
+| frdm-ke02z                     | @gebart |
+| frdm-ke06z                     | @gebart |
+| frdm-kl02z                     | @gebart |
+| frdm-kl05z                     | @gebart |
+| frdm-kl25z                     | @gebart |
+| frdm-kl26z                     | @gebart |
+| frdm-kl27z                     | @gebart |
+| frdm-kl43z                     | @gebart |
 | frdm-kw41z                     | @gebart |
 | hifive1                        |  |
 | ikea-tradfri                   |  |
