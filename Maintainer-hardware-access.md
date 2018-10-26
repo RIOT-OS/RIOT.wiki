@@ -31,7 +31,6 @@ If a device is available on a dev board, put the board name in the Owners column
 | cc2650-launchpad               |  |
 | cc2650stk                      |  |
 | chronos                        |  |
-| common                         |  |
 | ek-lm4f120xl                   |  |
 | esp32-mh-et-live-minikit       |  |
 | esp32-olimex-evb               |  |
@@ -42,7 +41,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | esp8266-olimex-mod             |  |
 | esp8266-sparkfun-thing         |  |
 | f4vi1                          |  |
-| feather-m0                     |  |
+| feather-m0                     | @aabadie |
 | firefly                        |  |
 | fox                            |  |
 | frdm-k22f                      | @gebart |
@@ -56,9 +55,9 @@ If a device is available on a dev board, put the board name in the Owners column
 | limifrog-v1                    |  |
 | lobaro-lorabox                 |  |
 | maple-mini                     |  |
-| mbed_lpc1768                   |  |
+| mbed_lpc1768                   | @aabadie |
 | mega-xplained                  |  |
-| microbit                       |  |
+| microbit                       | @aabadie |
 | mips-malta                     |  |
 | msb-430                        |  |
 | msb-430h                       |  |
@@ -68,76 +67,76 @@ If a device is available on a dev board, put the board name in the Owners column
 | native (Linux)                 | almost everyone |
 | native (MacOS/OSX)             | @kYc0o |
 | nrf51dongle                    |  |
-| nrf52dk                        |  |
+| nrf52dk                        | IoT-LAB, @aabadie |
 | nrf6310                        |  |
-| nrf52840dk                     |  |
-| nucleo-f030r8                  |  |
+| nrf52840dk                     | @aabadie |
+| nucleo-f030r8                  | @aabadie |
 | nucleo-f031k6                  |  |
-| nucleo-f042k6                  |  |
-| nucleo-f070rb                  |  |
-| nucleo-f072rb                  |  |
-| nucleo-f091rc                  |  |
-| nucleo-f103rb                  |  |
-| nucleo-f207zg                  |  |
-| nucleo-f302r8                  |  |
-| nucleo-f303k8                  |  |
-| nucleo-f303re                  |  |
-| nucleo-f303ze                  |  |
-| nucleo-f334r8                  |  |
+| nucleo-f042k6                  | @aabadie |
+| nucleo-f070rb                  | @aabadie |
+| nucleo-f072rb                  | @aabadie |
+| nucleo-f091rc                  | @aabadie |
+| nucleo-f103rb                  | @aabadie |
+| nucleo-f207zg                  | @aabadie |
+| nucleo-f302r8                  | @aabadie |
+| nucleo-f303k8                  | @aabadie |
+| nucleo-f303re                  | @aabadie |
+| nucleo-f303ze                  | @aabadie |
+| nucleo-f334r8                  | @aabadie |
 | nucleo-f401re                  |  |
-| nucleo-f410rb                  |  |
-| nucleo-f411re                  |  |
-| nucleo-f412zg                  |  |
+| nucleo-f410rb                  | @aabadie |
+| nucleo-f411re                  | @aabadie |
+| nucleo-f412zg                  | @aabadie |
 | nucleo-f413zh                  |  |
-| nucleo-f429zi                  |  |
-| nucleo-f446re                  |  |
-| nucleo-f446ze                  |  |
-| nucleo-f722ze                  |  |
-| nucleo-f746zg                  |  |
-| nucleo-f767zi                  |  |
-| nucleo-l031k6                  |  |
-| nucleo-l053r8                  |  |
-| nucleo-l073rz                  |  |
-| nucleo-l152re                  |  |
-| nucleo-l432kc                  |  |
-| nucleo-l433rc                  |  |
-| nucleo-l452re                  |  |
-| nucleo-l476rg                  |  |
-| nucleo-l496zg                  |  |
-| nz32-sc151                     |  |
-| opencm904                      |  |
+| nucleo-f429zi                  | @aabadie |
+| nucleo-f446re                  | @aabadie |
+| nucleo-f446ze                  | @aabadie |
+| nucleo-f722ze                  | @aabadie |
+| nucleo-f746zg                  | @aabadie |
+| nucleo-f767zi                  | @aabadie |
+| nucleo-l031k6                  | @aabadie |
+| nucleo-l053r8                  | @aabadie |
+| nucleo-l073rz                  | @aabadie |
+| nucleo-l152re                  | @aabadie |
+| nucleo-l432kc                  | @aabadie |
+| nucleo-l433rc                  | @aabadie |
+| nucleo-l452re                  | @aabadie |
+| nucleo-l476rg                  | @aabadie |
+| nucleo-l496zg                  | @aabadie |
+| nz32-sc151                     | @aabadie |
+| opencm904                      | @aabadie |
 | openmote-b                     |  |
 | openmote-cc2538                |  |
 | pba-d-01-kw2x                  |  |
 | pic32-clicker                  |  |
 | pic32-wifire                   |  |
 | remote-pa                      |  |
-| remote-reva                    |  |
+| remote-reva                    | @aabadie |
 | remote-revb                    |  |
 | ruuvitag                       |  |
 | samd21-xpro                    |  |
 | saml21-xpro                    |  |
-| samr21-xpro                    | @gebart |
-| samr30-xpro                    |  |
+| samr21-xpro                    | @gebart, @aabadie |
+| samr30-xpro                    | IoT-LAB, @aabadie |
 | seeeduino_arch-pro             |  |
 | sensebox_samd21                |  |
-| slstk3401a                     |  |
+| slstk3401a                     | @aabadie |
 | slstk3402a                     |  |
 | sltb001a                       |  |
 | slwstk6000b                    |  |
 | slwstk6220a                    |  |
 | sodaq-autonomo                 |  |
-| sodaq-explorer                 |  |
+| sodaq-explorer                 | @aabadie |
 | sodaq-one                      |  |
 | spark-core                     |  |
 | stk3600                        |  |
 | stk3700                        |  |
-| stm32f0discovery               |  |
-| stm32f3discovery               |  |
-| stm32f4discovery               | @gebart |
-| stm32f429i-disc1               |  |
+| stm32f0discovery               | @aabadie |
+| stm32f3discovery               | @aabadie |
+| stm32f4discovery               | @gebart, @aabadie |
+| stm32f429i-disc1               | @aabadie |
 | stm32f769i-disco               |  |
-| stm32l476g-disco               |  |
+| stm32l476g-disco               | @aabadie |
 | teensy31                       |  |
 | telosb                         |  |
 | thingy52                       |  |
