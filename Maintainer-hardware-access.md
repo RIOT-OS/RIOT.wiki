@@ -42,7 +42,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | esp8266-sparkfun-thing         |  |
 | f4vi1                          |  |
 | feather-m0                     | @aabadie |
-| firefly                        |  |
+| firefly                        | IoT-LAB |
 | fox                            |  |
 | frdm-k22f                      | @gebart |
 | frdm-k64f                      | @gebart |
