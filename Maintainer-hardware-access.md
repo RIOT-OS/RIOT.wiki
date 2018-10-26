@@ -13,7 +13,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | ------------------------------ | ----------- |
 | acd52832                       |  |
 | airfy-beacon                   |  |
-| arduino-due                    |  |
+| arduino-due                    | @aabadie |
 | arduino-duemilanove            |  |
 | arduino-mega2560               | @aabadie |
 | arduino-mkr1000                | @aabadie |
