@@ -67,7 +67,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | native (Linux)                 | almost everyone |
 | native (MacOS/OSX)             | @kYc0o |
 | nrf51dongle                    |  |
-| nrf52dk                        | IoT-LAB, @aabadie |
+| nrf52dk                        | IoT-LAB, @aabadie @dylad |
 | nrf6310                        |  |
 | nrf52840dk                     | @aabadie |
 | nucleo-f030r8                  | @aabadie |
@@ -115,7 +115,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | remote-revb                    |  |
 | ruuvitag                       |  |
 | samd21-xpro                    |  |
-| saml21-xpro                    |  |
+| saml21-xpro                    |  @dylad |
 | samr21-xpro                    | IoT-LAB, @gebart, @aabadie |
 | samr30-xpro                    | IoT-LAB, @aabadie |
 | seeeduino_arch-pro             |  |
@@ -134,7 +134,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | stm32f0discovery               | @aabadie |
 | stm32f3discovery               | @aabadie |
 | stm32f4discovery               | @gebart, @aabadie |
-| stm32f429i-disc1               | @aabadie |
+| stm32f429i-disc1               | @aabadie @dylad |
 | stm32f769i-disco               |  |
 | stm32l476g-disco               | @aabadie |
 | teensy31                       |  |
@@ -156,7 +156,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | adcxx1c                        |  |
 | ads101x                        |  |
 | adt7310                        | @gebart |
-| adxl345                        |  |
+| adxl345                        |  @dylad |
 | apa102                         |  |
 | at30tse75x                     | IoT-LAB (samr21-xpro), @aabadie |
 | at86rf2xx                      | samr21-xpro (rf233), mulle (rf212b), iotlab-m3 (rf2xx) |
@@ -211,7 +211,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | my9221                         |  |
 | netdev_eth                     |  |
 | netdev_ieee802154              |  |
-| nrf24l01p                      |  |
+| nrf24l01p                      |  @dylad |
 | nvram                          |  |
 | nvram_spi                      | mulle |
 | pcd8544                        |  |
