@@ -100,7 +100,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | nucleo-l152re                  | @aabadie |
 | nucleo-l432kc                  | @aabadie |
 | nucleo-l433rc                  | @aabadie |
-| nucleo-l452re                  | @aabadie |
+| nucleo-l452re                  |  |
 | nucleo-l476rg                  | @aabadie |
 | nucleo-l496zg                  | @aabadie |
 | nz32-sc151                     | @aabadie |
