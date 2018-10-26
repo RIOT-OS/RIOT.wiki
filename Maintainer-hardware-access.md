@@ -57,7 +57,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | maple-mini                     |  |
 | mbed_lpc1768                   | @aabadie |
 | mega-xplained                  |  |
-| microbit                       | @aabadie |
+| microbit                       | IoT-LAB, @aabadie |
 | mips-malta                     |  |
 | msb-430                        |  |
 | msb-430h                       |  |
@@ -69,7 +69,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | nrf51dongle                    |  |
 | nrf52dk                        | IoT-LAB, @aabadie @dylad |
 | nrf6310                        |  |
-| nrf52840dk                     | @aabadie |
+| nrf52840dk                     | IoT-LAB, @aabadie |
 | nucleo-f030r8                  | @aabadie |
 | nucleo-f031k6                  |  |
 | nucleo-f042k6                  | @aabadie |
