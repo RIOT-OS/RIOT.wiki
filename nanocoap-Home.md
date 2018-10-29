@@ -26,9 +26,9 @@ See [#9309](https://github.com/RIOT-OS/RIOT/issues/9309) for combined gcoap and 
 ## Milestones
 | Release | Description |
 | ------- | ----------- |
-| pending | Block2 client support ([#8932](https://github.com/RIOT-OS/RIOT/pull/8932)) |
+| pending | Added Block2 client support ([#8932](https://github.com/RIOT-OS/RIOT/pull/8932)) |
 | pending | Get/Put specific string options based on generic string option functions ([#8920](https://github.com/RIOT-OS/RIOT/pull/8920)). |
 | 2018.07 | Generalize `nanocoap_get()` to `nanocoap_request()` ([#9086](https://github.com/RIOT-OS/RIOT/pull/9086)). |
 | 2018.07 | Use coap_pkt_t to create message, and use this to provide a simpler API for options ([#9085](https://github.com/RIOT-OS/RIOT/pull/9085)). |
-| 2018.04 | Added Block1 support ([#8788](https://github.com/RIOT-OS/RIOT/pull/8788)). |
+| 2018.04 | Added Block1 server support ([#8788](https://github.com/RIOT-OS/RIOT/pull/8788)). |
 | 2018.01 | Integrate as RIOT module ([#8123](https://github.com/RIOT-OS/RIOT/pull/8123)). Historically was an external package. |
