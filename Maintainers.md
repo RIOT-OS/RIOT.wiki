@@ -27,6 +27,9 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 #### Hamilton
 * Hyung-Sin Kim ([[https://github.com/Hyungsin]])
 
+#### Sense-Box
+* Leandro Lanzieri Rodriguez ([[https://github.com/leandrolanzieri]])
+
 #### Silicon Labs EFM32
 * Bas Stottelaar ([[https://github.com/basilfx]])
 
@@ -217,6 +220,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Martine Lenders ([[https://github.com/miri64]])
 * Kevin Weiss ([[https://github.com/MrKevinWeiss]])
 * Sebastian Meiling ([[https://github.com/smlng]])
+* Leandro Lanzieri Rodriguez ([[https://github.com/leandrolanzieri]])
 * Daniel Petry ([[https://github.com/danpetry]])
 * Alexandre Abadie ([[https://github.com/aabadie]])
 * Michel Rottleuthner ([[https://github.com/MichelRottleuthner]])
