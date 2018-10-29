@@ -22,7 +22,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | arduino-uno                    |  |
 | arduino-zero                   | IoT-LAB, @aabadie |
 | avsextrem                      |  |
-| b-l072z-lrwan1                 | IoT-LAB, @aabadie |
+| b-l072z-lrwan1                 | IoT-LAB, @aabadie, @jcarrano |
 | b-l475e-iot01a                 | IoT-LAB, @aabadie |
 | blackpill                      |  |
 | bluepill                       |  |
@@ -31,7 +31,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | cc2650-launchpad               |  |
 | cc2650stk                      |  |
 | chronos                        |  |
-| ek-lm4f120xl                   |  |
+| ek-lm4f120xl                   | @jcarrano |
 | esp32-mh-et-live-minikit       |  |
 | esp32-olimex-evb               |  |
 | esp32-wemos-lolin-d32-pro      |  |
@@ -116,7 +116,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | opencm904                      | @aabadie |
 | openmote-b                     |  |
 | openmote-cc2538                |  |
-| pba-d-01-kw2x                  |  |
+| pba-d-01-kw2x                  | @jcarrano |
 | pic32-clicker                  |  |
 | pic32-wifire                   |  |
 | remote-pa                      |  |
@@ -124,8 +124,8 @@ If a device is available on a dev board, put the board name in the Owners column
 | remote-revb                    |  |
 | ruuvitag                       |  |
 | samd21-xpro                    |  |
-| saml21-xpro                    |  @dylad |
-| samr21-xpro                    | IoT-LAB, @gebart, @aabadie |
+| saml21-xpro                    |  @dylad, @jcarrano |
+| samr21-xpro                    | IoT-LAB, @gebart, @aabadie, @jcarrano |
 | samr30-xpro                    | IoT-LAB, @aabadie |
 | seeeduino_arch-pro             |  |
 | sensebox_samd21                |  |
@@ -142,7 +142,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | stk3700                        |  |
 | stm32f0discovery               | @aabadie |
 | stm32f3discovery               | @aabadie |
-| stm32f4discovery               | @gebart, @aabadie |
+| stm32f4discovery               | @gebart, @aabadie, @jcarrano |
 | stm32f429i-disc1               | @aabadie @dylad |
 | stm32f769i-disco               |  |
 | stm32l476g-disco               | @aabadie |
