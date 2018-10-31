@@ -127,19 +127,19 @@ If a device is available on a dev board, put the board name in the Owners column
 | saml21-xpro                    |  @dylad, @jcarrano |
 | samr21-xpro                    | IoT-LAB, @gebart, @aabadie, @jcarrano |
 | samr30-xpro                    | IoT-LAB, @aabadie |
-| seeeduino_arch-pro             |  |
+| seeeduino_arch-pro             | @BasilFX |
 | sensebox_samd21                |  |
-| slstk3401a                     | @aabadie |
-| slstk3402a                     |  |
-| sltb001a                       |  |
+| slstk3401a                     | @aabadie, @BasilFX |
+| slstk3402a                     | @BasilFX |
+| sltb001a                       | @BasilFX |
 | slwstk6000b                    |  |
 | slwstk6220a                    |  |
 | sodaq-autonomo                 |  |
 | sodaq-explorer                 | @aabadie |
 | sodaq-one                      |  |
 | spark-core                     |  |
-| stk3600                        |  |
-| stk3700                        |  |
+| stk3600                        | @BasilFX |
+| stk3700                        | @BasilFX |
 | stm32f0discovery               | @aabadie |
 | stm32f3discovery               | @aabadie |
 | stm32f4discovery               | @gebart, @aabadie, @jcarrano |
