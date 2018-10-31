@@ -28,9 +28,9 @@ If a device is available on a dev board, put the board name in the Owners column
 | bluepill                       |  |
 | calliope-mini                  |  |
 | cc2538dk                       |  |
-| cc2650-launchpad               |  |
+| cc2650-launchpad               | @kaspar030 |
 | cc2650stk                      |  |
-| chronos                        |  |
+| chronos                        | @kaspar030 |
 | ek-lm4f120xl                   | @jcarrano |
 | esp32-mh-et-live-minikit       |  |
 | esp32-olimex-evb               |  |
@@ -56,7 +56,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | frdm-kl27z                     | @gebart |
 | frdm-kl43z                     | @gebart |
 | frdm-kw41z                     | @gebart |
-| hifive1                        |  |
+| hifive1                        | @kaspar030 |
 | ikea-tradfri                   |  |
 | iotlab-a8-m3                   | IoT-Lab |
 | iotlab-m3                      | IoT-Lab |
@@ -69,8 +69,8 @@ If a device is available on a dev board, put the board name in the Owners column
 | microbit                       | IoT-LAB, @aabadie |
 | mips-malta                     |  |
 | msb-430                        |  |
-| msb-430h                       |  |
-| msba2                          |  |
+| msb-430h                       | @kaspar030 |
+| msba2                          | @kaspar030 |
 | msbiot                         |  |
 | mulle                          | @gebart |
 | native (Linux)                 | almost everyone |
@@ -83,7 +83,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | nucleo-f031k6                  |  |
 | nucleo-f042k6                  | @aabadie |
 | nucleo-f070rb                  | @aabadie |
-| nucleo-f072rb                  | @aabadie |
+| nucleo-f072rb                  | @aabadie @kaspar030 |
 | nucleo-f091rc                  | @aabadie |
 | nucleo-f103rb                  | @aabadie |
 | nucleo-f207zg                  | @aabadie |
@@ -91,10 +91,10 @@ If a device is available on a dev board, put the board name in the Owners column
 | nucleo-f303k8                  | @aabadie |
 | nucleo-f303re                  | @aabadie |
 | nucleo-f303ze                  | @aabadie |
-| nucleo-f334r8                  | @aabadie |
-| nucleo-f401re                  |  |
+| nucleo-f334r8                  | @aabadie @kaspar030 |
+| nucleo-f401re                  | @kaspar030 |
 | nucleo-f410rb                  | @aabadie |
-| nucleo-f411re                  | @aabadie |
+| nucleo-f411re                  | @aabadie @kaspar030 |
 | nucleo-f412zg                  | @aabadie |
 | nucleo-f413zh                  |  |
 | nucleo-f429zi                  | @aabadie |
@@ -109,7 +109,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | nucleo-l152re                  | @aabadie |
 | nucleo-l432kc                  | @aabadie |
 | nucleo-l433rc                  | @aabadie |
-| nucleo-l452re                  |  |
+| nucleo-l452re                  | @kaspar030 |
 | nucleo-l476rg                  | @aabadie |
 | nucleo-l496zg                  | @aabadie |
 | nz32-sc151                     | @aabadie |
@@ -122,7 +122,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | remote-pa                      |  |
 | remote-reva                    | @aabadie |
 | remote-revb                    |  |
-| ruuvitag                       |  |
+| ruuvitag                       | @kaspar030 |
 | samd21-xpro                    |  |
 | saml21-xpro                    |  @dylad, @jcarrano |
 | samr21-xpro                    | IoT-LAB, @gebart, @aabadie, @jcarrano, @kb2ma |
@@ -173,7 +173,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | bh1750fvi                      |  |
 | bmp180                         | @aabadie |
 | bmx055                         |  |
-| bmx280                         | @aabadie |
+| bmx280                         | @aabadie @kaspar030 |
 | can_trx                        |  |
 | cc110x                         |  |
 | cc2420                         |  |
@@ -183,7 +183,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | dsp0401                        | @aabadie |
 | dynamixel                      |  |
 | enc28j60                       |  |
-| encx24j600                     |  |
+| encx24j600                     | @kaspar030 |
 | feetech                        |  |
 | fxos8700                       | frdm-k22f, frdm-k64f, frdm-kw41z, |
 | grove_ledbar                   |  |
@@ -209,7 +209,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | lsm303dlhc                     |  |
 | mag3110                        |  |
 | mcp9808                        | @kb2ma |
-| mma8x5x                        |  |
+| mma8x5x                        | @kaspar030 |
 | mma7660                        |  |
 | mpl3115a2                      |  |
 | mpu9150                        | @aabadie |
@@ -243,7 +243,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | sx127x                         | @aabadie |
 | tcs37727                       |  |
 | tja1042                        |  |
-| tmp006                         |  |
+| tmp006                         | @kaspar030 |
 | tsl2561                        | @aabadie |
 | tsl4531x                       |  |
 | uart_half_duplex               |  |
