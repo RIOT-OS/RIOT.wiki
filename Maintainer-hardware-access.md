@@ -208,6 +208,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | lsm6dsl                        | IoT-LAB (st-lrwan1, st-ionode, nrf52dk, etc), @aabadie |
 | lsm303dlhc                     |  |
 | mag3110                        |  |
+| mcp9808                        | @kb2ma |
 | mma8x5x                        |  |
 | mma7660                        |  |
 | mpl3115a2                      |  |
