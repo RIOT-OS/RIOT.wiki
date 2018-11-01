@@ -19,17 +19,17 @@ If a device is available on a dev board, put the board name in the Owners column
 | arduino-mkr1000                | @aabadie |
 | arduino-mkrfox1200             | @aabadie |
 | arduino-mkrzero                | @aabadie |
-| arduino-uno                    |  |
+| arduino-uno                    | HAW Hamburg, @smlng, @MrKevinWeiss, ...  |
 | arduino-zero                   | IoT-LAB, @aabadie |
 | avsextrem                      |  |
 | b-l072z-lrwan1                 | IoT-LAB, @aabadie, @jcarrano |
 | b-l475e-iot01a                 | IoT-LAB, @aabadie |
 | blackpill                      |  |
-| bluepill                       |  |
-| calliope-mini                  |  |
-| cc2538dk                       |  |
-| cc2650-launchpad               | @kaspar030 |
-| cc2650stk                      |  |
+| bluepill                       | HAW Hamburg, @smlng, @MrKevinWeiss, ... |
+| calliope-mini                  | HAW Hamburg, @smlng, @MrKevinWeiss, ... |
+| cc2538dk                       | HAW Hamburg, @A-Paul, @MrKevinWeiss, ... |
+| cc2650-launchpad               | @kaspar030, HAW Hamburg, @smlng, @MrKevinWeiss, ... |
+| cc2650stk                      | HAW Hamburg, @smlng, @MrKevinWeiss, ... |
 | chronos                        | @kaspar030 |
 | ek-lm4f120xl                   | @jcarrano |
 | esp32-mh-et-live-minikit       |  |
@@ -62,7 +62,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | iotlab-m3                      | IoT-Lab |
 | jiminy-mega256rfr2             |  |
 | limifrog-v1                    |  |
-| lobaro-lorabox                 |  |
+| lobaro-lorabox                 | HAW Hamburg, @leandrolanzieri, @smlng |
 | maple-mini                     |  |
 | mbed_lpc1768                   | @aabadie |
 | mega-xplained                  |  |
@@ -75,8 +75,8 @@ If a device is available on a dev board, put the board name in the Owners column
 | mulle                          | @gebart |
 | native (Linux)                 | almost everyone |
 | native (MacOS/OSX)             | @kYc0o |
-| nrf51dongle                    |  |
-| nrf52dk                        | IoT-LAB, @aabadie @dylad |
+| nrf51dongle                    | HAW Hamburg, @PeterKietzmann |
+| nrf52dk                        | IoT-LAB, @aabadie @dylad, HAW Hamburg, @MrKevinWeiss |
 | nrf6310                        |  |
 | nrf52840dk                     | IoT-LAB, @aabadie |
 | nucleo-f030r8                  | @aabadie |
@@ -114,21 +114,21 @@ If a device is available on a dev board, put the board name in the Owners column
 | nucleo-l496zg                  | @aabadie |
 | nz32-sc151                     | @aabadie |
 | opencm904                      | @aabadie |
-| openmote-b                     |  |
-| openmote-cc2538                |  |
+| openmote-b                     | HAW Hamburg, @MrKevinWeiss |
+| openmote-cc2538                | HAW Hamburg, @MrKevinWeiss |
 | pba-d-01-kw2x                  | @jcarrano |
 | pic32-clicker                  |  |
 | pic32-wifire                   |  |
 | remote-pa                      |  |
 | remote-reva                    | @aabadie |
-| remote-revb                    |  |
+| remote-revb                    | HAW Hamburg, @smlng |
 | ruuvitag                       | @kaspar030 |
 | samd21-xpro                    |  |
 | saml21-xpro                    |  @dylad, @jcarrano |
 | samr21-xpro                    | IoT-LAB, @gebart, @aabadie, @jcarrano, @kb2ma |
 | samr30-xpro                    | IoT-LAB, @aabadie |
 | seeeduino_arch-pro             | @BasilFX |
-| sensebox_samd21                |  |
+| sensebox_samd21                | HAW Hamburg, @leandrolanzieri |
 | slstk3401a                     | @aabadie, @BasilFX |
 | slstk3402a                     | @BasilFX |
 | sltb001a                       | @BasilFX |
@@ -155,7 +155,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | wsn430-v1_3b                   |  |
 | wsn430-v1_4                    |  |
 | yunjia-nrf51822                |  |
-| z1                             |  |
+| z1                             | HAW Hamburg, @PeterKietzmann |
 
 
 ## Peripheral devices
