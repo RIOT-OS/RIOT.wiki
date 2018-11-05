@@ -21,7 +21,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | arduino-mkrzero                | @aabadie |
 | arduino-uno                    | HAW Hamburg, @smlng, @MrKevinWeiss, ...  |
 | arduino-zero                   | IoT-LAB, @aabadie |
-| avsextrem                      |  |
+| avsextrem                      | FU Berlin |
 | b-l072z-lrwan1                 | IoT-LAB, @aabadie, @jcarrano |
 | b-l475e-iot01a                 | IoT-LAB, @aabadie |
 | blackpill                      |  |
@@ -116,7 +116,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | opencm904                      | @aabadie |
 | openmote-b                     | HAW Hamburg, @MrKevinWeiss |
 | openmote-cc2538                | HAW Hamburg, @MrKevinWeiss |
-| pba-d-01-kw2x                  | @jcarrano |
+| pba-d-01-kw2x                  | FU Berlin, @jcarrano |
 | pic32-clicker                  |  |
 | pic32-wifire                   |  |
 | remote-pa                      |  |
@@ -125,7 +125,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | ruuvitag                       | @kaspar030 |
 | samd21-xpro                    |  |
 | saml21-xpro                    |  @dylad, @jcarrano |
-| samr21-xpro                    | IoT-LAB, @gebart, @aabadie, @jcarrano, @kb2ma |
+| samr21-xpro                    | IoT-LAB, FU Berlin, @gebart, @aabadie, @jcarrano, @kb2ma |
 | samr30-xpro                    | IoT-LAB, @aabadie |
 | seeeduino_arch-pro             | @BasilFX |
 | sensebox_samd21                | HAW Hamburg, @leandrolanzieri |
@@ -179,7 +179,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | cc2420                         |  |
 | dht                            |  |
 | ds18                           |  |
-| ds1307                         |  |
+| ds1307                         | @miri64 (missing) |
 | dsp0401                        | @aabadie |
 | dynamixel                      |  |
 | enc28j60                       |  |
@@ -192,7 +192,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | hih6130                        |  |
 | hts221                         | IoT-LAB (st-lrwan1, st-ionode, nrf52dk, etc), @aabadie |
 | ina220                         | @gebart |
-| io1_xplained                   | IoT-LAB, @aabadie |
+| io1_xplained                   | IoT-LAB, @aabadie, @miri64 |
 | isl29020                       |  |
 | isl29125                       |  |
 | jc42                           |  |
@@ -251,3 +251,11 @@ If a device is available on a dev board, put the board name in the Owners column
 | veml6070                       | @aabadie |
 | w5100                          |  |
 | xbee                           | IoT-LAB (arduino-zero), @aabadie |
+
+## Further hardware
+| Hardware                       | Owners | Notes
+| ------------------------------ | ----------- | ---------------------------------------- |
+| arduino-leonardo               | @miri64     | Unsupported board, see [#7306](https://github.com/RIOT-OS/RIOT/pull/7306)
+| Redwire EconoTag r3            | @miri64     | Unsupported board, IEEE 802.15.4 sniffer |
+| CCC r0ket badge                | @miri64     | Unsupported board |
+| ksz8851snl                     | @miri64     | Unsupported samr21-xpro Ethernet extension (see [#4212](https://github.com/RIOT-OS/RIOT/pull/4212)) |
