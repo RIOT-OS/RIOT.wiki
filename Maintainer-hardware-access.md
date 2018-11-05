@@ -32,14 +32,14 @@ If a device is available on a dev board, put the board name in the Owners column
 | cc2650stk                      | HAW Hamburg, @smlng, @MrKevinWeiss, ... |
 | chronos                        | @kaspar030 |
 | ek-lm4f120xl                   | @jcarrano |
-| esp32-mh-et-live-minikit       |  |
-| esp32-olimex-evb               |  |
-| esp32-wemos-lolin-d32-pro      |  |
-| esp32-wroom-32                 |  |
-| esp32-wrover-kit               |  |
-| esp8266-esp-12x                |  |
-| esp8266-olimex-mod             |  |
-| esp8266-sparkfun-thing         |  |
+| esp32-mh-et-live-minikit       | @gschorcht |
+| esp32-olimex-evb               | @gschorcht |
+| esp32-wemos-lolin-d32-pro      | @gschorcht |
+| esp32-wroom-32                 | @gschorcht |
+| esp32-wrover-kit               | @gschorcht |
+| esp8266-esp-12x                | @gschorcht |
+| esp8266-olimex-mod             | @gschorcht |
+| esp8266-sparkfun-thing         | @gschorcht |
 | f4vi1                          |  |
 | feather-m0                     | @aabadie |
 | firefly                        | IoT-LAB |
@@ -165,7 +165,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | adcxx1c                        |  |
 | ads101x                        |  |
 | adt7310                        | @gebart |
-| adxl345                        |  @dylad |
+| adxl345                        | @dylad, @gschorcht |
 | apa102                         |  |
 | at30tse75x                     | IoT-LAB (samr21-xpro), @aabadie |
 | at86rf2xx                      | samr21-xpro (rf233), mulle (rf212b), iotlab-m3 (rf2xx) |
@@ -182,10 +182,10 @@ If a device is available on a dev board, put the board name in the Owners column
 | ds1307                         | @miri64 (missing) |
 | dsp0401                        | @aabadie |
 | dynamixel                      |  |
-| enc28j60                       |  |
+| enc28j60                       | @gschorcht |
 | encx24j600                     | @kaspar030 |
 | feetech                        |  |
-| fxos8700                       | frdm-k22f, frdm-k64f, frdm-kw41z, |
+| fxos8700                       | frdm-k22f, frdm-k64f, frdm-kw41z, @gschorcht |
 | grove_ledbar                   |  |
 | hd44780                        |  |
 | hdc1000                        |  |
@@ -201,15 +201,15 @@ If a device is available on a dev board, put the board name in the Owners column
 | l3g4200d                       |  |
 | lc709203f                      |  |
 | lis2dh12                       |  |
-| lis3dh                         | mulle |
-| lis3mdl                        |  |
+| lis3dh                         | mulle, @gschorcht |
+| lis3mdl                        | @gschorcht |
 | lpd8808                        |  |
 | lps331ap                       |  |
-| lsm6dsl                        | IoT-LAB (st-lrwan1, st-ionode, nrf52dk, etc), @aabadie |
+| lsm6dsl                        | IoT-LAB (st-lrwan1, st-ionode, nrf52dk, etc), @aabadie, @gschorcht |
 | lsm303dlhc                     |  |
 | mag3110                        |  |
 | mcp9808                        | @kb2ma |
-| mma8x5x                        | @kaspar030 |
+| mma8x5x                        | @kaspar030, @gschorcht (mma8451, mma8452) |
 | mma7660                        |  |
 | mpl3115a2                      |  |
 | mpu9150                        | @aabadie |
@@ -247,7 +247,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | tsl2561                        | @aabadie |
 | tsl4531x                       |  |
 | uart_half_duplex               |  |
-| vcnl40x0                       | @aabadie |
+| vcnl40x0                       | @aabadie, @gschorcht |
 | veml6070                       | @aabadie |
 | w5100                          |  |
 | xbee                           | IoT-LAB (arduino-zero), @aabadie |
