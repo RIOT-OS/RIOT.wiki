@@ -256,6 +256,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | Hardware                       | Owners | Notes
 | ------------------------------ | ----------- | ---------------------------------------- |
 | arduino-leonardo               | @miri64     | Unsupported board, see [#7306](https://github.com/RIOT-OS/RIOT/pull/7306)
+| esp32-sparkfun-thing           | @gschorcht  | Unsupported board
 | Redwire EconoTag r3            | @miri64     | Unsupported board, IEEE 802.15.4 sniffer |
 | CCC r0ket badge                | @miri64     | Unsupported board |
 | ksz8851snl                     | @miri64     | Unsupported samr21-xpro Ethernet extension (see [#4212](https://github.com/RIOT-OS/RIOT/pull/4212)) |
