@@ -214,7 +214,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | mpl3115a2                      |  |
 | mpu9150                        | @aabadie |
 | mq3                            |  |
-| mrf24j40                       |  |
+| mrf24j40                       | @gschorcht |
 | mtd                            |  |
 | mtd_sdcard                     |  |
 | mtd_spi_nor                    | mulle |
@@ -249,7 +249,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | uart_half_duplex               |  |
 | vcnl40x0                       | @aabadie, @gschorcht |
 | veml6070                       | @aabadie |
-| w5100                          |  |
+| w5100                          | @gschorcht |
 | xbee                           | IoT-LAB (arduino-zero), @aabadie |
 
 ## Further hardware
