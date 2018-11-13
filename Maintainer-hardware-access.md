@@ -64,7 +64,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | limifrog-v1                    |  |
 | lobaro-lorabox                 | HAW Hamburg, @leandrolanzieri, @smlng |
 | maple-mini                     |  |
-| mbed_lpc1768                   | @aabadie |
+| mbed_lpc1768                   | @aabadie, FU Berlin @danpetry|
 | mega-xplained                  |  |
 | microbit                       | IoT-LAB, @aabadie |
 | mips-malta                     |  |
@@ -94,7 +94,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | nucleo-f334r8                  | @aabadie @kaspar030 |
 | nucleo-f401re                  | @kaspar030 |
 | nucleo-f410rb                  | @aabadie |
-| nucleo-f411re                  | @aabadie @kaspar030 |
+| nucleo-f411re                  | @aabadie @kaspar030, FU Berlin, @danpetry |
 | nucleo-f412zg                  | @aabadie |
 | nucleo-f413zh                  |  |
 | nucleo-f429zi                  | @aabadie |
@@ -115,8 +115,8 @@ If a device is available on a dev board, put the board name in the Owners column
 | nz32-sc151                     | @aabadie |
 | opencm904                      | @aabadie |
 | openmote-b                     | HAW Hamburg, @MrKevinWeiss |
-| openmote-cc2538                | HAW Hamburg, @MrKevinWeiss |
-| pba-d-01-kw2x                  | FU Berlin, @jcarrano |
+| openmote-cc2538                | HAW Hamburg, @MrKevinWeiss, FU Berlin, @danpetry |
+| pba-d-01-kw2x                  | FU Berlin, @jcarrano @danpetry |
 | pic32-clicker                  |  |
 | pic32-wifire                   |  |
 | remote-pa                      |  |
@@ -125,10 +125,10 @@ If a device is available on a dev board, put the board name in the Owners column
 | ruuvitag                       | @kaspar030 |
 | samd21-xpro                    |  |
 | saml21-xpro                    |  @dylad, @jcarrano |
-| samr21-xpro                    | IoT-LAB, FU Berlin, @gebart, @aabadie, @jcarrano, @kb2ma |
+| samr21-xpro                    | IoT-LAB, FU Berlin, @gebart, @aabadie, @jcarrano, @kb2ma, @danpetry |
 | samr30-xpro                    | IoT-LAB, @aabadie |
 | seeeduino_arch-pro             | @BasilFX |
-| sensebox_samd21                | HAW Hamburg, @leandrolanzieri |
+| sensebox_samd21                | HAW Hamburg, @leandrolanzieri, FU Berlin, @danpetry |
 | slstk3401a                     | @aabadie, @BasilFX |
 | slstk3402a                     | @BasilFX |
 | sltb001a                       | @BasilFX |
@@ -172,13 +172,14 @@ If a device is available on a dev board, put the board name in the Owners column
 | ata8520e                       | @aabadie |
 | bh1750fvi                      |  |
 | bmp180                         | @aabadie |
+| bmp280                         | FU Berlin, @danpetry |
 | bmx055                         |  |
 | bmx280                         | @aabadie @kaspar030 |
 | can_trx                        |  |
 | cc110x                         |  |
 | cc2420                         |  |
 | dht                            |  |
-| ds18                           |  |
+| ds18                           | FU Berlin, @danpetry |
 | ds1307                         | @miri64 (missing) |
 | dsp0401                        | @aabadie |
 | dynamixel                      |  |
@@ -189,6 +190,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | grove_ledbar                   |  |
 | hd44780                        |  |
 | hdc1000                        |  |
+| hdc1080                        | FU Berlin, @danpetry |
 | hih6130                        |  |
 | hts221                         | IoT-LAB (st-lrwan1, st-ionode, nrf52dk, etc), @aabadie |
 | ina220                         | @gebart |
@@ -245,10 +247,10 @@ If a device is available on a dev board, put the board name in the Owners column
 | tja1042                        |  |
 | tmp006                         | @kaspar030 |
 | tsl2561                        | @aabadie |
-| tsl4531x                       |  |
+| tsl4531x                       | FU Berlin, @danpetry |
 | uart_half_duplex               |  |
 | vcnl40x0                       | @aabadie, @gschorcht |
-| veml6070                       | @aabadie |
+| veml6070                       | @aabadie, FU Berlin, @danpetry |
 | w5100                          | @gschorcht |
 | xbee                           | IoT-LAB (arduino-zero), @aabadie |
 
