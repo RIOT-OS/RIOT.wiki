@@ -232,6 +232,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | pulse_counter                  |  |
 | rgbled                         |  |
 | rn2xx3                         | @aabadie |
+| rfm9xw                         | FU Berlin, @danpetry |
 | saul                           |  |
 | sdcard_spi                     |  |
 | servo                          | @gebart |
