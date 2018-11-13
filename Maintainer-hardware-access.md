@@ -106,9 +106,9 @@ If a device is available on a dev board, put the board name in the Owners column
 | nucleo-l031k6                  | @aabadie |
 | nucleo-l053r8                  | @aabadie |
 | nucleo-l073rz                  | @aabadie |
-| nucleo-l152re                  | @aabadie, FU Berlin, @danpetry |
+| nucleo-l152re                  | @aabadie, FU Berlin, @danpetry, @jia200x |
 | nucleo-l432kc                  | @aabadie |
-| nucleo-l433rc                  | @aabadie |
+| nucleo-l433rc                  | @aabadie, @jia200x |
 | nucleo-l452re                  | @kaspar030 |
 | nucleo-l476rg                  | @aabadie |
 | nucleo-l496zg                  | @aabadie |
