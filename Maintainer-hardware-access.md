@@ -22,7 +22,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | arduino-uno                    | HAW Hamburg, @smlng, @MrKevinWeiss, ...  |
 | arduino-zero                   | IoT-LAB, @aabadie |
 | avsextrem                      | FU Berlin |
-| b-l072z-lrwan1                 | IoT-LAB, @aabadie, @jcarrano |
+| b-l072z-lrwan1                 | IoT-LAB, @aabadie, @jcarrano, @jia200x |
 | b-l475e-iot01a                 | IoT-LAB, @aabadie |
 | blackpill                      |  |
 | bluepill                       | HAW Hamburg, @smlng, @MrKevinWeiss, ... |
