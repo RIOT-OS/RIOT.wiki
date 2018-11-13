@@ -125,7 +125,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | ruuvitag                       | @kaspar030 |
 | samd21-xpro                    |  |
 | saml21-xpro                    |  @dylad, FU Berlin, @jcarrano, @danpetry |
-| samr21-xpro                    | IoT-LAB, FU Berlin, @gebart, @aabadie, @jcarrano, @kb2ma, @danpetry |
+| samr21-xpro                    | IoT-LAB, FU Berlin, @gebart, @aabadie, @jcarrano, @kb2ma, @danpetry, @jia200x |
 | samr30-xpro                    | IoT-LAB, @aabadie |
 | seeeduino_arch-pro             | @BasilFX |
 | sensebox_samd21                | HAW Hamburg, @leandrolanzieri, FU Berlin, @danpetry |
