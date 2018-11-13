@@ -5,7 +5,7 @@ nanocoap is a native implementation of [[CoAP for RIOT|CoAP-Home]]. Client messa
 | Feature | Description |
 | ------- | ---------- |
 | Confirmable message type | Supports piggybacked ACKs |
-| [Block extension](https://tools.ietf.org/html/rfc7959) | Provides Block1 server and Block2 client (in pending 2018.10 release)|
+| [Block extension](https://tools.ietf.org/html/rfc7959) | Provides Block1 server and Block2 client |
 | [Observe extension](https://tools.ietf.org/html/rfc7641) | Not implemented |
 
 ## Learning More
@@ -21,13 +21,13 @@ See all open 'nanocoap' [PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%
 
 
 ## Roadmap
-See [#9309](https://github.com/RIOT-OS/RIOT/issues/9309) for combined gcoap and nanocoap roadmap. Below are other features we have in mind.
+See [#9309](https://github.com/RIOT-OS/RIOT/issues/9309) for combined gcoap and nanocoap roadmap.
 
 ## Milestones
 | Release | Description |
 | ------- | ----------- |
-| pending | Added Block2 client support ([#8932](https://github.com/RIOT-OS/RIOT/pull/8932)) |
-| pending | Get/Put specific string options based on generic string option functions ([#8920](https://github.com/RIOT-OS/RIOT/pull/8920)). |
+| 2018.10 | Added Block2 client support ([#8932](https://github.com/RIOT-OS/RIOT/pull/8932)) |
+| 2018.10 | Get/Put specific string options based on generic string option functions ([#8920](https://github.com/RIOT-OS/RIOT/pull/8920)). |
 | 2018.07 | Generalize `nanocoap_get()` to `nanocoap_request()` ([#9086](https://github.com/RIOT-OS/RIOT/pull/9086)). |
 | 2018.07 | Use coap_pkt_t to create message, and use this to provide a simpler API for options ([#9085](https://github.com/RIOT-OS/RIOT/pull/9085)). |
 | 2018.04 | Added Block1 server support ([#8788](https://github.com/RIOT-OS/RIOT/pull/8788)). |
