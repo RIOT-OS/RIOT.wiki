@@ -220,7 +220,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | mtd                            |  |
 | mtd_sdcard                     |  |
 | mtd_spi_nor                    | mulle |
-| my9221                         |  |
+| my9221                         |  @jia200x |
 | netdev_eth                     |  |
 | netdev_ieee802154              |  |
 | nrf24l01p                      |  @dylad |
