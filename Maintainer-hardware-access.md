@@ -31,7 +31,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | cc2650-launchpad               | @kaspar030, HAW Hamburg, @smlng, @MrKevinWeiss, ... |
 | cc2650stk                      | HAW Hamburg, @smlng, @MrKevinWeiss, ... |
 | chronos                        | @kaspar030 |
-| ek-lm4f120xl                   | @jcarrano |
+| ek-lm4f120xl                   | FU Berlin, @jcarrano, @danpetry |
 | esp32-mh-et-live-minikit       | @gschorcht |
 | esp32-olimex-evb               | @gschorcht |
 | esp32-wemos-lolin-d32-pro      | @gschorcht |
@@ -106,7 +106,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | nucleo-l031k6                  | @aabadie |
 | nucleo-l053r8                  | @aabadie |
 | nucleo-l073rz                  | @aabadie |
-| nucleo-l152re                  | @aabadie |
+| nucleo-l152re                  | @aabadie, FU Berlin, @danpetry |
 | nucleo-l432kc                  | @aabadie |
 | nucleo-l433rc                  | @aabadie |
 | nucleo-l452re                  | @kaspar030 |
@@ -124,7 +124,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | remote-revb                    | HAW Hamburg, @smlng |
 | ruuvitag                       | @kaspar030 |
 | samd21-xpro                    |  |
-| saml21-xpro                    |  @dylad, @jcarrano |
+| saml21-xpro                    |  @dylad, FU Berlin, @jcarrano, @danpetry |
 | samr21-xpro                    | IoT-LAB, FU Berlin, @gebart, @aabadie, @jcarrano, @kb2ma, @danpetry |
 | samr30-xpro                    | IoT-LAB, @aabadie |
 | seeeduino_arch-pro             | @BasilFX |
