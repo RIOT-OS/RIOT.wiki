@@ -263,3 +263,4 @@ If a device is available on a dev board, put the board name in the Owners column
 | Redwire EconoTag r3            | @miri64     | Unsupported board, IEEE 802.15.4 sniffer |
 | CCC r0ket badge                | @miri64     | Unsupported board |
 | ksz8851snl                     | @miri64     | Unsupported samr21-xpro Ethernet extension (see [#4212](https://github.com/RIOT-OS/RIOT/pull/4212)) |
+| Seeeduino LoraWAN              | @dylad      | Unsupported board with RHF76 module (LoRa over AT command) |
