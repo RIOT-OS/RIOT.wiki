@@ -22,7 +22,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | arduino-uno                    | HAW Hamburg, @smlng, @MrKevinWeiss, ...  |
 | arduino-zero                   | IoT-LAB, @aabadie |
 | avsextrem                      | FU Berlin |
-| b-l072z-lrwan1                 | IoT-LAB, @aabadie, @jcarrano, @jia200x |
+| b-l072z-lrwan1                 | IoT-LAB, @aabadie, @jcarrano, @jia200x, @leandrolanzieri |
 | b-l475e-iot01a                 | IoT-LAB, @aabadie |
 | blackpill                      |  |
 | bluepill                       | HAW Hamburg, @smlng, @MrKevinWeiss, ... |
@@ -85,7 +85,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | nucleo-f070rb                  | @aabadie |
 | nucleo-f072rb                  | @aabadie @kaspar030 |
 | nucleo-f091rc                  | @aabadie |
-| nucleo-f103rb                  | @aabadie |
+| nucleo-f103rb                  | @aabadie, HAW Hamburg, @leandrolanzieri |
 | nucleo-f207zg                  | @aabadie |
 | nucleo-f302r8                  | @aabadie |
 | nucleo-f303k8                  | @aabadie |
@@ -125,12 +125,12 @@ If a device is available on a dev board, put the board name in the Owners column
 | ruuvitag                       | @kaspar030 |
 | samd21-xpro                    |  |
 | saml21-xpro                    |  @dylad, FU Berlin, @jcarrano, @danpetry |
-| samr21-xpro                    | IoT-LAB, FU Berlin, @gebart, @aabadie, @jcarrano, @kb2ma, @danpetry, @jia200x |
+| samr21-xpro                    | IoT-LAB, FU Berlin, @gebart, @aabadie, @jcarrano, @kb2ma, @danpetry, @jia200x, @leandrolanzieri |
 | samr30-xpro                    | IoT-LAB, @aabadie |
 | seeeduino_arch-pro             | @BasilFX |
 | sensebox_samd21                | HAW Hamburg, @leandrolanzieri, FU Berlin, @danpetry |
 | slstk3401a                     | @aabadie, @BasilFX |
-| slstk3402a                     | @BasilFX |
+| slstk3402a                     | @BasilFX, HAW Hamburg, @leandrolanzieri |
 | sltb001a                       | @BasilFX |
 | slwstk6000b                    |  |
 | slwstk6220a                    |  |
