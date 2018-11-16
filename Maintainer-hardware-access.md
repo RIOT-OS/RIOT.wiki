@@ -24,8 +24,8 @@ If a device is available on a dev board, put the board name in the Owners column
 | avsextrem                      | FU Berlin |
 | b-l072z-lrwan1                 | IoT-LAB, @aabadie, @jcarrano, @jia200x, @leandrolanzieri |
 | b-l475e-iot01a                 | IoT-LAB, @aabadie |
-| blackpill                      |  |
-| bluepill                       | HAW Hamburg, @smlng, @MrKevinWeiss, ... |
+| blackpill                      | @bergzand |
+| bluepill                       | HAW Hamburg, @smlng, @MrKevinWeiss, @bergzand, ... |
 | calliope-mini                  | HAW Hamburg, @smlng, @MrKevinWeiss, ... |
 | cc2538dk                       | HAW Hamburg, @A-Paul, @MrKevinWeiss, ... |
 | cc2650-launchpad               | @kaspar030, HAW Hamburg, @smlng, @MrKevinWeiss, ... |
@@ -63,7 +63,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | jiminy-mega256rfr2             |  |
 | limifrog-v1                    |  |
 | lobaro-lorabox                 | HAW Hamburg, @leandrolanzieri, @smlng |
-| maple-mini                     |  |
+| maple-mini                     | @bergzand |
 | mbed_lpc1768                   | @aabadie, FU Berlin @danpetry|
 | mega-xplained                  |  |
 | microbit                       | IoT-LAB, @aabadie |
@@ -92,13 +92,13 @@ If a device is available on a dev board, put the board name in the Owners column
 | nucleo-f303re                  | @aabadie |
 | nucleo-f303ze                  | @aabadie |
 | nucleo-f334r8                  | @aabadie @kaspar030 |
-| nucleo-f401re                  | @kaspar030 |
+| nucleo-f401re                  | @kaspar030, @bergzand |
 | nucleo-f410rb                  | @aabadie |
 | nucleo-f411re                  | @aabadie @kaspar030, FU Berlin, @danpetry |
 | nucleo-f412zg                  | @aabadie |
 | nucleo-f413zh                  |  |
 | nucleo-f429zi                  | @aabadie |
-| nucleo-f446re                  | @aabadie |
+| nucleo-f446re                  | @aabadie, @bergzand |
 | nucleo-f446ze                  | @aabadie |
 | nucleo-f722ze                  | @aabadie |
 | nucleo-f746zg                  | @aabadie |
@@ -174,7 +174,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | bmp180                         | @aabadie |
 | bmp280                         | FU Berlin, @danpetry |
 | bmx055                         |  |
-| bmx280                         | @aabadie @kaspar030 |
+| bmx280                         | @aabadie, @kaspar030, @bergzand |
 | can_trx                        |  |
 | cc110x                         |  |
 | cc2420                         |  |
@@ -183,21 +183,21 @@ If a device is available on a dev board, put the board name in the Owners column
 | ds1307                         | @miri64 (missing) |
 | dsp0401                        | @aabadie |
 | dynamixel                      |  |
-| enc28j60                       | @gschorcht |
+| enc28j60                       | @gschorcht, @bergzand |
 | encx24j600                     | @kaspar030 |
 | feetech                        |  |
 | fxos8700                       | frdm-k22f, frdm-k64f, frdm-kw41z, @gschorcht |
 | grove_ledbar                   |  |
-| hd44780                        |  |
+| hd44780                        | @bergzand |
 | hdc1000                        |  |
-| hdc1080                        | FU Berlin, @danpetry |
+| hdc1080                        | FU Berlin, @danpetry, @bergzand |
 | hih6130                        |  |
 | hts221                         | IoT-LAB (st-lrwan1, st-ionode, nrf52dk, etc), @aabadie |
 | ina220                         | @gebart |
 | io1_xplained                   | IoT-LAB, @aabadie, @miri64 |
 | isl29020                       |  |
 | isl29125                       |  |
-| jc42                           |  |
+| jc42                           | @bergzand |
 | kw2xrf                         | pba-d-01-kw2x |
 | kw41zrf                        | frdm-kw41z |
 | l3g4200d                       |  |
@@ -216,7 +216,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | mpl3115a2                      |  |
 | mpu9150                        | @aabadie |
 | mq3                            |  |
-| mrf24j40                       | @gschorcht |
+| mrf24j40                       | @gschorcht, @bergzand |
 | mtd                            |  |
 | mtd_sdcard                     |  |
 | mtd_spi_nor                    | mulle |
