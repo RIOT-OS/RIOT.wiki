@@ -221,8 +221,6 @@ If a device is available on a dev board, put the board name in the Owners column
 | mtd_sdcard                     |  |
 | mtd_spi_nor                    | mulle |
 | my9221                         |  @jia200x |
-| netdev_eth                     |  |
-| netdev_ieee802154              |  |
 | nrf24l01p                      |  @dylad |
 | nvram                          |  |
 | nvram_spi                      | mulle |
@@ -239,7 +237,6 @@ If a device is available on a dev board, put the board name in the Owners column
 | sht1x                          |  |
 | si70xx                         | @aabadie |
 | si114x                         | @aabadie |
-| slipdev                        |  |
 | srf02                          |  |
 | srf04                          | @aabadie |
 | srf08                          |  |
