@@ -14,12 +14,12 @@ If a device is available on a dev board, put the board name in the Owners column
 | acd52832                       |  |
 | airfy-beacon                   |  |
 | arduino-due                    | @aabadie |
-| arduino-duemilanove            |  |
+| arduino-duemilanove            | @ZetaR60 |
 | arduino-mega2560               | @aabadie |
 | arduino-mkr1000                | @aabadie |
 | arduino-mkrfox1200             | @aabadie |
 | arduino-mkrzero                | @aabadie |
-| arduino-uno                    | HAW Hamburg, @smlng, @MrKevinWeiss, ...  |
+| arduino-uno                    | HAW Hamburg, @smlng, @MrKevinWeiss, @ZetaR60, ...  |
 | arduino-zero                   | IoT-LAB, @aabadie |
 | avsextrem                      | FU Berlin |
 | b-l072z-lrwan1                 | IoT-LAB, @aabadie, @jcarrano, @jia200x, @leandrolanzieri |
@@ -65,7 +65,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | lobaro-lorabox                 | HAW Hamburg, @leandrolanzieri, @smlng |
 | maple-mini                     | @bergzand |
 | mbed_lpc1768                   | @aabadie, FU Berlin @danpetry|
-| mega-xplained                  |  |
+| mega-xplained                  | @ZetaR60 |
 | microbit                       | IoT-LAB, @aabadie |
 | mips-malta                     |  |
 | msb-430                        |  |
@@ -163,7 +163,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | Devices                        | Owners |
 | ------------------------------ | ----------- |
 | adcxx1c                        |  |
-| ads101x                        |  |
+| ads101x                        | @ZetaR60 |
 | adt7310                        | @gebart |
 | adxl345                        | @dylad, @gschorcht |
 | apa102                         |  |
