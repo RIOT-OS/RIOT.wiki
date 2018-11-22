@@ -24,9 +24,9 @@ We are constantly looking for more maintainers. So if you are up for that, pleas
 
 To contact maintainers, the best is to interact over actual RIOT code on [GitHub](https://github.com/RIOT-OS/RIOT/pulls).
 
-### Design Teams and Task Forces
+### Task Forces
 
-[Design Teams](https://github.com/RIOT-OS/RIOT/wiki/Design-Teams) may be temporarily appointed to explore and compare alternative solutions and report back on this basis to the community. Parts of the community are gathered in [Task Forces](https://github.com/RIOT-OS/RIOT/wiki/Task-Forces), which provides a specific venue focusing on a particular technical topic. 
+Parts of the community are gathered in [Task Forces](https://github.com/RIOT-OS/RIOT/wiki/Task-Forces), which provides a specific venue focusing on a particular technical topic. 
 
 ### Coordinators
 
