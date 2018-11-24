@@ -45,15 +45,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | firefly                        | IoT-LAB |
 | fox                            |  |
 | frdm-k22f                      | @gebart |
-| frdm-k28f                      | @gebart |
 | frdm-k64f                      | @gebart |
-| frdm-ke02z                     | @gebart |
-| frdm-ke06z                     | @gebart |
-| frdm-kl02z                     | @gebart |
-| frdm-kl05z                     | @gebart |
-| frdm-kl25z                     | @gebart |
-| frdm-kl26z                     | @gebart |
-| frdm-kl27z                     | @gebart |
 | frdm-kl43z                     | @gebart |
 | frdm-kw41z                     | @gebart |
 | hifive1                        | @kaspar030 |
@@ -257,6 +249,14 @@ If a device is available on a dev board, put the board name in the Owners column
 | ------------------------------ | ----------- | ---------------------------------------- |
 | arduino-leonardo               | @miri64     | Unsupported board, see [#7306](https://github.com/RIOT-OS/RIOT/pull/7306)
 | esp32-sparkfun-thing           | @gschorcht  | Unsupported board
+| frdm-k28f                      | @gebart | Not yet supported, NXP Kinetis development board |
+| frdm-ke02z                     | @gebart | Not yet supported, NXP Kinetis development board |
+| frdm-ke06z                     | @gebart | Not yet supported, NXP Kinetis development board |
+| frdm-kl02z                     | @gebart | Not yet supported, NXP Kinetis development board |
+| frdm-kl05z                     | @gebart | Not yet supported, NXP Kinetis development board |
+| frdm-kl25z                     | @gebart | Not yet supported, NXP Kinetis development board |
+| frdm-kl26z                     | @gebart | Not yet supported, NXP Kinetis development board |
+| frdm-kl27z                     | @gebart | Not yet supported, NXP Kinetis development board |
 | Redwire EconoTag r3            | @miri64     | Unsupported board, IEEE 802.15.4 sniffer |
 | CCC r0ket badge                | @miri64     | Unsupported board |
 | ksz8851snl                     | @miri64     | Unsupported samr21-xpro Ethernet extension (see [#4212](https://github.com/RIOT-OS/RIOT/pull/4212)) |
