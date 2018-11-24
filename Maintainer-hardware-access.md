@@ -47,7 +47,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | frdm-k22f                      | @gebart |
 | frdm-k64f                      | @gebart |
 | frdm-kl43z                     | @gebart |
-| frdm-kw41z                     | @gebart |
+| frdm-kw41z                     | IoT-Lab (Saclay site), @gebart |
 | hifive1                        | @kaspar030 |
 | ikea-tradfri                   |  |
 | iotlab-a8-m3                   | IoT-Lab |
