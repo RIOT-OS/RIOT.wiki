@@ -22,8 +22,8 @@ If a device is available on a dev board, put the board name in the Owners column
 | arduino-uno                    | HAW Hamburg, @smlng, @MrKevinWeiss, @ZetaR60, ...  |
 | arduino-zero                   | IoT-LAB, @aabadie |
 | avsextrem                      | FU Berlin |
-| b-l072z-lrwan1                 | IoT-LAB, @aabadie, @jcarrano, @jia200x, @leandrolanzieri |
-| b-l475e-iot01a                 | IoT-LAB, @aabadie |
+| b-l072z-lrwan1                 | IoT-LAB, @aabadie, @jcarrano, @jia200x, @leandrolanzieri @vincent-d |
+| b-l475e-iot01a                 | IoT-LAB, @aabadie @vincent-d |
 | blackpill                      | @bergzand |
 | bluepill                       | HAW Hamburg, @smlng, @MrKevinWeiss, @bergzand, ... |
 | calliope-mini                  | HAW Hamburg, @smlng, @MrKevinWeiss, ... |
@@ -73,12 +73,12 @@ If a device is available on a dev board, put the board name in the Owners column
 | nrf52840dk                     | IoT-LAB, @aabadie |
 | nucleo-f030r8                  | @aabadie |
 | nucleo-f031k6                  |  |
-| nucleo-f042k6                  | @aabadie |
+| nucleo-f042k6                  | @aabadie @vincent-d |
 | nucleo-f070rb                  | @aabadie |
 | nucleo-f072rb                  | @aabadie @kaspar030 |
-| nucleo-f091rc                  | @aabadie |
+| nucleo-f091rc                  | @aabadie @vincent-d |
 | nucleo-f103rb                  | @aabadie, HAW Hamburg, @leandrolanzieri |
-| nucleo-f207zg                  | @aabadie |
+| nucleo-f207zg                  | @aabadie @vincent-d |
 | nucleo-f302r8                  | @aabadie |
 | nucleo-f303k8                  | @aabadie |
 | nucleo-f303re                  | @aabadie |
@@ -88,7 +88,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | nucleo-f410rb                  | @aabadie |
 | nucleo-f411re                  | @aabadie @kaspar030, FU Berlin, @danpetry |
 | nucleo-f412zg                  | @aabadie |
-| nucleo-f413zh                  |  |
+| nucleo-f413zh                  | @vincent-d |
 | nucleo-f429zi                  | @aabadie |
 | nucleo-f446re                  | @aabadie, @bergzand |
 | nucleo-f446ze                  | @aabadie |
@@ -103,7 +103,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | nucleo-l433rc                  | @aabadie, @jia200x |
 | nucleo-l452re                  | @kaspar030 |
 | nucleo-l476rg                  | @aabadie |
-| nucleo-l496zg                  | @aabadie |
+| nucleo-l496zg                  | @aabadie @vincent-d |
 | nz32-sc151                     | @aabadie |
 | opencm904                      | @aabadie |
 | openmote-b                     | HAW Hamburg, @MrKevinWeiss |
@@ -136,12 +136,12 @@ If a device is available on a dev board, put the board name in the Owners column
 | stm32f3discovery               | @aabadie |
 | stm32f4discovery               | @gebart, @aabadie, @jcarrano |
 | stm32f429i-disc1               | @aabadie @dylad |
-| stm32f769i-disco               |  |
+| stm32f769i-disco               | @vincent-d |
 | stm32l476g-disco               | @aabadie |
 | teensy31                       |  |
 | telosb                         |  |
 | thingy52                       |  |
-| ublox-c030-u201                |  |
+| ublox-c030-u201                | @vincent-d |
 | udoo                           |  |
 | waspmote-pro                   |  |
 | wsn430-v1_3b                   |  |
