@@ -28,15 +28,21 @@ See the online API documentation for [gcoap itself](http://doc.riot-os.org/group
 | Feature | Description |
 | ------- | ---------- |
 | Context parameter for request [#9857](https://github.com/RIOT-OS/RIOT/pull/9857) | In process  |
+| Accept NULL path for `gcoap_req_init()` [#10501](https://github.com/RIOT-OS/RIOT/pull/10501) | Waiting for review  |
 
 See all open 'gcoap' [PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%93&q=is%3Apr+sort%3Aupdated-desc+gcoap+is%3Aopen+) and [Issues](https://github.com/RIOT-OS/RIOT/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+gcoap). See all CoAP-tagged [PRs](https://github.com/RIOT-OS/RIOT/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc+label%3ACoAP) and [Issues](https://github.com/RIOT-OS/RIOT/issues?q=is%3Aissue+is%3Aopen+label%3ACoAP).
 
 ## Roadmap
-See [#9309](https://github.com/RIOT-OS/RIOT/issues/9309) for combined gcoap and nanocoap roadmap. Below are other features we have in mind.
+See [#9309](https://github.com/RIOT-OS/RIOT/issues/9309) for combined gcoap and nanocoap roadmap.
 
-* [#9000](https://github.com/RIOT-OS/RIOT/pull/9000) increased gcoap stack size. A significant source of the problem was the size of the `coap_pkt_t` struct for gcoap, and [#9156](https://github.com/RIOT-OS/RIOT/pull/9156) reduces that struct size. Once that PR is complete, create a PR to reset stack size.
-* [#9156](https://github.com/RIOT-OS/RIOT/pull/9156) allows addition of any CoAP option. However, gcoap_req_init() always adds a Uri-Path option, which makes it impossible to add an option with a lower option number. Allow gcoap_req_init() to accept a NULL path. (Also update the function doc for the code to specify COAP_METHOD_XXX.)
-* With [#9156](https://github.com/RIOT-OS/RIOT/pull/9156), gcoap uses the same mechanism as nanocoap for options. So, move the implementation of gcoap_add_qstring() to a new function coap_add_qstring() in nanocoap.
+With [#9156](https://github.com/RIOT-OS/RIOT/pull/9156), gcoap uses the same mechanism as nanocoap for options. This change opens the gate for the changes below.
+* Move the implementation of gcoap_add_qstring() to a new function coap_add_qstring() in nanocoap.
+* Update the gcoap module documentation to describe how to use options for more flexibility.
+* Confirm gcoap supports use of the Block1 and Block2 options.
+* [#9000](https://github.com/RIOT-OS/RIOT/pull/9000) increased gcoap stack size. A significant source of the problem was the size of the `coap_pkt_t` struct for gcoap, and [#9156](https://github.com/RIOT-OS/RIOT/pull/9156) reduces that struct size. Create a PR to reset stack size.
+
+Below are other features we have in mind.
+
 * Presently, a client rejects a response from a multicast request because the response origin address does not match the request destination address. [#9857](https://github.com/RIOT-OS/RIOT/pull/9857) provides the data for a client to handle this situation.
 * coap_put_block1_ok() does not include a Block1 option in the final response (more = 0). Sec. 3.2 examples of RFC 7959 show that the final response must include this option. Fix coap_put_block1_ok().
 * Add memory tuning section to module documentation. gcoap includes a number of compile-time macros that affect memory use.
