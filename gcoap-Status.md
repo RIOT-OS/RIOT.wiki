@@ -33,7 +33,7 @@ See the online API documentation for [gcoap itself](http://doc.riot-os.org/group
 See all open 'gcoap' [PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%93&q=is%3Apr+sort%3Aupdated-desc+gcoap+is%3Aopen+) and [Issues](https://github.com/RIOT-OS/RIOT/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+gcoap). See all CoAP-tagged [PRs](https://github.com/RIOT-OS/RIOT/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc+label%3ACoAP) and [Issues](https://github.com/RIOT-OS/RIOT/issues?q=is%3Aissue+is%3Aopen+label%3ACoAP).
 
 ## Roadmap
-See [#9309](https://github.com/RIOT-OS/RIOT/issues/9309) for combined gcoap and nanocoap roadmap.
+See [#9309](https://github.com/RIOT-OS/RIOT/issues/9309) for combined gcoap and nanocoap roadmap for options handling. As of 11/2018, much of this work has been completed.
 
 With [#9156](https://github.com/RIOT-OS/RIOT/pull/9156), gcoap uses the same mechanism as nanocoap for options. This change opens the gate for the changes below.
 * Move the implementation of gcoap_add_qstring() to a new function coap_add_qstring() in nanocoap.
