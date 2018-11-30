@@ -21,12 +21,14 @@ See all open 'nanocoap' [PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%
 
 
 ## Roadmap
-See [#9309](https://github.com/RIOT-OS/RIOT/issues/9309) for combined gcoap and nanocoap roadmap.
+See [#9309](https://github.com/RIOT-OS/RIOT/issues/9309) for combined gcoap and nanocoap roadmap for options handling.
+
+Presently, nanocoap provides server-side implementation of the Block extension. Add client-side implementation.
 
 ## Milestones
 | Release | Description |
 | ------- | ----------- |
-| 2018.10 | Added Block2 client support ([#8932](https://github.com/RIOT-OS/RIOT/pull/8932)) |
+| 2018.10 | Added Block2 server support ([#8932](https://github.com/RIOT-OS/RIOT/pull/8932)) |
 | 2018.10 | Get/Put specific string options based on generic string option functions ([#8920](https://github.com/RIOT-OS/RIOT/pull/8920)). |
 | 2018.07 | Generalize `nanocoap_get()` to `nanocoap_request()` ([#9086](https://github.com/RIOT-OS/RIOT/pull/9086)). |
 | 2018.07 | Use coap_pkt_t to create message, and use this to provide a simpler API for options ([#9085](https://github.com/RIOT-OS/RIOT/pull/9085)). |
