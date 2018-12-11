@@ -10,7 +10,7 @@ Many of the boards supported by RIOT use top-edge hardware that is only supporte
 
 The following steps are for building and installing OpenOCD under Linux Mint 17. But this howto should work unchanged also for recent Ubuntu versions. For other Linux distributions the steps have to slightly altered, Windows is TODO.
 
-### Linux Mint
+### Linux Ubuntu/Mint
 
 1. Install prerequisites  
 `sudo apt-get install build-essential pkg-config autoconf automake libtool libusb-dev libusb-1.0-0-dev libhidapi-dev libftdi-dev`
