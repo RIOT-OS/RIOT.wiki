@@ -47,7 +47,9 @@ Below are other features we have in mind.
 * coap_put_block1_ok() does not include a Block1 option in the final response (more = 0). Sec. 3.2 examples of RFC 7959 show that the final response must include this option. Fix coap_put_block1_ok().
 * Add memory tuning section to module documentation. gcoap includes a number of compile-time macros that affect memory use.
 * [#9310](https://github.com/RIOT-OS/RIOT/pull/9310) added behavior to the client to not wait for a response to a non-confirmable request when the user does not specify a response handler. Continue this work with client and server support for [RFC 7967](https://datatracker.ietf.org/doc/rfc7967/), which specifies a No-Response option to ask the server not to send a response to certain requests.
+* Add OSCORE support. [Message](https://www.ietf.org/mail-archive/web/core/current/msg10102.html) posted late 2018 on IETF CORE mailing list suggests we may be able to adapt an existing implementation soon.
 * Add DTLS support. See branch and discussion in [#9450](https://github.com/RIOT-OS/RIOT/pull/9450).
+* Update sock_udp_recv API to return -EINTR when the caller interrupts waiting in blocking mode. Presently the gnrc implementation returns -EINVAL (-22) in this case. This use is a hack because it extends the existing, intended meaning of -EINVAL. The interrupt causes a message to display in gcoap when debug output is enabled, which is confusing because it looks like a real error.
 
 ## Milestones
 | Release | Description |
