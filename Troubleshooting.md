@@ -69,6 +69,7 @@ collect2: error: ld returned 1 exit status
 ```
 ### Answer:
 Due to inconsistencies in the Make build system, it may happen that some dependencies are not build correctly after an error or misconfiguration. In order to build everything unconditionally it's safe to call `make -B clean all`.
+
 Also make sure that the names of your custom modules don't clash with RIOT's internal modules. For instance, don't put source files under the subdirectory `foo/` somewhere in your application while at the same time using RIOT's internal module `foo`. More information can be found in the section "Pitfalls" at https://riot-os.org/api/creating-modules.html.
 
 ***
