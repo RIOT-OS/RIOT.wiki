@@ -31,7 +31,7 @@ Before we start it is assumed that:
 1. We **Apply** the changes and click **OK**
 
 ### 3. Preparing ARM cross compilation
-1. Installing [GNU ARM eclipse Plug-ins](http://gnuarmeclipse.livius.net/blog/)
+1. Installing [GNU MCU Eclipse Plug-ins](https://gnu-mcu-eclipse.github.io/) (formerly GNU Arm Eclipse)
   1. We click on **Help→Install New Software**, which opens an **Install** window
   1. In the **Work with:** field we type **`http://gnuarmeclipse.sourceforge.net/updates`** and press enter
   1. We select **`GNU ARM C/C++ Cross Development Tools`** and click **Next >** presenting us the **Install details**
