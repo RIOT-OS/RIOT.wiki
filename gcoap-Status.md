@@ -45,7 +45,7 @@ Below are other features we have in mind.
 
 * Presently, a client rejects a response from a multicast request because the response origin address does not match the request destination address. [#9857](https://github.com/RIOT-OS/RIOT/pull/9857) provides the data for a client to handle this situation.
 * coap_put_block1_ok() does not include a Block1 option in the final response (more = 0). Sec. 3.2 examples of RFC 7959 show that the final response must include this option. Fix coap_put_block1_ok().
-* Add memory tuning section to module documentation. gcoap includes a number of compile-time macros that affect memory use.
+* Add memory tuning section to module documentation. gcoap includes a number of compile-time macros that affect memory use. See [#10566](https://github.com/RIOT-OS/RIOT/issues/10566) for the list of macros.
 * [#9310](https://github.com/RIOT-OS/RIOT/pull/9310) added behavior to the client to not wait for a response to a non-confirmable request when the user does not specify a response handler. Continue this work with client and server support for [RFC 7967](https://datatracker.ietf.org/doc/rfc7967/), which specifies a No-Response option to ask the server not to send a response to certain requests.
 * Add OSCORE support. [Message](https://www.ietf.org/mail-archive/web/core/current/msg10102.html) posted late 2018 on IETF CORE mailing list suggests we may be able to adapt an existing implementation soon.
 * Add DTLS support. See branch and discussion in [#9450](https://github.com/RIOT-OS/RIOT/pull/9450).
