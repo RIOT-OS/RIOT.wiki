@@ -36,7 +36,7 @@ See all open 'gcoap' [PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%93&
 See [#9309](https://github.com/RIOT-OS/RIOT/issues/9309) for combined gcoap and nanocoap roadmap for options handling. As of 11/2018, much of this work has been completed.
 
 With [#9156](https://github.com/RIOT-OS/RIOT/pull/9156), gcoap uses the same mechanism as nanocoap for options. This change opens the gate for the changes below.
-* Move the implementation of gcoap_add_qstring() to a new function coap_add_qstring() in nanocoap.
+* Move the implementation of gcoap_add_qstring() to a new function coap_add_qstring() in nanocoap. Also update coap_get_uri_query() to use NANOCOAP_QS_MAX for maximum length of a query string read from a message.
 * Update the gcoap module documentation to describe how to use options for more flexibility.
 * Confirm gcoap supports use of the Block1 and Block2 options.
 * [#9000](https://github.com/RIOT-OS/RIOT/pull/9000) increased gcoap stack size. A significant source of the problem was the size of the `coap_pkt_t` struct for gcoap, and [#9156](https://github.com/RIOT-OS/RIOT/pull/9156) reduces that struct size. Create a PR to reset stack size.
