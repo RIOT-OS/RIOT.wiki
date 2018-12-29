@@ -15,7 +15,7 @@ See the online API documentation for [nanocoap itself](http://doc.riot-os.org/gr
 
 | Topic | Status |
 | ----- | ------ |
-
+| Document user configurable macros [#10678](https://github.com/RIOT-OS/RIOT/pull/10678), [#10677](https://github.com/RIOT-OS/RIOT/pull/10677). See [#10566](https://github.com/RIOT-OS/RIOT/issues/10566) for the list of macros. | In process |
 
 See all open 'nanocoap' [PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%93&q=is%3Apr+sort%3Aupdated-desc+nanocoap+is%3Aopen+) and [Issues](https://github.com/RIOT-OS/RIOT/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+nanocoap). See all CoAP-tagged [PRs](https://github.com/RIOT-OS/RIOT/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc+label%3ACoAP) and [Issues](https://github.com/RIOT-OS/RIOT/issues?q=is%3Aissue+is%3Aopen+label%3ACoAP).
 
