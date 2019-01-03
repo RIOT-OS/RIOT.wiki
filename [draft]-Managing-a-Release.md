@@ -62,3 +62,7 @@ Now that everything is ready, create the release. This can easily be done via Gi
 
 Finally, inform all RIOTers about the release via mail on all lists.
 
+# Applications repository
+
+Don't forget to update the submodule in the [applications repository](https://github.com/RIOT-OS/applications) and test if the applications still work.
+
