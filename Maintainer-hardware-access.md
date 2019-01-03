@@ -165,11 +165,13 @@ If a device is available on a dev board, put the board name in the Owners column
 | bh1750fvi                      |  |
 | bmp180                         | @aabadie |
 | bmp280                         | FU Berlin, @danpetry |
+| bme680                         | @gschorcht |
 | bmx055                         |  |
 | bmx280                         | @aabadie, @kaspar030, @bergzand |
 | can_trx                        |  |
 | cc110x                         |  |
 | cc2420                         |  |
+| ccs811                         | @gschorcht |
 | dht                            |  |
 | ds18                           | FU Berlin, @danpetry |
 | ds1307                         | @miri64 (missing) |
@@ -227,6 +229,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | sdcard_spi                     |  |
 | servo                          | @gebart |
 | sht1x                          |  |
+| sht3x                          | @gschorcht |
 | si70xx                         | @aabadie |
 | si114x                         | @aabadie |
 | srf02                          |  |
