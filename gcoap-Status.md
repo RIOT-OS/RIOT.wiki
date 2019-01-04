@@ -48,6 +48,7 @@ Below are other features we have in mind.
 * Add OSCORE support. [Message](https://www.ietf.org/mail-archive/web/core/current/msg10102.html) posted late 2018 on IETF CORE mailing list suggests we may be able to adapt an existing implementation soon.
 * Add DTLS support. See branch and discussion in [#9450](https://github.com/RIOT-OS/RIOT/pull/9450).
 * Update sock_udp_recv API to return -EINTR when the caller interrupts waiting in blocking mode. Presently the gnrc implementation returns -EINVAL (-22) in this case. This use is a hack because it extends the existing, intended meaning of -EINVAL. The interrupt causes a message to display in gcoap when debug output is enabled, which is confusing because it looks like a real error.
+* Update documentation for GCOAP_PDU_BUF_SIZE. This size also is used to read an incoming message. If the message is too big for the buffer, gcoap silently drops it. You can see this in debug mode with "udp recv failure: -105" (ENOBUFS). When does it make sense to return a 4.13 Request Entity Too Large?
 
 ## Milestones
 | Release | Description |
