@@ -25,8 +25,6 @@ See [#9309](https://github.com/RIOT-OS/RIOT/issues/9309) for combined gcoap and 
 
 Presently, nanocoap provides server-side implementation of the Block extension. Add client-side implementation.
 
-The `/.well-known/core` resource is designed for a client that makes a block2 request. Otherwise, it returns the first 16 bytes of the resource, and the output likely is a malformed link. Fix this issue.
-
 Extend `nanocoap_request()` to allow sending a request non-confirmably.
 
 ## Milestones
