@@ -24,7 +24,7 @@ If you decide to go manual, generate the release branch and git tags in the foll
 - Configure the branch protection of that branch on GitHub at https://github.com/RIOT-OS/RIOT/settings/branches/yyyy.mm-branch (replace `yyyy.mm` with proper release); the following configuration should suffice (note the push rights for Maintainers so you can push the final release commit later!):
 ![RIOT release branch configuration](release-branch-config.png)
   Note also: even if other status checks or CI servers are activated, only Murdock needs to be activated for required checking
-- Next, create a (lightweight) tag for the first release candidate: `git tag <yyyy.mm-RC1>`
+- Next, create a (**lightweight**; so no `-a` parameter, otherwise the version string in master will point to this tag!) tag for the first release candidate: `git tag <yyyy.mm-RC1>`
 - And push this tag via `git push origin <yyyy.mm-RC1>`
 
 In the RIOT [Release Specs](https://github.com/RIOT-OS/Release-Specs/issues) repository create a new issue containing checkboxes for all release tests (have a look at closed issues from previous releases). A pointer to the release candidate and the issue for tracking testing efforts should be sent to the mailing lists with a request for help.
