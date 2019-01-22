@@ -116,6 +116,8 @@ If a device is available on a dev board, put the board name in the Owners column
 | remote-revb                    | HAW Hamburg, @smlng |
 | ruuvitag                       | @kaspar030 |
 | samd21-xpro                    |  |
+| saml10-xpro                    | @dylad |
+| saml11-xpro                    | @dylad |
 | saml21-xpro                    |  @dylad, FU Berlin, @jcarrano, @danpetry |
 | samr21-xpro                    | IoT-LAB, FU Berlin, @gebart, @aabadie, @jcarrano, @kb2ma, @danpetry, @jia200x, @leandrolanzieri |
 | samr30-xpro                    | IoT-LAB, @aabadie |
