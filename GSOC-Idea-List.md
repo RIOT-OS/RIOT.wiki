@@ -11,8 +11,8 @@ There are three categories of project ideas:
 ### Project S1: low-memory optimized TLSF implementation
 
 Project Category: System
-Mentor: @kaspar030
-Backup: @emmanuelsearch
+
+Mentor: @kaspar030 (Backup: @emmanuelsearch)
 
 Brief explanation: "Two Layer Segregated Fit (TLSF) is a memory allocator providing O(1) malloc and free. Unfortunately, with it's default configuration, it uses around 3.5kB for managing itself.
 The aim of this project is to to either adapt or re-implement TLSF in order to minimize this management overhead for use in low-end embedded devices with <=1MiB of memory. A non-exclusive list of ideas:
