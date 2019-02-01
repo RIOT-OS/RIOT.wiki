@@ -57,5 +57,7 @@ The architectural part of the plan for the application should be at a granularit
 The most important goal for the end of the project is that the resulting implementation can be used and potentially continued by any other RIOT developer. The structure and architecture of the implementation has to be clear and well documented.
 For projects dealing with network protocols and specifications, interoperability are vital.
 
+### How many hours will you dedicate to GSOC, per week?
+
 # Other Commitments during the Project
 Indicate concurrent activities (e.g. job, course) that you are committed to during the time of GSOC 2015.
