@@ -56,3 +56,41 @@ Brief explanation: "Currently, all of the architectures supported by RIOT (ARM7,
 Expected results: all architectures have a defined and shared startup procedure
 
 Knowledge Prerequisite: C, bare-metal embedded programming.
+
+### Project S4: RIOT Probes: Low Impact Data Acquisition for Automated Performance Evaluation and Testing
+
+Project Category: System
+
+Mentor: @maribu (Backup: TBD)
+
+Brief explanation: For both automated performance evaluation and automated testing the common setup will consist of a  computer and an embedded board. The computer will build and flash RIOT, start the test(s) or benchmark(s) and acquire data from the RIOT board. This data will then be classified by the computer as "test passed" or "test failed" in the testing setting, or the computer will calculate some performance metric out of it. RIOT's build system already solves automated building and flashing. For the tests and benchmarks often RIOT's shell is used, which is optimized for human-machine and not machine-machine interaction. The terminal output of the executed shell commands is collected and fed into a parser written for/tuned to the syntax used by the specific shell command. Using instead an interface optimized for data acquisition that uses a machine readable format could greatly reduce the effort of writing tests and benchmarks for RIOT.
+
+This project consists of the following Tasks:
+- Propose a protocol/format to pass internal data from RIOT to a connected computer with the following features:
+  - Machine readability (e.g. like JSON, XML, CBOR, YAML, ...)
+  - Backward-compatible extensibility (E.g. lets say each data point is send a JSON object. If a new key is added an existing parses would still work by ignoring the new key)
+  - Trival filtering of data (E.g. in the JSON object a key "sender" could be added with a value of the format "<subsystem>.<module>.<function>". If the function `dht_read()` in the driver dht would create a data point the sender would be "drivers.dht.dht_read".)
+- Propose a high level API that allows adding "RIOT probes" into the RIOT code base. Maybe it could look something like this:
+``` C
+int dht_read(const dht_t *dev, int16_t *temp, int16_t *hum)
+{
+    /* Code reading the sensor ... */ 
+    rprobe_begin("drivers.dht.dht_read");
+    rprobe_add_s16("temp", *temperature);
+    rprobe_add_s16("humi", *humidity);
+    rprope_send();
+    return DHT_OK;
+}
+```
+- Implement this "RIOT probes" with taking special care that
+  - when RIOT probes are disabled, no overhead in ROM/RAM/execution time is generated
+  - when enabled, RIOT probes should have as little runtime overhead as possible and should ideally not block the calling thread
+- As proof of concept add a few RIOT probes to
+  - the scheduler
+  - your favourite network device driver
+  - to GNRC's 6LoWPAN implementation
+- Extend RIOT's build system to be able to speficially enable RIOT probes for specified modules
+
+Expected results: An API/protocol that allows the acquisition of data internal to RIOT in a machine readable format and a few proof of concept implementations
+
+Knowledge Prerequisite: C, embedded programming.
