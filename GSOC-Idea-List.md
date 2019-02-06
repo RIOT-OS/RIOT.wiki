@@ -29,7 +29,7 @@ Knowledge Prerequisite: C, memory management, embedded programming.
 
 Project Category: System
 
-Mentor: @maribu (Backup: TBD)
+Mentor: @maribu (Backup: @leandrolanzieri)
 
 Brief explanation: EEPROM can easily be used to store configuration data persistently even when the main flash is erased. When managing a large number of identical devices, being able to use the same firmware image for all devices is highly beneficial - especially during firmware upgrades. To still be able to configure each device individually, using EEPROM can be viable solution. This project should implement an optional hook executed during boot up that will load configuration data from the EEPROM and feed it into RIOT's standard configuration APIs.
 
