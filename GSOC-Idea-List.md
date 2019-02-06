@@ -44,3 +44,15 @@ This project consists of the following tasks:
 Expected results: RIOT gained the ability to use multiple EEPROM modules and external EEPROM. Automatic configuration of network interfaces and automatic calibration of sensors during start up is provided by newly implemented module(s) that read(s) the configuration/calibration data from EEPROM.
 
 Knowledge Prerequisite: C, embedded programming.
+
+### Project S3: unify RIOT's startup code across architectures
+
+Project Category: System
+
+Mentor: @kaspar030 (Backup: @emmanuelsearch)
+
+Brief explanation: "Currently, all of the architectures supported by RIOT (ARM7, Cortex-M, AVR8, MSP430, RISC-V, MIPS32, native) have a unique startup procedure, despite doing similar work. This starts with differing names in the linker script for similar variables, continues with architecture-dependent assembler code for clearing bss and copying variables from the data section, different names for similar functions, order of initialization. This project is about analyzing unification potential and then applying it."
+
+Expected results: all architectures have a defined and shared startup procedure
+
+Knowledge Prerequisite: C, memory management, bare-metal embedded programming.
