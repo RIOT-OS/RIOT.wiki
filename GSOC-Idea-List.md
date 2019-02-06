@@ -55,4 +55,4 @@ Brief explanation: "Currently, all of the architectures supported by RIOT (ARM7,
 
 Expected results: all architectures have a defined and shared startup procedure
 
-Knowledge Prerequisite: C, memory management, bare-metal embedded programming.
+Knowledge Prerequisite: C, bare-metal embedded programming.
