@@ -82,7 +82,7 @@ int dht_read(const dht_t *dev, int16_t *temp, int16_t *hum)
     return DHT_OK;
 }
 ```
-- Implement this "RIOT probes" with taking special care that
+- Implement these "RIOT probes" with taking special care that
   - when RIOT probes are disabled, no overhead in ROM/RAM/execution time is generated
   - when enabled, RIOT probes should have as little runtime overhead as possible and should ideally not block the calling thread
 - As proof of concept add a few RIOT probes to
