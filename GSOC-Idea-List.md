@@ -37,11 +37,11 @@ This project consists of the following tasks:
 - Extend the [existing EEPROM driver](http://api.riot-os.org/group__drivers__periph__eeprom.html) to allow the use of multiple EEPROM modules and add an extension API similar to RIOT's GPIO extension API
 - Convert existing users of the EEPROM-API to the new API
 - Add a driver for an external EEPROM module that can be used via the EEPROM extension API as a proof of concept
-- Implement a hook to [auto_init](http://api.riot-os.org/auto__init_8h.html) that will use RIOT's [EEPROM registration](http://api.riot-os.org/group__sys__eepreg.html) to read configuration data from the EEPROM and uses the GNRC's [netif_set_opt](http://api.riot-os.org/group__net__netif.html#gadbcec9b9fce0c0d0ac3d30c9e3042418) API to configure network interfaces accordingly
-- Extend RIOT's high level interface to sensors and actuators, [SAUL](http://api.riot-os.org/group__drivers__saul.html), to provide a high level calibration API for sensors
-- Add another hook to [auto_init](http://api.riot-os.org/auto__init_8h.html) to perform calibration of sensors using the newly developed API by reading the calibration data from the [EEPROM registration](http://api.riot-os.org/group__sys__eepreg.html)
+- Join the effort to implement the [EEPROM storage facility](https://github.com/leandrolanzieri/RIOT/blob/pr/doc/rdm/runtime-configuration/doc/memos/rdm-draft-alamos-lanzieri-runtime-configuration-architecture.md#32-Storage-facilities) of the [RIOT Registry](https://github.com/leandrolanzieri/RIOT/blob/pr/doc/rdm/runtime-configuration/doc/memos/rdm-draft-alamos-lanzieri-runtime-configuration-architecture.md)
+- Extend RIOT's high level interface to sensors and actuators, [SAUL](http://api.riot-os.org/group__drivers__saul.html), to provide a high level calibration API for sensors.
+- Add a [Registry Handler](https://github.com/leandrolanzieri/RIOT/blob/pr/doc/rdm/runtime-configuration/doc/memos/rdm-draft-alamos-lanzieri-runtime-configuration-architecture.md) on top of this high level configuration API
 
-Expected results: RIOT gained the ability to use multiple EEPROM modules and external EEPROM. Automatic configuration of network interfaces and automatic calibration of sensors during start up is provided by newly implemented module(s) that read(s) the configuration/calibration data from EEPROM.
+Expected results: RIOT gained the ability to use multiple EEPROM modules and external EEPROM. An EEPROM Storage Facility for the [RIOT Registry](https://github.com/leandrolanzieri/RIOT/blob/pr/doc/rdm/runtime-configuration/doc/memos/rdm-draft-alamos-lanzieri-runtime-configuration-architecture.md) was build on top of that. SAUL was extended to provide a high level calibration API. An Sensor Calibration Registry Handle was implemented to integrate the calibration API into the [RIOT Registry](https://github.com/leandrolanzieri/RIOT/blob/pr/doc/rdm/runtime-configuration/doc/memos/rdm-draft-alamos-lanzieri-runtime-configuration-architecture.md).
 
 Knowledge Prerequisite: C, embedded programming.
 
