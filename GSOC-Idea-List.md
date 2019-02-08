@@ -91,6 +91,6 @@ int dht_read(const dht_t *dev, int16_t *temp, int16_t *hum)
   - to GNRC's 6LoWPAN implementation
 - Extend RIOT's build system to be able to speficially enable RIOT probes for specified modules
 
-Expected results: An API/protocol that allows the acquisition of data internal to RIOT in a machine readable format and a few proof of concept implementations
+Expected results: An API/protocol that allows the acquisition of data internal to RIOT in a machine readable format and implemented a few proof of concept probes
 
 Knowledge Prerequisite: C, embedded programming.
