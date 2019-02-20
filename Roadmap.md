@@ -49,11 +49,12 @@ The text and items below are tentative, up for discussion, to be updated on the 
 
 
 # Software Updates 
-(contact/steering: [Paco](https://github.com/kYc0o) and [Emmanuel](https://github.com/emmanuelsearch))
+(contact/steering: [Emmanuel](https://github.com/emmanuelsearch))
 
-1. Prototype of secure firmware udpate using SUIT specifications.
-2. Interpreted language support (js and python) with dynamically updatable scripts
-3. Partial firmware update (Dynamic linking and loading of ELF files).
+1. ~~Basic bootloader, flashing and booting one of multiple firmware slots~~ done, see [riotboot](https://github.com/RIOT-OS/RIOT/tree/master/bootloaders/riotboot)
+2. support for SUIT-compliant firmware metadata -> in progress, see [#10315](https://github.com/RIOT-OS/RIOT/pull/10315)
+3. Prototype of secure firmware udpate over CoAP -> in progress, see this [branch](https://github.com/RIOT-OS/RIOT/pull/9969) which is more or less up to date
+4. riotboot support for architectures other than Cortex-M
 
 
 
@@ -61,8 +62,9 @@ The text and items below are tentative, up for discussion, to be updated on the 
 (contact/steering: [Emmanuel](https://github.com/emmanuelsearch))
 
 0. ~~publish roadmap~~ done
-1. develop a way to differentiate more clearly support levels in the documentation "initial support" from "basic support" and "full support"
-2. revamp RIOT website
+1. ~~Introduce RIOT Developer Memos~~ done, see [RDM0](https://github.com/RIOT-OS/RIOT/tree/master/doc/memos)
+2. Write and publish more RDMs
+3. revamp RIOT website
 
 
 
