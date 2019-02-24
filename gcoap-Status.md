@@ -8,7 +8,7 @@ gcoap runs in its own thread. Client messages are processed asynchronously: a re
 | ------- | ---------- |
 | Confirmable message type | Supports piggybacked ACKs; see [#7192](https://github.com/RIOT-OS/RIOT/pull/7192) for details and roadmap |
 | [Observe extension](https://tools.ietf.org/html/rfc7641) | Implemented server for non-confirmable message type; see [#7548](https://github.com/RIOT-OS/RIOT/pull/7548) for confirmable message type |
-| [Block extension](https://tools.ietf.org/html/rfc7959) | See [#10732](https://github.com/RIOT-OS/RIOT/issues/10732). |
+| [Block extension](https://tools.ietf.org/html/rfc7959) | See [#10732](https://github.com/RIOT-OS/RIOT/issues/10732) |
 
 ## Learning More
 See the online API documentation for [gcoap itself](http://doc.riot-os.org/group__net__gcoap.html), as well as generic [CoAP definitions](http://doc.riot-os.org/group__net__coap.html). Also see a [[feature comparison|gcoap-Features]] with nanocoap. 
