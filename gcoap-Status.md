@@ -8,7 +8,7 @@ gcoap runs in its own thread. Client messages are processed asynchronously: a re
 | ------- | ---------- |
 | Confirmable message type | Supports piggybacked ACKs; see [#7192](https://github.com/RIOT-OS/RIOT/pull/7192) for details and roadmap |
 | [Observe extension](https://tools.ietf.org/html/rfc7641) | Implemented server for non-confirmable message type; see [#7548](https://github.com/RIOT-OS/RIOT/pull/7548) for confirmable message type |
-| [Block extension](https://tools.ietf.org/html/rfc7959) | Not implemented, but should be able to reuse/build-on nanocoap implementation |
+| [Block extension](https://tools.ietf.org/html/rfc7959) | See [#10732](https://github.com/RIOT-OS/RIOT/issues/10732). |
 
 ## Learning More
 See the online API documentation for [gcoap itself](http://doc.riot-os.org/group__net__gcoap.html), as well as generic [CoAP definitions](http://doc.riot-os.org/group__net__coap.html). Also see a [[feature comparison|gcoap-Features]] with nanocoap. 
@@ -36,14 +36,11 @@ See [#9309](https://github.com/RIOT-OS/RIOT/issues/9309) for combined gcoap and 
 
 With [#9156](https://github.com/RIOT-OS/RIOT/pull/9156), gcoap uses the same mechanism as nanocoap for options. This change opens the gate for the changes below.
 * Move the implementation of gcoap_add_qstring() to a new function coap_add_qstring() in nanocoap. Also update coap_get_uri_query() to use NANOCOAP_QS_MAX for maximum length of a query string read from a message.
-* Update the gcoap module documentation to describe how to use options for more flexibility.
-* When the block extension is supported, update the gcoap example to accept an unrequested block2 response.
 * [#9000](https://github.com/RIOT-OS/RIOT/pull/9000) increased gcoap stack size. A significant source of the problem was the size of the `coap_pkt_t` struct for gcoap, and [#9156](https://github.com/RIOT-OS/RIOT/pull/9156) reduces that struct size. Create a PR to reset stack size.
 
 Below are other features we have in mind.
 
 * Presently, a client rejects a response from a multicast request because the response origin address does not match the request destination address. [#9857](https://github.com/RIOT-OS/RIOT/pull/9857) provides the data for a client to handle this situation.
-* coap_put_block1_ok() does not include a Block1 option in the final response (more = 0). Sec. 3.2 examples of RFC 7959 show that the final response must include this option. Fix coap_put_block1_ok().
 * [#9310](https://github.com/RIOT-OS/RIOT/pull/9310) added behavior to the client to not wait for a response to a non-confirmable request when the user does not specify a response handler. Continue this work with client and server support for [RFC 7967](https://datatracker.ietf.org/doc/rfc7967/), which specifies a No-Response option to ask the server not to send a response to certain requests.
 * Add OSCORE support. [Message](https://www.ietf.org/mail-archive/web/core/current/msg10102.html) posted late 2018 on IETF CORE mailing list suggests we may be able to adapt an existing implementation soon.
 * Add DTLS support. See branch and discussion in [#9450](https://github.com/RIOT-OS/RIOT/pull/9450).
