@@ -6,7 +6,8 @@ $ git checkout master
 $ BINDIRBASE=master-bin make buildtest
 
 $ git checkout my-branch
-$ BINDIRBASE=my-branch-bin make buildtest 
+$ BINDIRBASE=my-branch-bin make buildtest
+
 $ OLDBIN=master-bin NEWBIN=my-branch-bin make info-buildsizes-diff
 text    data    bss     dec     BOARD/BINDIRBASE
 
