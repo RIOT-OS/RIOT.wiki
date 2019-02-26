@@ -3,12 +3,11 @@ There is a make target for build size comparison. You can use it like that:
 $ cd RIOT/test/test_something
 
 $ git checkout master
-$ make buildtest BINDIRBASE=master-bin
+$ BINDIRBASE=master-bin make buildtest
 
 $ git checkout my-branch
-$ make buildtest BINDIRBASE=my-branch-bin
-
-$ make info-buildsizes-diff OLDBIN=master-bin NEWBIN=my-branch-bin
+$ BINDIRBASE=my-branch-bin make buildtest 
+$ OLDBIN=master-bin NEWBIN=my-branch-bin make info-buildsizes-diff
 text    data    bss     dec     BOARD/BINDIRBASE
 
 0       0       0       0       avsextrem    **← this line contains the diff**
