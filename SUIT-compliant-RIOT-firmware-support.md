@@ -1,0 +1,1 @@
+The page aims to gather pointers and a how-to for experimental [SUIT](https://datatracker.ietf.org/wg/suit/documents/) support in RIOT.
