@@ -25,11 +25,6 @@ Set up and usage instructions can be found at [ota-server](https://github.com/aa
 
 ## End Device
 
-The end device will be running [RIOT-OS](https://github.com/RIOT-OS/RIOT). The end device itself has two important building blocks:
-
-- bootloader
-- COAP application
-
 ### COAP Application
 
 The COAP application exposes a trigger resource to witch it can receive POST/PUT notifications where the payload is an URI indicating where the device can fetch a new MANIFEST.
