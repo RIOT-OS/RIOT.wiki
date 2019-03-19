@@ -4,11 +4,11 @@
 
 There are multiple options to setup and run this project. You will choose one or the other depending on the kind of use you might give RIOT in the future. If this might be a one time/casual development we would recommend using Vagrant (option 1), but you will need to install VirtualBox, Vagrant and save a VirtualBox image locally.
 
-With some of the same restrictions in mind you can use docker, the image we generated has all the needed RIOT tools for building plus the tools to flash the boads. You will only have to install pyserial, picocom or any other terminal. 
+With some of the same restrictions in mind you can use docker, the image we generated has all the needed RIOT tools for building plus the tools to flash the boards. You will only have to install pyserial, picocom or any other terminal. 
 
 If you might use RIOT a little more often you might think about installing the whole tool-chain directly on your computer. To do this you can follow to path, do it yourself following option 4 or following option 3. Option 3 is a script written by jia200x that takes cares of installing all the needed tools for this project. I would recommend following 3.
 
-#### 1 . Quick Setup using a Virtual Machine (RECOMMENDED FOR THIS TUTORIAL)
+#### 1 . Quick Setup using a Virtual Machine
 
 * Install and set up [git](https://help.github.com/articles/set-up-git/)
 * Install latest [VirtualBox](https://www.virtualbox.org/wiki/Downloads) & [VirtualBox Extension Pack](https://www.virtualbox.org/wiki/Downloads) for **your system**, make sure it's the latest version (5.2).
@@ -33,33 +33,15 @@ NOTE: in some computer you need to enable virtualization technologies for Virtua
 
 #### 2 . Setup using docker (tested only on linux)
 
-##### 2. 1 Building in Docker
+##### 2. 1 Building and Flashing in Docker (except for boards that use OpenOcd)
 
 There is a docker Image available that contains all the building tool-chain to build RIOT. Instructions on how to set up and use this to build firmwares can be found [HERE](https://github.com/RIOT-OS/RIOT/wiki/Use-Docker-to-build-RIOT).
 
-If you are only going to use the basic DOCKER image you will still need:
+You can also open a serial terminal since serial is included in the docker image. You will be able to flash boards using edbg but not openocd. You will have to manually install or build openocd on your computer.
 
-  * some kind of terminal must be installed on your (pyserial, [picocom](https://linux.die.net/man/8/picocom))
-  * add dialout and plugdev permissions to current user (or allways run with sudo)
-      $ sudo usermod -a -G dialout $USER
-      $ sudo usermod -a -G plugdev $USER
-
-
-
-
-* clone RIOT repo:
-```Shell
-git clone  https://github.com/
-```
-
-##### 2. 1 Flashing and Building with Docker
-
-An new docker image has been created from the base DOCKER image for riot. It includes openocd so you can flash your devices from the docker container.
-
-* Requirements
-
-  * some kind of terminal must be installed on your (pyserial, [picocom](https://linux.die.net/man/8/picocom))
-  * docker must be installed
+Requirement:
+  * [docker](https://docs.docker.com/install/)
+  * install [Openocd](https://github.com/RIOT-OS/RIOT/wiki/OpenOCD) toolchain
   * add dialout and plugdev permissions to current user (or allways run with sudo)
       $ sudo usermod -a -G dialout $USER
       $ sudo usermod -a -G plugdev $USER
@@ -68,6 +50,8 @@ An new docker image has been created from the base DOCKER image for riot. It inc
 ```Shell
 git clone  https://github.com/
 ```
+
+###### Docker Commands
 
 * Compile the code
 
@@ -75,19 +59,48 @@ git clone  https://github.com/
 
 * Flash the code:
 
-`docker run --rm -i -t --privileged --device=/dev/bus/usb -v $(pwd):/riot/riotflash registry???/riotflash:latest make flash`
+`docker run --rm -i -t --privileged --device=/dev/bus/usb -v $(pwd):/data/riotbuild riot/riotbuild make flash`
 
 * Open serial terminal:
 
-you wil
+`docker run --rm -i -t --privileged --device=/dev/bus/usb -v $(pwd):/data/riotbuild riot/riotbuild make term`
 
+##### 2. 1 Flashing and Building with Docker (Openocd Included)
 
-#### 3 . Regular Setup using install script (works for linux)
+An new docker image has been created from the base DOCKER image for riot. It includes openocd so you can flash your devices from the docker container.
 
-* Download and run this [script](https://github.com/fjmolinas/RIOT-scripts/blob/master/RIOT_Tutorial_Installer_Ubuntu.sh)
+* Requirements
+
+  * [docker](https://docs.docker.com/install/)
+  * add dialout and plugdev permissions to current user (or always run with sudo)
+      $ sudo usermod -a -G dialout $USER
+      $ sudo usermod -a -G plugdev $USER
+
 * clone RIOT repo:
 ```Shell
 git clone  https://github.com/
+```
+
+###### Docker Commands
+
+* Compile the code
+
+`docker run --rm -i -t -u $UID -v $(pwd):/data/riotbuild riot/riotbuildv2 make`
+
+* Flash the code:
+
+`docker run --rm -i -t --privileged --device=/dev/bus/usb -v $(pwd):/data/riotbuild riot/riotbuildv2 make flash`
+
+* Open serial terminal:
+
+`docker run --rm -i -t --privileged --device=/dev/bus/usb -v $(pwd):/data/riotbuild riot/riotbuildv2 make term`
+
+#### 3 . Regular Setup using install script (works for linux)
+
+* Download and run this setup [script](https://github.com/fjmolinas/RIOT-scripts/blob/master/RIOT_Tutorial_Installer_Ubuntu.sh)
+* Clone RIOT repository:
+```Shell
+git clone  https://github.com/RIOT-OS/RIOT.git
 ```
 #### 4 . Regular Setup without using a VM (recommended for RIOT development)
 
