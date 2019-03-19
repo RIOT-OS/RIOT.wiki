@@ -4,7 +4,7 @@
 
 There are multiple options to setup and run this project. You will choose one or the other depending on the kind of use you might give RIOT in the future. If this might be a one time/casual development we would recommend using Vagrant (option 1), but you will need to install VirtualBox, Vagrant and save a VirtualBox image locally.
 
-With some of the same restrictions in mind you can use docker, the image we generated has all the needed RIOT tools for building plus the tools to flash the boards. You will only have to install pyserial, picocom or any other terminal. 
+With some of the same restrictions in mind you can use docker, the image we generated has all the needed RIOT tools for building plus the tools to flash the boards. 
 
 If you might use RIOT a little more often you might think about installing the whole tool-chain directly on your computer. To do this you can follow to path, do it yourself following option 4 or following option 3. Option 3 is a script written by jia200x that takes cares of installing all the needed tools for this project. I would recommend following 3.
 
