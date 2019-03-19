@@ -21,6 +21,7 @@ Assumptions:
 
 Set up and usage instructions can be found at [ota-server](https://github.com/aabadie/ota-server).
 
+(REMOVEME file-based server instructions [here](SUIT-Hackathon-CoAP-image-server))
 ## 
 
 ## End Device
