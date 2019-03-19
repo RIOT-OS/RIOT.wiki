@@ -9,5 +9,5 @@ SUIT_COAP_ROOT ?= coap://$(SUIT_COAP_SERVER)/$(SUIT_COAP_BASEPATH)
 SUIT_COAP_FSROOT ?= $(RIOTBASE)/coaproot    
 ```
 
-All files (both slot binaries, both manifests, copies of manifests with "latest" instead of $version) are copied into the folder ```$(SUIT_COAP_FSROOT)/$(SUIT_COAP_BASEPATH)```.
+All files (both slot binaries, both manifests, copies of manifests with "latest" instead of $APP_VER in riotboot build) are copied into the folder ```$(SUIT_COAP_FSROOT)/$(SUIT_COAP_BASEPATH)```.
 The manifests contain URLs to ```$(SUIT_COAP_ROOT)/*``` and are signed that way.
