@@ -47,7 +47,7 @@ Requirements:
 - RIOT
 - 
 
-Installation  [RIOT-SetUp]().
+Installation  [RIOT-SetUp](https://github.com/RIOT-OS/RIOT/wiki/Suit-Hackathon-RIOT-Set-Up).
 
 #### USage
 
