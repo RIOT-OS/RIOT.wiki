@@ -13,3 +13,4 @@ All files (both slot binaries, both manifests, copies of manifests with "latest"
 The manifests contain URLs to ```$(SUIT_COAP_ROOT)/*``` and are signed that way.
 
 The whole tree under ```$(SUIT_COAP_FSROOT)``` is expected to be served via CoAP under ```$(SUIT_COAP_ROOT)```.
+This can be done by e.g., "aiocoap-fileserver $(SUIT_COAP_FSROOT)".
