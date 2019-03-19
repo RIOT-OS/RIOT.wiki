@@ -2,9 +2,9 @@
 
 ## Set-up
 
-There are multiple options to setup and run this project. You will choose one or the other depending on the kind of use you might give RIOT in the future. If this might be a one time/casual development I would recommend using the install script (option 3) or using Vagrant (option 1), but you will need to install VirtualBox, Vagrant and save a VirtualBox image locally.
+There are multiple options to setup and run this project. You will choose one or the other depending on the kind of use you might give RIOT in the future. If this might be a one time/casual development we would recommend using Vagrant (option 1), but you will need to install VirtualBox, Vagrant and save a VirtualBox image locally.
 
-With some of the same restrictions in mind you can use docker, the image we generated has all the needed RIOT tools for building plus the tools to flash nucleo-l152 and smar21-xpro. You will only have to install pyserial, picocom or any other terminal. The only problem is that flashing the nucleo-l152 from docker sometimes fails to reset it, even though it was correctly programed.
+With some of the same restrictions in mind you can use docker, the image we generated has all the needed RIOT tools for building plus the tools to flash the boads. You will only have to install pyserial, picocom or any other terminal. 
 
 If you might use RIOT a little more often you might think about installing the whole tool-chain directly on your computer. To do this you can follow to path, do it yourself following option 4 or following option 3. Option 3 is a script written by jia200x that takes cares of installing all the needed tools for this project. I would recommend following 3.
 
@@ -15,15 +15,16 @@ If you might use RIOT a little more often you might think about installing the w
 * Install [Vagrant](https://www.vagrantup.com/downloads.html). **Don't install with `sudo apt-get install vagrant`** (it will install an older version), download the package from the link and then `
 sudo dpkg -i <vagrant_<version>.deb>`
 * Linux, OSX:
-    * `git clone --recursive  https://gitlab.com/Inria-Chile/bootcamp/node.git`
+    * clone RIOT repo:
+```Shell
+git clone  https://github.com/
+```
 * Windows:
     * set `git config --global core.autocrlf input` before cloning
-    * clone the `node` and the `RIOT` submodule as follows:
-    ```Shell
-    git clone  https://gitlab.com/Inria-Chile/bootcamp/node.git
-    node
-    git submodule update --init --recursive
-    ```
+    * clone RIOT repo:
+```Shell
+git clone  https://github.com/
+```
 * Run `vagrant up` and `vagrant ssh` from the projects dir (riot_session), the password for vagrant is "vagrant". See the [Vagrant RIOT Setup](https://github.com/RIOT-OS/RIOT/blob/master/dist/tools/vagrant/README.md) for a more general explanation (If you have an error or timeout during vagrant up check the NOTE below).
 
 * For Linux Host Systems: Additionally, in order to allow USB access from within the guest system, the host system user must be a member of the vboxusers group (see [here](https://www.virtualbox.org/manual/ch02.html#idm1051)), or just run `usermod -a -G vboxusers $USER`
@@ -31,6 +32,29 @@ sudo dpkg -i <vagrant_<version>.deb>`
 NOTE: in some computer you need to enable virtualization technologies for VirtualBox to work. This must be don in the BIOS. This will vary depending on computer manufacturer but you can find [here](https://support.lenovo.com/cl/en/solutions/ht500006) a reference on how yo do it.
 
 #### 2 . Setup using docker (tested only on linux)
+
+##### 2. 1 Building in Docker
+
+There is a docker Image available that contains all the building tool-chain to build RIOT. Instructions on how to set up and use this to build firmwares can be found [HERE](https://github.com/RIOT-OS/RIOT/wiki/Use-Docker-to-build-RIOT).
+
+If you are only going to use the basic DOCKER image you will still need:
+
+  * some kind of terminal must be installed on your (pyserial, [picocom](https://linux.die.net/man/8/picocom))
+  * add dialout and plugdev permissions to current user (or allways run with sudo)
+      $ sudo usermod -a -G dialout $USER
+      $ sudo usermod -a -G plugdev $USER
+
+
+
+
+* clone RIOT repo:
+```Shell
+git clone  https://github.com/
+```
+
+##### 2. 1 Flashing and Building with Docker
+
+An new docker image has been created from the base DOCKER image for riot. It includes openocd so you can flash your devices from the docker container.
 
 * Requirements
 
@@ -47,15 +71,15 @@ git clone  https://github.com/
 
 * Compile the code
 
-`make -f Makefile.docker.mk build SRCDIR=<src_directory of application> BOARD=<board_name> <... other RIOT variables...>`
+`docker run --rm -i -t -u $UID -v $(pwd):/data/riotbuild riot/riotbuild make`
 
 * Flash the code:
 
-`make -f Makefile.docker.mk flash SRCDIR=<src_directory of application> BOARD=<board_name> <... other RIOT variables...>`
+`docker run --rm -i -t --privileged --device=/dev/bus/usb -v $(pwd):/riot/riotflash registry???/riotflash:latest make flash`
 
 * Open serial terminal:
 
-`make -f Makefile.docker.mk term RIOT_TERMINAL=<some terminal> SRCDIR=<src_directory of application> BOARD=<board_name> <... other RIOT variables...>`
+you wil
 
 
 #### 3 . Regular Setup using install script (works for linux)
