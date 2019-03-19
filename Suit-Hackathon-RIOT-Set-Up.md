@@ -4,9 +4,9 @@
 
 There are multiple options to setup and run this project. You will choose one or the other depending on the kind of use you might give RIOT in the future. If this might be a one time/casual development we would recommend using Vagrant (option 1), but you will need to install VirtualBox, Vagrant and save a VirtualBox image locally.
 
-With some of the same restrictions in mind you can use docker, the image we generated has all the needed RIOT tools for building plus the tools to flash the boards. 
+With some of the same restrictions in mind you can use docker, the image provided by RIOT the needed RIOT tools for building plus the tools to flash the boards. 
 
-If you might use RIOT a little more often you might think about installing the whole tool-chain directly on your computer. To do this you can follow to path, do it yourself following option 4 or following option 3. Option 3 is a script written by jia200x that takes cares of installing all the needed tools for this project. I would recommend following 3.
+If you might use RIOT a little more often you might think about installing the whole tool-chain directly on your computer. To do this you can do it following option 4 and option 3. Option 3 is a script written by jia200x that takes cares of installing all the needed tools for this project. I would recommend following 3.
 
 #### 1 . Quick Setup using a Virtual Machine
 
@@ -33,7 +33,7 @@ NOTE: in some computer you need to enable virtualization technologies for Virtua
 
 #### 2 . Setup using docker (tested only on linux)
 
-##### 2. 1 Building and Flashing in Docker (except for boards that use OpenOcd)
+##### 2. 1 Building and Flashing in Docker (except for boards that use openocd)
 
 There is a docker Image available that contains all the building tool-chain to build RIOT. Instructions on how to set up and use this to build firmwares can be found [HERE](https://github.com/RIOT-OS/RIOT/wiki/Use-Docker-to-build-RIOT).
 
@@ -96,6 +96,8 @@ git clone  https://github.com/
 `docker run --rm -i -t --privileged --device=/dev/bus/usb -v $(pwd):/data/riotbuild riot/riotbuildv2 make term`
 
 #### 3 . Regular Setup using install script (works for linux)
+
+This script pulls the needed software and builds it, installs the required firmware and the cleans up.
 
 * Download and run this setup [script](https://github.com/fjmolinas/RIOT-scripts/blob/master/RIOT_Tutorial_Installer_Ubuntu.sh)
 * Clone RIOT repository:
