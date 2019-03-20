@@ -68,7 +68,7 @@ Assumptions:
 
 Set up and usage instructions can be found at [ota-server](https://github.com/aabadie/ota-server).
 
-## End Device
+# End Device
 
 ### COAP Application
 
@@ -110,7 +110,7 @@ The nodes need an ipv6 interface to your computer or to the coap server. This ca
 * using RIOT [usb stack]()
 * providing Ethernet over serial capabilities to the device, this is done in [suit_update](https://github.com/kaspar030/RIOT/tree/ota_suit)
 
-## Build System
+# Build System
 
 The RIOT build system will take care of building the SUIT capable firmware, including the different slots needed for an update (to understand how the slots, riotboot system works in RIOT check [HERE]()). 
 
