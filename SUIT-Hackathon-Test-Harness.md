@@ -101,6 +101,15 @@ Installation  [RIOT-SetUp](https://github.com/RIOT-OS/RIOT/wiki/Suit-Hackathon-R
 
 A usage example can be found at [suit_update](https://github.com/kaspar030/RIOT/tree/ota_suit) with a in detail explanation of how every concern is executed.
 
+## Network
+
+Since the nodes have an ipv6 address they need an ipv6 capable coap server or a tunnel to it. When using [suit_update](https://github.com/kaspar030/RIOT/tree/ota_suit) everything is done locally so routing is not a problem. Otherwise you will need to be in a ipv6 capable network or use an ipv6 broker.
+
+The nodes need an ipv6 interface to your computer or to the coap server. This can be done by:
+* using a [border router](https://github.com/RIOT-OS/RIOT/tree/master/examples/gnrc_border_router)
+* using RIOT [usb stack]()
+* providing Ethernet over serial capabilities to the device, this is done in [suit_update](https://github.com/kaspar030/RIOT/tree/ota_suit)
+
 ## Build System
 
 The RIOT build system will take care of building the SUIT capable firmware, including the different slots needed for an update (to understand how the slots, riotboot system works in RIOT check [HERE]()). 
@@ -138,6 +147,4 @@ A manifest generator has been included in RIOT distribution at [RIOT/dist/tools/
 
 Alternatively you could use [ARM manifest generator](https://github.com/ARMmbed/suit-manifest-generator)
 
-## Manifest Parser
 
-...
