@@ -101,7 +101,7 @@ Installation  [RIOT-SetUp](https://github.com/RIOT-OS/RIOT/wiki/Suit-Hackathon-R
 
 A usage example can be found at [suit_update](https://github.com/kaspar030/RIOT/tree/ota_suit) with a in detail explanation of how every concern is executed.
 
-## Network
+### Network
 
 Since the nodes have an ipv6 address they need an ipv6 capable coap server or a tunnel to it. When using [suit_update](https://github.com/kaspar030/RIOT/tree/ota_suit) everything is done locally so routing is not a problem. Otherwise you will need to be in a ipv6 capable network or use an ipv6 broker.
 
