@@ -6,7 +6,7 @@ See this [pad](https://pad.inria.fr/p/np_rUv3XS4GreX4W6ku).
 ### Useful links
 - initial generator for [cbor-suit-manifest-v4](https://github.com/ARMmbed/suit-manifest-generator/blob/ex-gen-moran-suit-manifest-04/example-generator-moran-suit-manifest-04/make-examples.py)
 
-## [Test Harness](https://github.com/RIOT-OS/RIOT/wiki/SUIT-Hackathon-Test-Harness)
+## Test Harness
 
 A test harness has been implemented for performing OTA updates to RIOT devices conforming to [moran-suit-manifest-01](https://tools.ietf.org/pdf/draft-ietf-suit-architecture-01.pdf). The set-up is pictured below.
 
