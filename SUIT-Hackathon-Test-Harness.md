@@ -97,13 +97,7 @@ Assumptions:
 Requirements:
 - RIOT
 
-Installation instructions can be found here [RIOT-SetUp](https://github.com/RIOT-OS/Tutorials). 
-
-Everything should be done the same way but cloning the RIOT repo directly, so whenever you see git clone ... do:
- 
-`git clone https://github.com/RIOT-OS/RIOT`
-
-If you wan't a quick set-up on a LINUX distribution you can use the following [script](https://github.com/fjmolinas/RIOT-scripts) written by jia200x.
+Installation instructions can be found here [RIOT-SetUp](https://github.com/RIOT-OS/RIOT/wiki/SUIT-Hackathon-RIOT-SetUp)
 
 #### Usage
 
