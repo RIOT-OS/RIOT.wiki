@@ -12,7 +12,7 @@ A test harness has been implemented for performing OTA updates to RIOT devices c
 
 ### Quick Setup
 
-1. Get needed toolchain or install Vagrant, follow instructions in [setup](https://github.com/RIOT-OS/RIOT/wiki/Suit-Hackathon-RIOT-SetUp).
+1. Get needed toolchain or install Vagrant, follow instructions in [SETUP](https://github.com/RIOT-OS/RIOT/wiki/Suit-Hackathon-RIOT-SetUp).
 
 2. Fetch Hackathon Branch, inside cloned RIOT repo:
 
