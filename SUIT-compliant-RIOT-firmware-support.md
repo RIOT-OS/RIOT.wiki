@@ -6,7 +6,7 @@ Plug your board! We have prepared a [SUIT firmware update harness in RIOT](https
 You can consider the below goals:
 
 - Hackathon goals for SUIT connoisseurs: update the harness to the latest version of the cbor-manifest spec
-  1. implement [suit-cbor-manifest-v4]# (https://tools.ietf.org/html/draft-moran-suit-manifest-04) parser / validator, we suggest by default to hook it like done [here](https://github.com/kaspar030/RIOT/tree/ota_suit_v2/sys/suit/v1).
+  1. implement [suit-cbor-manifest-v4](https://tools.ietf.org/html/draft-moran-suit-manifest-04) parser / validator, we suggest by default to hook it like done [here](https://github.com/kaspar030/RIOT/tree/ota_suit_v2/sys/suit/v1).
   2. integrate a suit-cbor-manifest-v4 generator in the RIOT SUIT harness, we suggest by default to hook it like done [here](https://github.com/kaspar030/RIOT/tree/ota_suit_v2/dist/tools/suit_v1).
   3. gather questions on v4 spec and gather feedback/suggestions for v5 (talk to @bremoran or @emmanuelsearch)
 
