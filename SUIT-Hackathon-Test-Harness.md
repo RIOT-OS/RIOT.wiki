@@ -76,7 +76,7 @@ The application will be running on one of two firmware slots.
 * slot0 contains a suit capable image as well than the bootloader
 * slot1 contains another suit capable firmware image
 
-The COAP application exposes a resource indicating which slot is active/inactive on the node. This allows the right manifest URI for the active slot to be sent to the device.
+The COAP application exposes a resource indicating which slot is active/inactive on the node. This allows the right manifest URI for the active slot to be sent to the device. (to understand how the slots, riotboot system works in RIOT check [HERE](https://github.com/RIOT-OS/RIOT/blob/209d90bc00458501ae710148d3cf0e1b59faff8b/bootloaders/riotboot/README.md)). 
 
 The COAP application exposes a trigger resource to witch it can receive POST/PUT notifications where the payload is an URI indicating where the device can fetch a new MANIFEST. 
 
@@ -120,7 +120,7 @@ The nodes need an ipv6 interface to your computer or to the coap server. This ca
 
 # Build System
 
-The RIOT build system will take care of building the SUIT capable firmware, including the different slots needed for an update (to understand how the slots, riotboot system works in RIOT check [HERE]()). 
+The RIOT build system will take care of building the SUIT capable firmware, including the different slots needed for an update (to understand how the slots, riotboot system works in RIOT check [HERE](https://github.com/RIOT-OS/RIOT/blob/209d90bc00458501ae710148d3cf0e1b59faff8b/bootloaders/riotboot/README.md)). 
 
 Right now the build system is also in charge of generating the manifest for every new firmware and signing it. This means the build system must know before hand the URI where the firmware and manifest will exposed as a COAP resource.
 
