@@ -41,7 +41,7 @@ Build and run the SUIT example as instructed in this [README](https://github.com
 Happy updates!
 
 
-### Learn more about the harness for experimental SUIT firmware update with RIOT
+### Learn more about RIOT's experimental harness for SUIT firmware update
 - An overview of the test harness and its building blocks can be found [HERE](https://github.com/RIOT-OS/RIOT/wiki/SUIT-Hackathon-Test-Harness). 
 - Technical details on are provided in this [README](https://github.com/kaspar030/RIOT/blob/ota_suit_v2/examples/suit_update/README.md).
 
