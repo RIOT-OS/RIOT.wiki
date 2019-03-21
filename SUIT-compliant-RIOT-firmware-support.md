@@ -1,25 +1,53 @@
-The page aims to gather pointers and a how-to for experimental [SUIT](https://datatracker.ietf.org/wg/suit/documents/) support in RIOT.
+The page gathers pointers and a how-to for experimental [SUIT](https://datatracker.ietf.org/wg/suit/documents/) support in RIOT.
 
-### Plans towards the [IETF 104 Hackathon](https://trac.ietf.org/trac/ietf/meeting/wiki/104hackathon)
-See this [pad](https://pad.inria.fr/p/np_rUv3XS4GreX4W6ku).
+### Plans for [IETF 104 Hackathon](https://trac.ietf.org/trac/ietf/meeting/wiki/104hackathon)
 
-### Useful links
-- initial generator for [cbor-suit-manifest-v4](https://github.com/ARMmbed/suit-manifest-generator/blob/ex-gen-moran-suit-manifest-04/example-generator-moran-suit-manifest-04/make-examples.py)
+Plug your board! We have prepared a [SUIT firmware update harness in RIOT](https://github.com/kaspar030/RIOT/blob/ota_suit_v2/examples/suit_update/README.md), with which you can update the firmware of your IoT device using the SUIT architecture and [suit-cbor-manifest-01](https://tools.ietf.org/html/draft-moran-suit-manifest-01) over CoAP and USB serial.
+You can consider the below goals:
 
-## Test Harness
+- Hackathon goals for SUIT connoisseurs: update the harness to the latest version of the cbor-manifest spec
+  1. implement [suit-cbor-manifest-v4]# (https://tools.ietf.org/html/draft-moran-suit-manifest-04) parser / validator, we suggest by default to hook it like done [here](https://github.com/kaspar030/RIOT/tree/ota_suit_v2/sys/suit/v1).
+  2. integrate a suit-cbor-manifest-v4 generator in the RIOT SUIT harness, we suggest by default to hook it like done [here](https://github.com/kaspar030/RIOT/tree/ota_suit_v2/dist/tools/suit_v1).
+  3. gather questions on v4 spec and gather feedback/suggestions for v5 (talk to @bremoran or @emmanuelsearch)
 
-A test harness has been implemented for performing OTA updates to RIOT devices conforming to [moran-suit-manifest-01](https://tools.ietf.org/pdf/draft-ietf-suit-architecture-01.pdf). The set-up is pictured below.
+- Potential hackathon goals for other RIOTers:
+  1. (replicate the SUIT workflow see below)
+  2. test USB support (instead of ethos) in the SUIT workflow (see this [PR](https://github.com/kaspar030/RIOT/pull/46) and maybe ask @bergzand)
+  3. add [riotboot](https://github.com/RIOT-OS/RIOT/tree/master/bootloaders/riotboot) support to more boards
+  4. help shape/review PRs merging bits of the hackathon branch into the master branch
 
-### Quick Setup
+- Potential hackathon goals for newbies: 
+  1. setup your RIOT environment (see below)
+  2. replicate the SUIT workflow with RIOT
+  3. have a chat to figure out what next!
 
-1. Get needed toolchain or install Vagrant, follow instructions in [SETUP](https://github.com/RIOT-OS/RIOT/wiki/Suit-Hackathon-RIOT-SetUp).
 
-2. Fetch Hackathon Branch, inside cloned RIOT repo:
+### Preliminaries: Quick Setup
+
+Hardware requirements: a board supported by RIOT, connected via USB to your laptop.
+
+1. Get needed toolchain or install Vagrant, follow these [SETUP INSTRUCTIONS](https://github.com/RIOT-OS/RIOT/wiki/Suit-Hackathon-RIOT-SetUp).
+
+2. Fetch RIOT SUIT Hackathon Branch, inside cloned RIOT repo:
 
 `git fetch https://github.com/kaspar030/RIOT ota_suit_v2 ; git checkout -b <BRANCH_NAME> FETCH_HEAD`
 
-3. Install the suit_example dependencies, follow instructions in [README](https://github.com/kaspar030/RIOT/blob/ota_suit_v2/examples/suit_update/README.md)
+3. Install the suit_example dependencies, follow instructions in this [README](https://github.com/kaspar030/RIOT/blob/ota_suit_v2/examples/suit_update/README.md)
 
-4. Run the suit example, follow instructions in [README](https://github.com/kaspar030/RIOT/blob/ota_suit_v2/examples/suit_update/README.md)
+### Replicate the SUIT firmware update with RIOT
 
-Details on the test harness and its building blocks can be found [HERE](https://github.com/RIOT-OS/RIOT/wiki/SUIT-Hackathon-Test-Harness). Details on a technical level are provided in the [README](https://github.com/kaspar030/RIOT/blob/ota_suit_v2/examples/suit_update/README.md).
+Plug your SAMR21 or your nrf52 (or any other board supporting [riotboot](https://github.com/RIOT-OS/RIOT/tree/master/bootloaders/riotboot)) to your computer via USB.
+Build and run the SUIT example as instructed in this [README](https://github.com/kaspar030/RIOT/blob/ota_suit_v2/examples/suit_update/README.md).
+Happy updates!
+
+
+### Learn more about the harness for experimental SUIT firmware update with RIOT
+- An overview of the test harness and its building blocks can be found [HERE](https://github.com/RIOT-OS/RIOT/wiki/SUIT-Hackathon-Test-Harness). 
+- Technical details on are provided in this [README](https://github.com/kaspar030/RIOT/blob/ota_suit_v2/examples/suit_update/README.md).
+
+### Other useful links
+- checkout an initial generator for [cbor-suit-manifest-v4](https://github.com/ARMmbed/suit-manifest-generator/blob/ex-gen-moran-suit-manifest-04/example-generator-moran-suit-manifest-04/make-examples.py)
+- check out the [SUIT architecture](https://tools.ietf.org/pdf/draft-ietf-suit-architecture-01.pdf). 
+
+
+
