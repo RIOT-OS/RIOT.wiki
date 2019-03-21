@@ -10,4 +10,16 @@ See this [pad](https://pad.inria.fr/p/np_rUv3XS4GreX4W6ku).
 
 A test harness has been implemented for performing OTA updates to RIOT devices conforming to [moran-suit-manifest-01](https://tools.ietf.org/pdf/draft-ietf-suit-architecture-01.pdf). The set-up is pictured below.
 
-Details on how to set-up the test harness and a more detailed explanation of its building blocks can be found [HERE](https://github.com/RIOT-OS/RIOT/wiki/SUIT-Hackathon-Test-Harness).
+### Quick Setup
+
+1. Get needed toolchain or install Vagrant, follow instructions in https://github.com/RIOT-OS/Tutorials.
+
+2. Fetch Hackathon Branch:
+
+`git fetch https://github.com/kaspar030/RIOT ota_suit_v2 ; git checkout -b <BRANCH_NAME> FETCH_HEAD`
+
+3. Install the suit_example dependencies, follow instructions in [README](https://github.com/kaspar030/RIOT/blob/ota_suit_v2/examples/suit_update/README.md)
+
+4. Run the suit example, follow instructions in [README](https://github.com/kaspar030/RIOT/blob/ota_suit_v2/examples/suit_update/README.md)
+
+Details on the test harness and its building blocks can be found [HERE](https://github.com/RIOT-OS/RIOT/wiki/SUIT-Hackathon-Test-Harness).
