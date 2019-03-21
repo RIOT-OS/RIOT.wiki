@@ -76,11 +76,13 @@ The application will be running on one of two firmware slots.
 * slot0 contains a suit capable image as well than the bootloader
 * slot1 contains another suit capable firmware image
 
+The COAP application exposes a resource indicating which slot is active/inactive on the node. This allows the right manifest URI for the active slot to be sent to the device.
+
 The COAP application exposes a trigger resource to witch it can receive POST/PUT notifications where the payload is an URI indicating where the device can fetch a new MANIFEST. 
 
 Concerns:
 * Expose a COAP trigger resource
-* Expose a COAP active slot resource
+* Expose a COAP active/inactive slot resource
 * Fetch manifest
 * Parse the manifest
 * Fetch firmware images
