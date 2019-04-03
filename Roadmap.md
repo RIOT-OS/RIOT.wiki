@@ -53,7 +53,7 @@ The text and items below are tentative, up for discussion, to be updated on the 
 
 1. ~~Basic bootloader, flashing and booting one of multiple firmware slots~~ done, see [riotboot](https://github.com/RIOT-OS/RIOT/tree/master/bootloaders/riotboot)
 2. support for SUIT-compliant firmware metadata -> in progress, see [#10315](https://github.com/RIOT-OS/RIOT/pull/10315)
-3. Prototype of secure firmware udpate over CoAP -> in progress, see this [branch](https://github.com/RIOT-OS/RIOT/pull/9969) which is more or less up to date
+3. Prototype of secure firmware update over CoAP -> in progress, see this [branch](https://github.com/RIOT-OS/RIOT/pull/9969) which is more or less up to date
 4. riotboot support for architectures other than Cortex-M
 
 
