@@ -19,10 +19,8 @@ The basic outline is:
 
 - on the Pi, install everything necessary to flash & test for a specific target board. The easiest is usually to clone RIOT and compile & flash once, locally, but installing any tools (e.g., edbg) system-wide
 
-- configure the Pi as murdock worker. That's done using the salt installation on pifleet, you could just give me a hint and I'd add the node
+- configure the Pi as murdock worker. That's partly done using the salt installation on pifleet, you could just give me a hint and I'd add the node. Steps to be done on the node are listed [here](RPi-Murdock-Worker).
 
 At that point, there should be a murdock user automatically provisioned on the node. Become that user and make sure it has all the rights and tools to flash-only a node.
 
-- enable murdock worker on RasPi
-
-- manually test using "make test-murdock"
+- manually test using ```TEST_QUEUE=<node-name> BOARD=<board> make test-murdock```
