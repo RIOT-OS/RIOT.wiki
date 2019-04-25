@@ -231,6 +231,32 @@
             65 Sebastian Meiling<br />
             62 Gaëtan Harter<br /></td>
     </tr>
+    <tr>
+        <td>2019.01</td>
+        <td>7129</td>
+        <td>2010743 (1894431)</td>
+        <td>110 days</td>
+        <td>912</td>
+        <td>1517 files changed, 171702 insertions(+), 46078 deletions(-)</td>
+        <td>199 Martine Lenders<br />
+            128 Alexandre Abadie<br />
+            112 Gunar Schorcht<br />
+            48 Gaëtan Harter<br />
+            48 Kees Bakker<br /></td>
+    </tr>
+    <tr>
+        <td>2019.04</td>
+        <td>7333</td>
+        <td>2037750 (1917915)</td>
+        <td>88 days</td>
+        <td>568</td>
+        <td>795 files changed, 31478 insertions(+), 4573 deletions(-)</td>
+        <td>76 Martine Lenders<br />
+            66 Gaëtan Harter<br />
+            57 Alexandre Abadie<br />
+            48 Marian Buschsieweke<br />
+            48 Gunar Schorcht<br /></td>
+    </tr>
 </table>
 
 1. `find . -type f -not -regex '\./\.git/.*' | wc -l`
