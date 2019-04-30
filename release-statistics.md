@@ -246,16 +246,16 @@
     </tr>
     <tr>
         <td>2019.04</td>
-        <td>7333</td>
-        <td>2037750 (1917915)</td>
-        <td>88 days</td>
-        <td>568</td>
-        <td>795 files changed, 31478 insertions(+), 4573 deletions(-)</td>
+        <td>7336</td>
+        <td>2038308 (1937998)</td>
+        <td>93 days</td>
+        <td>572</td>
+        <td>826 files changed, 33095 insertions(+), 5149 deletions(-)</td>
         <td>76 Martine Lenders<br />
             66 Gaëtan Harter<br />
             57 Alexandre Abadie<br />
-            48 Marian Buschsieweke<br />
-            48 Gunar Schorcht<br /></td>
+            53 Marian Buschsieweke<br />
+            49 Gunar Schorcht<br /></td>
     </tr>
 </table>
 
