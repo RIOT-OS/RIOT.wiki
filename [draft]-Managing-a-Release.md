@@ -141,14 +141,15 @@ Don't forget to update the submodule in the [applications repository](https://gi
 
 # 7. Email templates
 
-These templates are suggestions to be sent out to all mailing lists at various stages of the release process.
+These templates are suggestions, if useful. Whatever the phrasing, emails with similar content should be sent out to all mailing lists at various stages of the release process.
 
 ## Date announcement and feature request
 **Subject**  
 Release [YYYY.MM] - dates and feature requests  
 
 **Body**  
-"Dear RIOTers,
+```
+Dear RIOTers,
 
 
 The release dates for the upcoming release cycle are fixed as follows:
@@ -164,28 +165,32 @@ Could you please send your suggestions for features which you would like to see 
 
 Best regards, and happy hacking!
 
-[Name] "
+[Name] 
+```
 
 ## Soft feature freeze announcement
 **Subject**  
 Release [YYYY.MM] - Soft feature freeze now effective
 
 **Body**  
-"Dear RIOTers,
+```
+Dear RIOTers,
 
 The soft feature freeze (for high impact PRs) is now effective.
 
 As a gentle reminder: the final feature freeze (for all PRs) is April 5th.
 
 Wishing you a happy code/polish/review/merge sprint,
-[Name]"
+[Name]
+```
 
 ## Hard feature freeze announcement
 **Subject**  
 Release [YYYY.MM] - Hard feature freeze now effective
 
 **Body**  
-"Dear RIOTers,
+```
+Dear RIOTers,
 
 We've created the [YYYY.MM] release branch, so we are now officially in
 feature freeze. This means from now only bugfixes will be backported to
@@ -204,14 +209,16 @@ Best regards,
 
 [Name]
 
-[1] https://github.com/RIOT-OS/Release-Specs/issues/[XX]"
+[1] https://github.com/RIOT-OS/Release-Specs/issues/[XX]
+```
 
 ### Release announcement
 **Subject**  
 Release [YYYY.MM]
 
 **Body**  
-"Dear RIOTers,
+```
+Dear RIOTers,
 
 we are happy to announce the [XX]th official release of RIOT:
 
@@ -234,6 +241,6 @@ Best regards,
 
 [2]:https://github.com/RIOT-OS/RIOT/archive/[YYYY.MM].tar.gz
 
-[3]:https://github.com/RIOT-OS/RIOT/releases/tag/2019.04[YYYY.MM]"
-
+[3]:https://github.com/RIOT-OS/RIOT/releases/tag/2019.04[YYYY.MM]
+```
 
