@@ -259,9 +259,9 @@
     </tr>
 </table>
 
-1. `find . -type f -not -regex '\./\.git/.*' | wc -l`
-2. `find . -type f -not -regex '\./\.git.*' | xargs cat | wc -l; echo "($(find . -name *.[hcS] -not -regex '\./\.git.*' | xargs cat | wc -l))"`
-3. `START=$(git log --pretty="format:%at %d" | grep 'tag: A' | awk '{print $1}'); END=$(git log --pretty="format:%at %d" | grep 'tag: B' | awk '{print $1}'); echo $(( (END - START) /(60*60*24) ))`
+1. `git ls-tree --full-tree -r B | wc -l`
+2. `git ls-tree --full-tree -r B | xargs -I'{}' git cat-file blob '{}' | wc -l; echo "($(find . -name *.[hcS] -not -regex '\./\.git.*' | xargs -I'{}' git cat-file blob '{}' | wc -l))"`
+3. `START=$(git log -n 1 --pretty="format:%at" A); END=$(git log -n 1 --pretty="format:%at" B); echo $(( (END - START) /(60*60*24) ))`
 4. `git log --no-merges --pretty=oneline A..B | wc -l`
-5. `git diff --shortstat A..B`
+5. `git diff --shortstat --no-renames A..B`
 6. `git shortlog --no-merges -n -s A..B |head -n 5`
