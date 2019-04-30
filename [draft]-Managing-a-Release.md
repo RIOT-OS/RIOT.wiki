@@ -1,20 +1,81 @@
-This is a short guide that helps you to manage a release in RIOT. Note that you also can use the [`riot-release-manager` tool](https://github.com/RIOT-OS/RIOT-release-manager) to do most of what is described here.
+# Contents
 
-# Preparation
+1. [Checklist](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#1-checklist)
+2. [Preparation](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#2-preparation)
+3. [Feature Freeze and Testing](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#3-feature-freeze-and-testing)
+4. [Actual Release](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#4-actual-release)
+5. [Applications Repository](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#5-applications-repository)
+6. [Resources](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#6-resources)
+7. [Email templates](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#7-email-templates)
+
+# 1. Checklist
+
+**Preparation** 
+- [ ] Read “Managing a release” wiki
+- [ ] Gather improvements and tips from previous release manager
+- [ ] Decide and announce feature freeze dates
+- [ ] Create milestone label, and label PRs that have been already merged
+- [ ] Gather features to push from contributors, and apply milestone label
+- [ ] Familiarise with release specs and tests, incl open issues and PRs
+
+**Soft feature freeze**
+- [ ] Send soft feature freeze email
+- [ ] Familiarise with nearly-merged, high impact PRs, and contact the contributors to ask them to hold
+
+**Hard Feature Freeze**  
+
+Do the below actions iteratively, generating new release candidates, until all release specs tests pass.
+- [ ] Generate branch and tag for release candidate
+- [ ] Open issue in release specs repo for release candidate
+- [ ] Send hard feature freeze email
+- [ ] Co-ordinate testing for release candidate
+- [ ] Co-ordinate bugfixing for release candidate on master
+- [ ] Backport bugfixes for release candidate to release branch
+
+**Releasing**
+- [ ] Create a GPG key and upload it to GitHub
+- [ ] Update release statistics spreadsheet
+- [ ] Generate etherpad with list of new features and known issues, and share
+- [ ] Finalise etherpad and PR it onto release-notes.txt (incl backporting)
+- [ ] Create a VERSION file and raise PR against the release branch
+- [ ] Release either manually or using the release manager script
+- [ ] Inform all lists about the release
+
+# 2. Preparation
+
 A good time to start preparing for the release is the beginning of that month where the release should take place. Keep track of open pull requests and issues, especially of those marked with the Milestone label for the imminent release. This is a good time to clean up the GitHub repository and get rid of outdated, redundant or already fixed pull requests and issues.
 
 Get in contact with the maintainers, discuss ongoing development and generate a **short** and realistic list of wanted features which should be published to the maintainers mailing list, on agreement. It is worth it to ask around for planned holidays to estimate an appropriate timetable. You should announce a date for the feature freeze and the estimated release date on all mailing lists.
 
 During the month of release you should keep track of the development progress, coordinate between pull requests and help to get candidates merged. Shortly before feature freeze you should postpone pull requests that will (obviously) not make it until feature freeze. This SHOULD NOT be commented. 
 
-# Feature Freeze and Testing
-When feature freeze emerges there should be at most bugfix pull requests open with a label for this release. Ideally but not mandatorily, these were merged before the first release candidate goes out. 
+# 3. Feature Freeze and Testing
 
+There are two feature freezes: soft and hard.
+
+Soft feature freeze is the date after which “high impact” PRs cannot be merged. What defines “high impact” is at the release manager’s discretion, but typically in the past this has meant large structural changes to common code or API changes to common code, with “common” meaning shared between the majority of boards and application scenarios.  
+
+Hard feature freeze is the date at which the release branch gets created. When hard feature freeze emerges there should be at most bugfix pull requests open with a label for this release. Ideally but not mandatorily, these get merged before the first release candidate goes out. Only bugfixes to address release specification test failures can be merged into the release branch after this date. Any PRs can be merged into RIOT master after this date.
+
+Any bugfixes should be merged into RIOT master and backported into the release branch by creating an identical PR against it. The backport_pr tool in the RIOT repo can be used to do this automatically. Once all bugfixes addressing test failures have been merged and backported, a new release candidate is generated and testing begins again. This happens iteratively until we get a release candidate which passes all the tests without any further bugfixes. As there are "always" known issues, and deadlines need to be satisfied, it is possible to abstain at some point from backporting and re-testing iteratively, and list the issue as known in the release notes.  
+
+
+## Automatic freezing and release candidate generation
+
+**Feature freeze:**
 ```bash
 riot-release-manager feature-freeze yyyy.mm
 ```
+**Generating a new release candidate:**
+```bash
+riot-release-manager rc yyyy.mm
+```
 
-If you decide to go manual, generate the release branch and git tags in the following way:
+## Manual freezing and release candidate generation
+
+Even if you're using the release manager script, it's worth reading this section so you know what's going on.
+
+Generate the release branch and git tags in the following way:
 - Clone the RIOT repository via ssh: `git clone git@github.com:RIOT-OS/RIOT.git`
 - Create a annotated tag that acts as starting point for the next release and a reference point for the `RIOT_VERSION` macro in master: `git tag -m "Development branch towards yyyy.mm release" <yyyy.mm-devel>` where the date should be the date of the **next** release
 - And push this tag via `git push origin <yyyy.mm-devel>`
@@ -29,16 +90,10 @@ If you decide to go manual, generate the release branch and git tags in the foll
 
 In the RIOT [Release Specs](https://github.com/RIOT-OS/Release-Specs/issues) repository create a new issue containing checkboxes for all release tests (have a look at closed issues from previous releases). A pointer to the release candidate and the issue for tracking testing efforts should be sent to the mailing lists with a request for help.
 
-In case there are bugfixes that should go into the release, these need to be ported back by also providing a pull request against the release branch (created above). In that case, a new release candidate needs to be tagged, a new issue needs to be created in the [Release Specs repository](https://github.com/RIOT-OS/Release-Specs/issues) and testing starts from the beginning (as described above). The release candidate is ready to release once all tests passed. This can be done with the release manager tool as well:
+When generating a new release candidate, the release candidate needs to be tagged, a new issue needs to be created in the [Release Specs repository](https://github.com/RIOT-OS/Release-Specs/issues) and testing starts from the beginning (as described above). 
 
-```bash
-riot-release-manager rc yyyy.mm
-```
+# 4. Actual Release
 
-As there are "always" known issues, and deadlines need to be satisfied, it is possible to abstain from backporting and re-testing iteratively, and list the issue as known in the release notes (see below).
-
-
-# Actual Release
 Once a release candidate passed all tests you are ready to create the release notes. Open an etherpad and list new features, major improvements and features as well as known issues as done in [previous releases](https://github.com/RIOT-OS/RIOT/blob/master/release-notes.txt). Make sure the line length is about 90 characters. You should share this pad with other maintainers and give them some time for review. Alternatively you can open a pull request with your notes and discuss there. But the former has proven well so far.
 
 Now the notes need to go into the [release-notes](https://github.com/RIOT-OS/RIOT/blob/master/release-notes.txt) archive and must be appended on RIOT master as well as on the release branch. Both can be done via pull requests.
@@ -50,19 +105,135 @@ Create a `VERSION` file in the base of the repository with the release version w
 
 We maintain a Release statistic where you should add numbers from the previously created release. To get these numbers in a formatted way, simply execute [`./dist/tools/release-stats/release-stats.sh <old><new>`](https://github.com/RIOT-OS/RIOT/blob/master/dist/tools/release-stats/release-stats.sh) and copy paste the outcome to the table on our [Release statistics](https://github.com/RIOT-OS/RIOT/wiki/release-statistics) wiki page.
 
-Then run the command
+After you have released, be sure to inform all RIOTers about the release via mail on all lists.
+
+## Automatic releasing
+
+Run the command
 
 ```bash
 riot-release-manager release yyyy.mm
 ```
 
-If you want to release manually, tag this release as you did for the release candidate, except that you should sign it (`git tag -s yyyy.mm`). Only tag it `yyyy.mm` this time. Additionally, to assure our users that the release wasn't messed with by third parties it also needs to be [signed with GPG](https://git-scm.com/book/en/v2/Git-Tools-Signing-Your-Work). You might also need to configure your [`gpg.program`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-gpgprogram) if you are using any other command for GPG than `gpg` (e.g. `gpg2` on newer Ubuntu versions). For the signature to be visible in GitHub it is advised that you also [upload your GPG public key to GitHub](https://help.github.com/articles/adding-a-new-gpg-key-to-your-github-account/).
+## Manual releasing
+
+Again, it's worth reading this section even if you're using the release manager tool.
+
+Tag this release as you did for the release candidate, except that you should sign it (`git tag -s yyyy.mm`). Only tag it `yyyy.mm` this time. Additionally, to assure our users that the release wasn't messed with by third parties it also needs to be [signed with GPG](https://git-scm.com/book/en/v2/Git-Tools-Signing-Your-Work). You might also need to configure your [`gpg.program`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-gpgprogram) if you are using any other command for GPG than `gpg` (e.g. `gpg2` on newer Ubuntu versions). For the signature to be visible in GitHub it is advised that you also [upload your GPG public key to GitHub](https://help.github.com/articles/adding-a-new-gpg-key-to-your-github-account/).
 
 Now that everything is ready, create the release. This can easily be done via GitHubs web interface. In the [RIOT](https://github.com/RIOT-OS/RIOT) repository click on *Releases->Draft a new release*. Assign the tag you previously created and signed, set title `RIOT-<yyyy-mm> and paste the release notes below. Et voilà, that's the release.
 
-Finally, inform all RIOTers about the release via mail on all lists.
-
-# Applications repository
+# 5. Applications repository
 
 Don't forget to update the submodule in the [applications repository](https://github.com/RIOT-OS/applications) and test if the applications still work.
+
+# 6. Resources
+
+| Description | Location |
+|-------------|----------|
+| Release spec test repository | https://github.com/RIOT-OS/Release-Specs |
+| Release manager tool | https://github.com/RIOT-OS/RIOT-release-manager |
+| Test automation helper scripts | https://github.com/RIOT-OS/Release-Specs/pull/79 |
+| Pending changes to test automation helper scripts | https://github.com/jia200x/Release-Specs/pulls |
+| Backport automation script | {RIOTBASE}/dist/tools/backport_pr |
+| Release statistics wiki | https://github.com/RIOT-OS/RIOT/wiki/release-statistics |
+| Release stats script | {RIOTBASE}/dist/tools/release-stats |
+
+# 7. Email templates
+
+These templates are suggestions to be sent out to all mailing lists at various stages of the release process.
+
+## Date announcement and feature request
+**Subject**  
+Release [YYYY.MM] - dates and feature requests  
+
+**Body**  
+"Dear RIOTers,
+
+
+The release dates for the upcoming release cycle are fixed as follows:
+
+- [Date] - soft feature freeze, for high impact features
+
+- [Date] - hard feature freeze, for all features
+
+- [Date] - Release date
+
+Could you please send your suggestions for features which you would like to see merged during this release cycle.
+
+
+Best regards, and happy hacking!
+
+[Name] "
+
+## Soft feature freeze announcement
+**Subject**  
+Release [YYYY.MM] - Soft feature freeze now effective
+
+**Body**  
+"Dear RIOTers,
+
+The soft feature freeze (for high impact PRs) is now effective.
+
+As a gentle reminder: the final feature freeze (for all PRs) is April 5th.
+
+Wishing you a happy code/polish/review/merge sprint,
+[Name]"
+
+## Hard feature freeze announcement
+**Subject**  
+Release [YYYY.MM] - Hard feature freeze now effective
+
+**Body**  
+"Dear RIOTers,
+
+We've created the [YYYY.MM] release branch, so we are now officially in
+feature freeze. This means from now only bugfixes will be backported to
+the `[YYYY.MM]-branch`. If anyone has any bugfixes or documentation
+improvements that they feel should be part of this release please let me know.
+
+New features can still be merged into master during this period.
+
+The tracking issue of Release candidate 1 [1] is opened. If you want to help
+with testing, please put your name against the corresponding item in the
+linked spreadsheet.
+
+Thanks all for the awesome work!
+
+Best regards,
+
+[Name]
+
+[1] https://github.com/RIOT-OS/Release-Specs/issues/[XX]"
+
+### Release announcement
+**Subject**  
+Release [YYYY.MM]
+
+**Body**  
+"Dear RIOTers,
+
+we are happy to announce the [XX]th official release of RIOT:
+
+----------------------- * RIOT [YYYY.MM] * -----------------------
+
+[Paste the “about the release” text here]
+
+You can download the RIOT release from Github by cloning the repository
+and checkout the release tag [1] or by downloading the tarball [2], and
+look up the release notes for further details [3].
+
+
+A big thank you to everybody who contributed!
+
+Best regards,
+[Name]
+
+
+[1]:https://github.com/RIOT-OS/RIOT/tree/[YYYY.MM]
+
+[2]:https://github.com/RIOT-OS/RIOT/archive/[YYYY.MM].tar.gz
+
+[3]:https://github.com/RIOT-OS/RIOT/releases/tag/2019.04[YYYY.MM]"
+
 
