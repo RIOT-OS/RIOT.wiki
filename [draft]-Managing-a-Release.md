@@ -123,9 +123,9 @@ Tag this release as you did for the release candidate, except that you should si
 
 Now that everything is ready, create the release. This can easily be done via GitHubs web interface. In the [RIOT](https://github.com/RIOT-OS/RIOT) repository click on *Releases->Draft a new release*. Assign the tag you previously created and signed, set title `RIOT-<yyyy-mm> and paste the release notes below. Et voilà, that's the release.
 
-# 5. Applications repository
+# 5. Other repositories
 
-Don't forget to update the submodule in the [applications repository](https://github.com/RIOT-OS/applications) and test if the applications still work.
+Don't forget to update the submodule in the [applications repository](https://github.com/RIOT-OS/applications) and [Tutorials repository](https://github.com/RIOT-OS/Tutorials) and test if the applications still work.
 
 # 6. Resources
 
