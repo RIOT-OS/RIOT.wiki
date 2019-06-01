@@ -49,7 +49,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | frdm-kl43z                     | @gebart |
 | frdm-kw41z                     | IoT-Lab (Saclay site), @gebart |
 | hifive1                        | @kaspar030 |
-| ikea-tradfri                   |  |
+| ikea-tradfri                   | @benemorius |
 | iotlab-a8-m3                   | IoT-Lab |
 | iotlab-m3                      | IoT-Lab |
 | jiminy-mega256rfr2             |  |
@@ -66,7 +66,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | msbiot                         |  |
 | mulle                          | @gebart |
 | native (Linux)                 | almost everyone |
-| native (MacOS/OSX)             | @kYc0o |
+| native (MacOS/OSX)             | @kYc0o, @benemorius |
 | nrf51dongle                    | HAW Hamburg, @PeterKietzmann |
 | nrf52dk                        | IoT-LAB, @aabadie @dylad, HAW Hamburg, @MrKevinWeiss |
 | nrf6310                        |  |
@@ -133,8 +133,8 @@ If a device is available on a dev board, put the board name in the Owners column
 | sodaq-explorer                 | @aabadie |
 | sodaq-one                      |  |
 | spark-core                     |  |
-| stk3600                        | @BasilFX |
-| stk3700                        | @BasilFX |
+| stk3600                        | @BasilFX, @benemorius |
+| stk3700                        | @BasilFX, @benemorius |
 | stm32f0discovery               | @aabadie |
 | stm32f3discovery               | @aabadie |
 | stm32f4discovery               | @gebart, @aabadie, @jcarrano |
@@ -163,10 +163,10 @@ If a device is available on a dev board, put the board name in the Owners column
 | adxl345                        | @dylad, @gschorcht |
 | apa102                         |  |
 | at30tse75x                     | IoT-LAB (samr21-xpro), @aabadie |
-| at86rf2xx                      | samr21-xpro (rf233), mulle (rf212b), iotlab-m3 (rf2xx) |
+| at86rf2xx                      | samr21-xpro (rf233), mulle (rf212b), iotlab-m3 (rf2xx), @benemorius (rf233) |
 | ata8520e                       | @aabadie |
 | bh1750fvi                      |  |
-| bmp180                         | @aabadie |
+| bmp180                         | @aabadie, @benemorius |
 | bmp280                         | FU Berlin, @danpetry |
 | bme680                         | @gschorcht |
 | bmx055                         |  |
@@ -175,8 +175,8 @@ If a device is available on a dev board, put the board name in the Owners column
 | cc110x                         |  |
 | cc2420                         |  |
 | ccs811                         | @gschorcht |
-| dht                            |  |
-| ds18                           | FU Berlin, @danpetry |
+| dht                            | @benemorius |
+| ds18                           | FU Berlin, @danpetry, @benemorius |
 | ds1307                         | @miri64 (missing) |
 | dsp0401                        | @aabadie |
 | dynamixel                      |  |
@@ -196,7 +196,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | isl29125                       |  |
 | jc42                           | @bergzand |
 | kw2xrf                         | pba-d-01-kw2x |
-| kw41zrf                        | frdm-kw41z |
+| kw41zrf                        | frdm-kw41z, @benemorius |
 | l3g4200d                       |  |
 | lc709203f                      |  |
 | lis2dh12                       |  |
@@ -228,12 +228,11 @@ If a device is available on a dev board, put the board name in the Owners column
 | rgbled                         |  |
 | rn2xx3                         | @aabadie |
 | rfm9xw                         | FU Berlin, @danpetry |
-| saul                           |  |
-| sdcard_spi                     |  |
+| sdcard_spi                     | @benemorius |
 | servo                          | @gebart |
 | sht1x                          |  |
 | sht3x                          | @gschorcht |
-| si70xx                         | @aabadie |
+| si70xx                         | @aabadie, @benemorius |
 | si114x                         | @aabadie |
 | srf02                          |  |
 | srf04                          | @aabadie |
