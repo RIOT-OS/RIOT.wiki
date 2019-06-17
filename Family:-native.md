@@ -117,6 +117,11 @@ sudo apt-get install gcc-multilib
 ```
 to successfully compile RIOT.
 
+For C++ support also install `g++-multilib`:
+```
+sudo apt-get install g++-multilib
+```
+
 ### Valgrind troubleshooting
 You may encounter the following error message, even though ``libc6-dbg`` is installed:
 
