@@ -181,7 +181,7 @@ Dear RIOTers,
 
 The soft feature freeze (for high impact PRs) is now effective.
 
-As a gentle reminder: the final feature freeze (for all PRs) is April 5th.
+As a gentle reminder: the final feature freeze (for all PRs) is [DATE OF HARD FEATURE FREEZE].
 
 Wishing you a happy code/polish/review/merge sprint,
 [Name]
