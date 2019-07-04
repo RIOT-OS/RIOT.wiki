@@ -16,7 +16,7 @@
 - [ ] Decide and announce feature freeze dates
 - [ ] Create milestone label, and label PRs that have been already merged
 - [ ] Gather features to push from contributors, and apply milestone label
-- [ ] Familiarise with release specs and tests, incl open issues and PRs
+- [ ] Familiarise with release specs and tests, incl open issues, deprecations, api changes, and PRs
 
 **Soft feature freeze**
 - [ ] Send soft feature freeze email
@@ -34,7 +34,7 @@ Do the below actions iteratively, generating new release candidates, until all r
 
 **Releasing**
 - [ ] Create a GPG key and upload it to GitHub
-- [ ] Generate etherpad with list of new features and known issues, and share
+- [ ] Generate etherpad with list of new features, deprecations, api changes, and known issues, and share
 - [ ] Finalise etherpad and PR it onto release-notes.txt (incl backporting)
 - [ ] Update release statistics wiki
 - [ ] Create a VERSION file and raise PR against the release branch
