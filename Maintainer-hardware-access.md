@@ -13,9 +13,9 @@ If a device is available on a dev board, put the board name in the Owners column
 | ------------------------------ | ----------- |
 | acd52832                       |  |
 | airfy-beacon                   |  |
-| arduino-due                    | @aabadie, @gschorcht |
+| arduino-due                    | @aabadie, @gschorcht, @maribu |
 | arduino-duemilanove            | @ZetaR60 |
-| arduino-mega2560               | @aabadie |
+| arduino-mega2560               | @aabadie, @maribu |
 | arduino-mkr1000                | @aabadie |
 | arduino-mkrfox1200             | @aabadie |
 | arduino-mkrzero                | @aabadie |
@@ -58,12 +58,12 @@ If a device is available on a dev board, put the board name in the Owners column
 | maple-mini                     | @bergzand |
 | mbed_lpc1768                   | @aabadie, FU Berlin @danpetry|
 | mega-xplained                  | @ZetaR60 |
-| microbit                       | IoT-LAB, @aabadie |
+| microbit                       | IoT-LAB, @aabadie, @maribu |
 | mips-malta                     |  |
 | msb-430                        |  |
 | msb-430h                       | @kaspar030 |
-| msba2                          | @kaspar030 |
-| msbiot                         |  |
+| msba2                          | @kaspar030, @maribu |
+| msbiot                         | @maribu |
 | mulle                          | @gebart |
 | native (Linux)                 | almost everyone |
 | native (MacOS/OSX)             | @kYc0o, @benemorius |
@@ -77,11 +77,11 @@ If a device is available on a dev board, put the board name in the Owners column
 | nucleo-f070rb                  | @aabadie |
 | nucleo-f072rb                  | @aabadie @kaspar030 |
 | nucleo-f091rc                  | @aabadie @vincent-d |
-| nucleo-f103rb                  | @aabadie, HAW Hamburg, @leandrolanzieri |
+| nucleo-f103rb                  | @aabadie, HAW Hamburg, @leandrolanzieri, @maribu |
 | nucleo-f207zg                  | @aabadie @vincent-d |
 | nucleo-f302r8                  | @aabadie |
 | nucleo-f303k8                  | @aabadie |
-| nucleo-f303re                  | @aabadie |
+| nucleo-f303re                  | @aabadie, @maribu |
 | nucleo-f303ze                  | @aabadie |
 | nucleo-f334r8                  | @aabadie @kaspar030 |
 | nucleo-f401re                  | @kaspar030, @bergzand |
@@ -90,11 +90,11 @@ If a device is available on a dev board, put the board name in the Owners column
 | nucleo-f412zg                  | @aabadie |
 | nucleo-f413zh                  | @vincent-d |
 | nucleo-f429zi                  | @aabadie |
-| nucleo-f446re                  | @aabadie, @bergzand |
+| nucleo-f446re                  | @aabadie, @bergzand, @maribu |
 | nucleo-f446ze                  | @aabadie |
 | nucleo-f722ze                  | @aabadie |
 | nucleo-f746zg                  | @aabadie |
-| nucleo-f767zi                  | @aabadie |
+| nucleo-f767zi                  | @aabadie, @maribu |
 | nucleo-l031k6                  | @aabadie |
 | nucleo-l053r8                  | @aabadie |
 | nucleo-l073rz                  | @aabadie |
