@@ -129,9 +129,10 @@ If a device is available on a dev board, put the board name in the Owners column
 | sltb001a                       | @BasilFX |
 | slwstk6000b                    |  |
 | slwstk6220a                    |  |
-| sodaq-autonomo                 |  |
-| sodaq-explorer                 | @aabadie |
-| sodaq-one                      |  |
+| sodaq-autonomo                 | @keestux |
+| sodaq-explorer                 | @aabadie, @keestux |
+| sodaq-one                      | @keestux |
+| sodaq-sara-aff                 | @keestux |
 | spark-core                     |  |
 | stk3600                        | @BasilFX, @benemorius |
 | stk3700                        | @BasilFX, @benemorius |
