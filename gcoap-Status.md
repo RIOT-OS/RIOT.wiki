@@ -28,7 +28,7 @@ See the online API documentation for [gcoap itself](http://doc.riot-os.org/group
 | Feature | Description |
 | ------- | ---------- |
 | Context parameter for request [#9857](https://github.com/RIOT-OS/RIOT/pull/9857) | In process  |
-| Document user configurable macros [#10676](https://github.com/RIOT-OS/RIOT/pull/10676), [#10677](https://github.com/RIOT-OS/RIOT/pull/10677). See [#10566](https://github.com/RIOT-OS/RIOT/issues/10566) for the list of macros. | In process |
+
 See all open 'gcoap' [PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%93&q=is%3Apr+sort%3Aupdated-desc+gcoap+is%3Aopen+) and [Issues](https://github.com/RIOT-OS/RIOT/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+gcoap). See all CoAP-tagged [PRs](https://github.com/RIOT-OS/RIOT/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc+label%3ACoAP) and [Issues](https://github.com/RIOT-OS/RIOT/issues?q=is%3Aissue+is%3Aopen+label%3ACoAP).
 
 ## Roadmap
@@ -46,11 +46,12 @@ Below are other features we have in mind.
 * Add DTLS support. See branch and discussion in [#9450](https://github.com/RIOT-OS/RIOT/pull/9450).
 * Update sock_udp_recv API to return -EINTR when the caller interrupts waiting in blocking mode. Presently the gnrc implementation returns -EINVAL (-22) in this case. This use is a hack because it extends the existing, intended meaning of -EINVAL. The interrupt causes a message to display in gcoap when debug output is enabled, which is confusing because it looks like a real error.
 * Update documentation for GCOAP_PDU_BUF_SIZE. This size also is used to read an incoming message. If the message is too big for the buffer, gcoap silently drops it. You can see this in debug mode with "udp recv failure: -105" (ENOBUFS). When does it make sense to return a 4.13 Request Entity Too Large?
+* Add a typedef for `coap_block_t` from the `coap_block1_t` struct. The original name was used because we first implemented block1 (request-based) blockwise transfer.
 
 ## Milestones
 | Release | Description |
 | ------- | ----------- |
-| pending | Use the new struct-based nanocoap options API ([#9156](https://github.com/RIOT-OS/RIOT/pull/9156)). See [API Options](https://github.com/RIOT-OS/RIOT/wiki/CoAP-API-Options-Update) for details. |
+| 2019.01 | Use the new struct-based nanocoap options API ([#9156](https://github.com/RIOT-OS/RIOT/pull/9156)). See [API Options](https://github.com/RIOT-OS/RIOT/wiki/CoAP-API-Options-Update) for details. |
 | 2018.01 | Request retries for piggybacked ACK response ([#7337](https://github.com/RIOT-OS/RIOT/pull/7337))
 | 2017.07 | Server side of the Observe protocol ([#6469](https://github.com/RIOT-OS/RIOT/pull/6469))
 | 2017.01 | Reimplement networking code to use sock rather than GNRC ([#6117](https://github.com/RIOT-OS/RIOT/pull/6117))
