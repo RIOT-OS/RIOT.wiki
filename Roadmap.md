@@ -81,9 +81,9 @@ The text and items below are tentative, up for discussion, to be updated on the 
 # Testing
 (contact/steering: [Kaspar](https://github.com/kaspar030))
 
-1. automated unit tests with hardware in the loop (SAMR21 plugged on CI server?)
+1. ~~automated unit tests with hardware in the loop (SAMR21 plugged on CI server?)~~ (done, Murdock and Philipp)
 2. automated network functionality tests (e.g. RPL + UDP/PING tests through border router, multi-hop) in IoTLAB dev sites?
-3. leverage PiFleet more?
+3. ~~leverage PiFleet more?~~ done, 1. uses PiFleet
 4. On-board CI testing in IoT-LAB (as it will provide soon the possibility to add custom nodes)
 
 
