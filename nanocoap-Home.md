@@ -24,6 +24,7 @@ See [#9309](https://github.com/RIOT-OS/RIOT/issues/9309) for combined gcoap and 
 
 [#12074](https://github.com/RIOT-OS/RIOT/issues/12074)  adds `coap_opt_get_next()` to the nanocoap interface to iterate over options. Replace use of the nanocoap internal `coap_iterate_option()`, which only iterates over a single option.
 
+#11093 adds definitions for the new methods FETCH, PATCH, and iPATCH. Add full support for them.
 
 Extend `nanocoap_request()` to allow sending a request non-confirmably.
 
