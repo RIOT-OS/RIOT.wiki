@@ -47,6 +47,8 @@ Below are other features we have in mind.
 * Update sock_udp_recv API to return -EINTR when the caller interrupts waiting in blocking mode. Presently the gnrc implementation returns -EINVAL (-22) in this case. This use is a hack because it extends the existing, intended meaning of -EINVAL. The interrupt causes a message to display in gcoap when debug output is enabled, which is confusing because it looks like a real error.
 * Update documentation for GCOAP_PDU_BUF_SIZE. This size also is used to read an incoming message. If the message is too big for the buffer, gcoap silently drops it. You can see this in debug mode with "udp recv failure: -105" (ENOBUFS). When does it make sense to return a 4.13 Request Entity Too Large?
 * Add a typedef for `coap_block_t` from the `coap_block1_t` struct. The original name was used because we first implemented block1 (request-based) blockwise transfer.
+* [#11093](https://github.com/RIOT-OS/RIOT/pull/11093) adds definitions for the new methods FETCH, PATCH, and iPATCH. Add full support for them.
+
 
 ## Milestones
 | Release | Description |
