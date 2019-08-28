@@ -16,6 +16,7 @@
 - [ ] Decide and announce feature freeze dates
 - [ ] Create milestone label, and label PRs that have been already merged
 - [ ] Gather features to push from contributors, and apply milestone label
+- [ ] Go through list of deprecated features and make sure pending removals are applied
 - [ ] Familiarise with release specs and tests, incl open issues, deprecations, api changes, and PRs
 
 **Soft feature freeze**
@@ -46,6 +47,8 @@ Do the below actions iteratively, generating new release candidates, until all r
 A good time to start preparing for the release is two months before the intended release date. Keep track of open pull requests and issues, especially of those marked with the Milestone label for the imminent release. This is a good time to clean up the GitHub repository and get rid of outdated, redundant or already fixed pull requests and issues.
 
 Get in contact with the maintainers, discuss ongoing development and generate a **short** and realistic list of wanted features which should be published to the maintainers mailing list, on agreement. It is worth it to ask around for planned holidays to estimate an appropriate timetable. You should announce a date for the feature freeze and the estimated release date on all mailing lists.
+
+Have a look at the [list of deprecated features](http://doc.riot-os.org/deprecated.html). If any of them are pending removal for the release you should remove them or assign somebody to remove them.
 
 During the month of release you should keep track of the development progress, coordinate between pull requests and help to get candidates merged. Shortly before feature freeze you should postpone pull requests that will (obviously) not make it until feature freeze. This SHOULD NOT be commented. 
 
