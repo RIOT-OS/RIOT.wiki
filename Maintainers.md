@@ -83,9 +83,8 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Alexandre Abadie ([[https://github.com/aabadie]])
 * Bas Stottelaar ([[https://github.com/basilfx]])
 * Sebastian Meiling ([[https://github.com/smlng]])
-* Daniel Petry ([[https://github.com/danpetry]])
+* ~Daniel Petry ([[https://github.com/danpetry]])~
 * Kevin Weiss ([[https://github.com/MrKevinWeiss]])
-* Juan I Carrano ([[https://github.com/jcarrano]])
 * Michel Rottleuthner ([[https://github.com/MichelRottleuthner]])
 
 #### USB Drivers for Kinetis and SAM[R,D]21
@@ -93,7 +92,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 ## Kernel and system libraries
 ### Kernel (core)
 * Kaspar Schleiser ([[https://github.com/kaspar030]])
-* Daniel Petry ([[https://github.com/danpetry]])
+* ~Daniel Petry ([[https://github.com/danpetry]])~
 * Joakim Nohlgård ([[https://github.com/gebart]])
 * ~~René Kijewski ([[https://github.com/kijewski]])~~
 
@@ -206,13 +205,13 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 
 ### LUA support
 * Juan I Carrano ([[https://github.com/jcarrano]])
-* Daniel Petry ([[https://github.com/danpetry]])
+* ~Daniel Petry ([[https://github.com/danpetry]])~
 
 ## Tools
 ### Build system
 * ~~Ludwig Knüpfer ([[https://github.com/LudwigKnuepfer]])~~
 * ~~René Kijewski ([[https://github.com/kijewski]])~~
-* Gaëtan Harter ([[https://github.com/cladmi]])
+* ~Gaëtan Harter ([[https://github.com/cladmi]])~
 * José Alamos ([[https://github.com/jia200x]])
 * Kaspar Schleiser ([[https://github.com/kaspar030]])
 
@@ -221,15 +220,15 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Kevin Weiss ([[https://github.com/MrKevinWeiss]])
 * Sebastian Meiling ([[https://github.com/smlng]])
 * Leandro Lanzieri Rodriguez ([[https://github.com/leandrolanzieri]])
-* Daniel Petry ([[https://github.com/danpetry]])
+* ~Daniel Petry ([[https://github.com/danpetry]])~
 * Alexandre Abadie ([[https://github.com/aabadie]])
 * Michel Rottleuthner ([[https://github.com/MichelRottleuthner]])
-* Gaëtan Harter ([[https://github.com/cladmi]])
+* ~Gaëtan Harter ([[https://github.com/cladmi]])~
 
 ## Documentation
 * Alexandre Abadie ([[https://github.com/aabadie]])
 * José Alamos ([[https://github.com/jia200x]])
-* Daniel Petry ([[https://github.com/danpetry]])
+* ~Daniel Petry ([[https://github.com/danpetry]])~
 
 ## CI
 
