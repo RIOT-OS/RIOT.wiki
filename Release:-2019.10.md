@@ -6,5 +6,5 @@ This section of the Wiki includes working documents for preparation of the 2019.
 
 Release manager: Ken Bannister @kb2ma
 
-- [[Merged PRs|Merged-for-2019.10]] with milestone "Release 2019.10"
-- [[Open PRs|Open-for-2019.10]] with milestone "Release 2019.10"
+- [[Merged PRs|Merged-for-2019.10]] for milestone "Release 2019.10"
+- [[Open PRs|Open-for-2019.10]] for milestone "Release 2019.10"
