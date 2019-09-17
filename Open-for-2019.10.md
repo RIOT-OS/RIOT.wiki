@@ -1,4 +1,4 @@
-Open PRs for mileston Release 2019.10, as of 2019-09-17
+Open PRs for milestone Release 2019.10, as of 2019-09-17
 
 System libraries
 ----------------
