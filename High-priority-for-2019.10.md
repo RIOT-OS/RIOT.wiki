@@ -2,8 +2,6 @@ High priority PRs for 2019.10
 
 PRs that a contributor identified as a high priority to them for this release.
 
-Open
-====
 
 @gschorcht (Gunar)
 -----
