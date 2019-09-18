@@ -19,7 +19,7 @@ On Linux all network related commands are using the [iproute2](http://www.policy
 - A computer acting as the USB host.
 - A board with a `periph_usbdev` driver and a radio.
 - A board with at least a radio.
-- Two IPv6 prefixes. This guide is using `2001::db8:1::/64` and `2001:db8:2::/64`
+- Two IPv6 prefixes. This guide is using `2001:db8:1::/64` and `2001:db8:2::/64`
 
 Boards based on the ATSAMR21G18A MCU or the nRF52840 are suitable.
 This includes the `samr21-xpro` and the `nrf52840dk` boards (note that the `nrf52840-preview-dk` boards have a [flawed usb peripheral](https://github.com/RIOT-OS/RIOT/pull/12178)).
