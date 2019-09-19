@@ -58,6 +58,7 @@ Top two PRs are the last required to run the release tests on these boards.
 **#12107 Makefile.include: add cleanterm target and use it for tests**
 
 2019-09-17 Unclear how much more work is required. @cgundogan NACK.
+2019-09-19: edit cladmi: There is no NACK. I think there is not that much "work" more than agreeing on the change.
 
 
 Completed
