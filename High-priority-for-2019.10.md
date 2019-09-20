@@ -46,9 +46,11 @@ Top two PRs are the last required to run the release tests on these boards.
 2019-09-17 @fjmolinas tested; gets an error that @cladmi cannot recreate.
            Can @smlng test?
 
-**#12261 boards/frdm: fix flashing from invalid state**
+~**#12261 boards/frdm: fix flashing from invalid state**~
 
 2019-09-17 No review or testing yet.
+
+2019-08-20 Merged
 
 ### Nice to have
 **#11477 Tracking: move CPU/CPU_MODEL to Makefile.features**
