@@ -7,6 +7,6 @@ This section of the Wiki includes working documents for preparation of the 2019.
 Release manager: Ken Bannister @kb2ma
 
 - [[High Priority PRs|High-priority-for-2019.10]] as identified on mailing list
-- [[High Impact PRs|High-unoact-for-2019.10]] which must be substantially complete by soft feature freeze
+- [[High Impact PRs|High-impact-for-2019.10]] which must be substantially complete by soft feature freeze
 - [[Open PRs|Open-for-2019.10]] for milestone "Release 2019.10"
 - [[Merged PRs|Merged-for-2019.10]] for milestone "Release 2019.10"
