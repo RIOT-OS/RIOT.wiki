@@ -46,10 +46,6 @@ Top two PRs are the last required to run the release tests on these boards.
 2019-09-17 @fjmolinas tested; gets an error that @cladmi cannot recreate.
            Can @smlng test?
 
-~**#12261 boards/frdm: fix flashing from invalid state**~
-
-~2019-09-17 No review or testing yet.~ 2019-08-20 Merged
-
 ### Nice to have
 **#11477 Tracking: move CPU/CPU_MODEL to Makefile.features**
 
@@ -65,10 +61,18 @@ Top two PRs are the last required to run the release tests on these boards.
 Completed
 =========
 
-Gunar
------
-#10760 cpu/esp32: support of NETOPT_LINK_CONNECTED in esp_eth_netdev
+@gschorcht
+----------
+**#10760 cpu/esp32: support of NETOPT_LINK_CONNECTED in esp_eth_netdev**
+
 Merged @ 2019-09-12
 
-#11947 cpu/esp32: critcial section handling changed ...
+**#11947 cpu/esp32: critcial section handling changed ...**
+
 Merged @ 2019-08-31
+
+@cladmi
+-------
+**#12261 boards/frdm: fix flashing from invalid state**
+
+Merged @ 2019-09-20
