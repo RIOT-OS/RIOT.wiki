@@ -19,21 +19,19 @@ PRs that a contributor identified as a high priority to them for this release.
 2019-09-20 Needs to be tested/reviewed. @yegorich gave thumbs up, but no review yet.
            Need an esp32 board to test.
 
+**#11994  cpu/esp32: esp_wifi and crypto module fix**
+
+2019-09-20 Needs a compile and relatively simple test.
+
 **#12024 cpu/esp32/esp wifi: add WPA2 enterprise mode with IEEE 802.x/EAP**
 
-2019-09-17 Needs work. No reviews, and no testing yet.
-           However, has 3 dependencies on esp32 fixes that have not been 
-           merged yet.
-           Seems like a lot of work for 2019.10.
-
-**#12034 cpu/esp32: add compile option when module ssp is used**
-
-2019-09-17 No testing yet. @benpicco asks if this work is esp32 specific.
-           This seems doable.
+2019-09-20 Needs work. No reviews, and no testing yet.
+           Depends on #11994 (above), which should not be difficult.
+           Needs someone with an enterprise WiFi setup to test.
 
 **#12035 cpu/esp32: fix and improve periph/flash**
 
-2019-09-17 No comments or testing yet.
+2019-09-20 @gschorcht confirms this should be included with 2019.10, but no comments or testing yet.
            This seems doable.
 
 @cladmi (Gaëtan)
@@ -81,6 +79,10 @@ Merged @ 2019-09-12
 **#11947 cpu/esp32: critcial section handling changed ...**
 
 Merged @ 2019-08-31
+
+**#12034 cpu/esp32: add compile option when module ssp is used**
+
+2019-09-20 Deferred to 2020.01 at @gschorcht's request.
 
 @cladmi
 -------
