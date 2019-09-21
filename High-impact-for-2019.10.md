@@ -1,5 +1,3 @@
-High impact PRs for 2019.10
-
 PRs that likely have a high impact on RIOT as a system.
 
 
