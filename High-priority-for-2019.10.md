@@ -7,17 +7,16 @@ PRs that a contributor identified as a high priority to them for this release.
 -----
 **#10592 sys/arduino: Added Wire (I2C) interface**
 
-2019-09-17 Waiting for @gschorcht to respond to @smlng NACK comments.
-           @maribu willing to test.
+2019-09-20 @maribu willing to test.
 
 **#10953 sys/shell: add heap command**
 
-2019-09-17 Looks very close. @smlng approved, wants some confirmation.
-           @MrKevinWeiss asked for a board test.
+2019-09-20 Looks very close. @smlng approved, wants some confirmation.
+           @MrKevinWeiss asked for a board test. @gschorcht to provide a small test app.
 
 **#11950 cpu/esp32: fix of gpio_read for output ports**
 
-2019-09-17 Needs work. @benpicco gave thumbs up, but no review yet.
+2019-09-20 Needs to be tested/reviewed. @yegorich gave thumbs up, but no review yet.
            Need an esp32 board to test.
 
 **#12024 cpu/esp32/esp wifi: add WPA2 enterprise mode with IEEE 802.x/EAP**
