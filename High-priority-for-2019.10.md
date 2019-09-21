@@ -39,7 +39,7 @@ PRs that a contributor identified as a high priority to them for this release.
 
 @cladmi (Gaëtan)
 ------
-Top two PRs are the last required to run the release tests on these boards.
+Top PR is the last required to run the release tests on this board.
 
 **#11549 boards/pba-d-01-kw2x: fix flashing from invalid state**
 
@@ -56,6 +56,18 @@ Top two PRs are the last required to run the release tests on these boards.
 2019-09-17 Unclear how much more work is required. @cgundogan NACK.
 
 2019-09-19: edit cladmi: There is no NACK. I think there is not that much "work" more than agreeing on the change.
+
+@kb2ma (Ken)
+------
+These two PRs complete the CoAP Block implementation for gcoap.
+
+**#11056 net/gcoap: add/use Packet API Block implementation**
+
+2019-09-20 @fjmolinas to test once more
+
+**#11057 net/coap: Block optimizations**
+
+2019-09-20 Depends on #11056
 
 
 Completed
