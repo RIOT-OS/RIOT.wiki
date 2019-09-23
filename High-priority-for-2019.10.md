@@ -14,8 +14,7 @@ PRs that a contributor identified as a high priority to them for this release.
 
 **#11950 cpu/esp32: fix of gpio_read for output ports**
 
-2019-09-20 Needs to be tested/reviewed. @yegorich gave thumbs up, but no review yet.
-           Need an esp32 board to test.
+2019-09-20 @yegorich gave thumbs up, and tested successfully. Needs maintainer approval.
 
 **#11994  cpu/esp32: esp_wifi and crypto module fix**
 
