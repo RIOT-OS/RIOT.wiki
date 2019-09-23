@@ -34,12 +34,7 @@ PRs that a contributor identified as a high priority to them for this release.
 
 @cladmi (Gaëtan)
 ------
-Top PR is the last required to run the release tests on this board.
 
-**#11549 boards/pba-d-01-kw2x: fix flashing from invalid state**
-
-2019-09-17 @fjmolinas tested; gets an error that @cladmi cannot recreate.
-           Can @smlng test?
 
 ### Nice to have
 **#11477 Tracking: move CPU/CPU_MODEL to Makefile.features**
@@ -87,3 +82,7 @@ Merged @ 2019-08-31
 **#12261 boards/frdm: fix flashing from invalid state**
 
 Merged @ 2019-09-20
+
+**#11549 boards/pba-d-01-kw2x: fix flashing from invalid state**
+
+Merged @ 2019-09-23
