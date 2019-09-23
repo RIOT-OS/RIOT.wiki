@@ -157,10 +157,10 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Lotte Steenbrink ([[https://github.com/lotterleben]])
 
 #### CoAP
-* Lotte Steenbrink ([[https://github.com/lotterleben]])
 * Sebastian Meiling ([[https://github.com/smlng]])
 * Ken Bannister ([[https://github.com/kb2ma]])
 * Koen Zandberg ([[https://github.com/bergzand]])
+* Lotte Steenbrink ([[https://github.com/lotterleben]])
 
 #### MQTT-SN (emCute)
 * Hauke Petersen ([[https://github.com/haukepetersen]])
