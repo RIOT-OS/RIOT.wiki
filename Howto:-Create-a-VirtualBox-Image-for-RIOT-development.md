@@ -7,15 +7,15 @@ This guide will take you through the installation and configuration of a minimal
 
 ### 1. Install VirtualBox
 
-As first step you have to install [VirtualBox](https://www.virtualbox.org/) on your host system. Just follow the instructions on the VirtualBox website for your system.
+As the first step, you have to install [VirtualBox](https://www.virtualbox.org/) on your host system. Just follow the instructions on the VirtualBox website for your system.
 
 ### 2. Download Linux
 
 For creating the development image, you have to download a Linux image first.
 
-For this howto, [Mint Linux 16 "Petra" (32-bit) with Xfce](http://www.linuxmint.com/edition.php?id=155) is chosen, as it provides small footprint and easy to use foundation.
+For this howto, [Mint Linux 16 "Petra" (32-bit) with Xfce](http://www.linuxmint.com/edition.php?id=155) is chosen, as it provides a small footprint and easy to use foundation.
 
-You can of course choose any other Linux distribution of your choice, but you may have to alter the following steps.
+You can, of course, choose any other Linux distribution of your choice, but you may have to alter the following steps.
 
 
 ### 3. Create a new image
@@ -33,7 +33,7 @@ Once you started VirtualBox, you have to create a new image. VirtualBox provides
 - Dynamically allocated size
 - File location and size: 8GB, choose the location where you want your computer to store the image file
 
-Thats it, your newly created image should show up on the left hand side of the VirtualBox UI. For better performance you should adjust the Display properties to use 64MB and enable 3D acceleration.
+That's it, your newly created image should show up on the left-hand side of the VirtualBox UI. For better performance, you should adjust the Display properties to use 64MB and enable 3D acceleration.
 
 
 ### 4. Install Linux
@@ -48,7 +48,7 @@ password: riot
 
 ### 5. Install basic development tools
 
-For now you have a 'bare' working system. To make it usable, some basic and useful software needs to be installed. For this, open a terminal and install the following packages:
+For now, you have a 'bare' working system. To make it usable, some basic and useful software needs to be installed. For this, open a terminal and install the following packages:
 - vim (useful but cryptic text editor)
 - build-essential (gcc, std-c-lib and other build tools)
 - git
@@ -64,9 +64,9 @@ GCC ARM Embedded (Launchpad) toolchain for ARM Cortex-Mx:
 
 CodeSourcery 2013.11 toolchain for ARM7:
 - goto `sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa` and download the linux intaller for the codesourcery 2013.11 arm-none-eabi-gcc
-- execute binary and follow instructions of graphical installer
+- execute binary and follow instructions of the graphical installer
 
-MSP430 toolchain, install following packages:
+MSP430 toolchain, install the following packages:
 - gcc-msp430
 - gdb-msp430
 - msp430-libc
@@ -74,7 +74,7 @@ MSP430 toolchain, install following packages:
 
 ### 7. Clone RIOT
 
-Clone the RIOT github repository by typing `git clone git@github.com:RIOT-OS/RIOT.git` in the directory of your choice.
+Clone the RIOT github repository by typing `git clone https://github.com/RIOT-OS/RIOT.git` in the directory of your choice.
 
 ### 8. Happy hacking!
 
