@@ -15,9 +15,12 @@ PRs that likely have a high impact on RIOT as a system.
 **gnrc_lorawan: add initial support for GNRC based LoRaWAN stack (v2) (#11022)**
 
 **riotnode: node abstraction package (#10949)**
-    still WIP, so doubtful this will get in
+
+Still WIP, so doubtful this will get in
 
 **??? sys/shell: add heap command (#10953)**
-    has been tested quite a bit, but @MrKevinWeiss asked for a hardware test
+
+Has been tested quite a bit, but @MrKevinWeiss asked for a hardware test
 
 **??? sys/arduino: Added Wire (I2C) interface (#10592)**
+
