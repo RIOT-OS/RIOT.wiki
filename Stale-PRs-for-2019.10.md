@@ -1,3 +1,4 @@
+PR that have become stale, with no activity this year. However, they are not automatically staled by the Stale bot because the milestone keeps getting advanced. When do we age them out?
 
 Labeled as Impact: major
 ------------------------
