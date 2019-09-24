@@ -25,7 +25,7 @@ PRs that a contributor identified as a high priority to them for this release.
 
 2019-09-20 Needs work. No reviews, and no testing yet.
            Depends on #11994 (above), which should not be difficult.
-           Needs someone with an enterprise WiFi setup to test.
+           Needs someone with an enterprise WiFi setup to test. High impact feature, so must complete by 01 Oct.
 
 **#12035 cpu/esp32: fix and improve periph/flash**
 
@@ -34,9 +34,6 @@ PRs that a contributor identified as a high priority to them for this release.
 
 @cladmi (Gaëtan)
 ------
-
-
-### Nice to have
 **#11477 Tracking: move CPU/CPU_MODEL to Makefile.features**
 
 2019-09-17 Includes checkboxes; several remain to be completed
