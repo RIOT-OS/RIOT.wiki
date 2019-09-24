@@ -12,11 +12,6 @@ PRs that a contributor identified as a high priority to them for this release.
 2019-09-20 Looks very close. @smlng approved, wants some confirmation.
            @MrKevinWeiss asked for a board test. @gschorcht to provide a small test app.
 
-**#11950 cpu/esp32: fix of gpio_read for output ports**
-
-2019-09-20 @yegorich gave thumbs up and tested successfully. Needs maintainer approval. 
-           Looks like a straightforward bug fix.
-
 **#11994  cpu/esp32: esp_wifi and crypto module fix**
 
 2019-09-20 Needs a compile and relatively simple test.
@@ -63,6 +58,10 @@ Completed
 
 @gschorcht
 ----------
+**#11950 cpu/esp32: fix of gpio_read for output ports**
+
+Merged 2019-09-24
+
 **#10760 cpu/esp32: support of NETOPT_LINK_CONNECTED in esp_eth_netdev**
 
 Merged @ 2019-09-12
