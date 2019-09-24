@@ -8,5 +8,6 @@ Release manager: Ken Bannister @kb2ma
 
 - [[High Priority PRs|High-priority-for-2019.10]] as identified on mailing list
 - [[High Impact PRs|High-impact-for-2019.10]] which must be substantially complete by soft feature freeze
+- [[Stale PRs|Stale-PRs-for-2019.10]] Don't advance milestone to 2020.01
 - [[Open PRs|Open-for-2019.10]] for milestone "Release 2019.10"
 - [[Merged PRs|Merged-for-2019.10]] for milestone "Release 2019.10"
