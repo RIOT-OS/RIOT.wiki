@@ -42,11 +42,11 @@ PRs that a contributor identified as a high priority to them for this release.
 
 @kb2ma (Ken)
 ------
-These two PRs complete the CoAP Block implementation for gcoap.
+This PR completes the CoAP Block implementation for gcoap.
 
 **#11057 net/coap: Block optimizations**
 
-2019-09-20 Depends on #11056
+2019-09-25 kb2ma needs to rebase now that #11056 is merged
 
 
 Completed
