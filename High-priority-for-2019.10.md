@@ -44,10 +44,6 @@ PRs that a contributor identified as a high priority to them for this release.
 ------
 These two PRs complete the CoAP Block implementation for gcoap.
 
-**#11056 net/gcoap: add/use Packet API Block implementation**
-
-2019-09-20 @fjmolinas to test once more
-
 **#11057 net/coap: Block optimizations**
 
 2019-09-20 Depends on #11056
@@ -83,3 +79,10 @@ Merged @ 2019-09-20
 **#11549 boards/pba-d-01-kw2x: fix flashing from invalid state**
 
 Merged @ 2019-09-23
+
+@kb2ma
+------
+
+**#11056 net/gcoap: add/use Packet API Block implementation**
+
+Merged 2019-09-24
