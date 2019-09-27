@@ -25,14 +25,22 @@ The four notices below all were merged with PR #7517 on 2017-11-17.
 
 "will be removed after adaption of periph drivers, use GPIO_PIN #define instead" -- has this been done?
 
+References in boards/remote-rev[ab]? (RE-Mote)
+
 **CC2538 General-Purpose I/O -- GPIO_[ABCD] #defines**
 
 "will be removed after adaption of periph drivers" -- has this been done?
+
+4 references in boards: openmote-cc2538, openmote-b, and cc2538dk.
 
 **CC2538 General-Purpose I/O -- IOC_PXX_OVER and IOC_PXX_SEL**
 
 "use IOC->OVER and IOC->SEL instead" -- has this been done?
 
+6 references in cpu/cc2538
+
 **CC2538 General-Purpose I/O -- Values for IOC_PXX_OVER (IOC_OVERRIDE_... #defines)**
 
 "will be removed after adaption of periph drivers, use cc2538_ioc_over_t instead" -- has this been done?
+
+2 references in cpu/cc2538. Several/Many references in tests/openwsn.
