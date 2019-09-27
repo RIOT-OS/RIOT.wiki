@@ -1,10 +1,12 @@
 **COAP defines -- COAP_CT_... #defines**
 
-Not marked with a removal date. Deprecation noticed merged on 2018-10-15. No uses in master.
+Not marked with a removal date. Deprecation notice merged on 2018-10-15. No uses in master.
 
 **netopt -- NETOPT_IPV6_IID**
 
 "Do not implement this in a network device. Other APIs utilizing netopt may still implement it. Existing support of drivers will be dropped after the 2019.07 release. " -- what does this mean?
+
+Quite a few references in master -- UHCP, nrf5 CPU, tests, 802.15.4 netdev, Ethernet netdev, and others.
 
 **netopt -- NETOPT_MAX_PACKET_SIZE**
 
