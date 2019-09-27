@@ -1,11 +1,27 @@
-**COAP_CT_... #defines**
+**COAP defines -- COAP_CT_... #defines**
 
 Not marked with a removal date
 
-**CC2538 General-Purpose I/O GPIO_P... #defines**
+**CC2538 General-Purpose I/O -- GPIO_P... #defines**
 
 "will be removed after adaption of periph drivers" -- has this been done?
 
-**netopt NETOPT_IPV6_IID**
+**CC2538 General-Purpose I/O -- GPIO_P... #defines**
+
+"will be removed after adaption of periph drivers" -- has this been done?
+
+**netopt -- NETOPT_IPV6_IID**
 
 "Existing support of drivers will be dropped after the 2019.07 release." -- what does this mean?
+
+**netopt -- NETOPT_MAX_PACKET_SIZE**
+
+"Use NETOPT_MAX_PDU_SIZE instead" -- has this been done?
+
+**CC2538 General-Purpose I/O -- IOC_PXX_OVER and IOC_PXX_SEL**
+
+"use IOC->OVER and IOC->SEL instead" -- has this been done?
+
+**CC2538 General-Purpose I/O -- Values for IOC_PXX_OVER**
+
+"will be removed after adaption of periph drivers, use cc2538_ioc_over_t instead" -- has this been done?
