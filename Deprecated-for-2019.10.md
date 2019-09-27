@@ -6,11 +6,17 @@ Not marked with a removal date. Deprecation notice merged on 2018-10-15. No uses
 
 "Do not implement this in a network device. Other APIs utilizing netopt may still implement it. Existing support of drivers will be dropped after the 2019.07 release. " -- what does this mean?
 
+Deprecation notice merged on 2019-03-29. Notice specifies OK to remove for 2019.07.
+
 Quite a few references in master -- UHCP, nrf5 CPU, tests, 802.15.4 netdev, Ethernet netdev, and others.
 
 **netopt -- NETOPT_MAX_PACKET_SIZE**
 
 "Use NETOPT_MAX_PDU_SIZE instead" -- has this been done?
+
+@maribu did a lot of the work here in PR #10905, merged on 2019-02-22, including deprecation notice.
+
+Two references remaining -- CC110x ntdev and nimble netif. Have these crept in since #10905?
 
 **CC2538 General-Purpose I/O -- GPIO_P... #defines**
 
