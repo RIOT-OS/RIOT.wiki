@@ -18,6 +18,9 @@ Quite a few references in master -- UHCP, nrf5 CPU, tests, 802.15.4 netdev, Ethe
 
 Two references remaining -- CC110x netdev and nimble netif. Have these crept in since #10905?
 
+### CC2538 General-Purpose I/O
+The four notices below all were merged with PR #7517 on 2017-11-17.
+
 **CC2538 General-Purpose I/O -- GPIO_P[ABCD][01234567] #defines**
 
 "will be removed after adaption of periph drivers, use GPIO_PIN #define instead" -- has this been done?
