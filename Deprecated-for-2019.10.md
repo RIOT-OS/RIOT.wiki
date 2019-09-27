@@ -16,9 +16,13 @@ Quite a few references in master -- UHCP, nrf5 CPU, tests, 802.15.4 netdev, Ethe
 
 @maribu did a lot of the work here in PR #10905, merged on 2019-02-22, including deprecation notice.
 
-Two references remaining -- CC110x ntdev and nimble netif. Have these crept in since #10905?
+Two references remaining -- CC110x netdev and nimble netif. Have these crept in since #10905?
 
-**CC2538 General-Purpose I/O -- GPIO_P... #defines**
+**CC2538 General-Purpose I/O -- GPIO_P[ABCD][01234567] #defines**
+
+"will be removed after adaption of periph drivers, use GPIO_PIN #define instead" -- has this been done?
+
+**CC2538 General-Purpose I/O -- GPIO_[ABCD] #defines**
 
 "will be removed after adaption of periph drivers" -- has this been done?
 
@@ -26,6 +30,6 @@ Two references remaining -- CC110x ntdev and nimble netif. Have these crept in s
 
 "use IOC->OVER and IOC->SEL instead" -- has this been done?
 
-**CC2538 General-Purpose I/O -- Values for IOC_PXX_OVER**
+**CC2538 General-Purpose I/O -- Values for IOC_PXX_OVER (IOC_OVERRIDE_... #defines)**
 
 "will be removed after adaption of periph drivers, use cc2538_ioc_over_t instead" -- has this been done?
