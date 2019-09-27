@@ -1,22 +1,18 @@
 **COAP defines -- COAP_CT_... #defines**
 
-Not marked with a removal date
-
-**CC2538 General-Purpose I/O -- GPIO_P... #defines**
-
-"will be removed after adaption of periph drivers" -- has this been done?
-
-**CC2538 General-Purpose I/O -- GPIO_P... #defines**
-
-"will be removed after adaption of periph drivers" -- has this been done?
+Not marked with a removal date. Deprecation noticed merged on 2018-10-15. No uses in master.
 
 **netopt -- NETOPT_IPV6_IID**
 
-"Existing support of drivers will be dropped after the 2019.07 release." -- what does this mean?
+"Do not implement this in a network device. Other APIs utilizing netopt may still implement it. Existing support of drivers will be dropped after the 2019.07 release. " -- what does this mean?
 
 **netopt -- NETOPT_MAX_PACKET_SIZE**
 
 "Use NETOPT_MAX_PDU_SIZE instead" -- has this been done?
+
+**CC2538 General-Purpose I/O -- GPIO_P... #defines**
+
+"will be removed after adaption of periph drivers" -- has this been done?
 
 **CC2538 General-Purpose I/O -- IOC_PXX_OVER and IOC_PXX_SEL**
 
