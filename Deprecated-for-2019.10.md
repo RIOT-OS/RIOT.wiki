@@ -1,3 +1,5 @@
+This page discusses [deprecation notices](http://doc.riot-os.org/deprecated.html) where the removal date is either for this release (or sooner), or where there is no removal date specified.
+
 **COAP defines -- COAP_CT_... #defines**
 
 Not marked with a removal date. Deprecation notice merged on 2018-10-15. No uses in master.
