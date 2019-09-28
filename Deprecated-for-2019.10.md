@@ -13,17 +13,16 @@ Deprecation notice merged on 2019-03-29.
 Quite a few references in master -- UHCP, nrf5 CPU, tests, 802.15.4 netdev, Ethernet netdev, and others.
 
 Analysis by @miri64:
-"
-The NETOPT_IPV6_IID deprecation is not about the option itself, but the provisioning of it by a network device. A quick `git grep` reveals a few that still do this:
 
-cpu/nrf5x_common/radio/nrfmin/nrfmin.c:        case NETOPT_IPV6_IID:
-drivers/cc110x/cc110x_netdev.c:        case NETOPT_IPV6_IID:
-drivers/netdev_eth/netdev_eth.c:        case NETOPT_IPV6_IID:
-drivers/netdev_ieee802154/netdev_ieee802154.c:        case NETOPT_IPV6_IID:
-drivers/xbee/xbee.c:        case NETOPT_IPV6_IID:
-
-However, as long as new devices don't add this option, I'm fine with keeping it as is. Sure, would be better to have them remove, but it's just some cleanup work that can be done if one has the time for it ;-). They don't harm if they are there, since `gnrc_netif` catches that option and doesn't hand it over to the device anymore.
-"
+> The NETOPT_IPV6_IID deprecation is not about the option itself, but the provisioning of it by a network device. A quick `git grep` reveals a few that still do this:
+>
+>cpu/nrf5x_common/radio/nrfmin/nrfmin.c:        case NETOPT_IPV6_IID:
+>drivers/cc110x/cc110x_netdev.c:        case NETOPT_IPV6_IID:
+>drivers/netdev_eth/netdev_eth.c:        case NETOPT_IPV6_IID:
+>drivers/netdev_ieee802154/netdev_ieee802154.c:        case NETOPT_IPV6_IID:
+>drivers/xbee/xbee.c:        case NETOPT_IPV6_IID:
+>
+>However, as long as new devices don't add this option, I'm fine with keeping it as is. Sure, would be better to have them remove, but it's just some cleanup work that can be done if one has the time for it ;-). They don't harm if they are there, since `gnrc_netif` catches that option and doesn't hand it over to the device anymore.
 
 **netopt -- NETOPT_MAX_PACKET_SIZE**
 
