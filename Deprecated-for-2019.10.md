@@ -1,9 +1,5 @@
 This page discusses [deprecation notices](http://doc.riot-os.org/deprecated.html) where the removal date is either for this release (or sooner), or where there is no removal date specified.
 
-**COAP defines -- COAP_CT_... #defines**
-
-Not marked with a removal date. Deprecation notice merged on 2018-10-15. No uses in master.
-
 **netopt -- NETOPT_IPV6_IID**
 
 "Do not implement this in a network device. Other APIs utilizing netopt may still implement it. Existing support of drivers will be dropped after the 2019.07 release. " -- what does this mean?
@@ -58,3 +54,9 @@ References in boards/remote-rev[ab]? (RE-Mote)
 "will be removed after adaption of periph drivers, use cc2538_ioc_over_t instead" -- has this been done?
 
 2 references in cpu/cc2538. Several/Many references in tests/openwsn.
+
+# Removed for 2019.10
+
+**COAP defines -- COAP_CT_... #defines**
+
+Removed in #12321.
