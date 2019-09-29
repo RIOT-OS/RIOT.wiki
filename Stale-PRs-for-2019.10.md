@@ -1,7 +1,14 @@
-PR tagged with the 2019.10 milestone but have become stale, with no activity this year. However, they are not automatically staled by the Stale bot because the milestone keeps getting advanced. When do we age them out?
+PR tagged with the 2019.10 milestone but have become stale, with no activity in many months. However, they are not automatically staled by the Stale bot because the milestone keeps getting advanced. When do we age them out?
 
-Labeled as Impact: major
-------------------------
+
+**periph/pwm: support for PWM extension API (#10533)**
+
+no activity since 2018-12
+
+**periph/dac: support for DAC extension API (#10512)**
+
+no activity since 2018-12
+
 **drivers: add driver for Honeywell HMC5883L magnetometer (#10083)**
 
 No activity since 2018-09
@@ -22,32 +29,17 @@ Last activity 2018-09
 
 Last activity 2018-09
 
-**core: introduce crossfile arrays (xfa), refactored (#9105)**
-
-no activity since 2018-10
-
-**periph/dac: support for DAC extension API (#10512)**
-
-no activity since 2018-12
-
-**periph/gpio: support for extension API (#9860)**
-
-Last activity since 2019-01. Also see related #9958, no activity since 2018-12.
-
 **periph/gpio: support for extension API (part 2) (#9958)**
 
 no activity since 2018-12
 
-**periph/pwm: support for PWM extension API (#10533)**
-
-no activity since 2018-12
-
-
-Other Stale PRs
----------------
 **bench_timers: Split test implementations into separate files (#9927)**
 
 Last activity 2019-09.
+
+**periph/gpio: support for extension API (#9860)**
+
+Last activity since 2019-01.
 
 **boards/common/remote: fix JLink flashing and debug (#9851)**
 
@@ -108,3 +100,7 @@ Last activity 2019-01
 **kinetis: Add support for Kinetis E series MCU MKE02Z64VQH2 and FRDM-KE02Z board (#9112)**
 
 Last activity 2018-07
+
+**core: introduce crossfile arrays (xfa), refactored (#9105)**
+
+no activity since 2018-10
