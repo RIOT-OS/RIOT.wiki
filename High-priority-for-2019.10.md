@@ -5,9 +5,13 @@ PRs that a contributor identified as a high priority to them for this release.
 -----
 **#10592 sys/arduino: Added Wire (I2C) interface**
 
+2019-09-20 Would help for @smlng to review blocking comments.
+
 2019-09-20 @maribu willing to test.
 
 **#10953 sys/shell: add heap command**
+
+2019-09-27 Test program working. Waiting for @MrKevinWeiss response.
 
 2019-09-20 Looks very close. @smlng approved, wants some confirmation.
            @MrKevinWeiss asked for a board test. @gschorcht to provide a small test app.
