@@ -40,7 +40,7 @@ PRs that a contributor identified as a high priority to them for this release.
 
 **#12107 Makefile.include: add cleanterm target and use it for tests**
 
-2019-09-17 Unclear how much more work is required. @cgundogan NACK.
+2019-09-17 Unclear how much more work is required.
 
 2019-09-19: edit cladmi: There is no NACK. I think there is not that much "work" more than agreeing on the change.
 
@@ -50,7 +50,7 @@ This PR completes the CoAP Block implementation for gcoap.
 
 **#11057 net/coap: Block optimizations**
 
-2019-09-25 kb2ma needs to rebase now that #11056 is merged
+2010-09-29 Rebased, working with @fjmolinas to resolve a question.
 
 
 Completed
