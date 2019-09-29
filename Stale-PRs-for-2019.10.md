@@ -25,17 +25,45 @@ no activity since 2018-12
 
 Other Stale PRs
 ---------------
+**bench_timers: Split test implementations into separate files (#9927)**
+
+Last activity 2019-09.
+
+**boards/common/remote: fix JLink flashing and debug (#9851)**
+
+Last activity 2019-03, but has been milestoned several times
+
+**WIP: Support PR for comparing size with 'ld -r' PR (#9836)**
+
+Last activity 2018-08. Also see related and also stale #9855.
+
+**saul_adc: Add scaling option (#9810)**
+
+Last activity 2018-08
+
+**stm32_common/i2c: fix wrong speed parameters for stm32l4 and stm32f7 (#9804)**
+
+Last activity 2019-01
+
 **Makefile.include: configure '--output-sync=target' (#9792)**
 
 No activity since 2018-11
+
+**tests/bench-arithmetic: Arithmetic operation benchmark #9738**
+
+Last activity 2018-11
 
 **WIP newlib.mk: fix regressions and global cleanups, tracking evolutions of newlib.mk (#9512)**
 
 No activity since 2018-07
 
+**contikimac: a ContikiMAC compatible netdev layer (#9478)**
+
+Last activity 2018-12
+
 **Feature update n rf5 sdk 15.0.0 (#9473)**
 
-Last activity 2018-11
+Last activity 2018-11; no one willing to adopt
 
 **newlib.mk: replace the error by a warning on nano header not found (#9384)**
 
@@ -52,3 +80,11 @@ Last activity 2018-09, except rebase 2019-08 that did not go well
 **core: Add THREAD_FLAG_IRQ_SERVICED (#9284)**
 
 Last activity 2018-06
+
+**drivers/rail: efr32 radio driver (#9212)**
+
+Last activity 2019-01
+
+**kinetis: Add support for Kinetis E series MCU MKE02Z64VQH2 and FRDM-KE02Z board (#9112)**
+
+Last activity 2018-07
