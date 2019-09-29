@@ -1,4 +1,4 @@
-PRs below already merged, as of 2019-09-17
+PRs below already merged, as of 2019-09-29
 
 System libraries
 ----------------
@@ -111,34 +111,45 @@ Packages
 
 Boards
 ------
-- board/nucleo-l031k6: Add i2c to periph_conf (#12025)
-- board/nucleo-l432kc: Implementing I2C for board (#12068)
+- boards: move CPU/CPU_MODEL definition to Makefile.features (#12014)
+- boards with side-effect: move CPU/CPU_MODEL definition to Makefile.features (#12092)
+- boards: remove unused XTIMER_SHOOT_EARLY defines (#11974)
 - boards/{blue,black}pill: Fixed flashing (#11959)
 - boards/common/nrf52: add common nrf52 i2c config (#11939)
 - boards/common/nrf52: add openocd support for 'nordic_softdevice_ble'  (#11470)
 - boards/common/nucleo: increase XTIMER_BACKOFF for STM32F103 (#11975)
 - boards/doc: Add a guide to find physical board pins (#11793)
+- boards/frdm: fix flashing from invalid state (#12261)
+- boards/frdm: remove exporting unset OPENOCD_EXTRA_INIT (#12289)
 - boards/hamilton: remove OFLAGS '-O binary' (#11849)
 - boards: Initial support for board HiFive1B (#11744)
 - boards/iotlab: rely on OPENOCD_RESET_USE_CONNECT_ASSERT_SRST (#12153)
+- boards: Remove support for the Jiminy-Mega256RFR2 (#12182)
 - boards/mips-malta: remove board. (#11831)
-- boards: move CPU/CPU_MODEL definition to Makefile.features (#12014)
+- boards/msba2: Added OpenOCD config (#12059)
 - boards/msba2/lobaro-lorabox: change TERMFLAGS to PYTERMFLAGS (#12095)
 - boards/native: fix overriden INCLUDES leading to build failure (#11572)
 - boards/native: fix undefinied reference to qdecs_value (#11733)
 - boards/nrf52832-mdk: enable I2C and use default configuration (#12148)
 - boards/nucleo*: move doxygen group definition to doc.txt (#11812)
 - nucleo-l031/l432: fix wrong i2c configuration (#12235)
+- board/nucleo-l031k6: Add i2c to periph_conf (#12025)
+- board/nucleo-l432kc: Implementing I2C for board (#12068)
 - boards/openmote-b: Fix flashing issues (#11833)
+- boards/pba-d-01-kw2x: fix flashing from invalid state (#11549)
+- boards/pba-d-01-kw2x: rely on the common adapter selection code (#12151)
+- boards/p-l496g-cell02: add support (#11984)
+- boards/p-l496zg-cell02: move cpu define to Makefile.features (#12284)
+- boards: pic32-wifire: Add support for JLink programmer (#12266)
 - boards/reel: add missing radio_nrf52840 feature (#12113)
-- boards: Remove support for the Jiminy-Mega256RFR2 (#12182)
-- boards: remove unused XTIMER_SHOOT_EARLY defines (#11974)
 - boards/slstk340*a: Add reset before flashing (#12160)
-- boards/stm32f3discovery: fix openocd config to flash from invalid state (#11550)
+- boards/stm32: generalize use of connect_assert_srst for flashing (#12158)
 - boards/stm32: introduce and use shared i2c config with I2C1 on PB6/PB7 (#12141)
 - boards/stm32: introduce common timer configurations and use them where possible (#11809)
-- boards/stm32l0538-disco: add initial support (#9517)
 - boards/stm32*: remove useless RTC_NUMOF defines (#11345)
+- boards/stm32f3discovery: fix openocd config to flash from invalid state (#11550)
+- boards/stm32f723e-disco: add initial support (#11800)
+- boards/stm32l0538-disco: add initial support (#9517)
 - Thingy:52 description enhancements (#12212)
 
 CPU
