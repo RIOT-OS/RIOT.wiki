@@ -2,6 +2,26 @@ PR tagged with the 2019.10 milestone but have become stale, with no activity thi
 
 Labeled as Impact: major
 ------------------------
+**drivers: add driver for Honeywell HMC5883L magnetometer (#10083)**
+
+No activity since 2018-09
+
+**drivers: add driver for L3GD20H 3-axis gyroscope (#10082)**
+
+Last activity 2018-09
+
+**unittests: Const input strings (#10022)**
+
+Last activity 2018-11
+
+**mips: Fix deps for MIPS newlib (#10021)**
+
+Last activity 2018-09
+
+**tests/periph_timer_timeout0: Regression test for timer callbacks setting new timers (#10019)**
+
+Last activity 2018-09
+
 **core: introduce crossfile arrays (xfa), refactored (#9105)**
 
 no activity since 2018-10
@@ -12,7 +32,7 @@ no activity since 2018-12
 
 **periph/gpio: support for extension API (#9860)**
 
-no activity since 2019-01
+Last activity since 2019-01. Also see related #9958, no activity since 2018-12.
 
 **periph/gpio: support for extension API (part 2) (#9958)**
 
