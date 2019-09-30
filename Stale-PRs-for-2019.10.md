@@ -16,6 +16,34 @@ no activity since 2018-12
 
 no activity since 2018-12
 
+**event: event_wait: check for invalid event (#10453)**
+
+No activity since 2019-02, should be fixed by another PR
+
+**boards/stm32f4discovery: Change sda pin (#10445)**
+
+Last activity 2019-01
+
+**WIP/POC: start a test where xtimer uses a fake 'periph_timer' mock implementation (#10321)**
+
+Last activity 2018-11
+
+**frdm-kw41z: Use 1280 multiplier for FEI (#10311)**
+
+Last activity 2018-11
+
+**kinetis: Perform auto-trim of IRC when possible (#10310)**
+
+Last activity 2018-11
+
+pthread: Make pthread_tls into a submodule (#10200)
+
+Last activity 2018-11
+
+**drivers: htu21d relative humidity and temperature sensor driver (#10110)**
+
+Last activity 2018-11
+
 **drivers: add driver for Honeywell HMC5883L magnetometer (#10083)**
 
 No activity since 2018-09
