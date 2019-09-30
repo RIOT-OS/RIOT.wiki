@@ -40,7 +40,7 @@ Last activity 2018-11
 
 Last activity 2018-11
 
-pthread: Make pthread_tls into a submodule (#10200)
+**pthread: Make pthread_tls into a submodule (#10200)**
 
 Last activity 2018-11
 
