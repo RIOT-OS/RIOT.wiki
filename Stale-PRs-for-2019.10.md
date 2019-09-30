@@ -16,6 +16,10 @@ no activity since 2018-12
 
 no activity since 2018-12
 
+**drivers: add driver for ST VL6180X ranging and ambient light sensor (#10462)**
+
+Last activity 2018-12
+
 **event: event_wait: check for invalid event (#10453)**
 
 No activity since 2019-02, should be fixed by another PR
