@@ -15,7 +15,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | airfy-beacon                   |  |
 | arduino-due                    | @aabadie, @gschorcht, @maribu |
 | arduino-duemilanove            | @ZetaR60 |
-| arduino-mega2560               | @aabadie, @maribu |
+| arduino-mega2560               | @aabadie, @maribu, @benpicco |
 | arduino-mkr1000                | @aabadie |
 | arduino-mkrfox1200             | @aabadie |
 | arduino-mkrzero                | @aabadie |
@@ -24,20 +24,20 @@ If a device is available on a dev board, put the board name in the Owners column
 | avsextrem                      | FU Berlin |
 | b-l072z-lrwan1                 | IoT-LAB, @aabadie, @jcarrano, @jia200x, @leandrolanzieri @vincent-d |
 | b-l475e-iot01a                 | IoT-LAB, @aabadie @vincent-d |
-| blackpill                      | @bergzand |
+| blackpill                      | @bergzand, @benpicco |
 | bluepill                       | HAW Hamburg, @smlng, @MrKevinWeiss, @bergzand, ... |
 | calliope-mini                  | HAW Hamburg, @smlng, @MrKevinWeiss, ... |
 | cc2538dk                       | HAW Hamburg, @A-Paul, @MrKevinWeiss, ... |
 | cc2650-launchpad               | @kaspar030, HAW Hamburg, @smlng, @MrKevinWeiss, ... |
 | cc2650stk                      | HAW Hamburg, @smlng, @MrKevinWeiss, ... |
 | chronos                        | @kaspar030 |
-| ek-lm4f120xl                   | FU Berlin, @jcarrano, @danpetry |
+| ek-lm4f120xl                   | FU Berlin, @jcarrano, @danpetry, @benpicco |
 | esp32-mh-et-live-minikit       | @gschorcht |
 | esp32-olimex-evb               | @gschorcht |
 | esp32-wemos-lolin-d32-pro      | @gschorcht |
-| esp32-wroom-32                 | @gschorcht |
+| esp32-wroom-32                 | @gschorcht, @benpicco |
 | esp32-wrover-kit               | @gschorcht |
-| esp8266-esp-12x                | @gschorcht |
+| esp8266-esp-12x                | @gschorcht, @benpicco |
 | esp8266-olimex-mod             | @gschorcht |
 | esp8266-sparkfun-thing         | @gschorcht |
 | f4vi1                          |  |
@@ -116,7 +116,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | remote-revb                    | HAW Hamburg, @smlng |
 | ruuvitag                       | @kaspar030 |
 | samd21-xpro                    |  |
-| same54-xpro                    | @dylad |
+| same54-xpro                    | @dylad, @benpicco |
 | saml10-xpro                    | @dylad |
 | saml11-xpro                    | @dylad |
 | saml21-xpro                    |  @dylad, FU Berlin, @jcarrano, @danpetry |
@@ -139,7 +139,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | stm32f0discovery               | @aabadie |
 | stm32f3discovery               | @aabadie |
 | stm32f4discovery               | @gebart, @aabadie, @jcarrano |
-| stm32f429i-disc1               | @aabadie @dylad |
+| stm32f429i-disc1               | @aabadie, @dylad, @benpicco |
 | stm32f769i-disco               | @vincent-d |
 | stm32l476g-disco               | @aabadie |
 | teensy31                       |  |
