@@ -1,4 +1,4 @@
-PR tagged with the 2019.10 milestone but have become stale, with no activity in many months. However, they are not automatically staled by the Stale bot because the milestone keeps getting advanced. When do we age them out?
+About 35 PRs tagged with the 2019.10 milestone but have become stale, with no activity in many months. However, they are not automatically staled by the Stale bot because the milestone keeps getting advanced. When do we age them out?
 
 **xtimer: check in xtimer_mutex_lock_timeout timeout callback if a thread blocked on mutex (#10872)**
 
