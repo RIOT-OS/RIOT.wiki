@@ -100,7 +100,7 @@ Last activity 2019-01
 
 No activity since 2018-11
 
-**tests/bench-arithmetic: Arithmetic operation benchmark #9738**
+**tests/bench-arithmetic: Arithmetic operation benchmark (#9738)**
 
 Last activity 2018-11
 
