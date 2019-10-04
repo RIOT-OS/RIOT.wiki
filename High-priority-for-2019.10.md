@@ -9,13 +9,6 @@ PRs that a contributor identified as a high priority to them for this release.
 
 2019-09-20 @maribu willing to test.
 
-**#10953 sys/shell: add heap command**
-
-2019-09-27 Test program working. Waiting for @MrKevinWeiss response.
-
-2019-09-20 Looks very close. @smlng approved, wants some confirmation.
-           @MrKevinWeiss asked for a board test. @gschorcht to provide a small test app.
-
 **#11994  cpu/esp32: esp_wifi and crypto module fix**
 
 2019-09-20 Needs a compile and relatively simple test.
@@ -46,12 +39,7 @@ PRs that a contributor identified as a high priority to them for this release.
 
 @kb2ma (Ken)
 ------
-This PR completes the CoAP Block implementation for gcoap.
-
-**#11057 net/coap: Block optimizations**
-
-2010-09-29 Rebased, working with @fjmolinas to resolve a question.
-
+-- no more remaining --
 
 Completed
 =========
@@ -74,6 +62,10 @@ Merged @ 2019-08-31
 
 2019-09-20 Deferred to 2020.01 at @gschorcht's request.
 
+**#10953 sys/shell: add heap command**
+
+2019-10-04 Merged
+
 @cladmi
 -------
 **#12261 boards/frdm: fix flashing from invalid state**
@@ -90,3 +82,7 @@ Merged @ 2019-09-23
 **#11056 net/gcoap: add/use Packet API Block implementation**
 
 Merged 2019-09-24
+
+**#11057 net/coap: Block optimizations**
+
+2019-10-04 Merged
