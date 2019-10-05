@@ -65,7 +65,7 @@ A default parameter header file for the example temperature sensor above would l
  * @{
  */
 #ifndef TMPABC_PARAM_I2C
-#define TMPABC_PARAM_I2C        (I2C_DEV(0)
+#define TMPABC_PARAM_I2C        (I2C_DEV(0))
 #endif
 #ifndef TMPABC_PARAM_ADDR
 #define TMPABC_PARAM_ADDR       (0xab)
