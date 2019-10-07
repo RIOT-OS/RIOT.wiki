@@ -50,3 +50,5 @@ If you think your work should be integrated in the main RIOT repository, take th
   1. Other RIOT members will provide feedback
   1. Address this feedback
   1. Your code is merged in RIOT master branch
+
+If you do not receive feedback after a reasonable time, feel free to address maintainers directly. This is especially true if you addressed previous feedback and got no response.
