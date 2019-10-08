@@ -10,6 +10,7 @@ This page includes notes for management of the hard freeze.
    * Create testing issue in release specs repository
 
 # Blog
+All times UTC.
 ## 2019-10-08 
-### 09:35
+### 10:00
 Started with 65 PRs for release, reduced to 29 by pushing off [[staled milestone PRs|Stale-PRs-for-2019.10]]. These PRs no longer have a milestone by the "three pushes and you're out" guideline.
