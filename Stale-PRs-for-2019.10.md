@@ -48,10 +48,6 @@ Last activity 2018-11
 
 Last activity 2018-11
 
-**drivers: add driver for Honeywell HMC5883L magnetometer (#10083)**
-
-No activity since 2018-09
-
 **drivers: add driver for L3GD20H 3-axis gyroscope (#10082)**
 
 Last activity 2018-09
