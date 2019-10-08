@@ -4,7 +4,7 @@ This page includes notes for management of the hard freeze.
 * Review dump-issues PR
 * Review @miri64 release PR on IP fragmentation
 * Make a 2nd pass on 2019-10-09 at removing PRs that won't get completed. Only bug fix PRs should be left.
-* Create release branch on 2019-10-10. Run `riot-release-manager feature-freeze yyyy.mm`. This should create a testing issue in the release specs repository.
+* Create release branch on 2019-10-10. Run `riot-release-manager feature-freeze yyyy.mm`. This script should create a testing issue in the release specs repository.
 * Send message to maintainer's list asking for help with testing.
 
 # Blog
