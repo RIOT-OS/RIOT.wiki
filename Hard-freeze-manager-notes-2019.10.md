@@ -1,0 +1,1 @@
+This page includes notes for management of the hard freeze.
