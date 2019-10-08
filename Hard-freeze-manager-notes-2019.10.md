@@ -4,6 +4,7 @@ This page includes notes for management of the hard freeze.
 * Review dump-issues PR
 * Review @miri64 release PR on IP fragmentation
 * Add the "three pushes and you're out" rule to Release Manager notes
+* Make a 2nd pass on 2019-10-09 at removing PRs that won't get completed
 
 # Blog
 ## 2019-10-08 
