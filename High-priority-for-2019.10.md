@@ -20,11 +20,6 @@ PRs that a contributor identified as a high priority to them for this release.
            Needs someone with an enterprise WiFi setup to test. 
            High impact feature, so must complete by 01 Oct. for 2019.10.
 
-**#12035 cpu/esp32: fix and improve periph/flash**
-
-2019-09-20 @gschorcht confirms this should be included with 2019.10, but no comments or testing yet.
-           This seems doable.
-
 @cladmi (Gaëtan)
 ------
 **#11477 Tracking: move CPU/CPU_MODEL to Makefile.features**
@@ -65,6 +60,11 @@ Merged @ 2019-08-31
 **#10953 sys/shell: add heap command**
 
 2019-10-04 Merged
+
+**#12035 cpu/esp32: fix and improve periph/flash**
+
+2019-10-01 Merged
+
 
 @cladmi
 -------
