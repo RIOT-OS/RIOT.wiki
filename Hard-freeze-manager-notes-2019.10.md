@@ -12,10 +12,18 @@ This page includes notes for management of the hard freeze for [[2019.10|Release
 # Blog
 All times UTC.
 ## 2019-10-09
+### 16:00
+Made another pass through open PRs for 2019.10. There are three remaining:
+* #12405 gnrc_netif: avoid deprecated as source addresses, don't prefer them!
+* #12375 tests: prepare for RIOT-OS/Release-Specs#137
+* #12290 pkg/oonf_api: deprecate package
+
 ### 12:45
 Took a high level look at release specs. Also reviewed release spec PR #138 for IPv6 fragmentation.
+
 ### 10:00
 Reviewed and approved #12389 to deprecate emb6.
+
 ## 2019-10-08
 ### 10:50
 Added the "three pushes and you're out" guideline to the Preparation section of the [[Managing a Release|[draft]-Managing-a-Release]] wiki page.
