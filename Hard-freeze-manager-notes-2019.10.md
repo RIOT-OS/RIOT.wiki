@@ -27,11 +27,9 @@ This issue just popped up today. I'm concerned by the complexity. Let's think th
 
 Also just popped up today. Looks straightforward. Expecting imminent test report from @kaspar030.
 
-
 **#12375 tests: prepare for RIOT-OS/Release-Specs#137**
 
 Depends on tests in Release-Specs #138. @kb2ma to review that ASAP.
-
 
 **#11477 Tracking: move CPU/CPU_MODEL to Makefile.features**
 
