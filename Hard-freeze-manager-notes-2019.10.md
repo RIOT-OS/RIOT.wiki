@@ -12,6 +12,31 @@ This page includes notes for management of the hard freeze for [[2019.10|Release
 # Blog
 All times UTC.
 ## 2019-10-09
+### 18:00
+Latest status below on open PRs for release.
+
+**#12410 boards/slwstk6000b-*: move CPU_MODEL definition to Makefile.features**
+
+@fjmolinas has approved. Expect merge is imminent.
+
+**#12408 gnrc_netif: only use prefix matching as tie-breaker in source selection**
+
+This issue just popped up today. I'm concerned by the complexity. Let's think this one through overnight, and re-evaluate 10 Oct AM.
+
+**#12405 gnrc_netif: avoid deprecated as source addresses, don't prefer them!**
+
+Also just popped up today. Looks straightforward. Expecting imminent test report from @kaspar030.
+
+
+**#12375 tests: prepare for RIOT-OS/Release-Specs#137**
+
+Depends on tests in Release-Specs #138. @kb2ma to review that ASAP.
+
+
+**#11477 Tracking: move CPU/CPU_MODEL to Makefile.features**
+
+Once #12410 has been merged, this one should be an "automatic" merge as a tracking issue. We will re-evaluate 10 Oct AM.
+
 ### 16:00
 Made another pass through open PRs for 2019.10. There are three remaining:
 * #12405 gnrc_netif: avoid deprecated as source addresses, don't prefer them!
