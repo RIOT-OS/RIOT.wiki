@@ -12,6 +12,22 @@ This page includes notes for management of the hard freeze for [[2019.10|Release
 # Blog
 All times UTC.
 ## 2019-10-09
+### 23:30
+### 18:00
+Latest status below on open PRs for release.
+
+**#12408 gnrc_netif: only use prefix matching as tie-breaker in source selection**
+
+This issue just popped up today. I'm concerned by the complexity. Let's think this one through overnight, and re-evaluate 10 Oct AM.
+
+**#12375 tests: prepare for RIOT-OS/Release-Specs#137**
+
+Depends on tests in Release-Specs #138. @kb2ma to review that ASAP.
+
+**#11477 Tracking: move CPU/CPU_MODEL to Makefile.features**
+
+Now that #12410 has been merged, this one should be an "automatic" merge as a tracking issue. We will re-evaluate 10 Oct AM.
+
 ### 18:00
 Latest status below on open PRs for release.
 
