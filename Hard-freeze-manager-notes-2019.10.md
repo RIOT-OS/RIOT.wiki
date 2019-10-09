@@ -1,4 +1,4 @@
-This page includes notes for management of the hard freeze.
+This page includes notes for management of the hard freeze for [[2019.10|Release:-2019.10]].
 
 # To Do
 * Make a 2nd pass on 2019-10-09 at removing PRs that won't get completed. Only bug fix PRs should be left.
