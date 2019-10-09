@@ -13,7 +13,6 @@ This page includes notes for management of the hard freeze for [[2019.10|Release
 All times UTC.
 ## 2019-10-09
 ### 23:30
-### 18:00
 Latest status below on open PRs for release.
 
 **#12408 gnrc_netif: only use prefix matching as tie-breaker in source selection**
