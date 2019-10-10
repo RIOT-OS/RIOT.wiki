@@ -12,6 +12,8 @@ All times UTC.
 * Created release branch on 2019-10-10. Run `riot-release-manager feature-freeze yyyy.mm`. This script should create a testing issue in the release specs repository.
 * Sent message on freeze.
 
+One open PR remaining for this milestone, #12414. I tried to run the test in the description, but it failed. So, letting it go for now.
+
 ### 16:45
 
 * Merged #12190
