@@ -1,14 +1,17 @@
 This page includes notes for management of the hard freeze for [[2019.10|Release:-2019.10]].
 
 # To Do
-* Create release branch on 2019-10-10. Run `riot-release-manager feature-freeze yyyy.mm`. This script should create a testing issue in the release specs repository.
-* Send message on freeze.
 * Send message to maintainer's list asking for help with testing.
 * Review dump-issues PR
 
 # Blog
 All times UTC.
 ## 2019-10-10
+### 21:30
+
+* Created release branch on 2019-10-10. Run `riot-release-manager feature-freeze yyyy.mm`. This script should create a testing issue in the release specs repository.
+* Sent message on freeze.
+
 ### 16:45
 
 * Merged #12190
