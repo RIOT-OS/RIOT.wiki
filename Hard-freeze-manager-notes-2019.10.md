@@ -9,7 +9,7 @@ This page includes notes for management of the hard freeze for [[2019.10|Release
 # Blog
 All times UTC.
 ## 2019-10-10
-###16:45
+### 16:45
 
 * Merged #12190
 * Reviewed @miri64 release PR [#138](https://github.com/RIOT-OS/Release-Specs/pull/138) on IP fragmentation
