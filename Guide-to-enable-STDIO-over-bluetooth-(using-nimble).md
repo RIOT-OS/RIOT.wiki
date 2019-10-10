@@ -1,5 +1,3 @@
-# Guide to enable STDIO over bluetooth (using nimble)
-
 Beside USB-serial you can also access for example the device's shell via bluetooth. The following guide will explain how you enable this feature for your application on supported devices (e.g. nrf52dk)
 
 1. Enable the stdio-module by including `USEMODULE += stdio_nimble` in your application's Makefile
