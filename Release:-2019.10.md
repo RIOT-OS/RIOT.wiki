@@ -7,6 +7,7 @@ This section of the Wiki includes working documents for preparation of the 2019.
 Release manager: Ken Bannister @kb2ma
 
 - [[Release Notes|Release-Notes-Scratchpad-for-2019.10]] scratchpad for text to include in release notes
+- [[RC2 notes|manager-notes-2019.10-RC2]] Tasks to complete before creating it
 - [[High Priority PRs|High-priority-for-2019.10]] as identified on mailing list
 - [[High Impact PRs|High-impact-for-2019.10]] which must be substantially complete by soft feature freeze
 - [[Stale PRs|Stale-PRs-for-2019.10]] Don't advance milestone to 2020.01
