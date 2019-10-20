@@ -1,6 +1,9 @@
 This page is a collection of tasks to do before creation of the RC2 tag.
 
-- Review current state of release tests
+- Current state of release tests:
+   - 08-Interop -- 02,04,05 - need iotlab-m3 hardware
+   - 08-Interop -- 06,07 - pinged @jia200x because he signed up to do these
+   - 04-single-hop-6lowpan-icmp -- 07,08 experimental and need arduino zero plus xbee
 - nrf52dk tests/shell -- @cladmi run of task 99 shows a failure; can someone verify? Asked someone to test on RC1 issue comment.
 - #12502 (in progress) fixes compilation, and will need a backport
 - #12512 (in progress), and will need a backport
