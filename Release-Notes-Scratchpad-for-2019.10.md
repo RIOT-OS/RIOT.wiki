@@ -1,5 +1,4 @@
 # TODO
-- Update milestone for PRs that were backported
 - Release notes (see below)
 
 # Reminders for text to include in release notes
