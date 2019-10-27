@@ -1,5 +1,6 @@
 # TODO
 - Release notes (see below)
+- Count PRs with "Reviewed" tags
 
 # Reminders for text to include in release notes
 
