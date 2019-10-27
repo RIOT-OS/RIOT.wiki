@@ -1,4 +1,8 @@
-Reminders for text to include in release notes.
+# TODO
+- Update milestone for PRs that were backported
+- Release notes (see below)
+
+# Reminders for text to include in release notes
 
 See PR [#12503](https://github.com/RIOT-OS/RIOT/pull/12503). From my comment on that PR: 
 
