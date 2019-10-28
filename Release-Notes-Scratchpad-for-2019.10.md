@@ -14,6 +14,12 @@ See PR [#12565](https://github.com/RIOT-OS/RIOT/issues/12565), a pre-existing pa
 
 # Generating release notes
 
-Get list of PRs for release
+Get list of PRs for release:
 > $ hub pr list -s "merged" -b "master" -L 6000 -f "%Mt %t QQQ%L%n"
+
+Copy and paste to pr-final-raw.txt. For some reason, the command above won't include labels when direct output to a file.
+
+Next, exclude all PRs not for the release:
+> $ grep 2019.10 pr-final-raw.txt >pr-final.txt
+
 
