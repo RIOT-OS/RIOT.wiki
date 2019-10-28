@@ -20,6 +20,6 @@ Get list of PRs for release:
 Copy and paste to pr-final-raw.txt. For some reason, the command above won't include labels when direct output to a file.
 
 Next, exclude all PRs not for the release:
-> $ grep 2019.10 pr-final-raw.txt >pr-final.txt
+> $ grep 2019.10 pr-final-raw.txt |sort >pr-final.txt
 
-
+Use editor to cut the milestone title from all lines.
