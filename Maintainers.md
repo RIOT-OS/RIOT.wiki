@@ -50,6 +50,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * ~~Ludwig Knüpfer ([[https://github.com/LudwigKnuepfer]])~~
 * Francisco Acosta ([[https://github.com/kYc0o]])
 * Matthew Blue ([[https://github.com/ZetaR60]])
+* Robert Hartung ([[https://github.com/roberthartung]])
 
 ### MIPS
 * Neil Jones ([[https://github.com/neiljay]])
@@ -103,6 +104,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 ### Power Management
 * Michel Rottleuthner ([[https://github.com/MichelRottleuthner]])
 * Kaspar Schleiser ([[https://github.com/kaspar030]])
+* Robert Hartung ([[https://github.com/roberthartung]])
 
 ### File Systems
 * Michel Rottleuthner ([[https://github.com/MichelRottleuthner]])
