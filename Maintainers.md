@@ -63,6 +63,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Hauke Petersen ([[https://github.com/haukepetersen]])
 * Francisco Acosta ([[https://github.com/kYc0o]])
 * Alexandre Abadie ([[https://github.com/aabadie]]) (mainly LoRa)
+* Semjon Kerner ([[https://github.com/semjonkerner]])
 
 #### Atmel AT86RF2xx
 * Daniel Krebs ([[https://github.com/daniel-k]])
@@ -87,6 +88,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * ~Daniel Petry ([[https://github.com/danpetry]])~
 * Kevin Weiss ([[https://github.com/MrKevinWeiss]])
 * Michel Rottleuthner ([[https://github.com/MichelRottleuthner]])
+* Semjon Kerner ([[https://github.com/semjonkerner]])
 
 #### USB Drivers for Kinetis and SAM[R,D]21
 
