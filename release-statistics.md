@@ -257,6 +257,32 @@
             53 Marian Buschsieweke<br />
             49 Gunar Schorcht<br /></td>
     </tr>
+    <tr>
+        <td>2019.07</td>
+        <td>7767</td>
+        <td>2200717 (2097370)</td>
+        <td>111 days</td>
+        <td>660</td>
+        <td>1377 files changed, 182503 insertions(+), 19667 deletions(-)</td>
+        <td>120 Alexandre Abadie<br />
+            83 Gaëtan Harter<br />
+            70 Martine Lenders<br />
+            52 Gunar Schorcht<br />
+            36 Koen Zandberg<br /></td>
+    </tr>
+    <tr>
+        <td>2019.10</td>
+        <td>8178</td>
+        <td>2304621 (2194992)</td>
+        <td>105 days</td>
+        <td>958</td>
+        <td>2054 files changed, 129190 insertions(+), 24945 deletions(-)</td>
+        <td>150 Gaëtan Harter<br />
+            120 Alexandre Abadie<br />
+            75 Gunar Schorcht<br />
+            63 Marian Buschsieweke<br />
+            59 Hauke Petersen<br /></td>
+    </tr>
 </table>
 
 1. `git ls-tree --full-tree -r <release> | wc -l`
