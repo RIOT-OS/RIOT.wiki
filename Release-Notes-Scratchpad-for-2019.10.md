@@ -11,3 +11,9 @@ See PR [#12503](https://github.com/RIOT-OS/RIOT/pull/12503). From my comment on 
 See PR [#12486](https://github.com/RIOT-OS/RIOT/pull/12486). `irq_handler` module is likely to be deprecated in favor of a more comprehensive mechanism.
 
 See PR [#12565](https://github.com/RIOT-OS/RIOT/issues/12565), a pre-existing packet buffer issue discovered during testing.
+
+# Generating release notes
+
+Get list of PRs for release
+> $ hub pr list -s "merged" -b "master" -L 6000 -f "%Mt %t QQQ%L%n"
+
