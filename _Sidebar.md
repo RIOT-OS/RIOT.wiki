@@ -15,4 +15,4 @@
 
  * [[FAQ]]
  * [[Troubleshooting]]
- * [[Coding Conventions]]
+ * [Coding Conventions](https://github.com/RIOT-OS/RIOT/blob/master/CODING_CONVENTIONS.md)

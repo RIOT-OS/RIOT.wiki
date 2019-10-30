@@ -34,7 +34,7 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 ### Organizational
 
 * [[Development Procedures]]
-* [[Coding Conventions]]
+* [Coding Conventions](https://github.com/RIOT-OS/RIOT/blob/master/CODING_CONVENTIONS.md)
 * [[Guidelines for Creating a Good Pull Request]]
 * [Maintainer guidelines](https://github.com/RIOT-OS/RIOT/blob/master/MAINTAINING.md)
 * [[Task Forces]]

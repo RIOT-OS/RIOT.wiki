@@ -44,7 +44,7 @@ If you think your work should be integrated in the main RIOT repository, take th
   0. Fork the RIOT git repository (if you haven't done this already)
   1. Create a branch
   2. Make commits
-  3. Make sure your code is in compliance with RIOTs [coding conventions](https://github.com/RIOT-OS/RIOT/wiki/Coding-conventions)
+  3. Make sure your code is in compliance with RIOTs [coding conventions](https://github.com/RIOT-OS/RIOT/blob/master/CODING_CONVENTIONS.md)
   1. Push this branch to your fork on GitHub
   1. Do a [pull request](https://help.github.com/articles/using-pull-requests) (Use the [[labels|Labels]])
   1. Other RIOT members will provide feedback

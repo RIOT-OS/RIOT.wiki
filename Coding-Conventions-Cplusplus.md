@@ -1,4 +1,4 @@
-You should check out the [C Conventions](https://github.com/RIOT-OS/RIOT/wiki/Coding-conventions) as some section still apply (Documentation, Git, Travis).
+You should check out the [C Conventions](https://github.com/RIOT-OS/RIOT/blob/master/CODING_CONVENTIONS.md) as some section still apply (Documentation, Git, Travis).
 
 When contributing source code, please adhere to the following coding style,
 whwich is loosely based on the [Google C++ Style

@@ -92,7 +92,7 @@ _Repeat the setup for **Debug Configurations** if not applied automatically by E
 
 ### 7. Code Convention
 To aviod a lot of editing it is advisable to adjust the Formatter setting.
-First read this [this](https://github.com/RIOT-OS/RIOT/wiki/Coding-conventions) post abd change the configuration to match.
+First read this [this](https://github.com/RIOT-OS/RIOT/blob/master/CODING_CONVENTIONS.md) post abd change the configuration to match.
 
 A basic configuration setting is provided [here](https://github.com/Josar/RandomStuff/tree/master/Riot-OS-Code-Convention-Eclipse). **No guarantee for correctness.**
 

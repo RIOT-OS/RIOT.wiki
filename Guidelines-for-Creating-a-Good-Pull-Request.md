@@ -1,6 +1,6 @@
 ## Before you publish
 
-* Make sure you have followed the [code convention](https://github.com/RIOT-OS/RIOT/wiki/Coding-conventions) and the [coding convention for CPP](https://github.com/RIOT-OS/RIOT/wiki/Coding-Conventions-Cplusplus).
+* Make sure you have followed the [code convention](https://github.com/RIOT-OS/RIOT/blob/master/CODING_CONVENTIONS.md) and the [coding convention for CPP](https://github.com/RIOT-OS/RIOT/wiki/Coding-Conventions-Cplusplus).
 Use uncrustify to get most of the code compliant to the convention.
 
 * Try your best to document how the provided code is intended to reach this

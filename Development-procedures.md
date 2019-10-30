@@ -1,4 +1,4 @@
-1. Check if your code follows the [[Coding Conventions]]. If the code does
+1. Check if your code follows the [Coding Conventions](https://github.com/RIOT-OS/RIOT/blob/master/CODING_CONVENTIONS.md). If the code does
    not comply these style rules, your code will not be merged.
 
 2. Create a new branch in your own fork for every new feature or fix.
