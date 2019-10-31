@@ -230,7 +230,7 @@ Release [YYYY.MM]
 ```
 Dear RIOTers,
 
-we are happy to announce the [XX]th official release of RIOT:
+We are happy to announce the [XX]th official release of RIOT:
 
 ----------------------- * RIOT [YYYY.MM] * -----------------------
 
@@ -239,7 +239,6 @@ we are happy to announce the [XX]th official release of RIOT:
 You can download the RIOT release from Github by cloning the repository
 and checkout the release tag [1] or by downloading the tarball [2], and
 look up the release notes for further details [3].
-
 
 A big thank you to everybody who contributed!
 
@@ -251,6 +250,6 @@ Best regards,
 
 [2]:https://github.com/RIOT-OS/RIOT/archive/[YYYY.MM].tar.gz
 
-[3]:https://github.com/RIOT-OS/RIOT/releases/tag/2019.04[YYYY.MM]
+[3]:https://github.com/RIOT-OS/RIOT/releases/tag/[YYYY.MM]
 ```
 
