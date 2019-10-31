@@ -272,11 +272,11 @@
     </tr>
     <tr>
         <td>2019.10</td>
-        <td>8178</td>
-        <td>2304621 (2194992)</td>
-        <td>105 days</td>
-        <td>958</td>
-        <td>2054 files changed, 129190 insertions(+), 24945 deletions(-)</td>
+        <td>8179</td>
+        <td>2305143 (2194992)</td>
+        <td>115 days</td>
+        <td>961</td>
+        <td>2055 files changed, 129712 insertions(+), 24945 deletions(-)</td>
         <td>150 Gaëtan Harter<br />
             120 Alexandre Abadie<br />
             75 Gunar Schorcht<br />
