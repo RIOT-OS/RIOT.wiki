@@ -14,12 +14,11 @@ Many STM-boards include an on-board ST-LINK programmer. To program the board you
 3. Build the st-flash tool
 
 ``` 
-# ./autogen
-# ./configure 
+# cmake .
 # make
 ```
 
-For this step you have to have a working build-environment installed, for debian/ubuntu you can do this by installing the `build-essential` package.
+For this step you have to have a working build-environment installed, for debian/ubuntu you can do this by installing the `build-essential` and `cmake` package.
 
 4. Add the `st-flash` and `st-util` tools to your bin-path
 
