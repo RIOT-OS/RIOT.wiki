@@ -6,7 +6,7 @@ Useful to set up a [[section of the wiki|Release:-2019.10]] for the release. Hel
 
 Existing automation for interaction with GitHub is awesome.
 
-As a first time release managger, I learned a lot about qualifying a release with testing and network setup, and became exposed to new areas and people in RIOT.
+As a first time release manager, I learned a lot about qualifying a release with testing and network setup, and became exposed to new areas and people in RIOT.
 
 # Preparation/Setup
 
