@@ -20,7 +20,7 @@ Three weeks for testing and release notes works well.
 
 Kevin and Peter agreed to act as advisers, and I also asked Martine since seems she to be the keeper of the release flame.
 
-Worthwhile to identify PRs that had been marked for earlier releases, but had no activity since then. This quarterly advancement defeated the stale bot. As a result, I did not advance the release for about 35 PRs.
+Worthwhile to identify PRs that had been marked for a few earlier releases, but had no activity since then. This quarterly advancement defeated the stale bot. As a result, I did not advance the release for about 35 PRs. Added this suggestion to release guidelines.
 
 I also learned an informal maintainer guideline: If you make a proposal on to the maintainer's list on a relatively minor topic and no one responds, then it's OK to proceed. In this case, the proposal was to not advance the PRs.
 
