@@ -10,7 +10,7 @@ Existing automation for interaction with GitHub is awesome.
 
 As a first time release manager, I learned a lot about qualifying a release with testing and network setup, and became exposed to new areas and people in RIOT.
 
-I spent around 80 hours on the release.
+I spent around 80 hours on the release, mostly in the last two weeks.
 
 # Preparation/Setup
 
