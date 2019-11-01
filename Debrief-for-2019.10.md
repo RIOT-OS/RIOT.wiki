@@ -38,7 +38,7 @@ I took off a day and a half from work to track/resolve remaining open PRs and cr
 
 I am impressed at how testing self organizes and the work gets done.
 
-Issue with PR #12486 remove new irq_handler feature during hard freeze. See PR #12500 for an addition to the MAINTAINING.md guidelines to cover the release process. Ultimately, the release manager (me) made the call to not alter the release process, and instead add an item to the release notes.
+Issue with PR #12486 remove new irq_handler feature during hard freeze. See PR #12500 for an addition to the MAINTAINING.md guidelines to cover the release process. Ultimately, the release manager (me) made the call to not alter the release process, and instead added an item to the release notes about the expected short lifetime of the irq_handler feature.
 
 If you feel it is important to change the release process for the current release, be sure to flag the issue on the maintainers list!
 
