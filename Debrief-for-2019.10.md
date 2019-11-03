@@ -49,7 +49,7 @@ If you feel it is important to change the release process for the current releas
 
 # Prep for Release
 
-Took a lot of work to create release notes. I made some updates to this section of the release guidelines, including use of the 'hub pr' tool to generate a list of PRs in the release, including Area labels. At the same time, this was a really interesting part of the process because I got to explore all the work that was done for the release.
+The release notes take quite some effort to assemble. I made some updates to this section of the release guidelines, including use of the 'hub pr' tool to generate a list of PRs in the release, including Area labels. At the same time, this was a really interesting part of the process because I got to explore all the work that was done for the release.
 
 New dump-issues target for riot-release-manager helps with issues lists.
 
