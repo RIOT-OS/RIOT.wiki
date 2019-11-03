@@ -107,7 +107,7 @@ If you choose to prepare a first draft of new features and changes, GitHub's [hu
 
 For the Known Issues section, as of 2019-09 a [PR](https://github.com/RIOT-OS/RIOT-release-manager/pull/9) has been created to automate generation of the list as the _dump-issues_ target to `riot-release manager`. This tool uses the "Type: bug" label to identify a known issue.
 
-The definition of a "known issue" is fuzzy, but [this heuristic](https://github.com/RIOT-OS/RIOT/pull/12192#issuecomment-532609660) for what qualifies: "A big enough issue, that might be of interest to people and should be mentioned" (a "Known issue") vs. "Overcrowding the release notes with tiny bugs that, yes, should be fixed, but don't ring any alarm bells" (so those don't go into the "Known issues" section).
+The definition of a "known issue" is fuzzy, but this heuristic is useful: "A big enough issue, that might be of interest to people and should be mentioned" (a "Known issue") vs. "Overcrowding the release notes with tiny bugs that, yes, should be fixed, but don't ring any alarm bells" (so those don't go into the "Known issues" section). (See the [source](https://github.com/RIOT-OS/RIOT/pull/12192#issuecomment-532609660) for more context.)
 
 Now the notes need to go into the [release-notes](https://github.com/RIOT-OS/RIOT/blob/master/release-notes.txt) archive and must be appended on RIOT master as well as on the release branch. Both can be done via pull requests.
 The list of contributors can be deduced from `git shortlog --no-merges -n -s OLD_RELEASE..RELEASE_BRANCH  | cut -f 2 | sort`  after removing duplicates.
