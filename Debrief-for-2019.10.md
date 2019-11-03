@@ -12,6 +12,8 @@ As a first time release manager, I learned a lot about qualifying a release with
 
 I spent around 80 hours on the release, mostly in the three weeks since hard freeze.
 
+Almost 1/3 of merged PRs include at least 1 "Reviewed" label. See table at end.
+
 # Preparation/Setup
 
 For release dates, I think it's a simple policy to say:
@@ -47,6 +49,17 @@ If you feel it is important to change the release process for the current releas
 
 # Prep for Release
 
-Took a lot of work to create release notes.
+Took a lot of work to create release notes. I made some updates to this section of the release guidelines, including use of the 'hub pr' tool to generate a list of PRs in the release, including Area labels. At the same time, this was a really interesting part of the process because I got to explore all the work that was done for the release.
 
 New dump-issues target for riot-release-manager helps with issues lists.
+
+# Use of "Reviewed" Labels
+
+Count | Label
+------| -----
+130   | 1-fundamentals
+121   | 2-code-design
+116   | 3-testing
+116   | 4-code-style
+111   | 4-documentation
+139   | any
