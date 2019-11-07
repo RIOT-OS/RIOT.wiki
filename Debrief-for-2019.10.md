@@ -14,6 +14,8 @@ I spent around 80 hours on the release, mostly in the three weeks since hard fre
 
 Almost 1/3 of merged PRs include at least 1 "Reviewed" label. See table at end.
 
+Question: What justifies a point release? See [#12652](https://github.com/RIOT-OS/RIOT/pull/12652), on debug target failure for sam0 boards.
+
 # Preparation/Setup
 
 For release dates, I think it's a simple policy to say:
