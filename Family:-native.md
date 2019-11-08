@@ -88,7 +88,7 @@ Edit `/etc/pacman.conf` and uncomment the multilib repository:
 Include = /etc/pacman.d/mirrorlist
 ```
 Install required packages (you will probably have to answer some questions regarding conflict resolution):
-`pacman -S gcc-multilib valgrind-multilib`
+`pacman -S gcc-multilib valgrind-multilib lib32-gcc-libs lib32-glibc`
 
 
 ## Debian 7.5 Stable
