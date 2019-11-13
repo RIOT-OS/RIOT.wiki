@@ -10,6 +10,10 @@ The community as a whole gathers yearly at the [RIOT Summit](http://summit.riot-
 Monthly f2f meetings happen in various locations (for instance Berlin, Hamburg and Paris) at the occasion of local RIOT Hack&Ack.
 Other meetings happen sporadically on-demand, focusing on a particular topic (e.g. Task Force meetings).
 
+# Maintainer assemblies
+All maintainers participating in the yearly [RIOT Summit](http://summit.riot-os.org) gather for the maintainer assembly.
+Additionally maintainers have virtual maintainer assemblies (VMAs) every three months. The date, tool, and agenda is announced on the maintainer mailing list.
+
 # Minutes from previous meetings
 
 ## Minutes from previous virtual meetings 
