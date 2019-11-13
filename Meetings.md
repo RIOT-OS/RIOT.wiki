@@ -18,8 +18,8 @@ Additionally maintainers have virtual maintainer assemblies (VMAs) every three m
 
 ## Minutes from maintainer assemblies
 
-* [[Maintainer Assembly during the RIOT Summit 2019 on September 07th 2019]] (https://pad.inria.fr/p/np_KMANGRyED1CB5jbx)
-* [[Virtual Maintainer Assembly on November 13th 2019]] (https://pad.inria.fr/p/np_Ks4EYfoOsccjR8ys)
+* [Maintainer Assembly during the RIOT Summit 2019 on September 07th 2019](https://pad.inria.fr/p/np_KMANGRyED1CB5jbx)
+* [Virtual Maintainer Assembly on November 13th 2019](https://pad.inria.fr/p/np_Ks4EYfoOsccjR8ys)
 
 ## Minutes from previous virtual meetings 
 
