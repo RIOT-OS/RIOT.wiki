@@ -54,7 +54,7 @@ Below are other features we have in mind.
 ## Milestones
 | Release | Description |
 | ------- | ----------- |
-| 2019.10 | Use nanocoap blockwise implementation ([#10732](https://github.com/RIOT-OS/RIOT/pull/10732)) |
+| 2019.10 | Use complete nanocoap blockwise implementation ([#10732](https://github.com/RIOT-OS/RIOT/pull/10732)) |
 | 2019.01 | Use the new struct-based nanocoap options API ([#9156](https://github.com/RIOT-OS/RIOT/pull/9156)). See [API Options](https://github.com/RIOT-OS/RIOT/wiki/CoAP-API-Options-Update) for details. |
 | 2018.01 | Request retries for piggybacked ACK response ([#7337](https://github.com/RIOT-OS/RIOT/pull/7337))
 | 2017.07 | Server side of the Observe protocol ([#6469](https://github.com/RIOT-OS/RIOT/pull/6469))
