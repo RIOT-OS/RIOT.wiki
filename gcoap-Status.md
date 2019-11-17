@@ -8,7 +8,7 @@ gcoap runs in its own thread. Client messages are processed asynchronously: a re
 | ------- | ---------- |
 | Confirmable message type | Supports piggybacked ACKs; see [#7192](https://github.com/RIOT-OS/RIOT/pull/7192) for details and roadmap |
 | [Observe extension](https://tools.ietf.org/html/rfc7641) | Implemented server for non-confirmable message type; see [#7548](https://github.com/RIOT-OS/RIOT/pull/7548) for confirmable message type |
-| [Block extension](https://tools.ietf.org/html/rfc7959) | See [#10732](https://github.com/RIOT-OS/RIOT/issues/10732) |
+| [Block extension](https://tools.ietf.org/html/rfc7959) | Complete, from nanocoap Packet API |
 
 ## Learning More
 See the online API documentation for [gcoap itself](http://doc.riot-os.org/group__net__gcoap.html), as well as generic [CoAP definitions](http://doc.riot-os.org/group__net__coap.html). Also see a [[feature comparison|gcoap-Features]] with nanocoap. 
@@ -54,6 +54,7 @@ Below are other features we have in mind.
 ## Milestones
 | Release | Description |
 | ------- | ----------- |
+| 2019.10 | Use nanocoap blockwise implementation ([#10732](https://github.com/RIOT-OS/RIOT/pull/10732)) |
 | 2019.01 | Use the new struct-based nanocoap options API ([#9156](https://github.com/RIOT-OS/RIOT/pull/9156)). See [API Options](https://github.com/RIOT-OS/RIOT/wiki/CoAP-API-Options-Update) for details. |
 | 2018.01 | Request retries for piggybacked ACK response ([#7337](https://github.com/RIOT-OS/RIOT/pull/7337))
 | 2017.07 | Server side of the Observe protocol ([#6469](https://github.com/RIOT-OS/RIOT/pull/6469))
