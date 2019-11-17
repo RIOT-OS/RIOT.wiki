@@ -22,6 +22,11 @@ See all open 'nanocoap' [PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%
 ## Roadmap
 See [#9309](https://github.com/RIOT-OS/RIOT/issues/9309) for combined gcoap and nanocoap roadmap for options handling. As of 11/2018, much of this work has been completed.
 
+The blockwise API was completed with [#10732](https://github.com/RIOT-OS/RIOT/issues/10732). However, some old implementations remain; see candidate list below. Deprecate them and replace usage as appropriate.
+* coap_put_option_block1() -- replace with coap_opt_put_block1_control()
+* coap_put_block1_ok() -- currently a wrapper around coap_put_option_block1(); still necessary?
+* coap_get_blockopt() -- replace with coap_get_block()?
+
 [#12074](https://github.com/RIOT-OS/RIOT/issues/12074)  adds `coap_opt_get_next()` to the nanocoap interface to iterate over options. Replace use of the nanocoap internal `coap_iterate_option()`, which only iterates over a single option.
 
 [#11093](https://github.com/RIOT-OS/RIOT/pull/11093) adds definitions for the new methods FETCH, PATCH, and iPATCH. Add full support for them.
