@@ -26,7 +26,7 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 * [[How to install 6LoWPAN Linux Kernel on Raspberry Pi]]
 * [[How to: Slip border router with Raspberry Pi and samr21 xpro]]
 * [[RIOT and Cooja]]
-* [[Standards Based Application Development]]
+* [[Standards Based Application Development (CoAP, CBOR, etc.)|Standards-Based-Application-Development]]
 * [[Guide to enable STDIO over bluetooth (using nimble)]]
 
 ## Developer guide
