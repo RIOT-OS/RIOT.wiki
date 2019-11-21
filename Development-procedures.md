@@ -4,7 +4,7 @@
 2. Create a new branch in your own fork for every new feature or fix.
    Then create the pull request from this branch, once you completed your
    task (feature or fix). Every commit in this branch will be added to the
-   pull request. Use [[Labels]] to classify your pull request (only maintainers can assign labels). See also the [guideline for creating a good pull request](https://github.com/RIOT-OS/RIOT/wiki/Guidelines-for-Creating-a-Good-Pull-Request).
+   pull request. Use [[Labels]] to classify your pull request (only maintainers can assign labels). See also the [guideline for creating a good pull request](https://github.com/RIOT-OS/RIOT/blob/master/CONTRIBUTING.md#pull-requests).
 
 3. The master branch should always be in a working state. The RIOT
    maintainers will create release tags based on this branch, whenever a

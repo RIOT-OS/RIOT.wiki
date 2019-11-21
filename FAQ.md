@@ -34,7 +34,7 @@ The [Starter Guide](https://github.com/RIOT-OS/RIOT/wiki/Creating-your-first-RIO
 #### I want to contribute. How should I proceed?
 
 First of all, welcome to the RIOT community!
-There is a dedicated page on [contributing](https://github.com/RIOT-OS/RIOT/wiki/Contributing-to-RIOT) listing opportunities to interact with fellow RIOT enthusiasts and some suggestions how to get started. 
+There is a dedicated README on [contributing](https://github.com/RIOT-OS/RIOT/blob/master/CONTRIBUTING.md) listing opportunities to interact with fellow RIOT enthusiasts and some suggestions how to get started.
 
 #### I have an issue with RIOT code I can't solve. How can I get help?
 

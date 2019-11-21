@@ -2,7 +2,7 @@
 ## Start the RIOT
 
 * [Introduction to RIOT](https://github.com/RIOT-OS/RIOT/wiki/Introduction)
-* [[Contributing to RIOT]]
+* [Contributing to RIOT](https://github.com/RIOT-OS/RIOT/blob/master/CONTRIBUTING.md)
 * [Documentation overview](Documentation-101)
 * [Roadmap](https://github.com/RIOT-OS/RIOT/wiki/Roadmap)
 * [Task Forces](https://github.com/RIOT-OS/RIOT/wiki/Task-Forces)
@@ -35,7 +35,7 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 
 * [[Development Procedures]]
 * [Coding Conventions](https://github.com/RIOT-OS/RIOT/blob/master/CODING_CONVENTIONS.md)
-* [[Guidelines for Creating a Good Pull Request]]
+* [Guidelines for Creating a Good Pull Request](https://github.com/RIOT-OS/RIOT/blob/master/CONTRIBUTING.md#pull-requests)
 * [Maintainer guidelines](https://github.com/RIOT-OS/RIOT/blob/master/MAINTAINING.md)
 * [[Task Forces]]
 * Here you can find an overview of [[Maintainers]] and their responsible RIOT modules
