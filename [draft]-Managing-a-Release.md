@@ -5,8 +5,9 @@
 3. [Feature Freeze and Testing](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#3-feature-freeze-and-testing)
 4. [Actual Release](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#4-actual-release)
 5. [Applications Repository](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#5-applications-repository)
-6. [Resources](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#6-resources)
-7. [Email templates](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#7-email-templates)
+6. [Bugfix/Point Releases](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#6-important-fixes-after-release)
+7. [Resources](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#7-resources)
+8. [Email templates](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#8-email-templates)
 
 # 1. Checklist
 
@@ -138,7 +139,11 @@ Now that everything is ready, create the release. This can easily be done via Gi
 
 Don't forget to update the submodule in the [applications repository](https://github.com/RIOT-OS/applications) and [Tutorials repository](https://github.com/RIOT-OS/Tutorials) and test if the applications still work.
 
-# 6. Resources
+# 6. Important fixes after release
+
+After the release, issues may arise that are important enough to warrant an update to the release.
+
+# 7. Resources
 
 | Description | Location |
 |-------------|----------|
@@ -153,7 +158,7 @@ Don't forget to update the submodule in the [applications repository](https://gi
 | Release test tracking spreadsheet | https://drive.google.com/open?id=0B384VtEXbD_HRzJSY1NGdnFpWERxb2JFeGdaS09iUjV0TGhN |
 
 
-# 7. Email templates
+# 8. Email templates
 
 These templates are suggestions, if useful. Whatever the phrasing, emails with similar content should be sent out to all mailing lists at various stages of the release process.
 
