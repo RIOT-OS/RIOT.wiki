@@ -49,6 +49,7 @@ Below are other features we have in mind.
 * Add a typedef for `coap_block_t` from the `coap_block1_t` struct. The original name was used because we first implemented block1 (request-based) blockwise transfer.
 * [#11093](https://github.com/RIOT-OS/RIOT/pull/11093) adds definitions for the new methods FETCH, PATCH, and iPATCH. Add full support for them.
 * Run and report on the ETSI CoAP Plugtest tests. These reports are described in @cabo's [td-coap4](https://github.com/cabo/td-coap4) repository. He also provides a test client and server at [coap.me](http://coap.me/). Thanks, Carsten!
+* Go ahead and remove gcoap_req_send2(). It was scheduled to be removed after the 2020.01 release. However, the just merged #9857 modified it, so there is no need to retain it any longer. 
 
 
 ## Milestones
