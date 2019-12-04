@@ -18,8 +18,8 @@ See the online API documentation for [gcoap itself](http://doc.riot-os.org/group
 | App | Description |
 | --- | ---------- |
 | [examples/gcoap](https://github.com/RIOT-OS/RIOT/tree/master/examples/gcoap) | Generic command line message client, also server |
-| [examples/rdcli_simple](https://github.com/RIOT-OS/RIOT/tree/master/examples/rdcli_simple) | Resource directory client |
-| [examples/rdcli](https://github.com/RIOT-OS/RIOT/tree/master/examples/rdcli) | Full resource directory client |
+| [examples/cord_epsim](https://github.com/RIOT-OS/RIOT/tree/master/examples/cord_epsim) | Resource directory endpoint client |
+| [examples/cord_ep](https://github.com/RIOT-OS/RIOT/tree/master/examples/cord_ep) | Full resource directory endpoint client |
 | [applications: coap-chat](https://github.com/RIOT-OS/applications/tree/master/coap-chat) | Command line chat demo |
 | [kb2ma: data collection](https://github.com/kb2ma/RIOT/wiki/Data-Collection-Overview) | Uses Observe extension to push data read via SAUL API to a server  |
 
