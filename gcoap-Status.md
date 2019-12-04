@@ -27,7 +27,7 @@ See the online API documentation for [gcoap itself](http://doc.riot-os.org/group
 
 | Feature | Description |
 | ------- | ---------- |
-| Add DTLS support [#12104](https://github.com/RIOT-OS/RIOT/pull/12104) | Pending review |
+| Add DTLS support [#12104](https://github.com/RIOT-OS/RIOT/pull/12104) | Waiting for dependent PRs |
 | Context parameter for request [#9857](https://github.com/RIOT-OS/RIOT/pull/9857) | In process  |
 
 See all open 'gcoap' [PRs](https://github.com/RIOT-OS/RIOT/pulls?utf8=%E2%9C%93&q=is%3Apr+sort%3Aupdated-desc+gcoap+is%3Aopen+) and [Issues](https://github.com/RIOT-OS/RIOT/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+gcoap). See all CoAP-tagged [PRs](https://github.com/RIOT-OS/RIOT/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc+label%3ACoAP) and [Issues](https://github.com/RIOT-OS/RIOT/issues?q=is%3Aissue+is%3Aopen+label%3ACoAP).
@@ -41,6 +41,7 @@ With [#9156](https://github.com/RIOT-OS/RIOT/pull/9156), gcoap uses the same mec
 
 Below are other features we have in mind.
 
+* [#12838](https://github.com/RIOT-OS/RIOT/pull/12838) deprecates `gcoap_finish()` Update the cord_epsim module to use `coap_opt_finish()` instead.
 * Presently, a client rejects a response from a multicast request because the response origin address does not match the request destination address. [#9857](https://github.com/RIOT-OS/RIOT/pull/9857) provides the data for a client to handle this situation.
 * [#9310](https://github.com/RIOT-OS/RIOT/pull/9310) added behavior to the client to not wait for a response to a non-confirmable request when the user does not specify a response handler. Continue this work with client and server support for [RFC 7967](https://datatracker.ietf.org/doc/rfc7967/), which specifies a No-Response option to ask the server not to send a response to certain requests.
 * Add OSCORE support. [#11761](https://github.com/RIOT-OS/RIOT/issues/11761) provides an outline for this plan. We continued discussion at the 9/2019 RIOT summit.
