@@ -4,11 +4,41 @@ This document describes the reasons for introducing ztimer and why I think it sh
 
 # Problem statement
 
-RIOT needs a flexible timer system that allows precise high-frequency (microsecond scale) timings alongside low-power timers.
+RIOT needs an easy to use, efficient and flexible timer system that allows precise high-frequency (microsecond scale) timings *alongside* low-power timers.
 
-xtimer cannot sleep, unless it is configured to use a low-power timer. This currently forces it to quantize *all* timer values to the frequency of the low-power timer, which usually has a low frequency (usually 32kHz).
-So with (current) xtimer, an application needs to *choose* either low-power, low precision timers *or* high-precision timers that prevent the system from sleeping, *system wide*.
-Worse, much code in RIOT uses xtimer with the expectation of it being high-precision, and breaks in unknown ways if suddenly used with low-frequency timers.
+For example, an application might include a driver requiring high-frequency (microsecond scale) timings, but at the same time needs to run on batteries and thus needs to make use of low-power timers that can wake up the device from deep sleep.
+
+# Requirements
+
+Some time ago, the timer task force collected the following [requirements](https://github.com/RIOT-OS/RIOT/wiki/Timer-Task-Force):
+
+General requirements:
+
+- very efficient timers for use in time-critical drivers
+- easy-to-use interface (unified interface)
+- work with varying MCU timer widths (16, 24, 32-bit timers)
+- adaptable to varying configurations of timers, RTTs, RTCs
+  (use RTC if available for super-long-time timers)
+  - this means that applications and / or system modules need to be able to set timers on different timer hardware (configurations) *simultaneously*
+
+API (necessary functionality):
+
+- Wait for a time period (e.g. timer_usleep(howlong))
+- receive message after given period of time (e.g. timer_msg(howlong))
+- receive message periodically
+- Await a point in time
+- Wait for a (past) time + x
+
+# current state
+
+RIOT's current high-level timer system is implemented in the xtimer module.
+
+All API requirements are met by xtimer. No known application's needs could not be fulfilled by the API.
+
+Regarding the general requirements, current __xtimer is not "adaptable to varying configurations of timers, RTTs, RTCs"__.
+While xtimer can be configured to use low-power timer hardware instead of the (default) high-precision timer hardware, an application needs to *choose* either low-power, low precision timers *or* high-precision timers that prevent the system from sleeping, *system wide*.
+If xtimer is configured to use a low-power timer, it forces it to quantize *all* timer values to the frequency of the low-power timer, which usually has a low frequency (usually 32kHz).
+Worse, much code in RIOT uses xtimer with the expectation of it being high-precision, and breaks in unknown ways if suddenly used with low-frequency timers through the microsecond based API. The API does not reflect this distinction.
 
 Apart from that, xtimer has some issues, some which have PR's trying to fix them:
 
@@ -18,7 +48,8 @@ Apart from that, xtimer has some issues, some which have PR's trying to fix them
 - it has some underflow bugs and race conditions (#7116, #9595, #11087)
 - there's a PR trying to use multiple backend drivers (#9308)
 - it forces all timers to 1us ticks at the API level, which in turn forces internal 64bit arithmetic
-- it's monolithic design does not allow an application to use timer hardware with custom configuration *alongside* the default configuration
+- its optional non-us tick support has undefined and fixed (generally, inflexible) arithmetic for conversion
+- its monolithic design does not allow an application to use timer hardware with custom configuration *alongside* the default configuration
 - there's no clear path for implementing higher-level functionality while keeping the API, e.g., for implementing a network-wide synchronized clock
 - xtimer is depending on correct per-platform configuration values (XTIMER_BACKOFF, XTIMER_ISR_BACKOFF, which are hard to understand)
 - subjectively, it's code is a mess of microsecond and tick types and complex interactions
@@ -31,21 +62,25 @@ Even if #9530, #10321, #9308 (the PR's tackling xtimer's isr safety and some of 
 
 With API additions, the forced 1us timer base *could* be removed, making the 64bit arithmetic unnecessary if done right. This would require a tremendous effort and probably touching *every line* in xtimer. 
 
-That could be done, but the result would be far from the current code.
+
+# Intermediate conclusion
+
+xtimer has both architectural flaws and serious implementation issues. Fixing those would pose a tremendous effort, which would exceed the cost of starting from scratch with all (updated) requirements in mind.
+
 
 # ztimer 
 
-ztimer solves *all of the above*.
+ztimer solves all of xtimer's identified issues.
 
 - it has a modular architecture allowing
   - arbitrary timer configurations
-  - clear seperation between backend hardware code and ztimer core code
-  - clear seperation between ztimer core code and modules like tick conversion, network synchronization
+  - clear separation between backend hardware code and ztimer core code
+  - clear separation between ztimer core code and modules like tick conversion, network synchronization
   - application specific timer configuration *alongside* default system configuration
 - it has a mock clock that is used for unittesting
 - it only ever sets relative time stamps, thus underflows are mostly avoided
 - it only uses 32bit ticks, saving memory and cycles
-- it correctly handles timers with arbitrary maximum values in an interrupt safe way
+- it correctly handles timers with arbitrary limits in an interrupt safe way
 
 Concretely, it already fixes the following xtimer issues:
 
@@ -59,7 +94,17 @@ Concretely, it already fixes the following xtimer issues:
 - it offers a virtual (mock) clock for unittesting
 
 It achieves this with ~600 SLOC (compared to xtimer's ~900 SLOC) (but xtimer has some features that ztimer doesn't have yet).
-When compiled, ztimer's base configuration (1MHz periph timer) uses ~25% less code than xtimer.
+When compiled, ztimer's base configuration (1MHz periph timer, no conversion) uses ~25% less code than xtimer (measured using direct port of `tests/xtimer_msg` to ztimer).
+
+# ztimer design trade-offs:
+
+- its API only allows 32bit timeouts, vs. full 64bit in xtimer. This allows much simpler (and efficient) arithmetics and uses less memory. It has been observed that no known hardware can provide both 64bit range and precision, and more importantly, no application needs it. By offering multiple time bases (e.g. milliseconds for long timeouts and microseconds for short ones) with full 32bit range each, all application's actual needs should be met. If not, a 64bit implementation could be added on top of ztimer, only causing overhead for applications that actually use it.
+
+- ztimer stores a timer's offset relative to the previous timer. This means the time left until a timer expires cannot be calculated by taking `absolute target time - now`, but needs to be summed up. Essentially, a hypothetical `ztimer_left(clock, timer)` becomes an O(n) operation.
+
+- ztimer disables, as does xtimer, IRQs while manipulating its timer linked lists. Thus the time spent with ISRs disabled is depending on the amount of timers in the list, making ztimer real-time unsafe. (there are ideas to fix this, see Outlook section below)
+
+- other than the implicit guarantees given by the clock backends, ztimer does not handle more specific power management.
 
 # Development history
 
@@ -67,7 +112,7 @@ ztimer has been designed and implemented by me (the original xtimer developer an
 
 # High level design
 
-- API similar to xtimer. Every function has a new first parameter specifying the clock to work on.
+- ztimer's API is the same as xtimer's, apart from every function having a new first parameter specifying the clock to work on.
 e.g.,
     xtimer_now(); -> ztimer_now(ZTIMER_USEC);
     xtimer_set(t, interval); -> ztimer_now(ZTIMER_USEC, t, interval);
@@ -80,6 +125,15 @@ e.g.,
   a ztimer_rtt_t that runs at 32768kHz would be the "lower" or "parent" timer of an instance of "ztimer_convert_frac_t", which would internally convert all now() or set() calls to a desired target frequency (e.g., 1000Hz)
 - in order to hide application developers from the multitude of timer configurations, ztimer provides by convention a couple of default clocks (ZTIMER_USEC, ZTIMER_MSEC, ZTIMER_SEC, ...), which are configured as precise or as low-power as needed. E.g., ZTIMER_USEC will be using a high-frequency periph_timer on most platforms, while ZTIMER_MSEC will use an RTT (and convert it's frequency to 1kHz if necessary). If no RTT is available, ztimer falls back to converting ZTIMER_USEC to 1kHz and provide that as ZTIMER_MSEC.
 
+# Outlook
+
+- if deemed necessary, a 64bit implementation can be added
+- if deemed necessary, ztimer_set_absolute() (setting a timeout to an absolute target time) can be added, though it would be an O(n) operation
+- it should be possible to make ztimer realtime safe, by
+  - using a mutex for list protection
+  - providing per-priority virtual clocks and callback handler threads
+
+# Implementation details
 
 Pasting the documentation from ztimer.h here, which contains more implementation details:
 
