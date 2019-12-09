@@ -125,7 +125,9 @@ e.g.,
   a ztimer_rtt_t that runs at 32768kHz would be the "lower" or "parent" timer of an instance of "ztimer_convert_frac_t", which would internally convert all now() or set() calls to a desired target frequency (e.g., 1000Hz)
 - in order to hide application developers from the multitude of timer configurations, ztimer provides by convention a couple of default clocks (ZTIMER_USEC, ZTIMER_MSEC, ZTIMER_SEC, ...), which are configured as precise or as low-power as needed. E.g., ZTIMER_USEC will be using a high-frequency periph_timer on most platforms, while ZTIMER_MSEC will use an RTT (and convert it's frequency to 1kHz if necessary). If no RTT is available, ztimer falls back to converting ZTIMER_USEC to 1kHz and provide that as ZTIMER_MSEC.
 
+
 # Power management considerations
+
 - currently, ztimer is pm_layered agnostic. If a timer is set on a periph_timer, this would probably not prevent sleep (timer would not trigger), whereas if a ztimer is set on a rtt, it would behave as expected (timer hardware keeps running in sleep, timer isr wakes up MCU).
 
 - (TODO) if a timeout has been set (e.g., `ztimer_set(clock, timeout)`), the backend device blocks sleeping if necessary. IMO this is the minimum requirement, but still needs to be implemented.
@@ -140,6 +142,7 @@ e.g.,
   Once the "if timer is scheduled, don't sleep" is implemented, this could also be worked around by:
     `ztimer_set(clock, dummy, 0xffffffff); ...; ztimer_cancel(clock, dummy);`
 
+- if something like `ztimer_acquire(clock)` and `ztimer_release_clock()` would be added, timer hardware could be turned off when not used.
 
 # Outlook
 
