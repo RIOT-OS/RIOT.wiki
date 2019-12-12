@@ -144,6 +144,8 @@ e.g.,
 
 - if something like `ztimer_acquire(clock)` and `ztimer_release_clock()` would be added, timer hardware could be turned off when not used.
 
+- currently ztimer does not handle the cases where an MCU is not fully ready after wakeup from deep sleep, at timer callback execution time. E.g., "puts(".") first thing in an rtc alarm might fail if the clocks are still spinning up.
+
 # Outlook
 
 - if deemed necessary, a 64bit implementation can be added
