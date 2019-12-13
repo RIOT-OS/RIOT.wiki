@@ -1,4 +1,4 @@
-PRs that a contributor identified as a high priority to them for this release.
+PRs that a contributor identified in the mailing list as a high priority to them for this release.
 
 @aabadie (Alex)
 -----
