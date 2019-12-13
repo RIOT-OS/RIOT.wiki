@@ -17,6 +17,8 @@ PRs that a contributor identified as a high priority to them for this release.
 
 **#10833 cpu/fe310, board/hifive1: SPI support**
 
+**#12934 cpu/fe310, implementation improvements**
+
 2019-12-13 @fjmolinas ping contributor
 
 **#11994  drivers/at86rf215: Add driver for the AT86RF215 dual-band IEEE 802.15.4-2015 radio**
