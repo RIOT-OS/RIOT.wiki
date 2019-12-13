@@ -13,7 +13,7 @@ Each Task Force consists of a small number of RIOT developers and has its own Wi
 * [[Over-the-Air Updates (OTATF)]] Shepherd(s): [Emmanuel Baccelli](mailto:emmanuel.baccelli@inria.fr)
 * [CI Task Force (CITF)](https://github.com/RIOT-OS/RIOT/wiki/CI-Task-Force-%28CITF%29)
 Shepherd(s): [Kaspar Schleiser](https://github.com/kaspar030)
-* [[Configuration Task Force (CTF)]] Shepherd(s): [Jose I. Alamos](https://github.com/jia200x) and [Juan Carrano](https://github.com/jcarrano)
+* [[Configuration Task Force (CTF)]] Shepherd(s): [Jose I. Alamos](https://github.com/jia200x) and [Leandro Lanzieri](https://github.com/leandrolanzieri)
 
 
 ## Dormant Task Forces
