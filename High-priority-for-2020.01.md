@@ -27,11 +27,12 @@ PRs that a contributor identified in the mailing list as a high priority to them
 
 **#12183 Makefile.include: introduce 'BOARDSDIR' for boards**
 
-2019-12-13 Missing some documentation.
+2019-12-17 Merged
+2019-12-17 Follow up documentation PR needed
 
 **#12277  drivers: add kw41zrf**
 
-2019-12-13 needs reviewing, ping @benemorius
+2019-12-13 needs reviewing, no activity from @benemorius
 
 **#12847 Boards/arduino-mkr: feather-m0: sodaq-*: provide stdio over USB and setup automatic flash with bossa**
 
@@ -39,4 +40,51 @@ PRs that a contributor identified in the mailing list as a high priority to them
 
 **#12556 stm32_common: Add USB OTG FS/HS usbdev peripheral driver**
 
-2019-12-18 Some issues with testing.
+2019-12-18 Some issues with testing, pinged reviewers
+
+@miri64 (Martine)
+-----
+
+**#12921 sock_async: fix cyclic include problem**
+
+2019.12.18 Waiting for review 
+
+**#12602 sock_async: initial import of event-based implementation**
+
+2019.12.18 Waiting for PR
+
+**#12975 posix: initial import of select() function (only support sockets for now)**
+
+2019.12.18 Waiting for PR
+
+**#12907 tinydtls: add `sock_async` support for `sock_dtls`**
+
+2019.12.18 Waiting for PR
+
+**#12601 sock_async: initial import of msg-based implementation**
+
+2019.12.18 Waiting for PR
+
+@MichelRottleuthner (Xtimer)
+-----
+
+ **#9530 sys: xtimer concurrency/robustness improvement #9530**
+
+2019.12.18 Needs Help reviewing 
+
+@leandrolanzieri (Kconfig)
+-----
+
+**12922 Kconfig: Expose gnrc/ipv6/blacklist configurations**
+
+**12923 Kconfig: Expose gnrc/lorawan configurations**
+
+**12958 Kconfig: Expose gnrc/ipv6/ext/frag configurations**
+
+**12944 Kconfig: Expose net/sock/util configurations**
+
+**12936 Kconfig: Expose USB configurations**
+
+**12959 tinydtls: sock_dtls: fix deadlock in sock_dtls_recv()**
+
+
