@@ -33,6 +33,10 @@ PRs that a contributor identified in the mailing list as a high priority to them
 
 2019-12-13 needs reviewing, ping @benemorius
 
-**#12847oards/arduino-mkr: feather-m0: sodaq-*: provide stdio over USB and setup automatic flash with bossa**
+**#12847 Boards/arduino-mkr: feather-m0: sodaq-*: provide stdio over USB and setup automatic flash with bossa**
 
 2019-12-13 @fjmolinas will review
+
+**#12556 stm32_common: Add USB OTG FS/HS usbdev peripheral driver**
+
+2019-12-18 Some issues with testing.
