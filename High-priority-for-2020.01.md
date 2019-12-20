@@ -11,7 +11,7 @@ PRs that a contributor identified in the mailing list as a high priority to them
 
 **#12663  cpu/fe310: implement driver for watchdog**
 
-**#12663 boards/hifive1b: add arduino feature**
+~~**#12663 boards/hifive1b: add arduino feature**~~
 
 **#12663 cpu/fe310: slightly rework the uart driver**
 
@@ -27,8 +27,9 @@ PRs that a contributor identified in the mailing list as a high priority to them
 
 **#12183 Makefile.include: introduce 'BOARDSDIR' for boards**
 
-2019-12-17 Merged
+~~2019-12-17 Merged~~
 2019-12-17 Follow up documentation PR needed
+2019-12-17 Follow up #12972
 
 **#12277  drivers: add kw41zrf**
 
