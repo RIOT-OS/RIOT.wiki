@@ -75,16 +75,16 @@ PRs that a contributor identified in the mailing list as a high priority to them
 @leandrolanzieri (Kconfig)
 -----
 
-**12922 Kconfig: Expose gnrc/ipv6/blacklist configurations**
+**#12922 Kconfig: Expose gnrc/ipv6/blacklist configurations**
 
-**12923 Kconfig: Expose gnrc/lorawan configurations**
+**#12923 Kconfig: Expose gnrc/lorawan configurations**
 
-**12958 Kconfig: Expose gnrc/ipv6/ext/frag configurations**
+**#12958 Kconfig: Expose gnrc/ipv6/ext/frag configurations**
 
-**12944 Kconfig: Expose net/sock/util configurations**
+**#12944 Kconfig: Expose net/sock/util configurations**
 
-**12936 Kconfig: Expose USB configurations**
+**#12936 Kconfig: Expose USB configurations**
 
-**12959 tinydtls: sock_dtls: fix deadlock in sock_dtls_recv()**
+**#12959 tinydtls: sock_dtls: fix deadlock in sock_dtls_recv()**
 
 
