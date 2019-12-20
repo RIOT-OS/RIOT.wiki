@@ -76,7 +76,7 @@ PRs that a contributor identified in the mailing list as a high priority to them
 @leandrolanzieri (Kconfig)
 -----
 
-**#12922 Kconfig: Expose gnrc/ipv6/blacklist configurations**
+**~#12922 Kconfig: Expose gnrc/ipv6/blacklist configurations~**
 
 **#12923 Kconfig: Expose gnrc/lorawan configurations**
 
