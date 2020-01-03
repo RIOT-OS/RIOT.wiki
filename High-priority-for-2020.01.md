@@ -82,7 +82,7 @@ PRs that a contributor identified in the mailing list as a high priority to them
 
 **#12958 Kconfig: Expose gnrc/ipv6/ext/frag configurations**
 
-**#12944 Kconfig: Expose net/sock/util configurations**
+**~#12944 Kconfig: Expose net/sock/util configurations~**
 
 **#12936 Kconfig: Expose USB configurations**
 
