@@ -7,9 +7,11 @@ PRs that a contributor identified in the mailing list as a high priority to them
 
 2019-12-13 depends on #12846
 
-**#12805 pkg/utensor: add support to RIOT**
+~~**#12805 pkg/utensor: add support to RIOT**~~
 
 **#12663  cpu/fe310: implement driver for watchdog**
+
+2020-01-08 There are some issues where callback is triggered early
 
 ~~**#12663 boards/hifive1b: add arduino feature**~~
 
@@ -24,6 +26,8 @@ PRs that a contributor identified in the mailing list as a high priority to them
 **#11994  drivers/at86rf215: Add driver for the AT86RF215 dual-band IEEE 802.15.4-2015 radio**
 
 2019-12-13 @roberthartung is planning on reviewing and testing. Issue with openmote-b
+
+2020-01-08 no activity
 
 **#12183 Makefile.include: introduce 'BOARDSDIR' for boards**
 
@@ -43,10 +47,12 @@ PRs that a contributor identified in the mailing list as a high priority to them
 
 2019-12-18 Some issues with testing, pinged reviewers
 
+2020-01-08 No activity from contributor
+
 @miri64 (Martine)
 -----
 
-**#12921 sock_async: fix cyclic include problem**
+~~**#12921 sock_async: fix cyclic include problem**~~
 
 2019.12.18 Waiting for review 
 
