@@ -9,17 +9,17 @@ PRs that a contributor identified in the mailing list as a high priority to them
 
 ~~**#12805 pkg/utensor: add support to RIOT**~~
 
-**#12663  cpu/fe310: implement driver for watchdog**
+~~**#12663  cpu/fe310: implement driver for watchdog**~~
 
 2020-01-08 There are some issues where callback is triggered early
 
 ~~**#12663 boards/hifive1b: add arduino feature**~~
 
-**#12663 cpu/fe310: slightly rework the uart driver**
+~~**#12663 cpu/fe310: slightly rework the uart driver**~~
 
 **#10833 cpu/fe310, board/hifive1: SPI support**
 
-**#12934 cpu/fe310, implementation improvements**
+~~**#12934 cpu/fe310, implementation improvements**~~
 
 2019-12-13 @fjmolinas ping contributor
 
@@ -75,7 +75,7 @@ PRs that a contributor identified in the mailing list as a high priority to them
 @MichelRottleuthner (Xtimer)
 -----
 
- **#9530 sys: xtimer concurrency/robustness improvement #9530**
+ ~~**#9530 sys: xtimer concurrency/robustness improvement #9530**~~
 
 2019.12.18 Needs Help reviewing 
 
