@@ -9,7 +9,7 @@ PRs that a contributor identified in the mailing list as a high priority to them
 
 ~~**#12805 pkg/utensor: add support to RIOT**~~
 
-~~**#12663  cpu/fe310: implement driver for watchdog**~~
+**#12663  cpu/fe310: implement driver for watchdog**
 
 2020-01-08 There are some issues where callback is triggered early
 
