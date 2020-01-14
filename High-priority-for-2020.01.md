@@ -90,7 +90,7 @@ PRs that a contributor identified in the mailing list as a high priority to them
 
 **~#12944 Kconfig: Expose net/sock/util configurations~**
 
-**#12936 Kconfig: Expose USB configurations**
+**~~#12936 Kconfig: Expose USB configurations~~**
 
 **#12959 tinydtls: sock_dtls: fix deadlock in sock_dtls_recv()**
 
