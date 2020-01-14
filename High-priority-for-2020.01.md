@@ -17,7 +17,7 @@ PRs that a contributor identified in the mailing list as a high priority to them
 
 ~~**#12663 cpu/fe310: slightly rework the uart driver**~~
 
-**#10833 cpu/fe310, board/hifive1: SPI support**
+~~**#10833 cpu/fe310, board/hifive1: SPI support**~~
 
 ~~**#12934 cpu/fe310, implementation improvements**~~
 
@@ -77,7 +77,7 @@ PRs that a contributor identified in the mailing list as a high priority to them
 
  ~~**#9530 sys: xtimer concurrency/robustness improvement #9530**~~
 
-2019.12.18 Needs Help reviewing 
+~~2019.12.18 Needs Help reviewing~~
 
 @leandrolanzieri (Kconfig)
 -----
