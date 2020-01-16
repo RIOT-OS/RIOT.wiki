@@ -23,7 +23,7 @@ Joined at the very end:
 ### Organization/Managing of distributed development procedures
 
 * As a reaction to the discussion on the mailing list, initiated by Peter, participants tried to figure out how to improve development procedures for porting efforts.
-* Agreement was made that the [wiki page on Development Procedures](Development-procedures) should state that porting for a new board should always require to create a wiki page for this board first.
+* Agreement was made that the _wiki page on Development Procedures_ (2019-01-16: [moved to CONTRIBUTING.md](https://github.com/RIOT-OS/RIOT/pull/12786)) should state that porting for a new board should always require to create a wiki page for this board first.
 * This wiki page should then point to an issue in the tracker coordinating porting tasks.
 * For maximum visibility, a pointer to this information should be put into the README and on the wiki start page.
 * Peter volunteered to add this information and pointers - by a PR and/or mailing list.
