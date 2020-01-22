@@ -10,4 +10,6 @@ Release manager: Francisco Molina @fjmolinas
 - [[High Impact PRs|High-impact-for-2020.01]] which must be substantially complete by soft feature freeze
 - [[Stale PRs|Stale-PRs-for-2020.01]] pr's marked as stale during the release cycle
 - [[Closed Stale PRs|Closed-Stale-PRs-for-2020.01]] pr's marked as stale and closed during the release cycle
+- [[Stale Issues|Stale-Issues-for-2020.01]] issues's marked as stale during the release cycle
+- [[Closed Stale Issues|Closed-Stale-Issues-for-2020.01]] issues's marked as stale and closed during the release cycle
 - [[Open PRs|Open-for-2020.01]] for milestone "Release 2020.01"
