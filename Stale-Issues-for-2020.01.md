@@ -1,0 +1,1 @@
+[ #11137](https://github.com/RIOT-OS/RIOT/issues/11137) Setting up border router which connects to the internet
