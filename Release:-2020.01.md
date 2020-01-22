@@ -8,5 +8,5 @@ Release manager: Francisco Molina @fjmolinas
 
 - [[High Priority PRs|High-priority-for-2020.01]] as identified on mailing list
 - [[High Impact PRs|High-impact-for-2020.01]] which must be substantially complete by soft feature freeze
-- [[Stale PRs|Stale-PRs-for-2020.01]] Don't advance milestone to 2020.04
+- [[Closed Stale PRs|Closed-Stale-PRs-for-2020.01]]
 - [[Open PRs|Open-for-2020.01]] for milestone "Release 2020.01"
