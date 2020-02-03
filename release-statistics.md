@@ -283,6 +283,21 @@
             63 Marian Buschsieweke<br />
             59 Hauke Petersen<br /></td>
     </tr>
+    <tr>
+        <td>2020.01</td>
+        <td>9081</td>
+        <td>2409066 (2277868)</td>
+        <td>116 days</td>
+        <td>1369</td>
+        <td>3054 files changed, 135128 insertions(+), 31870 deletions(-)</td>
+        <td>258 Alexandre Abadie<br />
+            171 Kaspar Schleiser<br />
+            132 Martine Lenders<br />
+            105 Gunar Schorcht<br />
+            105 Francisco Molina<br /></td>
+    </tr>
+
+
 </table>
 
 1. `git ls-tree --full-tree -r <release> | wc -l`
