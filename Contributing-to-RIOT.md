@@ -1,0 +1,3 @@
+Good morning, I am a computer science student looking forward to understand a operating system, being the Internet of the Things, a booming market and technology, to have in your resume an Open Source contribution to a large project will be a good experience to have. Saying that I will be proceed to clone the project.
+
+New Start...
