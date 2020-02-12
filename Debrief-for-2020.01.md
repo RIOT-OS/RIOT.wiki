@@ -1,11 +1,12 @@
 # Summary
 
+ - Testing automation has made release testing much easier. Lets automate release tests. 
+ - Task Force: old + current + future manager ??  
  - Code/Area maintainers make release testing/debugging/bug-hunting easier.
- - Lets automate release tests. Task Force: old + current + future manager ??  
  - Release-manager should be able to reschedule PR's
- - Testing automation has made release testing much easier.
  - Request High Priority PR’s early in the Release, and refresh every month.
  - Good labels help writing release notes a lot!
+ - Good opportunity to learn and know more about the project
 
 # Prep for release
 
