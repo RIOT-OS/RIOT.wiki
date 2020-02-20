@@ -25,3 +25,6 @@ Scheduled for removal by 2020.04 release in [#11987](https://github.com/RIOT-OS/
 
 #### pkg: Remove oonf_api ([#13397](https://github.com/RIOT-OS/RIOT/pull/13397))
 Scheduled for removal by 2020.04 release in [#12190](https://github.com/RIOT-OS/RIOT/pull/12190) due to lack of users and maintenance.
+
+#### gnrc_tftp: remove module ([#12906](https://github.com/RIOT-OS/RIOT/pull/12906))
+Scheduled for removal in [#11778](https://github.com/RIOT-OS/RIOT/pull/11778) due to lack of maintenance.
