@@ -13,3 +13,4 @@ Release manager: Leandro Lanzieri @leandrolanzieri
 - [[Stale Issues|Stale-Issues-for-2020.04]] issues's marked as stale during the release cycle
 - [[Closed Stale Issues|Closed-Stale-Issues-for-2020.04]] issues's marked as stale and closed during the release cycle
 - [[Open PRs|Open-for-2020.04]] for milestone "Release 2020.04"
+- [Deprecated and Removed for 2020.04](https://github.com/RIOT-OS/RIOT/wiki/Deprecated-and-Removed-for-2020.04) features flagged as deprecated or removed during the release cycle.
