@@ -1,9 +1,10 @@
 # Virtual meetings
-Developer meetings currently take place the last Monday of each month at 17:00 PM CET. Minutes from past meetings are listed further below. 
-In addition, monthly RIOT Hack&ACK (H&A) evening sessions take place the last Tuesday of each month, starting at 17:00 PM CET. 
-Developers can H&A join either remotely, or physically (see below). 
+Monthly RIOT Hack&ACK (H&A) evening sessions take place the last Tuesday of each month, starting at 17:00 PM CET. 
+Developers can H&A join remotely, or physically (see below). 
 
 Meetings are announced on the devel@riot-os.org mailing list, with [[instructions for remote participation]].
+
+Minutes of other (virtual) dev meetings which happened in the past can be found below.
 
 # Face-to-face meetings
 The community as a whole gathers yearly at the [RIOT Summit](http://summit.riot-os.org).
@@ -18,10 +19,11 @@ Additionally maintainers have virtual maintainer assemblies (VMAs) every three m
 
 ## Minutes from maintainer assemblies
 
-* [Maintainer Assembly during the RIOT Summit 2019 on September 07th 2019](https://pad.inria.fr/p/np_KMANGRyED1CB5jbx)
-* [Virtual Maintainer Assembly on November 13th 2019](https://pad.inria.fr/p/np_Ks4EYfoOsccjR8ys)
+* [Virtual Maintainer Assembly on February 12th 2020](https://github.com/RIOT-OS/RIOT/wiki/VMA-2020-02-minutes)
+* [Virtual Maintainer Assembly on November 13th 2019](https://github.com/RIOT-OS/RIOT/wiki/VMA-2019.11-minutes)
+* [Maintainer Assembly during the RIOT Summit 2019 on September 07th 2019](https://github.com/RIOT-OS/RIOT/wiki/Maintainer-Assembly-RIOT-Summit-2019-Minutes)
 
-## Minutes from previous virtual meetings 
+## Minutes from previous virtual developers meetings 
 
 * [[Virtual Meeting on February 26th 2018]] (http://piratepad.net/dev-meeting-26022018)
 * [[Virtual Meeting on January 29th 2018]] (http://piratepad.net/dev-meeting-29012018)
