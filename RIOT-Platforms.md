@@ -17,7 +17,7 @@ The following table lists the platforms currently supported by RIOT:
 | [stm32f4discovery](https://github.com/RIOT-OS/RIOT/wiki/Board:-STM32F4discovery) | STM | STM32F407VG | n/a | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | STM | good support |[Peter Kietzmann](https://github.com/PeterKietzmann)|
 | [pca10000](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-nrf51822) | Nordic | NRF51822QFAA | BLE | [ARM Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Nordic | radio support missing |[Hauke Petersen](https://github.com/haukepetersen)|
 | [pca10005](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-nrf51822) | Nordic | NRF51822QFAA | BLE | [ARM Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Nordic | radio support missing |[Hauke Petersen](https://github.com/haukepetersen)|
-| [Mulle](https://github.com/RIOT-OS/RIOT/wiki/Board:-Mulle) | Eistec | MK60DN512VLL10 | AT86RF212B | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Freescale | LPM in progress |[Joakim Gebart](https://github.com/gebart)|
+| [Mulle](https://github.com/RIOT-OS/RIOT/wiki/Board:-Mulle) | (Eistec) | MK60DN512VLL10 | AT86RF212B | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Freescale | LPM in progress |[Joakim Gebart](https://github.com/gebart)|
 | [PhyWAVE Board pba-d-01-kw2x](https://github.com/RIOT-OS/RIOT/wiki/Board:-Phytec-phyWAVE-KW22) | Phytec GmbH | MKW2x family | internal | [ARM Cortex-M4](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Freescale | LPM in progress |[Johann Fischer](https://github.com/jfischer-phytec-iot)|
 | [yunjia-nrf51822](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-yunjia-nrf51822) | Yunjia/ebay | NRF51822QFAA | BLE | [ARM Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Nordic | radio support missing |[Hauke Petersen](https://github.com/haukepetersen)|
 | [Arduino Mega2560](https://github.com/RIOT-OS/RIOT/wiki/Board:-Arduino-Mega2560) |Arduino / others | ATmega2560 | n/a | AVR/[ATmega](https://github.com/RIOT-OS/RIOT/wiki/Family:-ATmega) | Atmel | LPM/SPI missing ||
@@ -47,7 +47,7 @@ The following table lists the platforms currently supported by RIOT:
 | telosb | Memsic | MSP430x16x | cc2420 | MSP430 | TI | basic support ||
 | wsn430-v1_3b | INRIA | MSP430x16x | cc1100 | MSP430 | TI | basic support ||
 | wsn430-v1_4 | INRIA | MSP430x16x | cc2420 | MSP430 | TI | basic support ||
-| [Z1](https://github.com/RIOT-OS/RIOT/wiki/Board:-Zolertia-Z1) | Zolertia | MSP430x16x | cc2420 | MSP430 | TI | basic support ||
+| [Z1](https://github.com/RIOT-OS/RIOT/wiki/Board:-Zolertia-Z1) | (Zolertia) | MSP430x16x | cc2420 | MSP430 | TI | basic support ||
 | [RE-Mote](https://github.com/RIOT-OS/RIOT/wiki/Board:-Zolertia-remote) | Zolertia | CC2538 | CC2538 / CC1200 | [ARM Cortex-M3](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | TI | partly supported ||
 | avsextrem | FU Berlin | LPC2387 | cc1100 | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | baisc support ||
 | [msba2](https://github.com/RIOT-OS/RIOT/wiki/Board:-MSBA2) | FU Berlin | LPC2387 | cc1100 | [ARM7](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | NXP | basic support ||
@@ -57,7 +57,7 @@ The following table lists the platforms currently supported by RIOT:
 | [Arduino Zero](https://github.com/RIOT-OS/RIOT/wiki/Board:-arduino-zero) | Arduino / Genuino | ATSAMD21G18A | n/a | [ARM Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Atmel | basic support | |
 | [micro:bit](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-micro%3Abit) | BBC | nRF51822 | BLE | [ARM Cortex-M0](https://github.com/RIOT-OS/RIOT/wiki/Family:-ARM) | Nordic | good support |[Hauke Petersen](https://github.com/haukepetersen)|
 
-
+Where the supplier is in brackets it is no longer available.
 Additionally there are a number of platforms for which support is planned or currently in progress:
 
 | Board | Supplier | MCU (cpu) | Radio | Family | Vendor | Status |
