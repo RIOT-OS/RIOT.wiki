@@ -10,7 +10,7 @@ This is a list of PRs, that a contributor has identified as a high priority to t
   - Only tested by @gschorcht because of missing hardware
 </details>
 
-### [[#10420](https://github.com/RIOT-OS/RIOT/pull/10420)] drivers: add driver for APDS99XX ambient light and proximity
+### ~~[[#10420](https://github.com/RIOT-OS/RIOT/pull/10420)] drivers: add driver for APDS99XX ambient light and proximity~~
 <details><summary><b>Updates</b></summary>
 
 - **[21.02.2020]**
