@@ -59,7 +59,7 @@ This is a list of PRs, that a contributor has identified as a high priority to t
 </details>
 
 ## @wosym 
-**Dependencies for a rework of [#6276](https://github.com/RIOT-OS/RIOT/pull/6276)**
+**Dependencies for [[#13624](https://github.com/RIOT-OS/RIOT/pull/13624)]: Pr/candev mcp2515**
 
 ### ~~[[#13270](https://github.com/RIOT-OS/RIOT/pull/13270)] tests/conn_can: fix build error on native~~
 <details><summary><b>Updates</b></summary>
@@ -75,7 +75,7 @@ This is a list of PRs, that a contributor has identified as a high priority to t
   - Reviewed by @benpicco and @smlng
 </details>
 
-### [[#13360](https://github.com/RIOT-OS/RIOT/pull/13360)] Tests/candev: Initial version with native support
+### ~~[[#13360](https://github.com/RIOT-OS/RIOT/pull/13360)] Tests/candev: Initial version with native support~~
 <details><summary><b>Updates</b></summary>
 
 - **[21.02.2020]**
