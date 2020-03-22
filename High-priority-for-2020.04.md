@@ -29,7 +29,7 @@ This is a list of PRs, that a contributor has identified as a high priority to t
   - Only tested by @gschorcht because of missing hardware
 </details>
 
-### [[#12024](https://github.com/RIOT-OS/RIOT/pull/12024)] cpu/esp32/esp wifi: add WPA2 enterprise mode 802.1x/EAP
+### ~~[[#12024](https://github.com/RIOT-OS/RIOT/pull/12024)] cpu/esp32/esp wifi: add WPA2 enterprise mode 802.1x/EAP~~
 <details><summary><b>Updates</b></summary>
 
 - **[21.02.2020]**
