@@ -44,7 +44,7 @@ This is a list of PRs, that a contributor has identified as a high priority to t
   - Could be merged in next days
 </details>
 
-### [[#13416](https://github.com/RIOT-OS/RIOT/pull/13416)]  cpu/esp32: support for light/deep sleep and pm_layered
+### ~~[[#13416](https://github.com/RIOT-OS/RIOT/pull/13416)]  cpu/esp32: support for light/deep sleep and pm_layered~~
 <details><summary><b>Updates</b></summary>
 
 - **[21.02.2020]**
