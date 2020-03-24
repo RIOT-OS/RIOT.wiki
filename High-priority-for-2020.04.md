@@ -51,7 +51,7 @@ This is a list of PRs, that a contributor has identified as a high priority to t
   - Review started by @yegorich
 </details>
 
-### [[#13557](https://github.com/RIOT-OS/RIOT/pull/13557)] doc: fix broken links
+### ~~[[#13557](https://github.com/RIOT-OS/RIOT/pull/13557)] doc: fix broken links~~
 <details><summary><b>Updates</b></summary>
 
 - **[09.03.2020]**
