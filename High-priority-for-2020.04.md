@@ -21,7 +21,7 @@ This is a list of PRs, that a contributor has identified as a high priority to t
   - pending testing
 </details>
 
-### [[#11265](https://github.com/RIOT-OS/RIOT/pull/11265)] boards/esp32: adds Heltec WiFi LoRa 32 V2 board definition
+### ~~[[#11265](https://github.com/RIOT-OS/RIOT/pull/11265)] boards/esp32: adds Heltec WiFi LoRa 32 V2 board definition~~
 <details><summary><b>Updates</b></summary>
 
 - **[21.02.2020]**
