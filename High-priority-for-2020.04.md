@@ -2,7 +2,7 @@ This is a list of PRs, that a contributor has identified as a high priority to t
 
 ## @gschorcht
 
-### [[#10083](https://github.com/RIOT-OS/RIOT/pull/10083)] drivers: add driver for Honeywell HMC5883L magnetometer
+### ~~[[#10083](https://github.com/RIOT-OS/RIOT/pull/10083)] drivers: add driver for Honeywell HMC5883L magnetometer~~
 <details><summary><b>Updates</b></summary>
 
 - **[21.02.2020]**
