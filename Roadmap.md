@@ -52,9 +52,10 @@ The text and items below are tentative, up for discussion, to be updated on the 
 (contact/steering: [Emmanuel](https://github.com/emmanuelsearch))
 
 1. ~~Basic bootloader, flashing and booting one of multiple firmware slots~~ done, see [riotboot](https://github.com/RIOT-OS/RIOT/tree/master/bootloaders/riotboot)
-2. support for SUIT-compliant firmware metadata -> in progress, see [#11818](https://github.com/RIOT-OS/RIOT/pull/11818)
-3. Prototype of secure firmware update over CoAP -> in progress, see this [example based on #11818](https://github.com/RIOT-OS/RIOT/pull/11818/files#diff-bd6a07d0016c244c2255dfa259ebf679)
-4. riotboot support for architectures other than Cortex-M
+2. ~~Secure firmware update over CoAP compliant with SUIT draft spec [draft-ietf-suit-manifest-03](https://tools.ietf.org/html/draft-ietf-suit-manifest-03)~~ done, see [SUIT update example](https://github.com/RIOT-OS/RIOT/tree/master/examples/suit_update)
+3. Update SUIT spec support to comply with [draft-ietf-suit-manifest-04](https://tools.ietf.org/html/draft-ietf-suit-manifest-04)
+4. Modularize to provide toolbox supporting other image storing (e.g. support external flash), transport (other than CoAP), crypto (e.g. secure element).
+5. riotboot support for architectures other than Cortex-M
 
 
 
