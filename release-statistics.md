@@ -296,7 +296,19 @@
             105 Gunar Schorcht<br />
             105 Francisco Molina<br /></td>
     </tr>
-
+    <tr>
+        <td>2020.04</td>
+        <td>9975</td>
+        <td>2580168 (2437695)</td>
+        <td>105 days</td>
+        <td>1516</td>
+        <td>3347 files changed, 359167 insertions(+), 184720 deletions(-)</td>
+        <td>236 Gunar Schorcht<br />
+            183 Alexandre Abadie<br />
+            177 Benjamin Valentin<br />
+            124 Leandro Lanzieri<br />
+            92 Francisco Molina<br /></td>
+    </tr>
 
 </table>
 
