@@ -162,14 +162,17 @@ Oleg: List of disadvantages? Have they been resolved? Decision is between what a
          Martine: Modeling should be done in feature branch. Actual reaolution of dependencies should be done after merge to master
          Leandro: Basic switch just a couple of lines. Maybe feature branch for model and test and build with kconfig. When bring to master, we can switch after tests are done. 
          Martine: out of time; push to mailing list
-         Kaspar: 
-         Ben: the current approach has reached its limits; configuration via Kconfig might be cumbersome in some cases, but is still worth a try
-         Francisco: seems like a usable solution for now (we can reconsider in 3 years for now), vastly improving our current limitations of build system
-         Marian: do we have any alternative approaches or is the choice only between Kconfig or nothing (stay with what we have)
 
-             Kaspar: no.
+Ben: the current approach has reached its limits; configuration via Kconfig might be cumbersome in some cases, but is still worth a try
+
+Francisco: seems like a usable solution for now (we can reconsider in 3 years for now), vastly improving our current limitations of build system
+
+Marian: do we have any alternative approaches? Or is the choice only between Kconfig or nothing (stay with what we have)
+
+    Kaspar: no.
 
 Emmanuel: do we have consensus?
+
     Oleg, Martine: yes, seems so.
 
 => consensus on migrating & proceeding with modeling dependencies in Kconfig
