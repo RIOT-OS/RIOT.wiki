@@ -68,6 +68,15 @@ We recommend to install an OpenOCD version higher than `Open On-Chip
 Debugger 0.9.0-dev-gbdd8312 (2016-01-12-18:06)`, if possible version 0.10
 or higher. A reference to this issue can be found at [#6043](https://github.com/RIOT-OS/RIOT/issues/6043).
 
+### Flashing with ST-Link
+
+If you run the last released version of OpenOCD (0.10) instead of building yourself, you will have to specify the version of your ST-Link.
+The default is 2.1, if you are using an older adapter try to set
+
+    STLINK_VERSION=2
+
+if you have trouble flashing.
+
 ## Transports and board support
 
 To figure out if a board is supported by OpenOCD it's best to a look on the scripts that come with OpenOCD. On Ubuntu/Mint these are put into `/usr/local/share/openocd/scripts/`. 
