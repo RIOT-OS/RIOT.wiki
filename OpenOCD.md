@@ -77,7 +77,7 @@ The default is 2.1, if you are using an older adapter try to set
 
 if you have the error `Error: open failed`.
 
-The Makefile tells OpenOCD to do a reset on the board. If you have a simple ST-LINK adapter or the reset is not connected you can get the error: `Error: jtag status contains invalid mode value - communication failure` You can disable the via OpenOCD reset via the variable:
+The Makefile tells OpenOCD to do a reset on the board. If you have a simple ST-LINK adapter or the reset is not connected you can get the error: `Error: jtag status contains invalid mode value - communication failure` You can disable the reset via OpenOCD with the variable:
 
     RSRT=none
 
