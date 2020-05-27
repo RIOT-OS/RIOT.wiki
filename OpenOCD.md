@@ -75,11 +75,17 @@ The default is 2.1, if you are using an older adapter try to set
 
     STLINK_VERSION=2
 
-if you have trouble flashing.
+if you have the error `Error: open failed`.
+
+The Makefile tells OpenOCD to do a reset on the board. If you have a simple ST-LINK adapter or the reset is not connected you can get the error: `Error: jtag status contains invalid mode value - communication failure` You can disable the via OpenOCD reset via the variable:
+
+    RSRT=none
+
+This might require multiple retries or pushing the reset manually on the board just after starting the download. 
 
 ## Transports and board support
 
-To figure out if a board is supported by OpenOCD it's best to a look on the scripts that come with OpenOCD. On Ubuntu/Mint these are put into `/usr/local/share/openocd/scripts/`. 
+To figure out if a board is supported by OpenOCD it's best to a look on the scripts that come with OpenOCD. On Ubuntu/Mint these are put into `/usr/local/share/openocd/scripts/`. RIOT uses these OpenOCD scripts via its own Makefiles. You can find them in the `./RIOT/makefiles/tools/openocd-adapters/` directory. 
 
 ## udev rules
 
