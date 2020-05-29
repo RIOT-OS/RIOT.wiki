@@ -65,7 +65,7 @@ The text and items below are tentative, up for discussion, to be updated on the 
 0. ~~publish roadmap~~ done
 1. ~~Introduce RIOT Developer Memos~~ done, see [RDM0](https://github.com/RIOT-OS/RIOT/tree/master/doc/memos)
 2. Write and publish more RDMs
-3. revamp RIOT website
+3. revamp RIOT website (see [Web Revamp Task Force](https://github.com/RIOT-OS/RIOT/wiki/Website-Revamp-Task-Force))
 
 
 
