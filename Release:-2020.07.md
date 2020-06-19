@@ -4,7 +4,15 @@ This section of the Wiki includes working documents for preparation of the 2020.
 - 10.07.2020 - hard feature freeze, for all features
 - 24.07.2020 - Release date
 
-Release manager: Martine S. Lenders (@miri64)
+Release manager: Martine S. Lenders ([@miri64](https://github.com/miri64))
 
 - [[High Priority PRs|High-priority-PRs-for-2020.07-release]] as identified on mailing list
 - [[High Impact PRs|High-impact-PRs-for-2020.07-release]] which must be complete by soft feature freeze
+- [Merged PRs](https://github.com/RIOT-OS/RIOT/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2020-04-09T16%3A42%3A11+-label%3A%22Process%3A+release+backport%22)
+- [Closed Issues](https://github.com/RIOT-OS/RIOT/issues?q=is%3Aissue+is%3Aclosed+closed%3A%3E2020-04-09T16%3A42%3A11+-label%3A%22State%3A+stale%22)
+- [Stale PRs](https://github.com/RIOT-OS/RIOT/pulls?q=is%3Apr+is%3Aopen+updated%3A%3E2020-04-09T16%3A42%3A11+-milestone%3A%22Release+2020.04%22+label%3A%22State%3A+stale%22) PRs marked as stale during the release cycle
+- [Closed Stale PRs](https://github.com/RIOT-OS/RIOT/pulls?q=is%3Apr+is%3Aclosed+closed%3A%3E2020-04-09T16%3A42%3A11+-milestone%3A%22Release+2020.04%22+label%3A%22State%3A+stale%22) PRs marked as stale and closed during the release cycle
+- [Stale Issues](https://github.com/RIOT-OS/RIOT/issues?q=is%3Aissue+is%3Aopen+updated%3A%3E2020-04-09T16%3A42%3A11+-milestone%3A%22Release+2020.04%22+label%3A%22State%3A+stale%22) Issues marked as stale during the release cycle
+- [Closed Stale Issues](https://github.com/RIOT-OS/RIOT/issues?q=is%3Aissue+is%3Aclosed+closed%3A%3E2020-04-09T16%3A42%3A11+-milestone%3A%22Release+2020.04%22+label%3A%22State%3A+stale%22) Issues marked as stale and closed during the release cycle
+- [Open PRs](https://github.com/RIOT-OS/RIOT/milestone/31) for milestone "Release 2020.04"
+- [Deprecated and Removed for 2020.07](https://github.com/RIOT-OS/RIOT/wiki/Deprecated-and-Removed-for-2020.07) features flagged as deprecated or removed during the release cycle.
