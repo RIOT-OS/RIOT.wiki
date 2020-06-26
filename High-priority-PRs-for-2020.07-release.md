@@ -1,7 +1,8 @@
 This is a list of PRs, that a contributor has identified as a high priority to them for the [[2020.07 release|Release:-2020.07]].
 
 ## @aabadie
-### [[#14289](https://github.com/RIOT-OS/RIOT/pull/14289)] pkg: store packages sources in a global package directory
+### ~~[[#14289](https://github.com/RIOT-OS/RIOT/pull/14289)] pkg: store packages sources in a global package directory~~
+(merged)
 
 ## @fjmolinas
 ### ~~[[#14351](https://github.com/RIOT-OS/RIOT/pull/14351)] Makefile.include: resolve dependencies before Makefile.include~~
