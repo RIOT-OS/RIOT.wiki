@@ -15,7 +15,7 @@ This is a list of PRs, that a contributor has identified as a high priority to t
 (postponed to 2020.10)
 
 ## @miri64
-### [[#11406](https://github.com/RIOT-OS/RIOT/pull/11406)] riotctrl_shell: initial import of shell interaction spawn
+### ~~[[#11406](https://github.com/RIOT-OS/RIOT/pull/11406)] riotctrl_shell: initial import of shell interaction spawn~~
 ### ~~[[#12907](https://github.com/RIOT-OS/RIOT/pull/12907)] tinydtls: add `sock_async` support for `sock_dtls`~~
 (merged)
 ### [[#12975](https://github.com/RIOT-OS/RIOT/pull/12975)] posix: initial import of select() function (only support sockets for now)
