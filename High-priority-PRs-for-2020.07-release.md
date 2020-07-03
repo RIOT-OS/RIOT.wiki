@@ -18,7 +18,7 @@ This is a list of PRs, that a contributor has identified as a high priority to t
 ### ~~[[#11406](https://github.com/RIOT-OS/RIOT/pull/11406)] riotctrl_shell: initial import of shell interaction spawn~~
 ### ~~[[#12907](https://github.com/RIOT-OS/RIOT/pull/12907)] tinydtls: add `sock_async` support for `sock_dtls`~~
 (merged)
-### [[#12975](https://github.com/RIOT-OS/RIOT/pull/12975)] posix: initial import of select() function (only support sockets for now)
+### ~~[[#12975](https://github.com/RIOT-OS/RIOT/pull/12975)] posix: initial import of select() function (only support sockets for now)~~
 ### ~~[[#13221](https://github.com/RIOT-OS/RIOT/pull/13221)] dist/tools: provide tool to parse `pktbuf` output~~
 (merged)
 ### ~~[[#14349](https://github.com/RIOT-OS/RIOT/pull/14349)] pkg/lwip: enable IPv4/IPv6 dual stack mode~~
