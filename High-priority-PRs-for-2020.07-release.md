@@ -23,7 +23,9 @@ This is a list of PRs, that a contributor has identified as a high priority to t
 (merged)
 ### ~~[[#14349](https://github.com/RIOT-OS/RIOT/pull/14349)] pkg/lwip: enable IPv4/IPv6 dual stack mode~~
 (merged)
-### [[#12647](https://github.com/RIOT-OS/RIOT/pull/12647)] paho-mqtt: add package and example running on native board
+### ~~[[#12647](https://github.com/RIOT-OS/RIOT/pull/12647)] paho-mqtt: add package and example running on native board~~
+(merged)
+### [[#14441](https://github.com/RIOT-OS/RIOT/pull/14441)] riotctrl_shell: provide netif interactions and parsers
 
 
 
