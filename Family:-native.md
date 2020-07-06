@@ -177,6 +177,14 @@ If there is no "multiarch" file replace the filename with the name of file prese
 ## OS X
 In order to use the nativenet network device, you will need to install [TunTap](http://tuntaposx.sourceforge.net/).
 
+You might to configure your IP tables to allow for forwarding on bridges:
+
+```sh
+/sbin/sysctl -w net.bridge.bridge-nf-call-ip6tables=0
+/sbin/sysctl -w net.bridge.bridge-nf-call-iptables=0
+/sbin/sysctl -w net.bridge.bridge-nf-call-arptables=0
+```
+
 ## FreeBSD 10 amd64
 
 This section is work in progess..
@@ -192,6 +200,16 @@ Set up your environment and build:
 $ export LINK=gcc47
 $ export CC=gcc47
 $ gmake clean all
+```
+
+## CentOS
+
+As with Mac OSX you might to configure your IP tables to allow for forwarding on bridges:
+
+```sh
+/sbin/sysctl -w net.bridge.bridge-nf-call-ip6tables=0
+/sbin/sysctl -w net.bridge.bridge-nf-call-iptables=0
+/sbin/sysctl -w net.bridge.bridge-nf-call-arptables=0
 ```
 
 ## GCC address sanitizer troubleshooting
