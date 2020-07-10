@@ -4,6 +4,6 @@
         - [`CONFIG_GCOAP_OBS_OPTIONS_BUF`](https://doc.riot-os.org/group__net__gcoap__conf.html#ga2b7ff828858b822e3fb98ab244b77b3f)
         - [`CONFIG_GCOAP_REQ_OPTIONS_BUF`](https://doc.riot-os.org/group__net__gcoap__conf.html#ga2c981d6fe7a0a37f4065ad579c467600)
         - [`CONFIG_GCOAP_RESP_OPTIONS_BUF`](https://doc.riot-os.org/group__net__gcoap__conf.html#ga79fd9a3869ba389e64476009bb023961)
-- ~~[`gnrc_nettest` module](https://doc.riot-os.org/group__net__gnrc__nettest.html) (see [PR #14306](https://github.com/RIOT-OS/RIOT/pull/14306))~~
+- ~~[`gnrc_nettest` module](https://doc.riot-os.org/group__net__gnrc__nettest.html) (see [PR #14306](https://github.com/RIOT-OS/RIOT/pull/14306))~~ (merged)
 - [`NETOPT_LINK_CONNECTED`](https://doc.riot-os.org/group__net__netopt.html#gaa5050d96c4c641ba80fd66a8ff4f5a06) (see [PR #14493](https://github.com/RIOT-OS/RIOT/pull/14493))
 - [`emb6` package](https://doc.riot-os.org/group__pkg__emb6.html) (see [PR #14494](https://github.com/RIOT-OS/RIOT/pull/14494))
