@@ -1,5 +1,5 @@
 - ~~Device driver-side support for [`NETOPT_IPV6_IID`](https://doc.riot-os.org/group__net__netopt.html#gga19e30424c1ab107c9c84dc0cb29d9906a74f1c2aac469e1132c28cb902007ecfe) (see [PR #14354](https://github.com/RIOT-OS/RIOT/pull/14354))~~ (merged)
-- ~~[`gcoap_finish()`](https://doc.riot-os.org/group__net__gcoap.html#gaa39b51493945603cfde6d54a50b843a0) and all related options (see ~~ (has still users, see [#14492](https://github.com/RIOT-OS/RIOT/issues/14492))
+- ~~[`gcoap_finish()`](https://doc.riot-os.org/group__net__gcoap.html#gaa39b51493945603cfde6d54a50b843a0) and all related options~~ (has still users, see [#14492](https://github.com/RIOT-OS/RIOT/issues/14492))
     - Options are not used by `gcoap_finish()` but by other functions, so state unclear:
         - [`CONFIG_GCOAP_OBS_OPTIONS_BUF`](https://doc.riot-os.org/group__net__gcoap__conf.html#ga2b7ff828858b822e3fb98ab244b77b3f)
         - [`CONFIG_GCOAP_REQ_OPTIONS_BUF`](https://doc.riot-os.org/group__net__gcoap__conf.html#ga2c981d6fe7a0a37f4065ad579c467600)
