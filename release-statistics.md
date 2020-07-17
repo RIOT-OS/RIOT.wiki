@@ -309,7 +309,19 @@
             124 Leandro Lanzieri<br />
             92 Francisco Molina<br /></td>
     </tr>
-
+    <tr>
+        <td>2020.07</td>
+        <td>10452</td>
+        <td>2702759 (2545559)</td>
+        <td>98 days</td>
+        <td>1404</td>
+        <td>2364 files changed, 822067 insertions(+), 700253 deletions(-)</td>
+        <td>202 Benjamin Valentin<br />
+            189 Leandro Lanzieri<br />
+            169 Akshai M<br />
+            158 Alexandre Abadie<br />
+            92 Marian Buschsieweke<br /></td>
+    </tr>
 </table>
 
 1. `git ls-tree --full-tree -r <release> | wc -l`
