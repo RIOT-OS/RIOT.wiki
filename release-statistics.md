@@ -313,7 +313,7 @@
         <td>2020.07</td>
         <td>10452</td>
         <td>2702781 (2545583)</td>
-        <td>105 days</td>
+        <td>106 days</td>
         <td>1411</td>
         <td>2371 files changed, 822149 insertions(+), 700313 deletions(-)</td>
         <td>204 Benjamin Valentin<br />
