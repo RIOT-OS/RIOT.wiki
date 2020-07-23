@@ -312,12 +312,12 @@
     <tr>
         <td>2020.07</td>
         <td>10452</td>
-        <td>2702759 (2545559)</td>
+        <td>2702781 (2545583)</td>
         <td>105 days</td>
-        <td>1404</td>
-        <td>2364 files changed, 822067 insertions(+), 700253 deletions(-)</td>
-        <td>202 Benjamin Valentin<br />
-            189 Leandro Lanzieri<br />
+        <td>1411</td>
+        <td>2371 files changed, 822149 insertions(+), 700313 deletions(-)</td>
+        <td>204 Benjamin Valentin<br />
+            190 Leandro Lanzieri<br />
             169 Akshai M<br />
             158 Alexandre Abadie<br />
             92 Marian Buschsieweke<br /></td>
