@@ -32,8 +32,10 @@ If a device is available on a dev board, put the board name in the Owners column
 | cc2650stk                      | HAW Hamburg, @smlng, @MrKevinWeiss, ... |
 | chronos                        | @kaspar030 |
 | ek-lm4f120xl                   | FU Berlin, @jcarrano, @danpetry, @benpicco |
+| esp32-heltec-lora32-v2         | @gschorcht |
 | esp32-mh-et-live-minikit       | @gschorcht |
 | esp32-olimex-evb               | @gschorcht |
+| esp32-ttgo-t-beam              | @gschorcht |
 | esp32-wemos-lolin-d32-pro      | @gschorcht |
 | esp32-wroom-32                 | @gschorcht, @benpicco |
 | esp32-wrover-kit               | @gschorcht |
@@ -77,7 +79,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | nucleo-f070rb                  | @aabadie |
 | nucleo-f072rb                  | @aabadie @kaspar030 |
 | nucleo-f091rc                  | @aabadie @vincent-d |
-| nucleo-f103rb                  | @aabadie, HAW Hamburg, @leandrolanzieri, @maribu |
+| nucleo-f103rb                  | @aabadie, HAW Hamburg, @leandrolanzieri, @maribu, @gschorcht |
 | nucleo-f207zg                  | @aabadie @vincent-d |
 | nucleo-f302r8                  | @aabadie |
 | nucleo-f303k8                  | @aabadie |
@@ -86,7 +88,7 @@ If a device is available on a dev board, put the board name in the Owners column
 | nucleo-f334r8                  | @aabadie @kaspar030 |
 | nucleo-f401re                  | @kaspar030, @bergzand |
 | nucleo-f410rb                  | @aabadie |
-| nucleo-f411re                  | @aabadie @kaspar030, FU Berlin, @danpetry |
+| nucleo-f411re                  | @aabadie @kaspar030, FU Berlin, @danpetry, @gschorcht |
 | nucleo-f412zg                  | @aabadie |
 | nucleo-f413zh                  | @vincent-d |
 | nucleo-f429zi                  | @aabadie |
