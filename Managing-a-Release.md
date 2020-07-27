@@ -1,13 +1,13 @@
 # Contents
 
-1. [Checklist](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#1-checklist)
-2. [Preparation](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#2-preparation)
-3. [Feature Freeze and Testing](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#3-feature-freeze-and-testing)
-4. [Actual Release](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#4-actual-release)
-5. [Applications Repository](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#5-applications-repository)
-6. [Important Fixes after Release](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#6-important-fixes-after-release)
-7. [Resources](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#7-resources)
-8. [Email templates](https://github.com/RIOT-OS/RIOT/wiki/%5Bdraft%5D-Managing-a-Release#8-email-templates)
+1. [Checklist](https://github.com/RIOT-OS/RIOT/wiki/Managing-a-Release#1-checklist)
+2. [Preparation](https://github.com/RIOT-OS/RIOT/wiki/Managing-a-Release#2-preparation)
+3. [Feature Freeze and Testing](https://github.com/RIOT-OS/RIOT/wiki/Managing-a-Release#3-feature-freeze-and-testing)
+4. [Actual Release](https://github.com/RIOT-OS/RIOT/wiki/Managing-a-Release#4-actual-release)
+5. [Applications Repository](https://github.com/RIOT-OS/RIOT/wiki/Managing-a-Release#5-applications-repository)
+6. [Important Fixes after Release](https://github.com/RIOT-OS/RIOT/wiki/Managing-a-Release#6-important-fixes-after-release)
+7. [Resources](https://github.com/RIOT-OS/RIOT/wiki/Managing-a-Release#7-resources)
+8. [Email templates](https://github.com/RIOT-OS/RIOT/wiki/Managing-a-Release#8-email-templates)
 
 # 1. Checklist
 
