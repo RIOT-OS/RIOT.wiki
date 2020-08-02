@@ -85,7 +85,7 @@ Even if you're using the release manager script, it's worth reading this section
 
 Generate the release branch and git tags in the following way:
 - Clone the RIOT repository via ssh: `git clone git@github.com:RIOT-OS/RIOT.git`
-- Create a annotated tag that acts as starting point for the next release and a reference point for the `RIOT_VERSION` macro in master: `git tag -m "Development branch towards yyyy.mm release" <yyyy.mm-devel>` where the date should be the date of the **next** release
+- Create a annotated tag that acts as starting point for the next release and a reference point for the `RIOT_VERSION` macro in master: `git tag -a -m "Development branch towards yyyy.mm release" <yyyy.mm-devel>` where the date should be the date of the **next** release
 - And push this tag via `git push origin <yyyy.mm-devel>`
 - Checkout a new branch: `git checkout -b <yyyy.mm-branch>` where the date should be the date of the **current* release
 - Push this branch to remote: `git push origin <yyyy.mm-branch>:<yyyy.mm-branch>`
