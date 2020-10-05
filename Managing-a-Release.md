@@ -222,9 +222,12 @@ improvements that they feel should be part of this release please let me know.
 
 New features can still be merged into master during this period.
 
-The tracking issue of Release candidate 1 [1] is opened. If you want to help
-with testing, please put your name against the corresponding item in the
-linked spreadsheet.
+
+The test tracking issue of release candidate 1 [1] is opened. Help with
+testing and resources for the testing is as always very welcome. Most of
+the testing is automated [2], but some stuff still needs to be run manually.
+So if you want to help, please put your name after the corresponding item
+in the linked issue to streamline the testing efforts.
 
 Thanks all for the awesome work!
 
@@ -233,6 +236,7 @@ Best regards,
 [Name]
 
 [1] https://github.com/RIOT-OS/Release-Specs/issues/[XX]
+[2] https://github.com/RIOT-OS/Release-Specs#pytest-runner
 ```
 
 ### Release announcement
