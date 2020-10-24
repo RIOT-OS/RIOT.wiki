@@ -29,6 +29,7 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 * [[RIOT and Cooja]]
 * [[Standards Based Application Development (CoAP, CBOR, etc.)|Standards-Based-Application-Development]]
 * [[Guide to enable STDIO over bluetooth (using nimble)]]
+* [Collection of how-to videos](https://www.youtube.com/playlist?list=PLDXXQJiSjPKFHVR-PsUYOwO5cPnXsfQCw)
 
 ## Developer guide
 
