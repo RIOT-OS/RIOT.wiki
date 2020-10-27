@@ -322,6 +322,19 @@
             158 Alexandre Abadie<br />
             92 Marian Buschsieweke<br /></td>
     </tr>
+    <tr>
+        <td>2020.10</td>
+        <td>11027</td>
+        <td>2078637 (1907390)</td>
+        <td>94 days</td>
+        <td>1355</td>
+        <td>2426 files changed, 133358 insertions(+), 756906 deletions(-)</td>
+        <td>239 Alexandre Abadie<br />
+            227 Benjamin Valentin<br />
+            141 Koen Zandberg<br />
+            126 Leandro Lanzieri<br />
+            110 Marian Buschsieweke<br /></td>
+    </tr>
 </table>
 
 1. `git ls-tree --full-tree -r <release> | wc -l`
