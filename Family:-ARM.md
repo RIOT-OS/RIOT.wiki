@@ -4,7 +4,7 @@ For platforms based on ARM Cortex-M microcontrollers we recommend the gcc-arm-em
 
 ## Linux/Windows/OS X:
 
-*Download* [gcc-arm-embedded](https://launchpad.net/gcc-arm-embedded)
+*Download* [gcc-arm-embedded](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads)
 
 Please note that you will have to add the directory with executables
 (arm-none-eabi-gcc, arm-none-eabi-as etc.) to your PATH variable in both
