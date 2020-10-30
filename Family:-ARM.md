@@ -1,6 +1,6 @@
 # gcc-arm-embedded toolchain
 
-For platforms based on ARM Cortex-M microcontrollers we recommend the gcc-arm-embedded toolchain from [launchpad](https://launchpad.net/gcc-arm-embedded). The toolchain embedded in Ubuntu 16.04 LTS is also supported and tested on the latest RIOT Release.
+For platforms based on ARM Cortex-M microcontrollers we recommend the gcc-arm-embedded toolchain from [ARM](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads). The toolchain embedded in Ubuntu 16.04 LTS is also supported and tested on the latest RIOT Release.
 
 ## Linux/Windows/OS X:
 
