@@ -20,6 +20,7 @@ Additionally maintainers have virtual maintainer assemblies (VMAs) every three m
 ## Minutes from maintainer assemblies
 
 * [Virtual Maintainer Assembly on Nov 04th 2020 (VMA 2020.11)](https://github.com/RIOT-OS/RIOT/wiki/VMA-2020-11-minutes)
+* [Virtual Maintainer Assembly during the RIOT Summit 2020 on September 14th 2020](https://github.com/RIOT-OS/RIOT/wiki/VMA-2020-09-RIOT-Summit-Minutes)
 * [Virtual Maintainer Assembly on May 13th 2020 (VMA 2020.05)](https://github.com/RIOT-OS/RIOT/wiki/VMA-2020-05-minutes)
 * [Virtual Maintainer Assembly on February 12th 2020 (VMA 2020.02)](https://github.com/RIOT-OS/RIOT/wiki/VMA-2020-02-minutes)
 * [Virtual Maintainer Assembly on November 13th 2019 (VMA 2019.11)](https://github.com/RIOT-OS/RIOT/wiki/VMA-2019.11-minutes)
