@@ -21,7 +21,7 @@ The following steps are for building and installing OpenOCD under Linux Mint 17.
 4. Bootstrap the build environment  
 `./bootstrap`
 5. Call configure. Make sure all devices are put to `yes` in the configuration summary. (libgpiod can be ignored if the host computer is not a SoC with exposed GPIO pins.)
-`./configure`
+   `./configure`
 6. Build the thing  
 `make`
 7. Install it  
