@@ -18,9 +18,9 @@ The following steps are for building and installing OpenOCD under Linux Mint 17.
 `git clone git://git.code.sf.net/p/openocd/code openocd`
 3. Switch into the directory  
 `cd openocd`
-4. Bootstrap the build envoronment  
+4. Bootstrap the build environment  
 `./bootstrap`
-5. Call configure. Make sure all devices are put to `yes` in the configuration summary  
+5. Call configure. Make sure all devices are put to `yes` in the configuration summary. (libgpiod can be ignored if the host computer is not a SoC with exposed GPIO pins.)
 `./configure`
 6. Build the thing  
 `make`
@@ -29,7 +29,7 @@ The following steps are for building and installing OpenOCD under Linux Mint 17.
 8. Test if everything worked out properly  
 `openocd --version`
 
-This should give you the version you have just build, probably something like `0.9.0-dev-xxxx`. Voila, thats it!
+This should give you the version you have just build, probably something like `0.9.0-dev-xxxx`. Voila, that's it!
 
 ### OS X
 
@@ -38,7 +38,7 @@ This should give you the version you have just build, probably something like `0
 2. Test if everything worked out properly  
 `openocd --version`
 
-This should give you the version you have just build, probably something like `0.9.0-dev-xxxx`. Voila, thats it!
+This should give you the version you have just build, probably something like `0.9.0-dev-xxxx`. Voila, that's it!
 
 ## Problems & Fixes
 
