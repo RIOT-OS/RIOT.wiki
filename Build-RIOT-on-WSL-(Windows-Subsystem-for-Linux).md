@@ -110,6 +110,11 @@ Add the following lines to your `.bashrc`:
         /mnt/c/Program\ Files/VcXsrv/xlaunch.exe -run .config.xlaunch
     fi
 
+## Visual Studio Code support
+
+Another option is to use Visual Studio Code. This has native support for opening projects in WSL on windows.
+Install [Visual Studio Code](https://code.visualstudio.com/).
+And simply use the command `code` in your WSL terminal.
 
 # WSL 2
 
