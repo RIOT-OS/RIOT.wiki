@@ -117,7 +117,7 @@ Create a `VERSION` file in the base of the repository with the release version w
 
 We maintain a Release statistic where you should add numbers from the previously created release. To get these numbers in a formatted way, simply execute [`./dist/tools/release-stats/release-stats.sh <new> [<old>]`](https://github.com/RIOT-OS/RIOT/blob/master/dist/tools/release-stats/release-stats.sh), where `<new>` is the tag for the release and `<old>` is unnecessary. Copy and paste the outcome to the table on our [Release statistics](https://github.com/RIOT-OS/RIOT/wiki/release-statistics) wiki page. You also can use the script to help write the release notes before the release, where `<new>` is the tag for the last RC and `<old>` is the 'devel' tag that started this release.
 
-After you have released, be sure to inform all RIOTers about the release via mail on all lists and RIOT forum.
+After you have released, be sure to inform all RIOTers about the release via mail on all lists and RIOT forum (under Announcements).
 
 ## Automatic releasing
 
