@@ -71,6 +71,7 @@ Any bugfixes should be merged into RIOT master and backported into the release b
 ## Automatic freezing and release candidate generation
 
 **Feature freeze:**
+*NOTE!* Currently, this command does not reliable create the testing issue for RC1, see https://github.com/RIOT-OS/RIOT-release-manager/issues/14
 ```bash
 riot-release-manager feature-freeze yyyy.mm
 ```
