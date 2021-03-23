@@ -100,3 +100,9 @@ chances are you have to configure udev rules to work with the device.
 When built from source, OpenOCD provides examples in `contrib/99-openocd.rules`. Copy this
 file to your udev configuration directory make sure your `vid` and `pid` are covered and
 adjust the `GROUP` to some group you are part of.
+
+To reflect the new rules in the system 
+
+```Bash
+udevadm control --reload
+```
