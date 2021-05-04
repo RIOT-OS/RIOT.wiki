@@ -348,6 +348,19 @@
             119 Marian Buschsieweke<br />
             113 Bas Stottelaar<br /></td>
     </tr>
+    <tr>
+        <td>2021.04</td>
+        <td>12959</td>
+        <td>2478457 (2285100)</td>
+        <td>103 days</td>
+        <td>992</td>
+        <td>2564 files changed, 191220 insertions(+), 91400 deletions(-)</td>
+        <td>164 Alexandre Abadie<br />
+            125 Leandro Lanzieri<br />
+            106 Benjamin Valentin<br />
+            80 Marian Buschsieweke<br />
+            54 Hauke Petersen<br /></td>
+    </tr>
 </table>
 
 1. `git ls-tree --full-tree -r <release> | wc -l`
