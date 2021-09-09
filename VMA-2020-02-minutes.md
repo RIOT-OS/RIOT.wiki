@@ -184,7 +184,7 @@ Stay tuned!
 - Martine: Tutorials are a bit outdated we should update
 - Robert: Merging both online courses would be cool
 - Koen: People on FOSDEM asked for usage example per module???
-- Good example http://riot-os.org/api/group__sys__event.html
+- Good example http://doc.riot-os.org/group__sys__event.html
 - Robert: Maybe even put more README.md files into github? Those could explain the directory structure
 
     - Bad example: https://github.com/RIOT-OS/RIOT/tree/master/sys/net

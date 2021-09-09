@@ -71,7 +71,7 @@ git clone https://github.com/RIOT-OS/RIOT.git
 
 # References
 
-* RIOT documentation: https://riot-os.org/api
+* RIOT documentation: https://doc.riot-os.org
 * RIOT page: https://riot-os.org/
 * RIOT github: https://github.com/RIOT-OS/RIOT
 * Coap Specs (RFC 7252): https://tools.ietf.org/html/rfc7252

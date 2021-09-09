@@ -195,12 +195,12 @@ and can be used by including `kernel.h`. ARM based platforms additionally define
 
 Like any microkernel system, RIOT has an IPC API that enables data exchange
 between modules or a single module and the kernel. This API is documented in
-the [doxygen documentation](http://riot-os.org/api/). The IPC can be used in
+the [doxygen documentation](http://doc.riot-os.org/). The IPC can be used in
 several ways, such as synchronous or asynchronous, blocking or non-blocking,
 with or without a message queue. In the default case, a thread does not have a
 message queue. Hence, messages sent in a non-blocking manner are lost, when the
 target thread is not in receive mode. A thread may set up a message queue using
-the [corresponding function](http://riot-os.org/api/group__core__msg.html),
+the [corresponding function](http://doc.riot-os.org/group__core__msg.html),
 but has to provide the memory for this queue itself.
 
 

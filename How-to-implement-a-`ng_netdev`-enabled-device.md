@@ -1,9 +1,9 @@
 The following sections describe how to implement a `ng_netdev` enabled device.
 
 # required data types and variables
- * An instance of [`ng_netdev_driver_t`](http://riot-os.org/api/structng__netdev__driver__t.html)
+ * An instance of [`ng_netdev_driver_t`](http://doc.riot-os.org/structng__netdev__driver__t.html)
    that references your functions (as they are described below).
- * An extension of [`ng_netdev_t`](http://riot-os.org/api/structng__netdev.html)
+ * An extension of [`ng_netdev_t`](http://doc.riot-os.org/structng__netdev.html)
    (an instance of this will be called the *device descriptor*)
    * You can extend a struct by adding the following members
      * `ng_netdev_driver_t *driver` (required, must be a pointer to your `ng_netdev_driver_t` instance above)
@@ -23,7 +23,7 @@ The following sections describe how to implement a `ng_netdev` enabled device.
  * do any initialization routine your device needs
 
 # add event callback
- * *(implementation of [`driver.add_event_callback`](http://riot-os.org/api/structng__netdev__driver__t.html#a6cf7627a6830eff88f7896f5c4438fdd))*
+ * *(implementation of [`driver.add_event_callback`](http://doc.riot-os.org/structng__netdev__driver__t.html#a6cf7627a6830eff88f7896f5c4438fdd))*
  * the implementation is pretty much always the same:
 
    ``` {.c}
@@ -44,7 +44,7 @@ The following sections describe how to implement a `ng_netdev` enabled device.
    ```
 
 # remove event callback
- * *(implementation of [`driver.rem_event_callback`](http://riot-os.org/api/structng__netdev__driver__t.html#a04583d4d29e2e11b1f6ad0557ed2a576))*
+ * *(implementation of [`driver.rem_event_callback`](http://doc.riot-os.org/structng__netdev__driver__t.html#a04583d4d29e2e11b1f6ad0557ed2a576))*
  * the implementation is pretty much always the same:
 
    ``` {.c}
@@ -91,7 +91,7 @@ The following sections describe how to implement a `ng_netdev` enabled device.
    }
    ```
 
- * in [`driver.isr_event(dev, event_type)`](http://riot-os.org/api/structng__netdev__driver__t.html#aa46029dc9b2e445e4f5bcecebec48827):
+ * in [`driver.isr_event(dev, event_type)`](http://doc.riot-os.org/structng__netdev__driver__t.html#aa46029dc9b2e445e4f5bcecebec48827):
     - check `dev` (`dev != NULL` and `dev->driver == &driver`)
     - call event handlers `_event_<event_type>()` for event according to event
  * **FAQ**:
@@ -171,7 +171,7 @@ The following sections describe how to implement a `ng_netdev` enabled device.
 *TODO*
 
 # send data
- * *(implementation of [`driver.send_data`](http://riot-os.org/api/structng__netdev__driver__t.html#a808dc0b3f69646abe928e5ceb52569d8))*
+ * *(implementation of [`driver.send_data`](http://doc.riot-os.org/structng__netdev__driver__t.html#a808dc0b3f69646abe928e5ceb52569d8))*
  * check if `pkt != NULL`, return `-EFAULT` on failure
  * check `dev` (`dev != NULL` and `dev->driver == &driver`)
    * on failure: release `pkt` return `-ENODEV`
@@ -203,8 +203,8 @@ The following sections describe how to implement a `ng_netdev` enabled device.
    - *TODO*
 
 # get
- * *(implementation of [`driver.get`](http://riot-os.org/api/structng__netdev__driver__t.html#af7dc5df7ed0662929edf899fb9bc5d9d))*
- * check `dev` (`dev != NULL` and `dev->driver == &driver`), return -ENODEV 
+ * *(implementation of [`driver.get`](http://doc.riot-os.org/structng__netdev__driver__t.html#af7dc5df7ed0662929edf899fb9bc5d9d))*
+ * check `dev` (`dev != NULL` and `dev->driver == &driver`), return -ENODEV
    on failure
  * check if getting of `opt` is supported, return `-ENOSUP` on failure
  * check if `*value_len` is appropriate for `opt`, return -EOVERFLOW on failure
@@ -217,8 +217,8 @@ The following sections describe how to implement a `ng_netdev` enabled device.
    - *TODO*
 
 # set
- * *(implementation of [`driver.set`](http://riot-os.org/api/structng__netdev__driver__t.html#a54b7672e2a68291d81b6baa160163c90))*
- * check `dev` (`dev != NULL` and `dev->driver == &driver`), return -ENODEV 
+ * *(implementation of [`driver.set`](http://doc.riot-os.org/structng__netdev__driver__t.html#a54b7672e2a68291d81b6baa160163c90))*
+ * check `dev` (`dev != NULL` and `dev->driver == &driver`), return -ENODEV
    on failure
  * check if setting of `opt` is supported, return `-ENOSUP` on failure
  * check if `*value_len` is appropriate for `opt`, return -EOVERFLOW on failure
