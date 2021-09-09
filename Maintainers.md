@@ -167,7 +167,7 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 * Koen Zandberg ([[https://github.com/bergzand]])
 * Lotte Steenbrink ([[https://github.com/lotterleben]])
 
-#### MQTT-SN (emCute)
+#### MQTT-SN (emCute, asymcute)
 * Hauke Petersen ([[https://github.com/haukepetersen]])
 
 #### TFTP
@@ -190,6 +190,9 @@ This pages gives an overview about the maintainers of several RIOT modules. When
 #### LoRaWAN
 * Alexandre Abadie ([[https://github.com/aabadie]])
 * José Alamos ([[https://github.com/jia200x]])
+
+#### BLE (NimBLE and more)
+* Hauke Petersen ([[https://github.com/haukepetersen]])
 
 #### U8g2 pkg
 * Bas Stottelaar ([[https://github.com/basilfx]])
