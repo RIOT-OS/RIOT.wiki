@@ -361,6 +361,19 @@
             80 Marian Buschsieweke<br />
             54 Hauke Petersen<br /></td>
     </tr>
+    <tr>
+        <td>2021.07</td>
+        <td>13075</td>
+        <td>2496068 (2298858)</td>
+        <td>91 days</td>
+        <td>341</td>
+        <td>686 files changed, 24189 insertions(+), 7000 deletions(-)</td>
+        <td>49 Alexandre Abadie<br />
+            47 Benjamin Valentin<br />
+            40 Francisco Molina<br />
+            40 Jose Alamos<br />
+            19 Hauke Petersen<br /></td>
+    </tr>
 </table>
 
 1. `git ls-tree --full-tree -r <release> | wc -l`
