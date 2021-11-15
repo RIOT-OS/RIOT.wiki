@@ -1,13 +1,16 @@
 <table>
+  <thead>
     <tr>
-        <td>RIOT-OS version</td>
-        <td>number of files (1)</td>
-        <td>lines of code (w/o docs) (2)</td>
-        <td>development time(3)</td>
-        <td>commits (4)</td>
-        <td>diffstat (5)</td>
-        <td>top 5 commiters (6)</td>
+        <th>RIOT-OS version</th>
+        <th>number of files (1)</th>
+        <th>lines of code (w/o docs) (2)</th>
+        <th>development time(3)</th>
+        <th>commits (4)</th>
+        <th>diffstat (5)</th>
+        <th>top 5 commiters (6)</th>
     </tr>
+  </thead>
+  <tbody>
     <tr>
         <td>2013.08</td>
         <td>372</td>
@@ -387,6 +390,7 @@
             43 Francisco Molina<br />
             30 Hauke Petersen<br /></td>
     </tr>
+  </tbody>
 </table>
 
 1. `git ls-tree --full-tree -r <release> | wc -l`
