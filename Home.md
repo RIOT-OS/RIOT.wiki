@@ -10,7 +10,7 @@
 * [[Meetings]]
 * [Initial Setup and Tutorials](https://github.com/RIOT-OS/Tutorials)
 * [[Creating your first RIOT project]]
-* Meet other RIOT developers in #riot-os on [freenode.net](https://webchat.freenode.net/?channels=%23riot-os) or on [Matrix](https://matrix.to/#/#riot-os:matrix.org)
+* Meet other RIOT developers in #riot-os on [Matrix](https://matrix.to/#/#riot-os:matrix.org)
 * Projects based on RIOT, available via [GitHub](https://github.com/topics/riot-os) or [Hackster.io](https://www.hackster.io/riot-os/projects)
 
 Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if you encounter any type of problem with RIOT, including missing documentation!
