@@ -374,6 +374,19 @@
             40 Jose Alamos<br />
             19 Hauke Petersen<br /></td>
     </tr>
+    <tr>
+        <td>2021.10</td>
+        <td>13456</td>
+        <td>2622673 (2418814)</td>
+        <td>117 days</td>
+        <td>594</td>
+        <td>1758 files changed, 139731 insertions(+), 12029 deletions(-)</td>
+        <td>120 Benjamin Valentin<br />
+            100 Jose Alamos<br />
+            60 Martine Lenders<br />
+            43 Francisco Molina<br />
+            30 Hauke Petersen<br /></td>
+    </tr>
 </table>
 
 1. `git ls-tree --full-tree -r <release> | wc -l`
