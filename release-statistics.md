@@ -395,3 +395,5 @@
 4. `git log --no-merges --pretty=oneline <release>-devel..<release> | wc -l`
 5. `git diff --shortstat --no-renames <release>-devel..<release>`
 6. `git shortlog --no-merges -n -s <release>-devel..<release> |head -n 5`
+
+or generate a row using https://github.com/RIOT-OS/RIOT/blob/master/dist/tools/release-stats/release-stats.sh
