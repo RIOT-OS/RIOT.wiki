@@ -1,10 +1,20 @@
+# Meetings - Overview
+
+| Cycle | Description | Attendees | link |
+|---|---|---|---|
+| Weekly   | Friday Coordination Meeting at 10 CE(s)T                 | Maintainer | https://meet.jit.si/RIOT-weekly-coordination-meeting |
+| Weekly   | Tuesday Sprint Meeting at 10 CE(s)T                      | Developers | https://meet.jit.si/riot-sprint-day                  |
+| Monthly  | last Tuesday (after Sprint) Hack 'n Ack 17 CE(s)T        | Developers | https://meet.jit.si/riot-hacknack                    |
+| Quarterly| every 3 months (Feb, May, Aug, Nov) virtual maintainer assemblies ( VMA ) | Maintainer | https://forum.riot-os.org           |
+| Yearly   | September RIOT Summit (in Person but 2020 2021)          | Public     | https://summit.riot-os.org                           |
+
 # Virtual meetings
 Monthly RIOT Hack&ACK (H&A) evening sessions take place the last Tuesday of each month, starting at 17:00 PM CET. 
 Developers can H&A join remotely, or physically (see below). 
 
 Meetings are announced on the devel@riot-os.org mailing list, with [[instructions for remote participation]].
 
-Minutes of other (virtual) dev meetings which happened in the past can be found below.
+Minutes of other (virtual) dev meetings which happened in the past can be found below or more recent in the [RIOT-OS Forum](https://forum.riot-os.org).
 
 # Face-to-face meetings
 The community as a whole gathers yearly at the [RIOT Summit](http://summit.riot-os.org).
