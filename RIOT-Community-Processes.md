@@ -3,7 +3,7 @@
 The community around RIOT gathers many IoT developers and users from around the world, from the industry, from academia, and hobbyists. The RIOT community is open to everyone. To join and interact, you are invited to:
 * join and post to the [forum](https://forum.riot-os.org/),
 * post on [GitHub](https://github.com/RIOT-OS/RIOT/pulls),
-* connect and post to the IRC channel #RIOT-OS on freenode.net,
+* connect and post to the [Matrix chat](https://matrix.to/#/#riot-os:matrix.org),
 * join virtual or f2f [meetings](https://github.com/RIOT-OS/RIOT/wiki/Meetings).
 
 # Processes
