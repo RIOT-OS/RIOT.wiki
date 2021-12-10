@@ -1,3 +1,8 @@
+## Where to find more current information than in this Wiki?
+
+* [RIOT Project Page](https://www.riot-os.org/)
+* [RIOT Documentation](https://doc.riot-os.org/)
+* [RIOT Forum](https://forum.riot-os.org/)
 
 ## Start the RIOT
 
