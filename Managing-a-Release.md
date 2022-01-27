@@ -100,7 +100,7 @@ In the RIOT [Release Specs](https://github.com/RIOT-OS/Release-Specs/issues) rep
 
 When generating a new release candidate, the release candidate needs to be tagged, a new issue needs to be created in the [Release Specs repository](https://github.com/RIOT-OS/Release-Specs/issues) and testing starts from the beginning (as described above). 
 
-# 5. Drafting Release Notes 
+# 4. Drafting Release Notes 
 
 
 ## Automatic draft release note generation
