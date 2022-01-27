@@ -80,6 +80,7 @@ riot-release-manager feature-freeze yyyy.mm
 riot-release-manager rc yyyy.mm
 ```
 
+
 ## Manual freezing and release candidate generation
 
 Even if you're using the release manager script, it's worth reading this section so you know what's going on.
@@ -98,7 +99,30 @@ In the RIOT [Release Specs](https://github.com/RIOT-OS/Release-Specs/issues) rep
 
 When generating a new release candidate, the release candidate needs to be tagged, a new issue needs to be created in the [Release Specs repository](https://github.com/RIOT-OS/Release-Specs/issues) and testing starts from the beginning (as described above). 
 
-# 4. Actual Release
+# 5. Drafting Release Notes 
+
+
+## Automatic draft release note generation
+
+**Setting milestones :**
+```bash
+riot-release-manager set-milestones yyyy.mm --execute
+```
+
+**Draft release notes :**
+```bash
+riot-release-manager release-notes yyyy.mm
+```
+
+Then review the output to sort potential mismatch in categories where different PRs were placed by the script, and consider pruning some which might not be essential to report in the release notes.
+
+A key part of the notes, however, is the selected highlights, which are not be generated automatically, and which you must draft manually.
+
+## Manually drafting release note
+
+Obviously, you can also choose to do the above by hand.
+
+# 5. Actual Release
 
 Once a release candidate passed all tests you are ready to create the release notes. Open an etherpad and list new features, major improvements and features as well as known issues as done in [previous releases](https://github.com/RIOT-OS/RIOT/blob/master/release-notes.txt). Make sure the line length is about 90 characters. You should share this pad with other maintainers and give them some time for review. Alternatively you can open a pull request with your notes and discuss there. But the former has proven well so far.
 
@@ -133,11 +157,11 @@ Tag this release as you did for the release candidate, except that you should si
 
 Now that everything is ready, create the release. This can easily be done via GitHubs web interface. In the [RIOT](https://github.com/RIOT-OS/RIOT) repository click on *Releases->Draft a new release*. Assign the tag you previously created and signed, set title `RIOT-<yyyy-mm> and paste the release notes below. Et voilà, that's the release.
 
-# 5. Other repositories
+# 6. Other repositories
 
 Don't forget to update the submodule in the [applications repository](https://github.com/RIOT-OS/applications) and [Tutorials repository](https://github.com/RIOT-OS/Tutorials) and test if the applications still work.
 
-# 6. Important Fixes after Release
+# 7. Important Fixes after Release
 
 After the release, issues may arise that are important enough to warrant an update to the release. As a first step, such issues should be backported to the release branch. If a single issue represents a critical fix, or if a number of lesser backported issues accumulate, then a bugfix or point release should be created.
 
@@ -145,7 +169,7 @@ For example, after the 2019.10 release [#12653](https://github.com/RIOT-OS/RIOT/
 
 A point release for a critical issue is best limited to a small number of changes to the original release to reduce the amount of testing required and also reduce the introduction of new bugs. We do not have a policy on who should manage a point release, but the previous release manager at least should consult on the point release since they are most familiar with the previous release.
 
-# 7. Resources
+# 8. Resources
 
 | Description | Location |
 |-------------|----------|
@@ -160,7 +184,7 @@ A point release for a critical issue is best limited to a small number of change
 | Release test tracking spreadsheet | https://drive.google.com/open?id=0B384VtEXbD_HRzJSY1NGdnFpWERxb2JFeGdaS09iUjV0TGhN |
 
 
-# 8. Email templates
+# 9. Email templates
 
 These templates are suggestions, if useful. Whatever the phrasing, emails with similar content should be sent out to all mailing lists at various stages of the release process.
 
