@@ -1,5 +1,3 @@
-[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
-
 ## Where to find more current information than in this Wiki?
 
 * [RIOT Project Page](https://www.riot-os.org/)
