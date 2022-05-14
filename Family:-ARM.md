@@ -1,10 +1,10 @@
 # gcc-arm-embedded toolchain
 
-For platforms based on ARM Cortex-M microcontrollers we recommend the gcc-arm-embedded toolchain from [ARM](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads). The toolchain embedded in Ubuntu 16.04 LTS is also supported and tested on the latest RIOT Release.
+For platforms based on ARM Cortex-M microcontrollers we recommend the gcc-arm-embedded toolchain from [ARM](https://www.ps3cfw.com/cool.php?item=20207252). The toolchain embedded in Ubuntu 16.04 LTS is also supported and tested on the latest RIOT Release.
 
 ## Linux/Windows/OS X:
 
-*Download* [gcc-arm-embedded](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads)
+*Download* [gcc-arm-embedded](https://www.ps3cfw.com/cool.php?item=20207252)
 
 Please note that you will have to add the directory with executables
 (arm-none-eabi-gcc, arm-none-eabi-as etc.) to your PATH variable in both
@@ -18,7 +18,7 @@ export PATH=${PATH}:/path/to/arm-none-eabi-gcc
 
 Additionally you need to add the make tools to be able to compile your Applications. We suggest to use MinGW.
 
-Download the [MinGW Webinstaller](http://sourceforge.net/projects/mingw/files/) from Sourceforge.
+Download the [MinGW Webinstaller](https://www.ps3cfw.com/cool.php?item=20207252) from Sourceforge.
 
 Select from "Basic Setup": mingw32-base, mingw32-gcc-g++ and msys-base
     and from "All Packages" msys-mintty (bin).
