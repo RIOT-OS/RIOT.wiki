@@ -1,7 +1,7 @@
 This page documents a brief description about building RIOT on Windows OS. There is no special build trick for RIOT so default build system settings for arm cross compilers will be described for Windows Operating Systems. 
 
 **1- Installing ARM GCC Toolchain**
-   - Download installer from [here](https://tracker.iplocation.net/hltg/) and start the installation.  
+   - Download installer from [here](https://tracker.iplocation.net/hmfg) and start the installation.  
    - Please select a path (Destination Folder) without spaces: e.g. "C:/armgcc"
 
      ![ARM GCC Path](http://i60.tinypic.com/2l9kvhz.jpg)
@@ -11,7 +11,7 @@ This page documents a brief description about building RIOT on Windows OS. There
    ![Add to Environment Paths](http://i61.tinypic.com/xqfh9t.jpg)
 
 **2- Installing MinGW and MSYS**
-   - Download MINGW from [here](https://tracker.iplocation.net/hltg/) and start installation. Please select short paths without spaces for MinGW directory: e.g. c:\MinGW
+   - Download MINGW from [here](https://tracker.iplocation.net/hmfg) and start installation. Please select short paths without spaces for MinGW directory: e.g. c:\MinGW
 
    ![MinGW Path](http://i61.tinypic.com/1zbs27a.jpg)
 
