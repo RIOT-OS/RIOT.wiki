@@ -403,6 +403,19 @@
             106 Marian Buschsieweke<br />
             95 Benjamin Valentin<br /></td>
     </tr>
+    <tr>
+        <td>2022.04</td>
+        <td>14163</td>
+        <td>2687014 (2456283)</td>
+        <td>115 days</td>
+        <td>814</td>
+        <td>1852 files changed, 50975 insertions(+), 18701 deletions(-)</td>
+        <td>175 Benjamin Valentin<br />
+            118 Francisco Molina<br />
+            105 MrKevinWeiss<br />
+            53 Karl Fessel<br />
+            52 Alexandre Abadie<br /></td>
+    </tr>
   </tbody>
 </table>
 
