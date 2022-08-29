@@ -416,6 +416,19 @@
             53 Karl Fessel<br />
             52 Alexandre Abadie<br /></td>
     </tr>
+    <tr>
+        <td>2022.07</td>
+        <td>14295</td>
+        <td>2680945 (2418775)</td>
+        <td>142 days</td>
+        <td>775</td>
+        <td>1685 files changed, 44210 insertions(+), 82174 deletions(-)</td>
+        <td>192 Benjamin Valentin<br />
+            108 Gunar Schorcht<br />
+            86 Francisco Molina<br />
+            81 Marian Buschsieweke<br />
+            67 Alexandre Abadie<br /></td>
+    </tr>
   </tbody>
 </table>
 
