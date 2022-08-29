@@ -390,6 +390,19 @@
             43 Francisco Molina<br />
             30 Hauke Petersen<br /></td>
     </tr>
+    <tr>
+        <td>2022.01</td>
+        <td>13877</td>
+        <td>2654730 (2437548)</td>
+        <td>121 days</td>
+        <td>1162</td>
+        <td>2476 files changed, 45730 insertions(+), 14693 deletions(-)</td>
+        <td>215 Alexandre Abadie<br />
+            139 Leandro Lanzieri<br />
+            120 Francisco Molina<br />
+            106 Marian Buschsieweke<br />
+            95 Benjamin Valentin<br /></td>
+    </tr>
   </tbody>
 </table>
 
