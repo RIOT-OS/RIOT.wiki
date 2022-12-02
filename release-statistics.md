@@ -429,6 +429,19 @@
             81 Marian Buschsieweke<br />
             67 Alexandre Abadie<br /></td>
     </tr>
+    <tr>
+        <td>2022.10</td>
+        <td>14567</td>
+        <td>2597752 (2356846)</td>
+        <td>137 days</td>
+        <td>835</td>
+        <td>1815 files changed, 57862 insertions(+), 108962 deletions(-)</td>
+        <td>201 Gunar Schorcht<br />
+            128 Benjamin Valentin<br />
+            112 Marian Buschsieweke<br />
+            76 Martine Lenders<br />
+            38 chrysn<br /></td>
+    </tr>
   </tbody>
 </table>
 
