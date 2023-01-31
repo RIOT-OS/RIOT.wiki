@@ -442,6 +442,19 @@
             76 Martine Lenders<br />
             38 chrysn<br /></td>
     </tr>
+    <tr>
+        <td>2023.01</td>
+        <td>14937</td>
+        <td>3103122 (2847453)</td>
+        <td>109 days</td>
+        <td>573</td>
+        <td>1249 files changed, 517093 insertions(+), 12047 deletions(-)</td>
+        <td>111 Gunar Schorcht<br />
+            93 Benjamin Valentin<br />
+            87 Marian Buschsieweke<br />
+            59 Jue<br />
+            31 Martine Lenders<br /></td>
+    </tr>
   </tbody>
 </table>
 
