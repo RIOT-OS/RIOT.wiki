@@ -71,6 +71,8 @@ Any bugfixes should be merged into RIOT master and backported into the release b
 
 ## Automatic freezing and release candidate generation
 
+First create a [classic Token](https://github.com/settings/tokens) and supply it to the `riot-release-manager` script with the `-t <token>` parameter.
+
 **Feature freeze:**
 ```bash
 riot-release-manager feature-freeze yyyy.mm
