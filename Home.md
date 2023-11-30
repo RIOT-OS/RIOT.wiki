@@ -9,7 +9,7 @@
 * [Introduction to RIOT](https://github.com/RIOT-OS/RIOT/wiki/Introduction)
 * [Contributing to RIOT](https://github.com/RIOT-OS/RIOT/blob/master/CONTRIBUTING.md)
 * [Documentation overview](Documentation-101)
-* [Roadmap](https://github.com/RIOT-OS/RIOT/wiki/Roadmap)
+* [Roadmap](https://doc.riot-os.org/roadmap.html)
 * [Task Forces](https://github.com/RIOT-OS/RIOT/wiki/Task-Forces)
 * [Community Processes](https://github.com/RIOT-OS/RIOT/wiki/RIOT-Community-Processes)
 * [[Meetings]]
