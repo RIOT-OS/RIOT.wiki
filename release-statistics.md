@@ -455,6 +455,45 @@
             59 Jue<br />
             31 Martine Lenders<br /></td>
     </tr>
+    <tr>
+        <td>2023.04</td>
+        <td>15259</td>
+        <td>3242942 (2852768)</td>
+        <td>107 days</td>
+        <td>597</td>
+        <td>1247 files changed, 177729 insertions(+), 36429 deletions(-)</td>
+        <td>195 Gunar Schorcht<br />
+            155 Benjamin Valentin<br />
+            45 Marian Buschsieweke<br />
+            27 Koen Zandberg<br />
+            22 MrKevinWeiss<br /></td>
+    </tr>
+    <tr>
+        <td>2023.07</td>
+        <td>15546</td>
+        <td>3270090 (2873411)</td>
+        <td>132 days</td>
+        <td>663</td>
+        <td>6845 files changed, 252510 insertions(+), 224148 deletions(-)</td>
+        <td>165 Alexandre Abadie<br />
+            124 Gunar Schorcht<br />
+            102 Marian Buschsieweke<br />
+            77 Benjamin Valentin<br />
+            49 Dylan Laduranty<br /></td>
+    </tr>
+    <tr>
+        <td>2023.10</td>
+        <td>15904</td>
+        <td>3705023 (3301989)</td>
+        <td>130 days</td>
+        <td>320</td>
+        <td>1110 files changed, 438348 insertions(+), 3189 deletions(-)</td>
+        <td>137 Gunar Schorcht<br />
+            60 Marian Buschsieweke<br />
+            33 Benjamin Valentin<br />
+            11 Fabian Hüßler<br />
+            11 MrKevinWeiss<br /></td>
+    </tr>
   </tbody>
 </table>
 
