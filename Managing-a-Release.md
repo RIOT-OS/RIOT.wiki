@@ -43,6 +43,7 @@ Do the below actions iteratively, generating new release candidates, until all r
 - [ ] Create a VERSION file and raise PR against the release branch
 - [ ] Release either manually or using the release manager script
 - [ ] Inform all lists about the release
+- [ ] Update the [release statistics](https://github.com/RIOT-OS/RIOT/wiki/release-statistics)
 
 # 2. Preparation
 
