@@ -44,7 +44,6 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 * [Coding Conventions](https://github.com/RIOT-OS/RIOT/blob/master/CODING_CONVENTIONS.md)
 * [Maintainer guidelines](https://github.com/RIOT-OS/RIOT/blob/master/MAINTAINING.md)
 * [[Task Forces]]
-* Here you can find an overview of [[Maintainers]] and their responsible RIOT modules
 * [[RIOT's labeling system]] (Github Labels)     <!-- I put 'Github Labels' to match when searching 'Labels' -->
 * [[Maintainer hardware access]]
 
