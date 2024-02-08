@@ -494,6 +494,19 @@
             11 Fabian Hüßler<br />
             11 MrKevinWeiss<br /></td>
     </tr>
+    <tr>
+        <td>2024.01</td>
+        <td>16081</td>
+        <td>3736285 (3314061)</td>
+        <td>79 days</td>
+        <td>477</td>
+        <td>1017 files changed, 36027 insertions(+), 4817 deletions(-)</td>
+        <td>129 Benjamin Valentin<br />
+            111 Marian Buschsieweke<br />
+            45 Gunar Schorcht<br />
+            21 Frederik Haxel<br />
+            20 MrKevinWeiss<br /></td>
+    </tr>
   </tbody>
 </table>
 
