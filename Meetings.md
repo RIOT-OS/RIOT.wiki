@@ -5,7 +5,7 @@
 | Weekly   | Friday Coordination Meeting at 10 CE(s)T                 | Maintainer | https://meet.jit.si/RIOT-weekly-coordination-meeting |
 | Weekly   | Tuesday Sprint Meeting at 10 CE(s)T                      | Developers | https://meet.jit.si/riot-sprint-day                  |
 | Monthly  | last Tuesday (after Sprint) Hack 'n Ack 17 CE(s)T        | Developers | https://meet.jit.si/riot-hacknack                    |
-| Quarterly| every 3 months (Feb, May, Aug, Nov) virtual maintainer assemblies ( VMA ) | Maintainer | https://forum.riot-os.org           |
+| Quarterly| every 3 months (Feb, May, Aug, Nov) virtual maintainer assemblies ( VMA ) | Maintainer | https://forum.riot-os.org/tag/vma   |
 | Yearly   | September RIOT Summit (in Person but 2020 2021)          | Public     | https://summit.riot-os.org                           |
 
 # Virtual meetings
