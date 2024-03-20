@@ -8,7 +8,6 @@
 * [[Family: MSP430]]
 * [[Family: MIPS]]
 * [[Family: native]]
-* [[Family: SmartFusion2]]
 * [[Family: RISCV]]
 
 ## Further Information
