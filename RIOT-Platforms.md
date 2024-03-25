@@ -1,3 +1,4 @@
+See https://www.riot-os.org/boards.html
 
 The following table lists the platforms currently supported by RIOT:
 
