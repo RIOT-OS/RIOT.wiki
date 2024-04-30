@@ -110,6 +110,7 @@ When generating a new release candidate, the release candidate needs to be tagge
 ## Automatic draft release note generation
 
 **Setting milestones :**
+This allows the release-notes script to understand which PRs were merged for this release.
 ```bash
 riot-release-manager set-milestones yyyy.mm --execute
 ```
