@@ -16,7 +16,7 @@
 - [ ] Read “Managing a release” wiki
 - [ ] Gather improvements and tips from previous release manager
 - [ ] Decide and announce feature freeze dates
-- [ ] Create milestone label, and label PRs that have been already merged
+- [ ] Create milestone label :scream_cat:, and label PRs that have been already merged
 - [ ] Gather features to push from contributors, and apply milestone label
 - [ ] Go through list of deprecated features and make sure pending removals are applied
 - [ ] Familiarise with release specs and tests, incl open issues, deprecations, api changes, and PRs
