@@ -181,7 +181,7 @@ A point release for a critical issue is best limited to a small number of change
 |-------------|----------|
 | Release spec test repository | https://github.com/RIOT-OS/Release-Specs |
 | Release manager tool | https://github.com/RIOT-OS/RIOT-release-manager |
-| Test automation helper scripts | https://github.com/RIOT-OS/Release-Specs/pull/79 |
+| Test automation helper scripts | https://github.com/RIOT-OS/Release-Specs?tab=readme-ov-file#pytest-runner |
 | Pending changes to test automation helper scripts | https://github.com/jia200x/Release-Specs/pulls |
 | Backport automation script | {RIOTBASE}/dist/tools/backport_pr |
 | Release statistics wiki | https://github.com/RIOT-OS/RIOT/wiki/release-statistics |
