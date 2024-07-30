@@ -507,6 +507,19 @@
             21 Frederik Haxel<br />
             20 MrKevinWeiss<br /></td>
     </tr>
+    <tr>
+        <td>2024.04</td>
+        <td>15516</td>
+        <td>3796188 (3327437)</td>
+        <td>104 days</td>
+        <td>553</td>
+        <td>2575 files changed, 56418 insertions(+), 30927 deletions(-)</td>
+        <td>102 Marian Buschsieweke<br />
+            98 Benjamin Valentin<br />
+            46 chrysn<br />
+            37 MrKevinWeiss<br />
+            36 Dylan Laduranty<br /></td>
+    </tr>
   </tbody>
 </table>
 
