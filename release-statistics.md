@@ -18,7 +18,7 @@
         <td>---</td>
         <td>---</td>
         <td>---</td>
-        <td>   337	Oliver Hahm<br />
+        <td>   337	Oleg Hahm<br />
    139	Kaspar Schleiser<br />
    126	Martine Lenders<br />
     46	Stephan Zeisberg<br />
