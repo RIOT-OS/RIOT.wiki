@@ -46,9 +46,9 @@
         <td>126 days</td>
         <td>617</td>
         <td>1170 files changed, 87997 insertions(+), 53701 deletions(-)</td>
-        <td>   145	Ludwig Ortmann<br />
-   117	René Kijewski<br />
-    83	Oleg Hahm<br />
+        <td>   145	Ludwig&nbsp;Knüpfer<br />
+   119	René Kijewski<br />
+    84	Oleg Hahm<br />
     69	Martine Lenders<br />
     65	Christian Mehlis<br />
 </td>
