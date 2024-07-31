@@ -520,6 +520,19 @@
             37 MrKevinWeiss<br />
             36 Dylan Laduranty<br /></td>
     </tr>
+    <tr>
+        <td>2024.07</td>
+        <td>15599</td>
+        <td>3851868 (3338168)</td>
+        <td>111 days</td>
+        <td>360</td>
+        <td>651 files changed, 88689 insertions(+), 3949 deletions(-)</td>
+        <td>69 Marian Buschsieweke<br />
+            45 Benjamin Valentin<br />
+            41 krzysztof-cabaj<br />
+            38 Dylan Laduranty<br />
+            28 Mikolai Gütschow<br /></td>
+    </tr>
   </tbody>
 </table>
 
