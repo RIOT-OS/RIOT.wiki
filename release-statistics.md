@@ -34,7 +34,7 @@
 59590&nbsp;insertions(+),<br />
 17450&nbsp;deletions(-)</td>
         <td>242&nbsp;Oleg&nbsp;Hahm<br />
-   186&nbsp;Ludwig&nbsp;Knüpfer<br />
+   186&nbsp;Ludwig&nbsp;Ortmann<br />
    107&nbsp;Christian&nbsp;Mehlis<br />
    39&nbsp;Martine&nbsp;Lenders<br />
     39&nbsp;Thomas&nbsp;Eichinger</td>
@@ -42,43 +42,43 @@
     <tr>
         <td>2014.05</td>
         <td>1271</td>
-        <td>[[173578 (132041)|cloc results for 2014.05]]</td>
+        <td>173578 (132041)</td>
         <td>126 days</td>
         <td>617</td>
         <td>1170 files changed, 87997 insertions(+), 53701 deletions(-)</td>
-        <td>   145	Ludwig&nbsp;Knüpfer<br />
-   119	René Kijewski<br />
-    84	Oleg Hahm<br />
-    69	Martine Lenders<br />
-    65	Christian Mehlis<br />
+        <td>145&nbsp;Ludwig&nbsp;Ortmann<br />
+   119&nbsp;René Kijewski<br />
+    84&nbsp;Oleg Hahm<br />
+    69&nbsp;Martine Lenders<br />
+    65&nbsp;Christian Mehlis<br />
 </td>
     </tr>
     <tr>
         <td>2014.12</td>
         <td>27900</td>
-        <td>[[306696 (269321)|cloc results for 2014.12]]</td>
+        <td>306696 (269321)</td>
         <td>217 days</td>
         <td>1240</td>
         <td>2094 files changed, 195774 insertions(+), 60602 deletions(-)</td>
-        <td>   243	Oleg Hahm<br />
-   231	Ludwig Ortmann<br />
-   209	Hauke Petersen<br />
-   149	René Kijewski<br />
-    74	Martine Lenders<br />
+        <td>   243&nbsp;Oleg Hahm<br />
+   231&nbsp;Ludwig&nbsp;Ortmann<br />
+   209&nbsp;Hauke&nbsp;Petersen<br />
+   149&nbsp;René&nbsp;Kijewski<br />
+    74&nbsp;Martine&nbsp;Lenders<br />
 </td>
     </tr>
     <tr>
         <td>2015.09</td>
         <td>16646</td>
-        <td>[[491184 (448311)|cloc results for 2015.09]]</td>
+        <td>491184 (448311)</td>
         <td>277 days</td>
         <td>2506</td>
         <td>2578 files changed, 318050 insertions(+), 133915 deletions(-)</td>
-        <td>   468	Martine Lenders<br />
-   406	Joakim Gebart<br />
-   370	Hauke Petersen<br />
+        <td>   469	Martine Lenders<br />
+   427	Hauke Petersen<br />
+   411	Joakim Gebart<br />
    334	Kaspar Schleiser<br />
-   236	Oleg Hahm<br />
+   237	Oleg Hahm<br />
 </td>
     </tr>
 <tr>
@@ -90,8 +90,8 @@
         <td>981 files changed, 59888 insertions(+), 12053 deletions(-)</td>
         <td>
    180  Hauke Petersen<br />
+    99  Cenk Gündoğan<br />
     91  Oleg Hahm<br />
-    87  Cenk Gündoğan<br />
     67  Martine Lenders<br />
     38  Kaspar Schleiser<br />
 </td>
@@ -104,8 +104,8 @@
         <td>1196</td>
         <td>1522 files changed, 91712 insertions(+), 42251 deletions(-)</td>
         <td>
-   335	Hauke Petersen<br />
-   165	Joakim Nohlgård<br />
+   336	Hauke Petersen<br />
+   167	Joakim Nohlgård<br />
    123	Kaspar Schleiser<br />
    118	Oleg Hahm<br />
    112	Martine Lenders<br />
@@ -122,7 +122,7 @@
     44	Joakim Nohlgård<br />
     34	Kaspar Schleiser<br />
     28	Cenk Gündoğan<br />
-    26	Martine Lenders<br />
+    27	Martine Lenders<br />
     23	Oleg Hahm<br />
 </td>
     </tr>
@@ -134,8 +134,8 @@
         <td>398</td>
         <td>1006 files changed, 166500 insertions(+), 26926 deletions(-)</td>
         <td>
-   103	Martine Lenders<br />
-    24	Matthias Kolja Miehl<br />
+   104	Martine Lenders<br />
+    23	Matthias Kolja Miehl<br />
     21	Cenk Gündoğan<br />
     21	Kaspar Schleiser<br />
     21	Kees Bakker<br />
