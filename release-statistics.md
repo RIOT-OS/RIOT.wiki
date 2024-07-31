@@ -49,7 +49,7 @@
         <td>   145	Ludwig Ortmann<br />
    117	René Kijewski<br />
     83	Oleg Hahm<br />
-    69	Martin Lenders<br />
+    69	Martine Lenders<br />
     65	Christian Mehlis<br />
 </td>
     </tr>
