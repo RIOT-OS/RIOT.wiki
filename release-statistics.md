@@ -18,11 +18,11 @@
         <td>---</td>
         <td>---</td>
         <td>---</td>
-        <td>   222	Oliver Hahm<br />
-   140	Kaspar Schleiser<br />
-   104	Oleg Hahm<br />
-    85	mlenders<br />
-    46	Stephan Zeisberg</td>
+        <td>   337	Oliver Hahm<br />
+   139	Kaspar Schleiser<br />
+   126	Martine Lenders<br />
+    46	Stephan Zeisberg<br />
+    43	Oliver</td>
     </tr>
     <tr>
         <td>2014.01</td>
@@ -33,11 +33,11 @@
         <td>655&nbsp;files&nbsp;changed, <br />
 59590&nbsp;insertions(+),<br />
 17450&nbsp;deletions(-)</td>
-        <td>155&nbsp;Ludwig&nbsp;Ortmann<br />
-   141&nbsp;Oleg Hahm<br />
-    76&nbsp;Christian&nbsp;Mehlis<br />
-    52&nbsp;Oliver&nbsp;Hahm<br />
-    32&nbsp;Kaspar&nbsp;Schleiser</td>
+        <td>242&nbsp;Oleg&nbsp;Hahm<br />
+   186&nbsp;Ludwig&nbsp;Knüpfer<br />
+   107&nbsp;Christian&nbsp;Mehlis<br />
+   39&nbsp;Martine&nbsp;Lenders<br />
+    39&nbsp;Thomas&nbsp;Eichinger</td>
     </tr>
     <tr>
         <td>2014.05</td>
