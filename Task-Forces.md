@@ -7,7 +7,7 @@ Each Task Force consists of a small number of RIOT developers and has its own Wi
 * [CI Task Force (CITF)](https://github.com/RIOT-OS/RIOT/wiki/CI-Task-Force-%28CITF%29)
 Shepherd(s): [Kaspar Schleiser](https://github.com/kaspar030)
 * [[Configuration Task Force (CTF)]] Shepherd(s): [Kevin Weiss](https://github.com/MrKevinWeiss), [Jose I. Alamos](https://github.com/jia200x) and [Leandro Lanzieri](https://github.com/leandrolanzieri)
-* [Website Revamp Task Force (WRTF)](https://github.com/RIOT-OS/RIOT/wiki/Website-Revamp-Task-Force) Sheperd(s): [Koen Zandberg](https://github.com/bergzand) and [Emmanuel Baccelli](https://github.com/emmanuelsearch) 
+
 
 
 ## Dormant Task Forces
@@ -19,11 +19,13 @@ Shepherd(s): [Jon Pattison](https://github.com/punchcard60) and [Kaspar Schleise
 
 ## Concluded Task Forces
 
+
 * [[Over-the-Air Updates (OTATF)]] Main result: prototype SUIT-compliant OTA firmware update 
 * [[Timer-Task-Force]]. Main result: xtimer. 
 Shepherd: [Kaspar Schleiser](mailto:kaspar@schleiser.de)
 * [Network Stack Task Force (NSTF)](minutes-network-task-force-feb-2015). Main result: gnrc network stack. 
 Shepherds(s): [Hauke Petersen](mailto:hauke.petersen@fu-berlin.de) and [Martine Lenders](mailto:authmillenon@gmail.com)
+* [Website Revamp Task Force (WRTF)](https://github.com/RIOT-OS/RIOT/wiki/Website-Revamp-Task-Force) Sheperd(s): [Koen Zandberg](https://github.com/bergzand) and [Emmanuel Baccelli](https://github.com/emmanuelsearch) 
 
 ## Archived & Abandoned Task Forces
 
