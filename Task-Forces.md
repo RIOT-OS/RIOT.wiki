@@ -12,8 +12,6 @@ Shepherd(s): [Kaspar Schleiser](https://github.com/kaspar030)
 
 ## Dormant Task Forces
 
-* [Documentation TF (DocTF)](https://github.com/RIOT-OS/RIOT/wiki/Documentation-Task-Force-%28DocTF%29)
-Shepherd(s): [Hauke Petersen](mailto:hauke.petersen@fu-berlin.de) and [Martine Lenders](mailto:authmillenon@gmail.com)
 * [[Active-Power-Management-Task-Force]]
 Shepherd(s): [Jon Pattison](https://github.com/punchcard60) and [Kaspar Schleiser](https://github.com/kaspar030)
 
@@ -26,6 +24,8 @@ Shepherd: [Kaspar Schleiser](mailto:kaspar@schleiser.de)
 * [Network Stack Task Force (NSTF)](minutes-network-task-force-feb-2015). Main result: gnrc network stack. 
 Shepherds(s): [Hauke Petersen](mailto:hauke.petersen@fu-berlin.de) and [Martine Lenders](mailto:authmillenon@gmail.com)
 * [Website Revamp Task Force (WRTF)](https://github.com/RIOT-OS/RIOT/wiki/Website-Revamp-Task-Force) Sheperd(s): [Koen Zandberg](https://github.com/bergzand) and [Emmanuel Baccelli](https://github.com/emmanuelsearch) 
+* [Documentation TF (DocTF)](https://github.com/RIOT-OS/RIOT/wiki/Documentation-Task-Force-%28DocTF%29)
+Shepherd(s): [Hauke Petersen](mailto:hauke.petersen@fu-berlin.de) and [Martine Lenders](mailto:authmillenon@gmail.com)
 
 ## Archived & Abandoned Task Forces
 
