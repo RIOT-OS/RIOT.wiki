@@ -533,6 +533,19 @@
             38 Dylan Laduranty<br />
             28 Mikolai Gütschow<br /></td>
     </tr>
+    <tr>
+        <td>2024.10</td>
+        <td>15643</td>
+        <td>3992639 (3350105)</td>
+        <td>137 days</td>
+        <td>257</td>
+        <td>503 files changed, 142635 insertions(+), 1896 deletions(-)</td>
+        <td>49 Marian Buschsieweke<br />
+            45 krzysztof-cabaj<br />
+            41 chrysn<br />
+            40 Benjamin Valentin<br />
+            19 Fabian Hüßler<br /></td>
+    </tr>
   </tbody>
 </table>
 
