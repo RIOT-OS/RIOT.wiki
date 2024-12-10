@@ -1,6 +1,6 @@
 This FAQ attempts to address common questions and concerns around the RIOT
 community's future [Code of Conduct][CoC]. If you still have questions after
-reading it, please feel free to [contact us][CoC-mail].
+reading it, please feel free to [contact us][CoC-question-mail].
 
 --------------------------------------------------------------------------------
 
@@ -66,5 +66,5 @@ honor this Code of Conduct in our spaces.
 #### References
 This FAQ was adapted from the [Django Code of Conduct FAQ](https://www.djangoproject.com/conduct/faq/)
 
-[CoC-mail]: mailto:conduct@riot-os.org
+[CoC-question-mail]: mailto:riot@riot-os.org
 [CoC]: https://github.com/RIOT-OS/RIOT/blob/master/CODE_OF_CONDUCT.md
