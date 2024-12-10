@@ -66,5 +66,5 @@ honor this Code of Conduct in our spaces.
 #### References
 This FAQ was adapted from the [Django Code of Conduct FAQ](https://www.djangoproject.com/conduct/faq/)
 
-[CoC-mail]: mailto:riot@riot-os.org
+[CoC-mail]: mailto:conduct@riot-os.org
 [CoC]: https://github.com/RIOT-OS/RIOT/blob/master/CODE_OF_CONDUCT.md
