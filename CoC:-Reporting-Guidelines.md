@@ -26,7 +26,7 @@ In your report please include:
     were other witnesses besides you, please try to include them as well.
 -   When and where the incident occurred. Please be as specific as possible.
 -   Your account of what occurred. If there is a publicly available record (e.g.
-    a mailing list archive or a public IRC logger) please include a link.
+    forum post, a mailing list archive, or a public Matrix chat link) please include a link.
 -   Any extra context you believe existed for the incident.
 -   If you believe this incident is ongoing.
 -   Any other information you believe we should have.
@@ -56,10 +56,10 @@ decision as to how to response. Responses may include:
 -   Nothing (if we determine no violation occurred).
 -   A private reprimand from us to the individual(s) involved.
 -   A public reprimand.
--   An imposed vacation (i.e. asking someone to "take a week off" from a mailing
-    list or IRC).
--   A permanent or temporary ban from some or all RIOT spaces (mailing lists,
-    IRC, etc.)
+-   An imposed vacation (i.e. asking someone to "take a week off" from the forum, the Matrix chats, or a mailing
+    list).
+-   A permanent or temporary ban from some or all RIOT spaces (forum, Matrix chats, mailing lists,
+    etc.)
 -   A request for a public or private apology.
 
 We'll respond within one week to the person who filed the report with either a
