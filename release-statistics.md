@@ -546,6 +546,19 @@
             40 Benjamin Valentin<br />
             19 Fabian Hüßler<br /></td>
     </tr>
+    <tr>
+        <td>2025.01</td>
+        <td>15801</td>
+        <td>4061154 (3415984)</td>
+        <td>66 days</td>
+        <td>283</td>
+        <td>659 files changed, 75596 insertions(+), 6304 deletions(-)</td>
+        <td>69 Benjamin Valentin<br />
+            66 Marian Buschsieweke<br />
+            34 Martine Lenders<br />
+            23 Mikolai Gütschow<br />
+            10 crasbe<br /></td>
+    </tr>
   </tbody>
 </table>
 
