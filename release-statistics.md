@@ -559,6 +559,19 @@
             23 Mikolai Gütschow<br />
             10 crasbe<br /></td>
     </tr>
+    <tr>
+        <td>2025.04</td>
+        <td>15907</td>
+        <td>4073243 (3426032)</td>
+        <td>97 days</td>
+        <td>360</td>
+        <td>1964 files changed, 49993 insertions(+), 37661 deletions(-)</td>
+        <td>54 Mikolai Gütschow<br />
+            49 crasbe<br />
+            48 Benjamin Valentin<br />
+            47 Marian Buschsieweke<br />
+            26 krzysztof-cabaj<br /></td>
+    </tr>
   </tbody>
 </table>
 
