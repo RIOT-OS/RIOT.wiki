@@ -48,7 +48,6 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 * [[Maintainer hardware access]]
 
 ### General hints
-* [[Best Practice for RIOT Programming]]
 * [[Debugging]]
 * [[Troubleshooting]]
 * [[Porting Guide]]
@@ -60,7 +59,6 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 * [[Testing RIOT]]
 * [[Using CPP on RIOT]]
 * [[The Make Build System]]
-* [[Comparing build sizes]]
 * [[Use Docker to build RIOT]]
 
 ### Integration of external tools
