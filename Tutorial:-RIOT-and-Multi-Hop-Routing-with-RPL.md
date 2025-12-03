@@ -143,14 +143,14 @@ Note that all participating nodes in the RPL-DODAG have configured automatically
 RPL should now start to fill the FIB (Forwarding Information Base) table, which is consulted when forwarding packets.
 On the root node (tap0):
 ```
-> fibroute
+> nib route
 Destination                   Flags  Next Hop                      Flags  Expires     Interface
 2001:db8::1063:a9ff:fe84:34ac 0x0003 fe80::1063:a9ff:fe84:34ac     0x0003 68.6131236
 ```
 
 and on the participating node (tap1):
 ```
-> fibroute
+> nib route
 Destination                   Flags  Next Hop                      Flags  Expires     Interface
 ::                            0x0003 fe80::d069:49ff:fede:b38c     0x0003 68.6874646
 ```
