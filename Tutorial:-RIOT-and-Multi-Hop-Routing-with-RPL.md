@@ -6,7 +6,7 @@
     2. [Routing with RPL using the IoT-Lab Testbed](#routing-with-rpl-using-the-iot-lab-testbed)
 
 # Prerequisites
-Please have a look at [The Quickest Start](http://doc.riot-os.org/index.html#the-quickest-start), [The Getting Started](http://doc.riot-os.org/getting-started.html) and [[Creating-your-first-RIOT-project]].
+Please have a look at [The Getting Started](https://guide.riot-os.org/getting-started/installing/), [Creating an Application](https://guide.riot-os.org/advanced_tutorials/creating_application/) and [[Creating-your-first-RIOT-project]].
 
 # Preparation
 For routing capabilities it is necessary that the RPL implementation is compiled into your RIOT application.
