@@ -115,7 +115,6 @@ To see the RPL status, type `rpl`.
 ```
 > rpl
 instance table: [X]     [ ]
-dodag table:    [X]     [ ]     [ ]     [ ]
 parent table:   [ ]     [ ]     [ ]     [ ]     [ ]     [ ]
 
 instance [1 | mop: 2 | ocp: 0 | mhri: 256 | mri 0]
@@ -128,7 +127,6 @@ Now type `rpl` in the other terminals (here an example for tap1):
 
 > rpl
 instance table: [X]     [ ]
-dodag table:    [X]     [ ]     [ ]     [ ]
 parent table:   [X]     [ ]     [ ]     [ ]     [ ]     [ ]
 
 instance [1 | mop: 2 | ocp: 0 | mhri: 256 | mri 0]
@@ -235,7 +233,6 @@ Here is an example output of the `rpl` command invoked on the root node:
 ```
 1443298078.165285;m3-1;> rpl
 1443298078.166202;m3-1;instance table: [X]     [ ]
-1443298078.167158;m3-1;dodag table:    [X]     [ ]     [ ]     [ ]
 1443298078.167273;m3-1;parent table:   [ ]     [ ]     [ ]     [ ]     [ ]     [ ]
 1443298078.168186;m3-1;
 1443298078.168186;m3-1;instance [1 | mop: 2 | ocp: 0 | mhri: 256 | mri 0]
@@ -246,7 +243,6 @@ And here is an example output of `rpl` invoked on a node that participates in th
 ```
 1443298350.449564;m3-2;> rpl
 1443298350.450321;m3-2;instance table: [X]     [ ]
-1443298350.451315;m3-2;dodag table:    [X]     [ ]     [ ]     [ ]
 1443298350.451427;m3-2;parent table:   [X]     [ ]     [ ]     [ ]     [ ]     [ ]
 1443298350.451550;m3-2;
 1443298350.452254;m3-2;instance [1 | mop: 2 | ocp: 0 | mhri: 256 | mri 0]
