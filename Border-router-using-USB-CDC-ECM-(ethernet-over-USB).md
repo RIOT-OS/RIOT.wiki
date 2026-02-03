@@ -35,7 +35,7 @@ Administrative permissions might be required on the host computer to set up prop
 
 ## The Border Router
 
-The Border Router is based on a slightly modified example of the [`gnrc_border_router`](https://github.com/RIOT-OS/RIOT/tree/master/examples/gnrc_border_router).
+The Border Router is based on a slightly modified example of the [`gnrc_border_router`](https://github.com/RIOT-OS/RIOT/tree/master/examples/networking/gnrc/border_router).
 The main set of modules required is:
 - `usbus_cdc_ecm`: for USB CDC ECM functionality
 - `auto_init_usbus`: to automatically initialize the USB stack
@@ -143,7 +143,7 @@ include $(RIOTBASE)/Makefile.include
 
 ## Configuring the network
 
-When using `ethos` with the [`gnrc_border_router`](https://github.com/RIOT-OS/RIOT/tree/master/examples/gnrc_border_router) example, a number of network configuration is applied automatically by the scripts.
+When using `ethos` with the [`gnrc_border_router`](https://github.com/RIOT-OS/RIOT/tree/master/examples/networking/gnrc/border_router) example, a number of network configuration is applied automatically by the scripts.
 Unfortunately, this is currently not available for USB CDC ECM.
 Some manual configuration is required.
 This can be done both manually via the shell, or included in the `main.c` code.
