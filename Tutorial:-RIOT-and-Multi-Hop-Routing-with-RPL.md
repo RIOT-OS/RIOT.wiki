@@ -10,19 +10,19 @@ Please have a look at [The Getting Started](https://guide.riot-os.org/getting-st
 
 # Preparation
 For routing capabilities it is necessary that the RPL implementation is compiled into your RIOT application.
-This can be achieved by adding `gnrc_rpl` to the `USEMODULE` variable in your application's `Makefile`. You can consult [this Makefile](../blob/master/examples/gnrc_networking/Makefile) for a complete example.
+This can be achieved by adding `gnrc_rpl` to the `USEMODULE` variable in your application's `Makefile`. You can consult [this Makefile](../../blob/master/examples/networking/gnrc/networking/Makefile) for a complete example.
 
 # Tutorials
-For the following tutorials the [gnrc_networking](../blob/master/examples/gnrc_networking/) example will be used. All commands listed here will be issued from within the `examples/gnrc_networking` directory. You may use your own application after adjusting the `Makefile` accordingly as described in the [Preparation](#Preparation).
+For the following tutorials the [gnrc_networking](../../blob/master/examples/networking/gnrc/networking/) example will be used. All commands listed here will be issued from within the `examples/networking/gnrc/networking` directory. You may use your own application after adjusting the `Makefile` accordingly as described in the [Preparation](#Preparation).
 
 ## Routing with RPL using Native
-Information about the native port of RIOT can be found in [[Family:-native]] and [[Board:-native]]
+Information about the native port of RIOT can be found in [[Family:-native]].
 
 ### Downside
 Because all nodes are connected via the `tapbr0` bridge, all nodes are reachable to each other within a single hop. Therefore, it is not possible to test real multi-hop communication with this method. [[Virtual-riot-network]] describes how native nodes can be deployed with a virtualized network topology using tap interfaces. See [README.desvirt.md](https://github.com/RIOT-OS/RIOT/blob/master/dist/tools/desvirt/README.desvirt.md) for more info.
 
 ### Creating Tap Interfaces
-The native RIOT instances communicate through tap interfaces. We provide a  [script](../blob/master/dist/tools/tapsetup/tapsetup) that supports the setup and cleanup of such interfaces.
+The native RIOT instances communicate through tap interfaces. We provide a  [script](../../blob/master/dist/tools/tapsetup/tapsetup) that supports the setup and cleanup of such interfaces.
 
 To setup tap interfaces and a bridge that connects each tap interface:
 ```
@@ -164,7 +164,7 @@ $ BOARD=iotlab-m3 make all
 ```
 
 ### Starting an Experiment
-An experiment can be started either by using the IoT-Lab [dashboard](https://www.iot-lab.info/testbed) or by using a [Makefile](../blob/master/dist/testbed-support/Makefile.iotlab) that is provided by RIOT.
+An experiment can be started either by using the IoT-Lab [dashboard](https://www.iot-lab.info/testbed) or by using a [Makefile](../../blob/master/dist/testbed-support/Makefile.iotlab) that is provided by RIOT.
 In this tutorial the `Makefile` method will be used.
 
 To start an experiment execute:
@@ -181,7 +181,7 @@ This command may prompt for a password to authenticate your IoT-Lab account. You
 |IOTLAB_EXP_NAME|Name of the experiment|
 IOTLAB_DURATION|Duration in minutes|
 |BOARD|The board to use: iotlab-m3|
-More information and further parameters can be found in the [Readme](../blob/master/dist/testbed-support/README.iotlab.md).
+More information and further parameters can be found in the [Readme](../../blob/master/dist/testbed-support/README.iotlab.md).
 
 The `iotlab-exp` target builds the application, starts an experiment at the testbed and uploads the binary to all nodes allocated for this experiment.
 
@@ -251,4 +251,4 @@ And here is an example output of `rpl` invoked on a node that participates in th
 ```
 
 Within a couple of seconds, all nodes should have correctly configured routes and you should be able to ping or send udp packets from one node to any other node that participates in the RPL dodag.
-The `fibroute` command can be used to dump the dynamically configured routes.
+The `nib route` command can be used to dump the dynamically configured routes.
