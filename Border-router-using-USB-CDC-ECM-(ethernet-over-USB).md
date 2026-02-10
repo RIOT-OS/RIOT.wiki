@@ -99,7 +99,7 @@ For the `main.c` it is enough to include something to start the shell.
 
 ## The Node
 
-The Node can use the `gnrc_networking` example as that fits the requirements.
+The Node can use the [`gnrc_networking`](https://github.com/RIOT-OS/RIOT/blob/master/examples/networking/gnrc/networking/) example as that fits the requirements.
 The most notable differences with The Border Router are:
 - `gnrc_sixlowpan_router_default` instead of `gnrc_sixlowpan_border_router_default`: No border router functionality and settings required, router (as in multi-hop router) is enough for The Node.
 - No USB-related modules: Not required as The Node won't be hooked up to a host computer.
@@ -338,7 +338,7 @@ Note that both the requested address and the [solicited-node multicast address](
 
 Ping between The Border Router and the host computer should now work:
 ```ShellSession
-> ping6 2001:db8:1::1
+> ping 2001:db8:1::1
 12 bytes from 2001:db8:1::1: icmp_seq=1 ttl=64 time=0.907 ms
 12 bytes from 2001:db8:1::1: icmp_seq=2 ttl=64 time=0.917 ms
 
@@ -350,7 +350,7 @@ The first ping echo request might be lost due to delays caused by address resolv
 
 And from the host:
 ```ShellSession
-$ ping6 2001:db8:1::2 -c3
+$ ping 2001:db8:1::2 -c3
 PING 2001:db8:1::2(2001:db8:1::2) 56 data bytes
 64 bytes from 2001:db8:1::2: icmp_seq=1 ttl=64 time=1.07 ms
 64 bytes from 2001:db8:1::2: icmp_seq=2 ttl=64 time=1.08 ms
@@ -443,7 +443,7 @@ As shown, The Node now has both a link local address (`fe80::69ae:96bb:79f5:22a0
 At this point `ping6` between the two RIOT boards should work.
 From The Border Router:
 ```ShellSession
-> ping6 2001:db8:2:0:69ae:96bb:79f5:22a0
+> ping 2001:db8:2:0:69ae:96bb:79f5:22a0
 12 bytes from 2001:db8:2:0:69ae:96bb:79f5:22a0: icmp_seq=0 ttl=64 rssi=-61 dBm time=7.421 ms
 12 bytes from 2001:db8:2:0:69ae:96bb:79f5:22a0: icmp_seq=1 ttl=64 rssi=-62 dBm time=8.081 ms
 12 bytes from 2001:db8:2:0:69ae:96bb:79f5:22a0: icmp_seq=2 ttl=64 rssi=-62 dBm time=8.057 ms
@@ -454,7 +454,7 @@ round-trip min/avg/max = 7.421/7.853/8.081 ms
 ```
 And from The Node:
 ```ShellSession
-> ping6 2001:db8:2:0:7b67:1860:420c:f43e
+> ping 2001:db8:2:0:7b67:1860:420c:f43e
 12 bytes from 2001:db8:2:0:7b67:1860:420c:f43e: icmp_seq=0 ttl=64 rssi=-58 dBm time=8.387 ms
 12 bytes from 2001:db8:2:0:7b67:1860:420c:f43e: icmp_seq=1 ttl=64 rssi=-59 dBm time=8.685 ms
 12 bytes from 2001:db8:2:0:7b67:1860:420c:f43e: icmp_seq=2 ttl=64 rssi=-59 dBm time=9.027 ms
@@ -464,9 +464,9 @@ And from The Node:
 round-trip min/avg/max = 8.387/8.699/9.027 ms
 ```
 
-However `ping6` from The Node to the host computer *does not* work:
+However `ping` from The Node to the host computer *does not* work:
 ```ShellSession
-ping6 2001:db8:1::1
+ping 2001:db8:1::1
 
 --- 2001:db8:1::1 PING statistics ---
 3 packets transmitted, 0 packets received, 100% packet loss
@@ -529,7 +529,7 @@ At this point `ping6` between The Node and the host computer is fully functional
 
 From The Node:
 ```ShellSession
-> ping6 2001:db8:1::1
+> ping 2001:db8:1::1
 12 bytes from 2001:db8:1::1: icmp_seq=0 ttl=63 rssi=-59 dBm time=10.311 ms
 12 bytes from 2001:db8:1::1: icmp_seq=1 ttl=63 rssi=-60 dBm time=10.155 ms
 12 bytes from 2001:db8:1::1: icmp_seq=2 ttl=63 rssi=-60 dBm time=8.195 ms
@@ -541,7 +541,7 @@ round-trip min/avg/max = 8.195/9.553/10.311 ms
 
 And from the host computer:
 ```ShellSession
-$ ping6 2001:db8:2:0:69ae:96bb:79f5:22a0 -c3
+$ ping 2001:db8:2:0:69ae:96bb:79f5:22a0 -c3
 PING 2001:db8:2:0:69ae:96bb:79f5:22a0(2001:db8:2:0:69ae:96bb:79f5:22a0) 56 data bytes
 64 bytes from 2001:db8:2:0:69ae:96bb:79f5:22a0: icmp_seq=1 ttl=63 time=15.1 ms
 64 bytes from 2001:db8:2:0:69ae:96bb:79f5:22a0: icmp_seq=2 ttl=63 time=17.1 ms
