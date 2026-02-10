@@ -24,7 +24,7 @@ Don't hesitate to create an [issue](https://github.com/RIOT-OS/RIOT/issues) if y
 
 * [Tutorial: Using and Developing with RIOT](http://www.codeproject.com/Articles/840499/RIOT-Tutorial)
 * [[Tutorial: RIOT and Multi Hop Routing with RPL]]
-* [Howto: Setting up a RIOT 6LoWPAN Border Router (6LBR)](https://github.com/RIOT-OS/RIOT/blob/master/examples/gnrc_border_router/README.md)
+* [Howto: Setting up a RIOT 6LoWPAN Border Router (6LBR)](https://github.com/RIOT-OS/RIOT/blob/master/examples/networking/gnrc/border_router/README.md)
 * [[Border router using USB CDC ECM (ethernet over USB)]]
 * [[Testing 6LoWPAN on Ethernet based devices]]
 * [Working with RIOT in the FIT IoT-Lab](https://github.com/iot-lab/iot-lab/wiki/Riot-support)
