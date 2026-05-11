@@ -1,1 +1,0 @@
-This has been migrated to https://doc.riot-os.org/roadmap.html (in PR [#20122](https://github.com/RIOT-OS/RIOT/pull/20122)).
