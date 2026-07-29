@@ -1,3 +1,5 @@
+# Do not use the Wiki, use the [Guides](https://doc.riot-os.org)!
+
 ## Where to find more current information than in this Wiki?
 
 * [RIOT Home Page](https://www.riot-os.org/)
