@@ -572,6 +572,19 @@
             47 Marian Buschsieweke<br />
             26 krzysztof-cabaj<br /></td>
     </tr>
+    <tr>
+        <td>2026.07</td>
+        <td>15887</td>
+        <td>2872324 (2184960)</td>
+        <td>136 days</td>
+        <td>286</td>
+        <td>1479 files changed, 34349 insertions(+), 16784 deletions(-)</td>
+        <td>60 crasbe<br />
+            57 Marian Buschsieweke<br />
+            37 Bas Stottelaar<br />
+            18 Lasse Rosenow<br />
+            14 AnnsAnn<br /></td>
+    </tr>
   </tbody>
 </table>
 
