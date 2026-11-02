@@ -585,6 +585,19 @@
             18 Lasse Rosenow<br />
             14 AnnsAnn<br /></td>
     </tr>
+    <tr>
+        <td>2026.10</td>
+        <td>16192</td>
+        <td>2940740 (2203569)</td>
+        <td>124 days</td>
+        <td>794</td>
+        <td>3026 files changed, 108157 insertions(+), 38492 deletions(-)</td>
+        <td>194 Bas Stottelaar<br />
+            156 crasbe<br />
+            58 Marian Buschsieweke<br />
+            50 Martine Lenders<br />
+            40 Stepan Konoplev<br /></td>
+    </tr>
   </tbody>
 </table>
 
